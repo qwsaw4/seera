@@ -1,10 +1,10 @@
 # Egyptian email batch 1
 
-One offer: one-page site or QR menu, 500 EGP, seen working on their phone before they pay, 24 hours. The 2,500 program is never in this message.
+One offer only: one-page site or QR menu, 500 EGP, seen working on their phone before they pay, delivered in 24 hours.
 
-Subjects rotate through five variants so replies can be compared per variant. Variant A: صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره. B: جيمك/عيادتك على النت بكره. C: صفحة تفتح على الموبايل. D: ٥٠٠ جنيه وصفحة جاهزة بكره. E: عملت صفحة زي دي لمحلات تانية.
+Every address here is checked against the sent folder at build time; anyone already emailed is excluded, not marked.
 
-Send in order, two minutes apart, from abdelrahman086r@gmail.com.
+Send in order, two minutes apart, from abdelrahman086r@gmail.com. Check the sent folder once more immediately before sending.
 
 ## 1. Powerhouse Egypt (جيم) — variant A
 
@@ -70,43 +70,11 @@ Subject: Fitness Factory — ٥٠٠ جنيه وصفحة جاهزة بكره
 عبدالله، سيرة
 ```
 
-## 5. F Club (جيم) — variant E
-
-To: fclubegypt@gmail.com
-
-Subject: F Club — عملت صفحة زي دي لمحلات تانية
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم جيم في القاهرة.
-بعمل صفحة واحدة لجيمك: الأجهزة والحصص والمواعيد والأسعار وصور المكان، تفتح على الموبايل وتبعتها للأعضاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-عبدالله، سيرة
-```
-
-## 6. TDC (عيادة) — variant A
-
-To: info@tdc-eg.com
-
-Subject: TDC — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم مركز أسنان.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-عبدالله، سيرة
-```
-
-## 7. City Asnan (عيادة) — variant B
+## 5. City Asnan (عيادة) — variant E
 
 To: info@cityasnan.com
 
-Subject: City Asnan — موقعك على النت بكره بـ٥٠٠ جنيه
+Subject: City Asnan — عملت صفحة زي دي لمحلات تانية
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -118,11 +86,11 @@ Subject: City Asnan — موقعك على النت بكره بـ٥٠٠ جنيه
 عبدالله، سيرة
 ```
 
-## 8. Dental 360 (عيادة) — variant C
+## 6. Dental 360 (عيادة) — variant A
 
 To: info@dental360eg.com
 
-Subject: Dental 360 — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: Dental 360 — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -134,11 +102,11 @@ Subject: Dental 360 — صفحة تفتح على الموبايل بـ٥٠٠ ج�
 عبدالله، سيرة
 ```
 
-## 9. Bright and White (عيادة) — variant D
+## 7. Bright and White (عيادة) — variant B
 
 To: info@brightandwhiteclinic.com
 
-Subject: Bright and White — ٥٠٠ جنيه وصفحة جاهزة بكره
+Subject: Bright and White — موقعك على النت بكره بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -150,11 +118,11 @@ Subject: Bright and White — ٥٠٠ جنيه وصفحة جاهزة بكره
 عبدالله، سيرة
 ```
 
-## 10. Dental Care Egypt (عيادة) — variant E
+## 8. Dental Care Egypt (عيادة) — variant C
 
 To: info@dentalcareegypt.com
 
-Subject: Dental Care Egypt — عملت صفحة زي دي لمحلات تانية
+Subject: Dental Care Egypt — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -166,11 +134,11 @@ Subject: Dental Care Egypt — عملت صفحة زي دي لمحلات تاني
 عبدالله، سيرة
 ```
 
-## 11. QDC Centers (عيادة) — variant A
+## 9. QDC Centers (عيادة) — variant D
 
 To: info@qdccenters.com
 
-Subject: QDC Centers — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+Subject: QDC Centers — ٥٠٠ جنيه وصفحة جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -182,27 +150,11 @@ Subject: QDC Centers — صفحة واحدة لمحلك بـ٥٠٠ جنيه، ب
 عبدالله، سيرة
 ```
 
-## 12. Dental CDC (عيادة) — variant B
-
-To: info@dentalcdc.com
-
-Subject: Dental CDC — موقعك على النت بكره بـ٥٠٠ جنيه
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم مركز أسنان.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-عبدالله، سيرة
-```
-
-## 13. Degla Dental Clinic (عيادة) — variant C
+## 10. Degla Dental Clinic (عيادة) — variant E
 
 To: info@degladentalclinic.com
 
-Subject: Degla Dental Clinic — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: Degla Dental Clinic — عملت صفحة زي دي لمحلات تانية
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -214,27 +166,11 @@ Subject: Degla Dental Clinic — صفحة تفتح على الموبايل بـ�
 عبدالله، سيرة
 ```
 
-## 14. Perfect Smile Egypt (عيادة) — variant D
-
-To: info@perfectsmileegypt.com
-
-Subject: Perfect Smile Egypt — ٥٠٠ جنيه وصفحة جاهزة بكره
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم عيادة أسنان.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-عبدالله، سيرة
-```
-
-## 15. Smile Confident (عيادة) — variant E
+## 11. Smile Confident (عيادة) — variant A
 
 To: info@confidentsmiledc.com
 
-Subject: Smile Confident — عملت صفحة زي دي لمحلات تانية
+Subject: Smile Confident — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -246,11 +182,11 @@ Subject: Smile Confident — عملت صفحة زي دي لمحلات تانية
 عبدالله، سيرة
 ```
 
-## 16. Al Jawhara Dental (عيادة) — variant A
+## 12. Al Jawhara Dental (عيادة) — variant B
 
 To: hello@aljawharadental.com
 
-Subject: Al Jawhara Dental — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+Subject: Al Jawhara Dental — موقعك على النت بكره بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -262,11 +198,11 @@ Subject: Al Jawhara Dental — صفحة واحدة لمحلك بـ٥٠٠ جني�
 عبدالله، سيرة
 ```
 
-## 17. Lilac Clinic (عيادة) — variant B
+## 13. Lilac Clinic (عيادة) — variant C
 
 To: info@lilacclinic.com
 
-Subject: Lilac Clinic — موقعك على النت بكره بـ٥٠٠ جنيه
+Subject: Lilac Clinic — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -278,11 +214,11 @@ Subject: Lilac Clinic — موقعك على النت بكره بـ٥٠٠ جني�
 عبدالله، سيرة
 ```
 
-## 18. Royal Dental (عيادة) — variant C
+## 14. Royal Dental (عيادة) — variant D
 
 To: info@royal.dental
 
-Subject: Royal Dental — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: Royal Dental — ٥٠٠ جنيه وصفحة جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -294,11 +230,11 @@ Subject: Royal Dental — صفحة تفتح على الموبايل بـ٥٠٠ �
 عبدالله، سيرة
 ```
 
-## 19. Change Me Clinic (عيادة) — variant D
+## 15. Change Me Clinic (عيادة) — variant E
 
 To: info@changemeclinic.net
 
-Subject: Change Me Clinic — ٥٠٠ جنيه وصفحة جاهزة بكره
+Subject: Change Me Clinic — عملت صفحة زي دي لمحلات تانية
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -310,16 +246,80 @@ Subject: Change Me Clinic — ٥٠٠ جنيه وصفحة جاهزة بكره
 عبدالله، سيرة
 ```
 
-## 20. Diamond Aesthetics (عيادة) — variant E
+## 16. Diamond Aesthetics (عيادة) — variant A
 
 To: info@diamondaesthetics.com.eg
 
-Subject: Diamond Aesthetics — عملت صفحة زي دي لمحلات تانية
+Subject: Diamond Aesthetics — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
 شفت إن عندكم عيادات تجميل في القاهرة لزراعة الشعر ونحت القوام.
 بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+عبدالله، سيرة
+```
+
+## 17. Sadek Clinics (عيادة) — variant B
+
+To: secretary@sadekclinics.com
+
+Subject: Sadek Clinics — موقعك على النت بكره بـ٥٠٠ جنيه
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن عندكم عيادات في القاهرة.
+بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+عبدالله، سيرة
+```
+
+## 18. Mabella Clinics (عيادة) — variant C
+
+To: info@mabella-clinics.com
+
+Subject: Mabella Clinics — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن عندكم عيادات تجميل.
+بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+عبدالله، سيرة
+```
+
+## 19. Mya Cafe (كافيه/مطعم/حلواني) — variant D
+
+To: info@myacafecairo.com
+
+Subject: Mya Cafe — ٥٠٠ جنيه وصفحة جاهزة بكره
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن عندكم كافيه في القاهرة.
+بعمل منيو إلكتروني لمحلك: أصنافك وأسعارك وصورك في صفحة واحدة، وفيها QR تطبعه وتحطه على الطربيزة وتغيّر السعر بنفسك.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+عبدالله، سيرة
+```
+
+## 20. Saudi Kaeif (كافيه/مطعم/حلواني) — variant E
+
+To: info@saudikaeif.com
+
+Subject: Saudi Kaeif — عملت صفحة زي دي لمحلات تانية
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن عندكم كافيه.
+بعمل منيو إلكتروني لمحلك: أصنافك وأسعارك وصورك في صفحة واحدة، وفيها QR تطبعه وتحطه على الطربيزة وتغيّر السعر بنفسك.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
 شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
