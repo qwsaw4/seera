@@ -176,7 +176,20 @@ CFG = {
     seed: { names: %s, methods: ['Cash','Card','InstaPay'], items: %s, expenses: %s }""" % (EN_NAMES, EN_ITEMS, EN_EXP)),
 }
 
-VER = subprocess.run(['git', '-C', str(pathlib.Path(__file__).resolve().parent.parent), 'rev-parse', '--short', 'HEAD'], capture_output=True, text=True).stdout.strip() or 'dev'
+def _build_stamp():
+    """A stamp that names the build without drifting on rebase: the content hash of the
+    shared assets, so the same code always carries the same ?v= and any change moves it."""
+    import hashlib
+    root = pathlib.Path(__file__).resolve().parent.parent / 'assets'
+    h = hashlib.sha1()
+    for f in sorted(root.rglob('*')):
+        if f.is_file() and f.suffix in ('.js', '.css'):
+            h.update(f.name.encode('utf-8'))
+            h.update(f.read_bytes())
+    return h.hexdigest()[:10]
+
+
+VER = _build_stamp()
 
 
 def main():
