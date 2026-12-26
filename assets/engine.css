@@ -473,3 +473,11 @@ textarea{width:100%;padding:10px 12px;border:1px solid var(--border);border-radi
   .mobile-bar a,.mobile-bar button{font-size:10px;gap:2px;padding:4px 2px}
   .mobile-bar svg{width:18px;height:18px}
 }
+
+/* ---------- v7: dd/mm/yyyy date field ---------- */
+.datefield{display:flex;gap:6px;align-items:center}
+.datefield .df-text{flex:1;min-width:0;padding:9px 11px;border:1px solid var(--border);border-radius:10px;background:var(--surface);font-variant-numeric:tabular-nums}
+.datefield .df-text.bad{border-color:var(--bad);background:var(--bad-soft)}
+.datefield .df-btn{width:38px;height:38px;display:grid;place-items:center;border:1px solid var(--border);background:var(--surface-2);border-radius:10px;cursor:pointer;color:var(--text-2);padding:0}
+.datefield .df-btn svg{width:18px;height:18px}
+.datefield .df-native{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px}

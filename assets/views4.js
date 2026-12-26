@@ -102,10 +102,11 @@
           <div class="field"><label>${esc(tr('l_stage'))}</label><select name="stage">${STAGES.map((s) => `<option value="${s}" ${l && l.stage === s ? 'selected' : ''}>${esc(tr('l_' + s))}</option>`).join('')}</select></div>
           <div class="field"><label>${esc(tr('l_source'))}</label><select name="source">${['walkin', 'instagram', 'referral', 'call', 'other'].map((s) => `<option value="${s}" ${l && l.source === s ? 'selected' : ''}>${esc(tr('l_src_' + s))}</option>`).join('')}</select></div>
         </div>
-        <div class="field"><label>${esc(tr('l_followup'))}</label><input type="date" name="followUp" value="${esc(l ? l.followUp || '' : iso(addDays(today(), 2)))}" /></div>
+        <div class="field"><label>${esc(tr('l_followup'))}</label>${M.dateField('followUp', l ? l.followUp || '' : iso(addDays(today(), 2)))}</div>
         <div class="field"><label>${esc(tr('notes'))}</label><input name="note" value="${esc(l ? l.note || '' : '')}" /></div>
       </form></div>
       ${M.mFoot(`data-dolead="${l ? l.id : ''}"`, tr('save'))}`);
+    M.wireDateFields($('#lform'));
   }
   function doLead(id) {
     const d = db(), f = $('#lform');
@@ -177,7 +178,7 @@
           <div class="cell-muted">${leftDays} ${esc(tr('day'))} ${esc(tr('left_days'))}</div></div></div>
         <div class="grid-form">
           <div class="field"><label>${esc(tr('pc_new'))}</label><select name="planId">${d.plans.map((p) => `<option value="${p.id}" ${m.planId === p.id ? 'selected' : ''}>${esc(p.name)} — ${money(p.price)}</option>`).join('')}</select></div>
-          <div class="field"><label>${esc(tr('pc_start'))}</label><input type="date" name="start" value="${iso(today())}" /></div>
+          <div class="field"><label>${esc(tr('pc_start'))}</label>${M.dateField('start', iso(today()))}</div>
         </div>
         <div class="grid-form">
           <div class="field"><label>${esc(tr('pc_discount'))}</label>
@@ -188,6 +189,7 @@
         <div class="field"><label>${esc(tr('pc_family'))}</label><input name="group" value="${esc(m.group || '')}" placeholder="${esc(tr('pc_family_hint'))}" /></div>
       </form></div>
       ${M.mFoot(`data-dopc="${m.id}"`, tr('save'))}`);
+    M.wireDateFields($('#pcform'));
   }
   function doPlanChange(id) {
     const d = db(), m = d.members.find((x) => x.id === id), f = $('#pcform');

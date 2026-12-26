@@ -187,12 +187,13 @@
         <div class="field"><label>${esc(tr('ap_patient'))}</label><select name="patientId">${d.members.map((m) => `<option value="${m.id}">${esc(m.name)} — ${esc(m.code || '')}</option>`).join('')}</select></div>
         <div class="field"><label>${esc(tr('ap_service'))}</label><select name="serviceId">${d.plans.map((p) => `<option value="${p.id}">${esc(p.name)} — ${money(p.price)}</option>`).join('')}</select></div>
         <div class="grid-form">
-          <div class="field"><label>${esc(tr('date'))}</label><input type="date" name="date" value="${S().apptDate || iso(today())}" /></div>
+          <div class="field"><label>${esc(tr('date'))}</label>${M.dateField('date', S().apptDate || iso(today()))}</div>
           <div class="field"><label>${esc(tr('time'))}</label><input type="time" name="time" value="10:00" /></div>
         </div>
         <div class="field"><label>${esc(tr('ap_duration'))}</label><input name="duration" inputmode="numeric" value="20" /></div>
       </form></div>
       ${M.mFoot('data-doap', tr('save'))}`);
+    M.wireDateFields($('#aform'));
   }
   function doAp() {
     const d = db(), f = $('#aform');

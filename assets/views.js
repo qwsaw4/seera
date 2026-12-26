@@ -22,6 +22,40 @@
   const mHead = (title, sub) => `<div class="modal-head"><div><h3>${esc(title)}</h3>${sub ? `<div class="card-sub">${esc(sub)}</div>` : ''}</div><button class="x-btn" data-close>${I.x}</button></div>`;
   const mFoot = (primary, label, extra) => `<div class="modal-foot">${extra || ''}<button class="btn" ${primary}>${I.check}<span>${esc(label)}</span></button><button class="btn ghost" data-close>${esc(tr('cancel'))}</button></div>`;
 
+  /* A date field that always reads dd/mm/yyyy in the Arabic build. The native
+     input is still there (hidden) so the browser's own calendar does the picking,
+     and it keeps the form's name so the rest of the code is unchanged. */
+  const dmy = (v) => {
+    const m = String(v || '').match(/^(\d{4})-(\d{2})-(\d{2})/);
+    return m ? `${m[3]}/${m[2]}/${m[1]}` : '';
+  };
+  const toIso = (t) => {
+    const m = String(t || '').trim().match(/^(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{2,4})$/);
+    if (!m) return '';
+    const y = m[3].length === 2 ? '20' + m[3] : m[3];
+    const d = new Date(+y, +m[2] - 1, +m[1]);
+    if (isNaN(d.getTime()) || +m[2] < 1 || +m[2] > 12 || +m[1] < 1 || +m[1] > 31) return '';
+    return iso(d);
+  };
+  function dateField(name, value, attrs) {
+    const v = value || iso(today());
+    return `<div class="datefield" data-df="${name}">
+      <input type="text" class="df-text" inputmode="numeric" placeholder="يوم/شهر/سنة" value="${esc(dmy(v))}" autocomplete="off" ${attrs || ''} />
+      <button type="button" class="df-btn" aria-label="${esc(tr('date'))}">${I.cal}</button>
+      <input type="date" name="${name}" class="df-native" value="${esc(v)}" tabindex="-1" aria-hidden="true" />
+    </div>`;
+  }
+  function wireDateFields(scope) {
+    $$('.datefield', scope || document).forEach((box) => {
+      const txt = box.querySelector('.df-text'), nat = box.querySelector('.df-native'), btn = box.querySelector('.df-btn');
+      if (!txt || !nat) return;
+      txt.oninput = () => { const v = toIso(txt.value); if (v) { nat.value = v; txt.classList.remove('bad'); if (nat.onchange) nat.onchange(); } else txt.classList.toggle('bad', txt.value.length >= 6); };
+      txt.onblur = () => { const v = toIso(txt.value); if (v) txt.value = dmy(v); };
+      if (btn) btn.onclick = () => { try { nat.showPicker ? nat.showPicker() : nat.focus(); } catch (e) { nat.focus(); } };
+      nat.onchange = () => { txt.value = dmy(nat.value); };
+    });
+  }
+
   function readPhoto(file, cb) {
     const fr = new FileReader();
     fr.onload = () => {
@@ -122,7 +156,7 @@
         </div>
         <div class="grid-form">
           <div class="field"><label>${esc(tr('f_plan'))}</label><select name="planId">${d.plans.map((p) => `<option value="${p.id}" ${m && m.planId === p.id ? 'selected' : ''}>${esc(p.name)} — ${money(p.price)}</option>`).join('')}</select></div>
-          <div class="field"><label>${esc(tr('f_start'))}</label><input type="date" name="start" value="${esc(m ? m.start : iso(today()))}" /><div class="hint" id="startHint">${esc(dtFull(m ? m.start : today()))}</div></div>
+          <div class="field"><label>${esc(tr('f_start'))}</label>${dateField('start', m ? m.start : iso(today()))}<div class="hint" id="startHint">${esc(dtFull(m ? m.start : today()))}</div></div>
         </div>
         ${m ? '' : `<div class="grid-form">
           <div class="field"><label>${esc(tr('pay_amount'))}</label><input name="paid" inputmode="numeric" value="0" /><div class="hint">${esc(tr('pay_first_hint'))}</div></div>
@@ -141,6 +175,7 @@
       </form></div>
       ${mFoot(`data-save="${m ? m.id : ''}"`, m ? tr('save') : tr('add'))}`);
     const f = $('#mform');
+    wireDateFields($('#mform'));
     const pv2 = $('#mpreview');
     const updPrev = () => {
       const pl = d.plans.find((x) => x.id === f.planId.value) || d.plans[0];
@@ -463,12 +498,13 @@
           <div class="field"><label>${esc(tr('amount'))}</label><input name="amount" inputmode="numeric" /></div>
         </div>
         <div class="grid-form">
-          <div class="field"><label>${esc(tr('date'))}</label><input type="date" name="date" value="${iso(today())}" /></div>
+          <div class="field"><label>${esc(tr('date'))}</label>${dateField('date', iso(today()))}</div>
           <div class="field"><label>${esc(tr('method'))}</label><select name="method">${METHODS.map((k) => `<option value="${k}">${esc(tr('m_' + k))}</option>`).join('')}</select></div>
         </div>
         <div class="field"><label>${esc(tr('notes'))}</label><input name="note" placeholder="${esc(tr('optional'))}" /></div>
       </form></div>
       ${mFoot('data-doexp', tr('save'))}`);
+    wireDateFields($('#xform'));
   }
   function doExp() {
     const d = db(), f = $('#xform');
@@ -480,5 +516,5 @@
 
   window.SEERA_VIEWS = { members: viewMembers, attendance: viewAttendance, payments: viewPayments, expenses: viewExpenses };
   window.SEERA_MODALS = { memberModal, saveMember, renewModal, doRenew, freezeModal, doFreeze, cardModal,
-    payModal, doPay, receiptModal, expModal, doExp, checkin, closeModal, openModal, readPhoto, mHead, mFoot };
+    payModal, doPay, receiptModal, expModal, doExp, checkin, closeModal, openModal, readPhoto, mHead, mFoot, dateField, wireDateFields, dmy, toIso };
 })();
