@@ -1,0 +1,49 @@
+# WhatsApp outreach log
+
+Session: the user's WhatsApp Business, linked as a device on +201030162567 (linked 26 Dec, ~21:35 EET).
+Rule from the user and main: small personal batches, one message written for that business, one follow-up maximum,
+answer every reply fast. Never invent a claim about the business.
+
+## Sent (26 Dec, from ~21:46 EET)
+
+| # | Business | Number | Source of the number | Offer | Time | Status |
+|---|---|---|---|---|---|---|
+| 1 | XSports Fitness (EG) | +201125808813 | https://xsportsegy.com/ar/contact-us/ | gym program, 2500 EGP | 21:46 | sent, no reply yet |
+| 2 | Platinum Club (EG) | +201551172246 | https://platinumclub.eg/gym/ | gym program, 2500 EGP, renewal angle | 21:47 | sent, no reply yet |
+| 3 | EMMA Club, martial arts, Roshdy + Kafr Abdo (EG) | +201508861991 | https://emmaclub.net/contact (their own "WhatsApp" line) | gym program, 2500 EGP | 21:48 | sent, no reply yet |
+| 4 | Solo Gym, Il Mercato, Hadaba, Sharm (EG) | +201001300922 | https://sologymsharm.com/contact | one-page site, 499 EGP, sample-first | 21:48 | sent, no reply yet |
+
+Message texts, verbatim as sent:
+
+1. XSports: greeting from Abdullah at Seera, says he saw the contact page on xsportsegy, offers the gym management demo at https://qwsaw4.github.io/seera/gym/, price 2500 EGP including entering their member data, an hour of training and a month of support, asks for five minutes online.
+2. Platinum Club: same greeting, references their gym page, different angle (following up memberships that are about to expire, a receipt for every payment, a monthly revenue report), same demo link and price, asks for five minutes on their own machine.
+3. EMMA Club: references their two branches (Roshdy and Kafr Abdo) and that their site says WhatsApp is the fastest way to reach them, same product and price, asks for five minutes.
+4. Solo Gym: references the Il Mercato / Hadaba branch, offers the one-page site at 499 EGP delivered in 24 hours with https://qwsaw4.github.io/seera/portfolio/ as the sample, and offers to build a version for the Hadaba branch to look at before paying anything.
+
+## Numbers checked and NOT messaged
+
+| Business | Number | Result |
+|---|---|---|
+| LA7 Gym (New Giza) | +201080003429 | not on WhatsApp (screen said "الرقم غير موجود على واتساب") |
+| Eve's Gym (El Nozha, Cairo) | +201067774278 | not on WhatsApp |
+| Eve's Gym (second line) | +201227496577 | not tried yet |
+
+## Harvested numbers, not yet messaged (source for each)
+
+| Business | Country | Number | Source |
+|---|---|---|---|
+| Eve's Gym | EG | +201227496577 | https://evegym.com/contact |
+| Rizeup Gym | JO | +962791888777 | https://rizeupgym.com/contact |
+| Rizeup Gym | JO | +962791222333 | https://rizeupgym.com/contact |
+| Rizeup Gym | JO | +962791930956 | https://rizeupgym.com/contact |
+| Athlefit | KW | +96560903903 | https://athlefit.com/contact |
+| B3yond (Ghala) | OM | +96879999213 | https://b3yond.om/contact |
+| B3yond (Maabela) | OM | +96896744400 | https://b3yond.om/contact |
+
+Sites with no usable number found: fclubegypt.com (page not found), fibersclub.com (403), healygym.com (network error), fit90gym.com (page had no number), fitnessegyptonline.com (equipment retailer, not a gym).
+
+## Not done yet
+
+- No replies received at the time of writing.
+- Catalog in the WhatsApp business profile is still empty; prices must be typed and read back correctly before saving.
+- Business name still shows "subhawk".
