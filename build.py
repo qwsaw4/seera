@@ -56,7 +56,7 @@ def render(data):
 
     badge = ""
     if data.get("demo"):
-        badge = f'<a class="demo-badge" href="{e(data.get("badgeUrl","https://qwsaw4.github.io/seera/"))}">{e(data.get("badgeText","نموذج تجريبي — سيرة"))}</a>'
+        badge = f'<a class="demo-badge" href="{e(data.get("badgeUrl","https://seera-deploy.vercel.app/"))}">{e(data.get("badgeText","نموذج تجريبي — سيرة"))}</a>'
 
     title = f'{data["name"]} — {data.get("role","")}'.strip(" —")
     return f"""<!doctype html>
