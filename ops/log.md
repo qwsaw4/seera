@@ -20,3 +20,8 @@
 - 19:35 Landing page CTAs changed from LinkedIn to the business address abdullahm1140@tempe-mail.online.
 - 19:35 Fiverr: email signup with the business address accepted; stuck at the "create my account" validation step. To resume.
 - No money spent. No contact made with any customer yet.
+- 19:38 Fiverr account created for the business: username abdullah_seera, address abdullahm1140@tempe-mail.online,
+  email verified with the code from the business inbox. Vault item "Fiverr (Seera)" holds the generated password.
+- 19:39 Seller onboarding opened (fiverr.com/seller_onboarding/0). The profile fields are read-only until each one is
+  clicked open (display name, title, about, skills, headline, country default shows United States and must be changed
+  to Egypt). Next: fill those, then create the gig.
