@@ -1,10 +1,10 @@
 # Egyptian email batch 3
 
-One offer only: one-page site or QR menu, 500 EGP, seen working on their phone before they pay, delivered in 24 hours.
+One offer only: one-page site or QR menu, 500 EGP, seen working on their phone before they pay, 24 hours.
 
-Every address here is checked against the sent folder at build time; anyone already emailed is excluded, not marked.
+Built from ops/prospects-email-master.csv (the reconciled file): already-emailed rows excluded, duplicates removed.
 
-Send in order, two minutes apart, from abdelrahman086r@gmail.com. Check the sent folder once more immediately before sending.
+Before sending, check the sent folder once more; anyone already written to is dropped, not marked.
 
 ## 1. عيادات الشناوي (عيادة) — variant A
 
