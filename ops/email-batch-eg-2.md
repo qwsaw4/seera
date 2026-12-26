@@ -10,7 +10,7 @@ Check the sent folder immediately before sending. Log bounces, never retry on a 
 
 To: info@europeanh.com
 
-Subject: European Hospital and Medical Center — صفحة واحدة لـعيادتك بـ٥٠٠ جنيه، بكره
+Subject: European Hospital and Medical Center — صفحة واحدة لعيادتك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -70,7 +70,7 @@ Subject: Set El Kol — ٥٠٠ جنيه وصفحة شركتك جاهزة بكر�
 
 To: info@smartclinic-dental.com
 
-Subject: Smart Clinic Dental — عملت صفحة زي دي لمحلات تانية — تحب واحدة لـعيادتك؟
+Subject: Smart Clinic Dental — عملت صفحة زي دي لمحلات تانية — تحب واحدة لعيادتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -85,7 +85,7 @@ Subject: Smart Clinic Dental — عملت صفحة زي دي لمحلات تان
 
 To: info@elnaggarpharmacy.com
 
-Subject: Elnaggar Pharmacy — صفحة واحدة لـمحلك بـ٥٠٠ جنيه، بكره
+Subject: Elnaggar Pharmacy — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -145,7 +145,7 @@ Subject: Estilo de Vida (EDV) — ٥٠٠ جنيه وصفحة جيمك جاهزة
 
 To: info@drnassefent.com
 
-Subject: Dr. Ahmed Nassef ENT — عملت صفحة زي دي لمحلات تانية — تحب واحدة لـعيادتك؟
+Subject: Dr. Ahmed Nassef ENT — عملت صفحة زي دي لمحلات تانية — تحب واحدة لعيادتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -160,7 +160,7 @@ Subject: Dr. Ahmed Nassef ENT — عملت صفحة زي دي لمحلات تا�
 
 To: info@drmohammadtaha.com
 
-Subject: Dr. Mohamed Taha Handawy — صفحة واحدة لـعيادتك بـ٥٠٠ جنيه، بكره
+Subject: Dr. Mohamed Taha Handawy — صفحة واحدة لعيادتك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -220,7 +220,7 @@ Subject: Mypharmacy — ٥٠٠ جنيه وصفحة محلك جاهزة بكره
 
 To: info@mukhaeg.com
 
-Subject: Mukha Cafe — عملت صفحة زي دي لمحلات تانية — تحب واحدة لـمحلك؟
+Subject: Mukha Cafe — عملت صفحة زي دي لمحلات تانية — تحب واحدة لمحلك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -235,7 +235,7 @@ Subject: Mukha Cafe — عملت صفحة زي دي لمحلات تانية — 
 
 To: contact@carpiturefurniture.com
 
-Subject: Carpiture Furniture — صفحة واحدة لـمحلك بـ٥٠٠ جنيه، بكره
+Subject: Carpiture Furniture — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -295,7 +295,7 @@ Subject: Atom Clinics — ٥٠٠ جنيه وصفحة عيادتك جاهزة ب�
 
 To: info@hamzafurniture.net
 
-Subject: Hamza Furniture — عملت صفحة زي دي لمحلات تانية — تحب واحدة لـمحلك؟
+Subject: Hamza Furniture — عملت صفحة زي دي لمحلات تانية — تحب واحدة لمحلك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
