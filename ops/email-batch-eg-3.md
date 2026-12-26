@@ -2,110 +2,15 @@
 
 One offer only: one-page site or QR menu, 500 EGP, seen working on their phone before they pay, delivered in 24 hours.
 
-Built from ops/prospects-email-master.csv (236 rows): do-not-contact out, already-written out, the two unverified out, duplicates dropped. Delta first. 227 usable.
+Role inboxes on business domains only: freemail and person-named addresses dropped (26), do-not-contact out (7), duplicates dropped. 202 usable.
 
-NO SAMPLE LINK in these messages: the demo pages that carried a real business name are withdrawn. Nothing sends until the neutral demos are live and I have clicked them.
+NO SAMPLE LINK yet - the demo pages that carried a real business name are withdrawn; nothing sends until the neutral demos are live and clicked.
 
 Every message ends with the footer: sender, business, contact, a plain statement that it is marketing, and a working opt-out.
 
-Check the sent folder immediately before sending. Log bounces, never retry on a guessed address.
+Check the sent folder immediately before sending; log bounces, never retry on a guessed address.
 
-## 1. Two Brothers Furniture (furniture maker, Damietta) — variant A
-
-To: contact@twobrothersfurniture.com
-
-Subject: Two Brothers Furniture — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم محل في مصر.
-بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-
-—
-عبدالله محمد، سيرة — خدمات برمجة ومواقع، القاهرة، مصر.
-للتواصل: abdelrahman086r@gmail.com
-الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
-```
-
-## 2. Damietta Shop (furniture store, New Damietta) — variant B
-
-To: support@damietta.shop
-
-Subject: Damietta Shop — محلك على النت بكره بـ٥٠٠ جنيه
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم محل في مصر.
-بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-
-—
-عبدالله محمد، سيرة — خدمات برمجة ومواقع، القاهرة، مصر.
-للتواصل: abdelrahman086r@gmail.com
-الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
-```
-
-## 3. El Behairy Paints (paint retailer, Shebin El Kom and Tanta) — variant C
-
-To: info@el-behairy.com
-
-Subject: El Behairy Paints — صفحة محلك تفتح على الموبايل بـ٥٠٠ جنيه
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم محل في مصر.
-بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-
-—
-عبدالله محمد، سيرة — خدمات برمجة ومواقع، القاهرة، مصر.
-للتواصل: abdelrahman086r@gmail.com
-الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
-```
-
-## 4. Kafr El Zayat Pesticides (chemicals and pesticides, Kafr El Zayat, Gharbia) — variant D
-
-To: sales@kz.com.eg
-
-Subject: Kafr El Zayat Pesticides — ٥٠٠ جنيه وصفحة شركتك جاهزة بكره
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم شركة في مصر.
-بعمل صفحة واحدة لشركتك: الخدمات اللي بتقدموها والأسعار والصور ورقم التواصل، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-
-—
-عبدالله محمد، سيرة — خدمات برمجة ومواقع، القاهرة، مصر.
-للتواصل: abdelrahman086r@gmail.com
-الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
-```
-
-## 5. Egyptian Financial and Industrial Company (industrial manufacturer, Kafr El Zayat, Gharbia) — variant E
-
-To: efic@efic-eg.com
-
-Subject: Egyptian Financial and Industrial Company — عملت صفحة زي دي لشركات تانية — تحب واحدة لشركتك؟
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم شركة في مصر.
-بعمل صفحة واحدة لشركتك: الخدمات اللي بتقدموها والأسعار والصور ورقم التواصل، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-
-—
-عبدالله محمد، سيرة — خدمات برمجة ومواقع، القاهرة، مصر.
-للتواصل: abdelrahman086r@gmail.com
-الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
-```
-
-## 6. Kreaz Sweets (sweets and cakes, Tanta, Gharbia) — variant A
+## 1. Kreaz Sweets (sweets and cakes, Tanta, Gharbia) — variant A
 
 To: info@kreazdesserts.com
 
@@ -124,7 +29,7 @@ Subject: Kreaz Sweets — صفحة واحدة لشركتك بـ٥٠٠ جنيه،
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 7. Al Mansoura New Pharm (pharmaceutical company, Mansoura, Dakahlia) — variant B
+## 2. Al Mansoura New Pharm (pharmaceutical company, Mansoura, Dakahlia) — variant B
 
 To: info@mnp-eg.com
 
@@ -143,30 +48,11 @@ Subject: Al Mansoura New Pharm — شركتك على النت بكره بـ٥٠�
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 8. Ramadan Elsayed Pharmacy (pharmacy, Mansoura, Dakahlia) — variant C
-
-To: cs@pharmacyramadan.com
-
-Subject: Ramadan Elsayed Pharmacy — صفحة محلك تفتح على الموبايل بـ٥٠٠ جنيه
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم محل في مصر.
-بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-
-—
-عبدالله محمد، سيرة — خدمات برمجة ومواقع، القاهرة، مصر.
-للتواصل: abdelrahman086r@gmail.com
-الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
-```
-
-## 9. Pharmix (pharmaceutical supplier, Mansoura, Dakahlia) — variant D
+## 3. Pharmix (pharmaceutical supplier, Mansoura, Dakahlia) — variant C
 
 To: info@pharmixeg.com
 
-Subject: Pharmix — ٥٠٠ جنيه وصفحة شركتك جاهزة بكره
+Subject: Pharmix — صفحة شركتك تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -181,11 +67,11 @@ Subject: Pharmix — ٥٠٠ جنيه وصفحة شركتك جاهزة بكره
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 10. NTP Jewellery (New Turquoise Palace) (jewellery, Talkha, Dakahlia) — variant E
+## 4. NTP Jewellery (New Turquoise Palace) (jewellery, Talkha, Dakahlia) — variant D
 
 To: info@ntpjewellery.com
 
-Subject: NTP Jewellery (New Turquoise Palace) — عملت صفحة زي دي لشركات تانية — تحب واحدة لشركتك؟
+Subject: NTP Jewellery (New Turquoise Palace) — ٥٠٠ جنيه وصفحة شركتك جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -200,11 +86,11 @@ Subject: NTP Jewellery (New Turquoise Palace) — عملت صفحة زي دي ل
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 11. Elag Labs (medical laboratory, Zagazig and Mit Ghamr) — variant A
+## 5. Elag Labs (medical laboratory, Zagazig and Mit Ghamr) — variant E
 
 To: info@elaglabs.com
 
-Subject: Elag Labs — صفحة واحدة لعيادتك بـ٥٠٠ جنيه، بكره
+Subject: Elag Labs — عملت صفحة زي دي لعيادات تانية — تحب واحدة لعيادتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -219,30 +105,11 @@ Subject: Elag Labs — صفحة واحدة لعيادتك بـ٥٠٠ جنيه، 
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 12. Ragab Cotton (cotton exporter, Mahalla El Kubra, Gharbia) — variant B
-
-To: mahalla@ragabcotton.com
-
-Subject: Ragab Cotton — شركتك على النت بكره بـ٥٠٠ جنيه
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم شركة في مصر.
-بعمل صفحة واحدة لشركتك: الخدمات اللي بتقدموها والأسعار والصور ورقم التواصل، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-
-—
-عبدالله محمد، سيرة — خدمات برمجة ومواقع، القاهرة، مصر.
-للتواصل: abdelrahman086r@gmail.com
-الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
-```
-
-## 13. Bashayer El Khair (home appliances, Quesna, Menoufia) — variant C
+## 6. Bashayer El Khair (home appliances, Quesna, Menoufia) — variant A
 
 To: info@bashayrelkhair.com
 
-Subject: Bashayer El Khair — صفحة شركتك تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: Bashayer El Khair — صفحة واحدة لشركتك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -257,11 +124,11 @@ Subject: Bashayer El Khair — صفحة شركتك تفتح على الموبا�
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 14. F Dental Center (dental clinic, Cairo) — variant D
+## 7. F Dental Center (dental clinic, Cairo) — variant B
 
 To: info@fdentalcenter.com
 
-Subject: F Dental Center — ٥٠٠ جنيه وصفحة عيادتك جاهزة بكره
+Subject: F Dental Center — عيادتك على النت بكره بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -276,11 +143,11 @@ Subject: F Dental Center — ٥٠٠ جنيه وصفحة عيادتك جاهزة 
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 15. Cure Dental Clinics (dental clinic, Mohandessin, Giza and Maadi) — variant E
+## 8. Cure Dental Clinics (dental clinic, Mohandessin, Giza and Maadi) — variant C
 
 To: info@curedentalclinics.com
 
-Subject: Cure Dental Clinics — عملت صفحة زي دي لعيادات تانية — تحب واحدة لعيادتك؟
+Subject: Cure Dental Clinics — صفحة عيادتك تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -295,11 +162,11 @@ Subject: Cure Dental Clinics — عملت صفحة زي دي لعيادات تا
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 16. Maadi Dental Center (dental clinic, Maadi and New Cairo) — variant A
+## 9. Maadi Dental Center (dental clinic, Maadi and New Cairo) — variant D
 
 To: info@maadidental.com
 
-Subject: Maadi Dental Center — صفحة واحدة لعيادتك بـ٥٠٠ جنيه، بكره
+Subject: Maadi Dental Center — ٥٠٠ جنيه وصفحة عيادتك جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -314,11 +181,11 @@ Subject: Maadi Dental Center — صفحة واحدة لعيادتك بـ٥٠٠ �
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 17. Asnan Dental (Dr. Kareem Bakeer) (dental clinic, Cairo) — variant B
+## 10. Asnan Dental (Dr. Kareem Bakeer) (dental clinic, Cairo) — variant E
 
 To: info@asnan-dental.com
 
-Subject: Asnan Dental (Dr. Kareem Bakeer) — عيادتك على النت بكره بـ٥٠٠ جنيه
+Subject: Asnan Dental (Dr. Kareem Bakeer) — عملت صفحة زي دي لعيادات تانية — تحب واحدة لعيادتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -333,11 +200,11 @@ Subject: Asnan Dental (Dr. Kareem Bakeer) — عيادتك على النت بك�
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 18. Sorriso Dental Clinics (dental clinic, Sheikh Zayed, Giza) — variant C
+## 11. Sorriso Dental Clinics (dental clinic, Sheikh Zayed, Giza) — variant A
 
 To: info@sorrisoclinics.com
 
-Subject: Sorriso Dental Clinics — صفحة عيادتك تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: Sorriso Dental Clinics — صفحة واحدة لعيادتك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -352,11 +219,11 @@ Subject: Sorriso Dental Clinics — صفحة عيادتك تفتح على الم
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 19. One Day Clinic (dental clinic, Sheikh Zayed, Giza) — variant D
+## 12. One Day Clinic (dental clinic, Sheikh Zayed, Giza) — variant B
 
 To: info@onedayclinic.net
 
-Subject: One Day Clinic — ٥٠٠ جنيه وصفحة عيادتك جاهزة بكره
+Subject: One Day Clinic — عيادتك على النت بكره بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -371,16 +238,149 @@ Subject: One Day Clinic — ٥٠٠ جنيه وصفحة عيادتك جاهزة �
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 20. First Dental Centers (dental clinic, Sheikh Zayed and Maadi) — variant E
+## 13. First Dental Centers (dental clinic, Sheikh Zayed and Maadi) — variant C
 
 To: info@firstdentalcenters.com
 
-Subject: First Dental Centers — عملت صفحة زي دي لعيادات تانية — تحب واحدة لعيادتك؟
+Subject: First Dental Centers — صفحة عيادتك تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
 شفت إن عندكم عيادة في مصر.
 بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+
+—
+عبدالله محمد، سيرة — خدمات برمجة ومواقع، القاهرة، مصر.
+للتواصل: abdelrahman086r@gmail.com
+الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
+```
+
+## 14. Dr. Ahmed Abdelsalam Clinics (dental clinic, Mohandessin, New Cairo and Sheikh Zayed) — variant D
+
+To: info@drahmedabdelsalam.com
+
+Subject: Dr. Ahmed Abdelsalam Clinics — ٥٠٠ جنيه وصفحة عيادتك جاهزة بكره
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن عندكم عيادة في مصر.
+بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+
+—
+عبدالله محمد، سيرة — خدمات برمجة ومواقع، القاهرة، مصر.
+للتواصل: abdelrahman086r@gmail.com
+الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
+```
+
+## 15. Nadim Orthodontic Clinic (orthodontic clinic, Maadi and Dokki) — variant E
+
+To: info@nadimorthodontics.com
+
+Subject: Nadim Orthodontic Clinic — عملت صفحة زي دي لعيادات تانية — تحب واحدة لعيادتك؟
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن عندكم عيادة في مصر.
+بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+
+—
+عبدالله محمد، سيرة — خدمات برمجة ومواقع، القاهرة، مصر.
+للتواصل: abdelrahman086r@gmail.com
+الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
+```
+
+## 16. Dream Dental Clinic (dental clinic, New Cairo) — variant A
+
+To: contact@dreamdental-eg.com
+
+Subject: Dream Dental Clinic — صفحة واحدة لعيادتك بـ٥٠٠ جنيه، بكره
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن عندكم عيادة في مصر.
+بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+
+—
+عبدالله محمد، سيرة — خدمات برمجة ومواقع، القاهرة، مصر.
+للتواصل: abdelrahman086r@gmail.com
+الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
+```
+
+## 17. Flow Dental (dental clinic, Cairo) — variant B
+
+To: info@flowdentalclinic.com
+
+Subject: Flow Dental — عيادتك على النت بكره بـ٥٠٠ جنيه
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن عندكم عيادة في مصر.
+بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+
+—
+عبدالله محمد، سيرة — خدمات برمجة ومواقع، القاهرة، مصر.
+للتواصل: abdelrahman086r@gmail.com
+الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
+```
+
+## 18. Ultra Dental Care (dental clinic, Cairo) — variant C
+
+To: info@ultradentalcentre.com
+
+Subject: Ultra Dental Care — صفحة عيادتك تفتح على الموبايل بـ٥٠٠ جنيه
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن عندكم عيادة في مصر.
+بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+
+—
+عبدالله محمد، سيرة — خدمات برمجة ومواقع، القاهرة، مصر.
+للتواصل: abdelrahman086r@gmail.com
+الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
+```
+
+## 19. Nadora Dental Clinic (dental clinic, Cairo) — variant D
+
+To: info@nadora-dental.com
+
+Subject: Nadora Dental Clinic — ٥٠٠ جنيه وصفحة عيادتك جاهزة بكره
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن عندكم عيادة في مصر.
+بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+
+—
+عبدالله محمد، سيرة — خدمات برمجة ومواقع، القاهرة، مصر.
+للتواصل: abdelrahman086r@gmail.com
+الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
+```
+
+## 20. Deals Restobar (restaurant, Zamalek, Cairo) — variant E
+
+To: info@dealsrestobar.com
+
+Subject: Deals Restobar — عملت صفحة زي دي لمحلات تانية — تحب واحدة لمحلك؟
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن عندكم محل أكل وشرب في مصر.
+بعمل منيو إلكتروني لمحلك: أصنافك وأسعارك وصورك في صفحة واحدة، وفيها QR تطبعه وتحطه على الطربيزة وتغيّر السعر بنفسك.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 

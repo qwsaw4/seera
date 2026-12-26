@@ -2,13 +2,13 @@
 
 One offer only: one-page site or QR menu, 500 EGP, seen working on their phone before they pay, delivered in 24 hours.
 
-Built from ops/prospects-email-master.csv (236 rows): do-not-contact out, already-written out, the two unverified out, duplicates dropped. Delta first. 227 usable.
+Role inboxes on business domains only: freemail and person-named addresses dropped (26), do-not-contact out (7), duplicates dropped. 202 usable.
 
-NO SAMPLE LINK in these messages: the demo pages that carried a real business name are withdrawn. Nothing sends until the neutral demos are live and I have clicked them.
+NO SAMPLE LINK yet - the demo pages that carried a real business name are withdrawn; nothing sends until the neutral demos are live and clicked.
 
 Every message ends with the footer: sender, business, contact, a plain statement that it is marketing, and a working opt-out.
 
-Check the sent folder immediately before sending. Log bounces, never retry on a guessed address.
+Check the sent folder immediately before sending; log bounces, never retry on a guessed address.
 
 ## 1. Cairo Shipping Company (shipping and freight, Damietta and Cairo) — variant A
 
@@ -181,30 +181,11 @@ Subject: Family Care and Cure — ٥٠٠ جنيه وصفحة عيادتك جاه
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 10. Mastery Gym (AH Group) (gym, Shebin El Kom, Menoufia) — variant E
-
-To: info.masterygym@ahgroupeg.com
-
-Subject: Mastery Gym (AH Group) — عملت صفحة زي دي لجيمات تانية — تحب واحدة لجيمك؟
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم جيم.
-بعمل صفحة واحدة لجيمك: الأجهزة والحصص والمواعيد والأسعار وصور المكان، تفتح على الموبايل وتبعتها للأعضاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-
-—
-عبدالله محمد، سيرة — خدمات برمجة ومواقع، القاهرة، مصر.
-للتواصل: abdelrahman086r@gmail.com
-الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
-```
-
-## 11. Trefl Cafe (cafe and restaurant chain, Shebin El Kom, Menoufia) — variant A
+## 10. Trefl Cafe (cafe and restaurant chain, Shebin El Kom, Menoufia) — variant E
 
 To: info@treflcafe.com
 
-Subject: Trefl Cafe — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+Subject: Trefl Cafe — عملت صفحة زي دي لمحلات تانية — تحب واحدة لمحلك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -219,11 +200,11 @@ Subject: Trefl Cafe — صفحة واحدة لمحلك بـ٥٠٠ جنيه، ب�
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 12. 7Day Gym (gym, Sadat City, Menoufia) — variant B
+## 11. 7Day Gym (gym, Sadat City, Menoufia) — variant A
 
 To: info@7daygym.com
 
-Subject: 7Day Gym — جيمك على النت بكره بـ٥٠٠ جنيه
+Subject: 7Day Gym — صفحة واحدة لجيمك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -238,11 +219,11 @@ Subject: 7Day Gym — جيمك على النت بكره بـ٥٠٠ جنيه
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 13. El Tarshouby Pharmacies (pharmacy chain, Mansoura, Dakahlia) — variant C
+## 12. El Tarshouby Pharmacies (pharmacy chain, Mansoura, Dakahlia) — variant B
 
 To: info@eltarshouby-eg.com
 
-Subject: El Tarshouby Pharmacies — صفحة محلك تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: El Tarshouby Pharmacies — محلك على النت بكره بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -257,11 +238,11 @@ Subject: El Tarshouby Pharmacies — صفحة محلك تفتح على المو�
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 14. Hamza Pharmacy (pharmacy, Mansoura, Dakahlia) — variant D
+## 13. Hamza Pharmacy (pharmacy, Mansoura, Dakahlia) — variant C
 
 To: info@hamzapharmacyeg.com
 
-Subject: Hamza Pharmacy — ٥٠٠ جنيه وصفحة محلك جاهزة بكره
+Subject: Hamza Pharmacy — صفحة محلك تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -276,11 +257,11 @@ Subject: Hamza Pharmacy — ٥٠٠ جنيه وصفحة محلك جاهزة بك�
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 15. One Pharmacy (pharmacy, Tanta, Gharbia) — variant E
+## 14. One Pharmacy (pharmacy, Tanta, Gharbia) — variant D
 
 To: support@one.pharmacy
 
-Subject: One Pharmacy — عملت صفحة زي دي لمحلات تانية — تحب واحدة لمحلك؟
+Subject: One Pharmacy — ٥٠٠ جنيه وصفحة محلك جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -295,11 +276,11 @@ Subject: One Pharmacy — عملت صفحة زي دي لمحلات تانية �
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 16. Hefny Pharma Group (pharmacy chain, Damietta and Banha) — variant A
+## 15. Hefny Pharma Group (pharmacy chain, Damietta and Banha) — variant E
 
 To: info@hefnypharmagroup.com
 
-Subject: Hefny Pharma Group — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+Subject: Hefny Pharma Group — عملت صفحة زي دي لمحلات تانية — تحب واحدة لمحلك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -314,11 +295,11 @@ Subject: Hefny Pharma Group — صفحة واحدة لمحلك بـ٥٠٠ جني
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 17. PharmaOverseas (pharmacy chain, Kafr El Zayat and Shebin El Kom) — variant B
+## 16. PharmaOverseas (pharmacy chain, Kafr El Zayat and Shebin El Kom) — variant A
 
 To: info@pharmaoverseas.com
 
-Subject: PharmaOverseas — محلك على النت بكره بـ٥٠٠ جنيه
+Subject: PharmaOverseas — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -333,11 +314,11 @@ Subject: PharmaOverseas — محلك على النت بكره بـ٥٠٠ جني�
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 18. Gomla Market (wholesale grocery, Delta) — variant C
+## 17. Gomla Market (wholesale grocery, Delta) — variant B
 
 To: info@gomlamarket.com
 
-Subject: Gomla Market — صفحة محلك تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: Gomla Market — محلك على النت بكره بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -352,11 +333,11 @@ Subject: Gomla Market — صفحة محلك تفتح على الموبايل ب�
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 19. Aswaq El Santawy (grocery markets, Delta) — variant D
+## 18. Aswaq El Santawy (grocery markets, Delta) — variant C
 
 To: info@aswaqelsantawy.com
 
-Subject: Aswaq El Santawy — ٥٠٠ جنيه وصفحة محلك جاهزة بكره
+Subject: Aswaq El Santawy — صفحة محلك تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -371,16 +352,35 @@ Subject: Aswaq El Santawy — ٥٠٠ جنيه وصفحة محلك جاهزة ب�
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 20. El Tantawy Mall (mall, Mansoura, Dakahlia) — variant E
+## 19. El Tantawy Mall (mall, Mansoura, Dakahlia) — variant D
 
 To: info@eltantawymall.com
 
-Subject: El Tantawy Mall — عملت صفحة زي دي لشركات تانية — تحب واحدة لشركتك؟
+Subject: El Tantawy Mall — ٥٠٠ جنيه وصفحة شركتك جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
 شفت إن عندكم شركة في مصر.
 بعمل صفحة واحدة لشركتك: الخدمات اللي بتقدموها والأسعار والصور ورقم التواصل، تفتح على الموبايل وتبعتها للعملاء.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+
+—
+عبدالله محمد، سيرة — خدمات برمجة ومواقع، القاهرة، مصر.
+للتواصل: abdelrahman086r@gmail.com
+الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
+```
+
+## 20. European Hospital and Medical Center (hospital, Shebin El Kom, Menoufia) — variant E
+
+To: info@europeanh.com
+
+Subject: European Hospital and Medical Center — عملت صفحة زي دي لعيادات تانية — تحب واحدة لعيادتك؟
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن عندكم عيادة في مصر.
+بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 

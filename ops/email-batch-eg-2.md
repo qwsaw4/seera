@@ -2,57 +2,19 @@
 
 One offer only: one-page site or QR menu, 500 EGP, seen working on their phone before they pay, delivered in 24 hours.
 
-Built from ops/prospects-email-master.csv (236 rows): do-not-contact out, already-written out, the two unverified out, duplicates dropped. Delta first. 227 usable.
+Role inboxes on business domains only: freemail and person-named addresses dropped (26), do-not-contact out (7), duplicates dropped. 202 usable.
 
-NO SAMPLE LINK in these messages: the demo pages that carried a real business name are withdrawn. Nothing sends until the neutral demos are live and I have clicked them.
+NO SAMPLE LINK yet - the demo pages that carried a real business name are withdrawn; nothing sends until the neutral demos are live and clicked.
 
 Every message ends with the footer: sender, business, contact, a plain statement that it is marketing, and a working opt-out.
 
-Check the sent folder immediately before sending. Log bounces, never retry on a guessed address.
+Check the sent folder immediately before sending; log bounces, never retry on a guessed address.
 
-## 1. European Hospital and Medical Center (hospital, Shebin El Kom, Menoufia) — variant A
-
-To: info@europeanh.com
-
-Subject: European Hospital and Medical Center — صفحة واحدة لعيادتك بـ٥٠٠ جنيه، بكره
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم عيادة في مصر.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-
-—
-عبدالله محمد، سيرة — خدمات برمجة ومواقع، القاهرة، مصر.
-للتواصل: abdelrahman086r@gmail.com
-الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
-```
-
-## 2. Mansoura Medical Center (THG) (private hospital, Mansoura, Dakahlia) — variant B
-
-To: tayseer.hospital@thg-egypt.com
-
-Subject: Mansoura Medical Center (THG) — عيادتك على النت بكره بـ٥٠٠ جنيه
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم عيادة في مصر.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-
-—
-عبدالله محمد، سيرة — خدمات برمجة ومواقع، القاهرة، مصر.
-للتواصل: abdelrahman086r@gmail.com
-الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
-```
-
-## 3. Hyper Makka (supermarket, Tanta, Gharbia) — variant C
+## 1. Hyper Makka (supermarket, Tanta, Gharbia) — variant A
 
 To: info@hypermakka.com
 
-Subject: Hyper Makka — صفحة محلك تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: Hyper Makka — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -67,11 +29,11 @@ Subject: Hyper Makka — صفحة محلك تفتح على الموبايل بـ
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 4. Set El Kol (online grocery, Tanta, Gharbia) — variant D
+## 2. Set El Kol (online grocery, Tanta, Gharbia) — variant B
 
 To: support@setelkol.com
 
-Subject: Set El Kol — ٥٠٠ جنيه وصفحة شركتك جاهزة بكره
+Subject: Set El Kol — شركتك على النت بكره بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -86,11 +48,11 @@ Subject: Set El Kol — ٥٠٠ جنيه وصفحة شركتك جاهزة بكر�
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 5. Smart Clinic Dental (dental clinic, Zagazig, Sharqia) — variant E
+## 3. Smart Clinic Dental (dental clinic, Zagazig, Sharqia) — variant C
 
 To: info@smartclinic-dental.com
 
-Subject: Smart Clinic Dental — عملت صفحة زي دي لعيادات تانية — تحب واحدة لعيادتك؟
+Subject: Smart Clinic Dental — صفحة عيادتك تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -105,11 +67,11 @@ Subject: Smart Clinic Dental — عملت صفحة زي دي لعيادات تا
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 6. Elnaggar Pharmacy (pharmacy, Zagazig, Sharqia) — variant A
+## 4. Elnaggar Pharmacy (pharmacy, Zagazig, Sharqia) — variant D
 
 To: info@elnaggarpharmacy.com
 
-Subject: Elnaggar Pharmacy — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+Subject: Elnaggar Pharmacy — ٥٠٠ جنيه وصفحة محلك جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -124,11 +86,11 @@ Subject: Elnaggar Pharmacy — صفحة واحدة لمحلك بـ٥٠٠ جني�
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 7. Lab Clinic (Marei Lab) (medical laboratory, Zagazig, Sharqia) — variant B
+## 5. Lab Clinic (Marei Lab) (medical laboratory, Zagazig, Sharqia) — variant E
 
 To: info@labclinicegypt.com
 
-Subject: Lab Clinic (Marei Lab) — عيادتك على النت بكره بـ٥٠٠ جنيه
+Subject: Lab Clinic (Marei Lab) — عملت صفحة زي دي لعيادات تانية — تحب واحدة لعيادتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -143,11 +105,11 @@ Subject: Lab Clinic (Marei Lab) — عيادتك على النت بكره بـ٥
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 8. El Obour Specialized Hospital (hospital, Zagazig, Sharqia) — variant C
+## 6. El Obour Specialized Hospital (hospital, Zagazig, Sharqia) — variant A
 
 To: support@elobourhospital.com
 
-Subject: El Obour Specialized Hospital — صفحة عيادتك تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: El Obour Specialized Hospital — صفحة واحدة لعيادتك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -162,11 +124,11 @@ Subject: El Obour Specialized Hospital — صفحة عيادتك تفتح على
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 9. Estilo de Vida (EDV) (gym and spa, Mansoura, Dakahlia) — variant D
+## 7. Estilo de Vida (EDV) (gym and spa, Mansoura, Dakahlia) — variant B
 
 To: info@edveg.com
 
-Subject: Estilo de Vida (EDV) — ٥٠٠ جنيه وصفحة جيمك جاهزة بكره
+Subject: Estilo de Vida (EDV) — جيمك على النت بكره بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -181,11 +143,11 @@ Subject: Estilo de Vida (EDV) — ٥٠٠ جنيه وصفحة جيمك جاهزة
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 10. Dr. Ahmed Nassef ENT (ENT clinic, Mansoura, Dakahlia) — variant E
+## 8. Dr. Ahmed Nassef ENT (ENT clinic, Mansoura, Dakahlia) — variant C
 
 To: info@drnassefent.com
 
-Subject: Dr. Ahmed Nassef ENT — عملت صفحة زي دي لعيادات تانية — تحب واحدة لعيادتك؟
+Subject: Dr. Ahmed Nassef ENT — صفحة عيادتك تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -200,11 +162,11 @@ Subject: Dr. Ahmed Nassef ENT — عملت صفحة زي دي لعيادات ت�
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 11. Dr. Mohamed Taha Handawy (dental clinic, Kafr El Sheikh) — variant A
+## 9. Dr. Mohamed Taha Handawy (dental clinic, Kafr El Sheikh) — variant D
 
 To: info@drmohammadtaha.com
 
-Subject: Dr. Mohamed Taha Handawy — صفحة واحدة لعيادتك بـ٥٠٠ جنيه، بكره
+Subject: Dr. Mohamed Taha Handawy — ٥٠٠ جنيه وصفحة عيادتك جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -219,11 +181,11 @@ Subject: Dr. Mohamed Taha Handawy — صفحة واحدة لعيادتك بـ٥�
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 12. Bayt El Riyada (sports retailer, Damietta) — variant B
+## 10. Bayt El Riyada (sports retailer, Damietta) — variant E
 
 To: info@baytryada.com
 
-Subject: Bayt El Riyada — محلك على النت بكره بـ٥٠٠ جنيه
+Subject: Bayt El Riyada — عملت صفحة زي دي لمحلات تانية — تحب واحدة لمحلك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -238,30 +200,11 @@ Subject: Bayt El Riyada — محلك على النت بكره بـ٥٠٠ جني�
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 13. Fathalla Market (supermarket chain, Delta) — variant C
-
-To: cs@fathallamarket.com.eg
-
-Subject: Fathalla Market — صفحة محلك تفتح على الموبايل بـ٥٠٠ جنيه
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم محل في مصر.
-بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-
-—
-عبدالله محمد، سيرة — خدمات برمجة ومواقع، القاهرة، مصر.
-للتواصل: abdelrahman086r@gmail.com
-الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
-```
-
-## 14. Mypharmacy (pharmacy chain, Delta and Cairo branches) — variant D
+## 11. Mypharmacy (pharmacy chain, Delta and Cairo branches) — variant A
 
 To: info@mypharmacyeg.com
 
-Subject: Mypharmacy — ٥٠٠ جنيه وصفحة محلك جاهزة بكره
+Subject: Mypharmacy — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -276,11 +219,11 @@ Subject: Mypharmacy — ٥٠٠ جنيه وصفحة محلك جاهزة بكره
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 15. Mukha Cafe (coffee shop, Mansoura, Dakahlia) — variant E
+## 12. Mukha Cafe (coffee shop, Mansoura, Dakahlia) — variant B
 
 To: info@mukhaeg.com
 
-Subject: Mukha Cafe — عملت صفحة زي دي لمحلات تانية — تحب واحدة لمحلك؟
+Subject: Mukha Cafe — محلك على النت بكره بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -295,11 +238,11 @@ Subject: Mukha Cafe — عملت صفحة زي دي لمحلات تانية — 
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 16. Carpiture Furniture (furniture showrooms, Zagazig, Sharqia) — variant A
+## 13. Carpiture Furniture (furniture showrooms, Zagazig, Sharqia) — variant C
 
 To: contact@carpiturefurniture.com
 
-Subject: Carpiture Furniture — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+Subject: Carpiture Furniture — صفحة محلك تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -314,11 +257,11 @@ Subject: Carpiture Furniture — صفحة واحدة لمحلك بـ٥٠٠ جن�
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 17. Shatta Egypt (home fabrics and curtains, Delta branches) — variant B
+## 14. Shatta Egypt (home fabrics and curtains, Delta branches) — variant D
 
 To: support@shatta.com
 
-Subject: Shatta Egypt — شركتك على النت بكره بـ٥٠٠ جنيه
+Subject: Shatta Egypt — ٥٠٠ جنيه وصفحة شركتك جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -333,30 +276,11 @@ Subject: Shatta Egypt — شركتك على النت بكره بـ٥٠٠ جني�
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 18. Brand House (fashion retail chain, Tanta and Mansoura) — variant C
-
-To: e-commerce@brandhouse-eg.com
-
-Subject: Brand House — صفحة محلك تفتح على الموبايل بـ٥٠٠ جنيه
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم محل في مصر.
-بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-
-—
-عبدالله محمد، سيرة — خدمات برمجة ومواقع، القاهرة، مصر.
-للتواصل: abdelrahman086r@gmail.com
-الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
-```
-
-## 19. Atom Clinics (dermatology and laser clinic, Tanta, Gharbia) — variant D
+## 15. Atom Clinics (dermatology and laser clinic, Tanta, Gharbia) — variant E
 
 To: info@atomclinics.com
 
-Subject: Atom Clinics — ٥٠٠ جنيه وصفحة عيادتك جاهزة بكره
+Subject: Atom Clinics — عملت صفحة زي دي لعيادات تانية — تحب واحدة لعيادتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -371,16 +295,92 @@ Subject: Atom Clinics — ٥٠٠ جنيه وصفحة عيادتك جاهزة ب�
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
 
-## 20. Hamza Furniture (furniture maker, Damietta) — variant E
+## 16. Hamza Furniture (furniture maker, Damietta) — variant A
 
 To: info@hamzafurniture.net
 
-Subject: Hamza Furniture — عملت صفحة زي دي لمحلات تانية — تحب واحدة لمحلك؟
+Subject: Hamza Furniture — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
 شفت إن عندكم محل في مصر.
 بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+
+—
+عبدالله محمد، سيرة — خدمات برمجة ومواقع، القاهرة، مصر.
+للتواصل: abdelrahman086r@gmail.com
+الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
+```
+
+## 17. Two Brothers Furniture (furniture maker, Damietta) — variant B
+
+To: contact@twobrothersfurniture.com
+
+Subject: Two Brothers Furniture — محلك على النت بكره بـ٥٠٠ جنيه
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن عندكم محل في مصر.
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+
+—
+عبدالله محمد، سيرة — خدمات برمجة ومواقع، القاهرة، مصر.
+للتواصل: abdelrahman086r@gmail.com
+الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
+```
+
+## 18. Damietta Shop (furniture store, New Damietta) — variant C
+
+To: support@damietta.shop
+
+Subject: Damietta Shop — صفحة محلك تفتح على الموبايل بـ٥٠٠ جنيه
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن عندكم محل في مصر.
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+
+—
+عبدالله محمد، سيرة — خدمات برمجة ومواقع، القاهرة، مصر.
+للتواصل: abdelrahman086r@gmail.com
+الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
+```
+
+## 19. El Behairy Paints (paint retailer, Shebin El Kom and Tanta) — variant D
+
+To: info@el-behairy.com
+
+Subject: El Behairy Paints — ٥٠٠ جنيه وصفحة محلك جاهزة بكره
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن عندكم محل في مصر.
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+
+—
+عبدالله محمد، سيرة — خدمات برمجة ومواقع، القاهرة، مصر.
+للتواصل: abdelrahman086r@gmail.com
+الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
+```
+
+## 20. Kafr El Zayat Pesticides (chemicals and pesticides, Kafr El Zayat, Gharbia) — variant E
+
+To: sales@kz.com.eg
+
+Subject: Kafr El Zayat Pesticides — عملت صفحة زي دي لشركات تانية — تحب واحدة لشركتك؟
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن عندكم شركة في مصر.
+بعمل صفحة واحدة لشركتك: الخدمات اللي بتقدموها والأسعار والصور ورقم التواصل، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 
