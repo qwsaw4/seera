@@ -242,9 +242,10 @@
         </div></div>
       </div>
       ${window.SEERA.card(tr('s_licence'), '', `
-        <div class="cell-muted" style="font-size:13px">${esc(E.LIC.state === 'licensed' ? tr('s_licence_active').replace('{biz}', E.LIC.biz || '') : (E.LIC.left > 0 ? tr('s_licence_trial').replace('{n}', String(E.LIC.left)) : tr('s_licence_expired')))}</div>
-        <div class="grid-form" style="grid-template-columns:2fr auto;margin-top:12px;align-items:end">
-          <div class="field"><label>${esc(tr('s_licence_key'))}</label><input id="licKey" autocomplete="off" value="${esc((s.licence && s.licence.key) || '')}" /></div>
+        <div class="cell-muted" style="font-size:13px;line-height:1.7">${esc(E.LIC.state === 'licensed' ? tr('s_licence_active').replace('{biz}', E.LIC.biz || '') : (E.LIC.left > 0 ? tr('s_licence_trial').replace('{n}', String(E.LIC.left)) : tr('s_licence_expired')))}</div>
+        <div class="hint" style="margin-top:4px">${esc(tr('s_licence_hint'))}</div>
+        <div class="grid-form" style="grid-template-columns:minmax(0,420px) auto;margin-top:12px;align-items:end;gap:10px">
+          <div class="field" style="margin:0"><label>${esc(tr('s_licence_key'))}</label><input id="licKey" autocomplete="off" placeholder="${esc(tr('s_licence_key_ph'))}" value="${esc((s.licence && s.licence.key) || '')}" /></div>
           <button class="btn" type="button" data-lic-activate>${esc(tr('s_licence_enter'))}</button>
         </div>
       `)}

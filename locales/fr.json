@@ -662,5 +662,7 @@
  "s_licence_enter": "Activer",
  "s_licence_bad": "Clé non valide — vérifiez-la, ou contactez-nous pour en recevoir une",
  "s_licence_ok": "Activée",
- "ro_banner": "Lecture seule — essai terminé. Vos données sont là et la sauvegarde fonctionne."
+ "ro_banner": "Lecture seule — essai terminé. Vos données sont là et la sauvegarde fonctionne.",
+ "s_licence_hint": "La clé arrive par e-mail après l'achat. Collez-la ici et activez : la licence se vérifie sur la machine elle-même, sans internet ni compte.",
+ "s_licence_key_ph": "Collez la clé de licence"
 }

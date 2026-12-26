@@ -251,6 +251,7 @@
   /* ---------- seed ---------- */
   function seed() {
     const S = APP.seed || {};
+    const now = new Date();
     const t = today();
     const plans = (APP.plans || []).map((p) => Object.assign({}, p));
     const members = [], payments = [], attendance = [], expenses = [], classes = [], trainers = [], leads = [], messages = [];
@@ -279,9 +280,38 @@
         method: S.methods[(i + 1) % 3], date: iso(addDays(started, -planDays(plan))), kind: tr('kindRenew') + ' ' + plan.name
       });
     });
+    /* ---- clinic: the visit is the unit of work, so the seed is a real day-by-day clinic,
+       with a weekday rhythm, a doctor's normal load and the money taken per visit ---- */
+    if (VERT === 'clinic' && members.length) {
+      const hoursClinic = [9, 10, 10, 11, 11, 12, 13, 14, 16, 16, 17, 17, 18, 18, 19];
+      for (let d = 59; d >= 0; d--) {
+        const date = addDays(t, -d);
+        const dow = date.getDay();
+        /* Egypt: Friday is the light day, Thursday and Saturday are the busy ones */
+        const load = dow === 5 ? 3 : (dow === 4 || dow === 6) ? 9 : 7;
+        for (let k = 0; k < load; k++) {
+          const mi = (d * 3 + k * 5) % members.length;
+          const m = members[mi];
+          const plan = plans[(d + k) % plans.length] || plans[0];
+          const hour = hoursClinic[(d * 2 + k * 3) % hoursClinic.length];
+          const minute = (k % 2) * 30;
+          const past = d > 0 || hour < now.getHours();
+          /* every visit is settled at the desk in the demo: the only money still owed is the
+             part-paid plan, so متأخرات and متبقٍ داخل المدة are two slices of the same total */
+          const paid = true;
+          classes.push({ id: 'c' + (900 + classes.length), patientId: m.id, name: plan.name, price: plan.price,
+            date: iso(date), hour, minute, duration: plan.days ? 20 : 20, done: past });
+          attendance.push({ id: uid('a'), memberId: m.id, date: iso(date), time: hm(hour, minute) });
+          if (past && paid) {
+            payments.push({ id: 'p' + (6000 + payments.length), memberId: m.id, amount: plan.price, expected: plan.price,
+              method: S.methods[(d + k) % 3], date: iso(date), kind: plan.name });
+          }
+        }
+      }
+    }
     // attendance: realistic hours, busier 17-21
     const hoursPool = [7, 8, 9, 10, 11, 16, 17, 17, 18, 18, 19, 19, 20, 21];
-    for (let d = 0; d < 60; d++) {
+    for (let d = 0; d < (VERT === 'clinic' ? 0 : 60); d++) {
       const date = addDays(t, -d);
       const dow = date.getDay();
       const base = dow === 5 ? 6 : dow === 6 ? 9 : 13;

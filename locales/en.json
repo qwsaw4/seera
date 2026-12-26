@@ -662,5 +662,7 @@
  "s_licence_enter": "Activate",
  "s_licence_bad": "That key is not valid — check it, or contact us for one",
  "s_licence_ok": "Activated",
- "ro_banner": "Read-only — the trial ended. Your data is all here and backup still works."
+ "ro_banner": "Read-only — the trial ended. Your data is all here and backup still works.",
+ "s_licence_hint": "The key arrives by email after purchase. Paste it here and activate: the licence is checked on this machine itself, with no internet and no account.",
+ "s_licence_key_ph": "Paste your licence key"
 }
