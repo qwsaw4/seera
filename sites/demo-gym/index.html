@@ -79,10 +79,10 @@
 </main>
 
 <footer>
-  <div class="qr"><canvas id="qr" width="120" height="120"></canvas><div class="qr-cap">امسح الكود تفتح الصفحة<br/><span dir="ltr">https://seera-deploy.vercel.app/sites/demo-gym/</span></div></div>
+  <div class="qr" id="qrwrap"><div id="qrbox" class="qr-code"></div><div class="qr-cap">امسح الكود تفتح الصفحة<br/><span dir="ltr">https://seera-deploy.vercel.app/sites/demo-gym/</span></div></div>
   <div class="foot-note">صفحة من سيرة</div>
 </footer>
 
-<script src="qrcode.min.js"></script><script>try{QRCode.toCanvas(document.getElementById('qr'),"https://seera-deploy.vercel.app/sites/demo-gym/",{margin:1,width:120,color:{dark:'#111',light:'#fff'}});}catch(e){}</script>
+<script src="qrcode.min.js"></script><script>(function(){try{var q=qrcode(0,'M');q.addData("https://seera-deploy.vercel.app/sites/demo-gym/");q.make();document.getElementById('qrbox').innerHTML=q.createSvgTag({cellSize:3,margin:2});}catch(e){var w=document.getElementById('qrwrap');if(w)w.style.display='none';}})();</script>
 </body>
 </html>

@@ -91,11 +91,11 @@ ${sample ? `<div class="sample-bar">${shop.demo ? `صفحة مثال من سير
 </main>
 
 <footer>
-  ${sample ? `<div class="qr"><canvas id="qr" width="120" height="120"></canvas><div class="qr-cap">امسح الكود تفتح الصفحة<br/><span dir="ltr">${esc(url)}</span></div></div>` : ''}
+  ${sample ? `<div class="qr" id="qrwrap"><div id="qrbox" class="qr-code"></div><div class="qr-cap">امسح الكود تفتح الصفحة<br/><span dir="ltr">${esc(url)}</span></div></div>` : ''}
   <div class="foot-note">${sample ? 'صفحة من سيرة' : esc(shop.name)}</div>
 </footer>
 ${(wa || tel || maps) ? `<div class="dock">${wa ? `<a class="act primary" href="${esc(wa)}">اطلب على واتساب</a>` : ''}${tel ? `<a class="act" href="${esc(tel)}">اتصل</a>` : ''}${maps ? `<a class="act" href="${esc(maps)}">الوصول</a>` : ''}</div>` : ''}
-${sample ? `<script src="qrcode.min.js"></script><script>try{QRCode.toCanvas(document.getElementById('qr'),${JSON.stringify(url)},{margin:1,width:120,color:{dark:'#111',light:'#fff'}});}catch(e){}</script>` : ''}
+${sample ? `<script src="qrcode.min.js"></script><script>(function(){try{var q=qrcode(0,'M');q.addData(${JSON.stringify(url)});q.make();document.getElementById('qrbox').innerHTML=q.createSvgTag({cellSize:3,margin:2});}catch(e){var w=document.getElementById('qrwrap');if(w)w.style.display='none';}})();</script>` : ''}
 </body>
 </html>`;
 }
@@ -150,7 +150,7 @@ li.with-thumb{align-items:center}
 li.has-vars{flex-wrap:wrap}
 footer{max-width:680px;margin:0 auto;padding:10px 18px 30px;border-top:1px solid #e2e5ea}
 .qr{display:flex;gap:10px;align-items:center;margin:10px 0}
-.qr canvas{border:1px solid #e2e5ea;border-radius:4px}
+.qr-code{width:120px;height:120px;flex:0 0 auto}.qr-code svg{width:120px;height:120px;display:block;border:1px solid #e2e5ea;border-radius:4px;background:#fff}
 .qr-cap{font-size:12px;color:#4b5f72;line-height:1.5}
 .foot-note{font-size:12px;color:#8a97a4;margin-top:8px}
 @media(min-width:720px){.hero{padding:54px 18px 40px}.hero h1{font-size:36px}.items li{padding:12px 14px}.strip img{height:130px}}`;
