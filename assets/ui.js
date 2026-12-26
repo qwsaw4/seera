@@ -326,7 +326,8 @@
       <div class="kpis">
         ${kpi(tr('kpi_patients'), `<span class="num">${E.activeCount()}</span> <small>/ ${d.members.length}</small>`, `${E.newBetween(ms, me)} ${tr('new_month')}`, 'up', 'users')}
         ${kpi(tr('kpi_appts'), `<span class="num">${appts.length}</span>`, `${appts.filter((a) => a.done).length} ${tr('status_done')}`, 'flat', 'cal')}
-        ${kpi(tr('kpi_rev'), money0(rev), `${E.pct(E.deltaPct(rev, E.revenueBetween(new Date(ms.getFullYear(), ms.getMonth() - 1, 1), new Date(ms.getFullYear(), ms.getMonth() - 1, t.getDate()))))} ${tr('vs_prev')}`, 'up', 'cash')}
+        ${(() => { const dlt = E.deltaPct(rev, E.revenueBetween(new Date(ms.getFullYear(), ms.getMonth() - 1, 1), new Date(ms.getFullYear(), ms.getMonth() - 1, t.getDate())));
+          return kpi(tr('kpi_rev'), money0(rev), `${E.pct(dlt)} ${tr('vs_prev')}`, dlt >= 0 ? 'up' : 'down', 'cash'); })()}
         ${kpi(tr('b_overdue'), money0(E.overdueTotal()), `${tr('unpaid_rest')}: ${money(E.unpaidUpcoming())}`, 'flat', 'wallet')}
         ${kpi(tr('kpi_net'), money0(net), `${tr('kpi_expenses')}: ${money(exp)}`, net >= 0 ? 'up' : 'down', 'chart')}
       </div>

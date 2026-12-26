@@ -247,6 +247,8 @@
     keepFocus($('#iq'), (v) => { S().itemQ = v; });
     const pm = $('#payMonth'); if (pm) pm.onchange = () => { S().payMonth = pm.value; window.SEERA.render(); };
     const rm = $('#repMonth'); if (rm) rm.onchange = () => { S().month = rm.value; window.SEERA.render(); };
+    const rml = document.querySelector('[data-repmonth]');
+    if (rml && rm) rml.onclick = () => { try { rm.showPicker(); } catch (e) { rm.focus(); rm.click(); } };
     const disc = $('#disc'); if (disc) disc.oninput = () => { S().discount = parseInt(disc.value, 10) || 0; window.SEERA.render(); };
     const imp = $('#impFile'); if (imp) imp.onchange = () => { if (imp.files[0]) M().doImport(imp.files[0]); };
     const langSel = $('#langSel'); if (langSel) langSel.onchange = () => { try { localStorage.setItem('seera:lang:' + E.KIND, langSel.value); } catch (e) {} location.reload(); };

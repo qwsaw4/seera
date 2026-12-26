@@ -284,11 +284,14 @@
        with a weekday rhythm, a doctor's normal load and the money taken per visit ---- */
     if (VERT === 'clinic' && members.length) {
       const hoursClinic = [9, 10, 10, 11, 11, 12, 13, 14, 16, 16, 17, 17, 18, 18, 19];
-      for (let d = 59; d >= 0; d--) {
+      for (let d = 299; d >= 0; d--) {
         const date = addDays(t, -d);
         const dow = date.getDay();
-        /* Egypt: Friday is the light day, Thursday and Saturday are the busy ones */
-        const load = dow === 5 ? 3 : (dow === 4 || dow === 6) ? 9 : 7;
+        /* Egypt: Friday is the light day, Thursday and Saturday are the busy ones.
+           The clinic is busier now than a year ago, so the year chart shows a practice that grew. */
+        const growth = 0.55 + 0.45 * (1 - d / 300);
+        const base = dow === 5 ? 3 : (dow === 4 || dow === 6) ? 9 : 7;
+        const load = Math.max(2, Math.round(base * growth));
         for (let k = 0; k < load; k++) {
           const mi = (d * 3 + k * 5) % members.length;
           const m = members[mi];

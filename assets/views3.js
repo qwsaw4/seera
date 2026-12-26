@@ -185,8 +185,8 @@
     const methods = METHODS.map((k) => ({ k, v: V === 'store' ? (d.invoices || []).filter((i) => i.date >= iso(ms) && i.date <= iso(me) && (i.method || 'cash') === k).reduce((s, i) => s + i.total, 0) : d.payments.filter((p) => p.date >= iso(ms) && p.date <= iso(me) && (p.methodKey || 'cash') === k).reduce((s, p) => s + p.amount, 0) })).filter((x) => x.v);
     const cats = ['rent', 'salary', 'util', 'tools', 'maint', 'marketing', 'other'].map((c) => ({ k: c, v: d.expenses.filter((x) => x.date >= iso(ms) && x.date <= iso(me) && x.category === c).reduce((s, x) => s + x.amount, 0) })).filter((x) => x.v);
     return `
-      <div class="page-head"><div><h2 class="page-title">${esc(tr('r_title'))}</h2><div class="page-sub">${esc(tr('r_summary'))} — ${esc(month)}</div></div>
-        <div class="spacer"></div><input type="month" id="repMonth" value="${esc(month)}" />
+      <div class="page-head"><div><h2 class="page-title">${esc(tr('r_title'))}</h2><div class="page-sub">${esc(tr('r_summary'))} — ${esc(mon(ms))} ${ms.getFullYear()}</div></div>
+        <div class="spacer"></div><div class="datefield"><div class="df-text" data-repmonth style="cursor:pointer">${esc(mon(ms))} ${ms.getFullYear()}</div><input class="df-native" type="month" id="repMonth" value="${esc(month)}" /></div>
         <button class="btn ghost" data-exportcsv="report">${I.download}<span>${esc(tr('exportCsv'))}</span></button>
         <button class="btn" data-printreport>${I.print}<span>${esc(tr('r_print'))}</span></button></div>
       <div class="kpis k4">
@@ -196,14 +196,14 @@
         ${window.SEERA.kpi(tr('r_new'), String(newM), `${E.plural('member', expired)}`, 'flat', 'users')}
       </div>
       <div class="grid-2">
-        ${window.SEERA.card(tr('r_by_method'), `${esc(month)}`, `<div class="table-wrap"><table><thead><tr><th>${esc(tr('method'))}</th><th>${esc(tr('amount'))}</th><th>${esc(tr('count'))}</th></tr></thead><tbody>
+        ${window.SEERA.card(tr('r_by_method'), `${esc(mon(ms))} ${ms.getFullYear()}`, `<div class="table-wrap"><table><thead><tr><th>${esc(tr('method'))}</th><th>${esc(tr('amount'))}</th><th>${esc(tr('count'))}</th></tr></thead><tbody>
           ${methods.map((x) => `<tr><td>${esc(tr('m_' + x.k))}</td><td class="cell-strong num">${money(x.v)}</td><td class="num cell-muted">${Math.round((x.v / (rev || 1)) * 100)}%</td></tr>`).join('') || `<tr><td colspan="3" class="cell-muted">${esc(tr('noData'))}</td></tr>`}
           <tr class="sum"><td>${esc(tr('total'))}</td><td class="cell-strong num">${money(rev)}</td><td></td></tr></tbody></table></div>`)}
-        ${window.SEERA.card(tr('r_by_category'), `${esc(month)}`, `<div class="table-wrap"><table><thead><tr><th>${esc(tr('x_category'))}</th><th>${esc(tr('amount'))}</th><th>${esc(tr('count'))}</th></tr></thead><tbody>
+        ${window.SEERA.card(tr('r_by_category'), `${esc(mon(ms))} ${ms.getFullYear()}`, `<div class="table-wrap"><table><thead><tr><th>${esc(tr('x_category'))}</th><th>${esc(tr('amount'))}</th><th>${esc(tr('count'))}</th></tr></thead><tbody>
           ${cats.map((x) => `<tr><td>${esc(tr('x_cat_' + x.k))}</td><td class="cell-strong num">${money(x.v)}</td><td class="num cell-muted">${Math.round((x.v / (exp || 1)) * 100)}%</td></tr>`).join('') || `<tr><td colspan="3" class="cell-muted">${esc(tr('noData'))}</td></tr>`}
           <tr class="sum"><td>${esc(tr('total'))}</td><td class="cell-strong num">${money(exp)}</td><td></td></tr></tbody></table></div>`)}
       </div>
-      ${window.SEERA.card(tr('r_pnl'), `${esc(month)}`, `<div class="pnl">
+      ${window.SEERA.card(tr('r_pnl'), `${esc(mon(ms))} ${ms.getFullYear()}`, `<div class="pnl">
         <div class="row"><span>${esc(tr('r_revenue'))}</span><b class="num">${money(rev)}</b></div>
         <div class="row"><span>${esc(tr('r_expenses'))}</span><b class="num neg">−${money(exp)}</b></div>
         <div class="row total"><span>${esc(tr('r_net'))}</span><b class="num ${net < 0 ? 'neg' : 'pos'}">${money(net)}</b></div>
