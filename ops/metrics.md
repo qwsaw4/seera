@@ -9,3 +9,10 @@ Definitions
 - Replies: a human reply that is not an autoreply.
 - Buying intent: they asked about price, timing, or said "I want it".
 - Paid order: money confirmed received.
+
+## 2026-12-26 20:31 EET
+- Contacted: 3 (gym cold email, from abdelrahman086r@gmail.com)
+- Replies: 0
+- Buying intent: 0
+- Paid orders: 0
+- Revenue: 0 EGP
