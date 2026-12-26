@@ -152,6 +152,29 @@ if (fs.existsSync(path.join(root, 'locales', 'prices.json')) && fs.existsSync(pa
   else ok.push('price table: ' + markets.length + ' markets priced, each with reasoning, no conversions');
 }
 
+
+/* ---------- money fixture: a displayed total always equals the stored total ---------- */
+if (fs.existsSync(path.join(root, 'assets', 'money.js')) && fs.existsSync(path.join(root, 'locales', 'countries.json'))) {
+  const MONEY = require(path.join(root, 'assets', 'money.js'));
+  const countries = JSON.parse(fs.readFileSync(path.join(root, 'locales', 'countries.json'), 'utf8'));
+  const num = (s) => { const m = String(s).match(/[0-9][0-9,]*(\.[0-9]+)?/); return m ? Number(m[0].split(',').join('')) : NaN; };
+  const fixture = [3, 95];            /* 3 items at 95 */
+  const stored = fixture[0] * fixture[1];   /* 285 */
+  const paid = 500;
+  const moneyBad = [];
+  for (const m of Object.keys(countries).filter((c) => c !== '_note')) {
+    const market = countries[m];
+    for (const lang of ['ar', 'fr']) {
+      const shownTotal = num(MONEY.fmt(stored, market, lang));
+      const shownChange = num(MONEY.change(paid, stored, market, lang));
+      if (shownTotal !== stored) moneyBad.push(m + '/' + lang + ' total shows ' + shownTotal + ' but stores ' + stored);
+      if (shownChange !== paid - stored) moneyBad.push(m + '/' + lang + ' change shows ' + shownChange + ' but is ' + (paid - stored));
+    }
+  }
+  if (moneyBad.length) fail.push('money fixture: ' + moneyBad.join(' | '));
+  else ok.push('money fixture: 3 x 95 paid with 500 in 13 markets x 2 languages - total and change match the stored figures');
+}
+
 ok.forEach((l) => console.log('OK  ' + l));
 fail.forEach((l) => console.log('FAIL ' + l));
 console.log(fail.length ? 'GATE FAILED' : 'GATE PASSED');

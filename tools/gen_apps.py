@@ -46,6 +46,7 @@ window.addEventListener('error', function (e) { window.__errs.push((e.message ||
   window.APP = { __CONFIG__ };
 })();
 </script>
+<script src="../assets/money.js?v=__VER__"></script>
 <script src="../assets/engine.js?v=__VER__"></script>
 <script src="../assets/ui.js?v=__VER__"></script>
 <script src="../assets/views.js?v=__VER__"></script>

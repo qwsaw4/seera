@@ -117,20 +117,18 @@
   function curCfg() {
     let c = {};
     try { c = ((typeof db !== 'undefined' && db && db.settings) || {}).cur || {}; } catch (e) { c = {}; }
+    /* the country decides the currency; a saved symbol only relabels the same currency */
+    const sameMarket = !c.country || c.country === COUNTRY;
+    const sym = sameMarket && c.symbol ? c.symbol : (/^ar/.test(LANG) ? (MARKET.symbol_ar || 'ج.م') : (MARKET.symbol_fr || MARKET.currency || 'EGP'));
     return {
-      symbol: (c.symbol != null && c.symbol !== '') ? c.symbol : CUR,
-      before: (c.before != null) ? c.before === true : CURPRE,
-      dec: (c.dec != null) ? Math.max(0, Math.min(2, Number(c.dec) || 0)) : 0
+      symbol: sym,
+      before: (c.before != null) ? c.before === true : (MARKET.side === 'before'),
+      dec: (MARKET.decimals != null) ? Number(MARKET.decimals) : ((c.dec != null) ? Number(c.dec) : 0)
     };
   }
-  const money = (n) => {
-    const c = curCfg();
-    let v0 = Number(n || 0);
-    if (MARKET.roundTo) v0 = Math.round(v0 / MARKET.roundTo) * MARKET.roundTo;
-    const dec = Math.max(c.dec, Number(MARKET.decimals) || 0);
-    const v = v0.toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec });
-    return c.before ? c.symbol + ' ' + v : v + ' ' + c.symbol;
-  };
+  const money = (n) => (window.SEERA_MONEY
+    ? window.SEERA_MONEY.fmt(n, MARKET, LANG)
+    : String(Number(n || 0)));
   const pct = (n) => (n > 0 ? '+' : '') + Math.round(n) + '%';
   const fmtSafe = (d, opts) => {
     const x = new Date(d);
