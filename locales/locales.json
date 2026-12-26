@@ -18,10 +18,10 @@
  "ship": [
   "ar-eg",
   "ar-iq",
+  "ar",
   "en"
  ],
  "pending": [
-  "ar",
   "fr"
  ]
 }
