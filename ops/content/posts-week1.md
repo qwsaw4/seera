@@ -2,10 +2,12 @@
 
 Everything here is written and the videos are cut. Nothing is published yet: the Facebook page and the TikTok account have to exist first (they need his phone, steps in ops/digital-marketing.md, section 7).
 
-Videos are in ops/content/video/, square 1080x1080, 16 seconds, silent screen recordings of the live build with sample data:
-- 01-add-member.mp4 — the add-member form: name, phone, subscription, payment method, and the end date filling itself (26 Jan 2027).
-- 02-renewals-collections.mp4 — the billing screen: 6 renewals due, 160 EGP late, 1,280 EGP inside the period, the month's revenue at 4,840 EGP, with a renewal button on every row.
-- 03-month-report.mp4 — the dashboard: members, who is about to expire, revenue for the month, late payments, and the 12-month revenue chart.
+Videos are in ops/content/video/, square 1080x1080, real screen recordings of the live build in a headless Chrome, no cuts and no stills:
+- 01-add-member.mp4 (14s) — starts on the members table with 19 members, opens إضافة الأعضاء, types the name محمد سيد and the phone 01098765432, fills 400 paid in cash, saves, and ends on the new row GM-1058 with its end date 26 يناير and the toast "تمت الإضافة وتسجيل أول دفعة".
+- 02-renewals.mp4 (10s) — starts on the billing screen with 6 renewals due and 160 EGP late, opens the renewal for فاطمة علي, 400 EGP, cash, 0 remaining.
+- 03-report.mp4 (11s) — the dashboard: active members 10/18, expiring 0, revenue 4,840 EGP, late 160, today's attendance 9, and the 12-month revenue chart.
+
+Captions and the rest are unchanged below.
 
 ## Post 1 — add a member (video 01)
 
