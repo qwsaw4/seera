@@ -298,7 +298,7 @@
             ${expiring.slice(0, 6).map((m) => `<tr>
               <td>${person(m.name, m.phone, m.photo)}</td>
               <td>${esc(E.planOf(m).name)}</td>
-              <td class="num">${esc(dt(m.end))}<div class="cell-muted">${dayDiff(today(), new Date(m.end))} ${esc(tr('day'))}</div></td>
+              <td class="num">${esc(dt(m.end))}<div class="cell-muted">${esc(E.plural('day', dayDiff(today(), new Date(m.end))))}</div></td>
               <td>${pill(E.statusOf(m))}</td>
               <td><div class="row-actions"><button class="btn sm mini" data-renew="${m.id}">${esc(tr('e_renew'))}</button></div></td></tr>`).join('')}
             </tbody></table></div>` : emptyBox(tr('all_good'), tr('tbl_expiring_sub'), 'check'),
@@ -366,7 +366,7 @@
     const recent = inv.slice().sort((a, b) => (b.ts || 0) - (a.ts || 0)).slice(0, 6);
     return `
       <div class="kpis">
-        ${kpi(tr('kpi_sales'), money0(rev), `${inv.filter((i) => i.date.slice(0, 7) === iso(ms).slice(0, 7)).length} ${tr('nav_invoices')}`, 'up', 'cash')}
+        ${kpi(tr('kpi_sales'), money0(rev), `${E.plural('invoice', inv.filter((i) => i.date.slice(0, 7) === iso(ms).slice(0, 7)).length)}`, 'up', 'cash')}
         ${kpi(tr('i_sales_today'), money0(todayTotal), `${todayInv.length} ${tr('i_invoice')}`, 'flat', 'receipt')}
         ${kpi(tr('kpi_expenses'), money0(exp), '', 'flat', 'wallet')}
         ${kpi(tr('kpi_net'), money0(net), `${E.pct(E.deltaPct(rev, revOf(E.monthStart(addDays(ms, -1)), addDays(ms, -1))))} ${tr('vs_prev')}`, net >= 0 ? 'up' : 'down', 'chart')}
@@ -509,7 +509,7 @@
     const bb = $('#bellBtn');
     if (bb) bb.onclick = () => {
       const n = E.expiringCount() + E.debtors().length;
-      toast(n ? `${E.expiringCount()} ${tr('kpi_expiring')} · ${E.debtors().length} ${tr('p_debtors')}` : tr('all_good'), !n);
+      toast(n ? `${E.expiringCount()} ${tr('kpi_expiring')} · ${E.plural('debtor', E.debtors().length)}` : tr('all_good'), !n);
     };
     const gs = $('#globalSearch');
     if (gs) {

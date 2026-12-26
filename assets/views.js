@@ -7,6 +7,7 @@
   const db = () => E.db;
   const S = () => window.SEERA.state;
   const ENT = () => (V === 'clinic' ? tr('nav_patients') : V === 'store' ? tr('nav_customers') : tr('nav_members'));
+  const ENTK = V === 'clinic' ? 'patient' : V === 'store' ? 'customer' : 'member';
   const METHODS = ['cash', 'wallet', 'instapay', 'card'];
 
   /* ---------- modal plumbing ---------- */
@@ -93,10 +94,7 @@
     return rows;
   }
 
-  function lateWord(n) {
-    if (E.LANG !== 'ar') return tr('b_overdue');
-    return n === 1 ? tr('b_overdue_one') : tr('b_overdue');
-  }
+  const lateWord = (n) => E.plural('debtor', n);
   function viewMembers() {
     const st = S(), rows = filtered();
     const pages = Math.max(1, Math.ceil(rows.length / st.per));
@@ -106,7 +104,7 @@
     return `
       <div class="page-head">
         <div><h2 class="page-title">${esc(ENT())}</h2>
-          <div class="page-sub">${rows.length} ${esc(ENT())} · ${E.expiringCount()} ${esc(tr('status_expiring'))} · ${db().members.filter(pastDue).length} ${esc(lateWord(db().members.filter(pastDue).length))} · ${db().members.filter((m) => E.dueOf(m.id) > 0 && !pastDue(m)).length} ${esc(tr('unpaid_rest'))}</div></div>
+          <div class="page-sub">${esc(E.plural(ENTK, rows.length))} · ${esc(tr('status_expiring'))}: ${esc(E.plural(ENTK, E.expiringCount()))} · ${esc(lateWord(db().members.filter(pastDue).length))} · ${esc(tr('unpaid_rest'))}: ${esc(E.plural(ENTK, db().members.filter((m) => E.dueOf(m.id) > 0 && !pastDue(m)).length))}</div></div>
         <div class="spacer"></div>
         <button class="btn" data-go="scan">${I.card}<span>${esc(tr('sc_scan'))}</span></button>
         <button class="btn ghost" data-exportcsv="members">${I.download}<span>${esc(tr('exportCsv'))}</span></button>
@@ -309,7 +307,7 @@
     m.freeze = { from: iso(today()), until: iso(addDays(today(), days)), days };
     (m.frozen = m.frozen || []).push({ from: iso(today()), days, note: f.note.value.trim() });
     E.log('freeze', m.name + ' +' + days); E.save(); closeModal();
-    toast(`${tr('freeze_done')} ${days} ${tr('day')}`); window.SEERA.go(window.SEERA.view);
+    toast(`${tr('freeze_done')} ${E.plural('day', days)}`); window.SEERA.go(window.SEERA.view);
   }
 
   function cardModal(id) {
@@ -345,7 +343,7 @@
     const missed = d.members.filter((m) => ['active', 'expiring'].includes(E.statusOf(m)) && !seen.has(m.id));
     return `
       <div class="page-head"><div><h2 class="page-title">${esc(tr('a_title'))}</h2>
-        <div class="page-sub">${rows.length} ${esc(tr('visits'))} ${esc(tr('today'))} · ${E.activeCount()} ${esc(tr('kpi_active'))}</div></div>
+        <div class="page-sub">${esc(E.plural('visit', rows.length))} ${esc(tr('today'))} · ${E.activeCount()} ${esc(tr('kpi_active'))}</div></div>
         <div class="spacer"></div><span class="pill ok"><i></i>${esc(tr('inside_now'))}: ${E.insideNow()}</span>
         <button class="btn ghost" data-exportcsv="attendance">${I.download}<span>${esc(tr('exportCsv'))}</span></button></div>
       <div class="grid-2">
@@ -424,14 +422,14 @@
     const months = Array.from(new Set(d.payments.map((p) => String(p.date).slice(0, 7)))).sort().reverse();
     return `
       <div class="page-head"><div><h2 class="page-title">${esc(tr('p_title'))}</h2>
-        <div class="page-sub">${rows.length} ${esc(tr('p_ops'))} · ${esc(tr('total'))} ${money(total)}</div></div>
+        <div class="page-sub">${esc(E.plural('payment', rows.length))} · ${esc(tr('total'))} ${money(total)}</div></div>
         <div class="spacer"></div>
         <button class="btn ghost" data-exportcsv="payments">${I.download}<span>${esc(tr('exportCsv'))}</span></button>
         <button class="btn" data-pay-add>${I.plus}<span>${esc(tr('p_add'))}</span></button></div>
       <div class="kpis k3">
         ${window.SEERA.kpi(tr('p_this_month'), money(monthRev), null, null, 'cash')}
-        ${window.SEERA.kpi(tr('p_debt_total'), `<span class="num neg">${money(E.debtTotal())}</span>`, `${debtors.length} ${tr('p_debtors')}`, 'flat', 'wallet')}
-        ${window.SEERA.kpi(tr('p_paid_total'), money(d.payments.filter((p) => !p.void).reduce((s, p) => s + p.amount, 0)), `${d.payments.length} ${tr('p_ops')}`, 'flat', 'receipt')}
+        ${window.SEERA.kpi(tr('p_debt_total'), `<span class="num neg">${money(E.debtTotal())}</span>`, `${E.plural('debtor', debtors.length)}`, 'flat', 'wallet')}
+        ${window.SEERA.kpi(tr('p_paid_total'), money(d.payments.filter((p) => !p.void).reduce((s, p) => s + p.amount, 0)), `${E.plural('payment', d.payments.length)}`, 'flat', 'receipt')}
       </div>
       <div class="card">
         <div class="toolbar">
@@ -520,7 +518,7 @@
     const byCat = CATS.map((c) => ({ k: c, v: rows.filter((x) => x.category === c).reduce((s, x) => s + x.amount, 0) })).filter((x) => x.v);
     return `
       <div class="page-head"><div><h2 class="page-title">${esc(tr('x_title'))}</h2>
-        <div class="page-sub">${esc(tr('x_total'))}: ${money(monthTotal)} · ${rows.length} ${esc(tr('p_ops'))}</div></div>
+        <div class="page-sub">${esc(tr('x_total'))}: ${money(monthTotal)} · ${esc(E.plural('payment', rows.length))}</div></div>
         <div class="spacer"></div>
         <button class="btn ghost" data-exportcsv="expenses">${I.download}<span>${esc(tr('exportCsv'))}</span></button>
         <button class="btn" data-exp-add>${I.plus}<span>${esc(tr('x_add'))}</span></button></div>

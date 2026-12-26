@@ -27,7 +27,7 @@
           return `<div class="cls-card">
             <div class="cls-time num">${String(c.hour).padStart(2, '0')}:${String(c.minute || 0).padStart(2, '0')}<span>${c.duration || 60}${tr('min')}</span></div>
             <div class="cls-main"><div class="cell-strong">${esc(c.name)}</div>
-              <div class="cell-muted">${esc(trainer ? trainer.name : '—')} · ${booked}/${cap}${wait ? ` · ${wait} ${tr('c_wait')}` : ''}</div>
+              <div class="cell-muted">${esc(trainer ? trainer.name : '—')} · ${booked}/${cap}${wait ? ` · ${E.plural('member', wait)}` : ''}</div>
               <div class="bar-mini"><i style="width:${pctFull}%"></i></div></div>
             <div class="row-actions">
               <button class="btn sm mini" data-book="${c.id}">${esc(booked >= cap ? tr('c_waitlist') : tr('c_book'))}</button>
@@ -91,7 +91,7 @@
       </div>`;
     };
     M.openModal(`
-      ${M.mHead(`${c.name} — ${WEEK[c.day] || ''} ${String(c.hour).padStart(2, '0')}:${String(c.minute || 0).padStart(2, '0')}`, `${(c.booked || []).length}/${c.capacity || 12} · ${(c.waitlist || []).length} ${tr('c_wait')}`)}
+      ${M.mHead(`${c.name} — ${WEEK[c.day] || ''} ${String(c.hour).padStart(2, '0')}:${String(c.minute || 0).padStart(2, '0')}`, `${(c.booked || []).length}/${c.capacity || 12} · ${E.plural('member', (c.waitlist || []).length)}`)}
       <div class="modal-body">
         <h4 class="mini-h">${esc(tr('c_booked'))}</h4>
         ${(c.booked || []).map((mid, i) => row(mid, false, i)).join('') || `<div class="cell-muted">${esc(tr('none'))}</div>`}

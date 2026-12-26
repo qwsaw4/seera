@@ -19,6 +19,26 @@
   const CURPRE = APP.currencyBefore === true;
   const tr = (k, d) => (T[k] != null ? T[k] : (d != null ? d : k));
 
+  /* ---- plurals: one helper, the five Arabic forms, used for every count ---- */
+  const IS_AR = /^ar/.test(LANG);
+  const PL = (window.SEERA_PLURALS || {})[LANG] || (window.SEERA_PLURALS || {}).en || {};
+  const NUM = (n) => new Intl.NumberFormat(LOC, { useGrouping: false }).format(n);
+  function plural(kind, n) {
+    const v = Number(n) || 0;
+    const forms = PL[kind];
+    if (!forms) return NUM(v) + ' ' + kind;
+    let form;
+    if (v === 0) form = forms.zero;
+    else if (v === 1) form = forms.one;
+    else if (v === 2) form = forms.two;
+    else if (IS_AR) {
+      const r = v % 100;
+      form = (r >= 3 && r <= 10) ? forms.few : forms.many;
+    } else form = forms.few;
+    if (v === 0 || v === 1 || (v === 2 && IS_AR)) return form;
+    return NUM(v) + ' ' + form;
+  }
+
   /* ---------- utils ---------- */
   const $ = (s, r) => (r || document).querySelector(s);
   const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
@@ -815,7 +835,7 @@
   window.SeeraEngine = {
     emptyDb, safeSeed,
     $, $$, uid, today, addDays, addMonths, planEnd, planDays, planLabel, dayDiff, iso, monthStart, monthEnd, num, money, pct, dt, dtFull, wd, wdLong, mon, hm, WEEK,
-    esc, initials, clamp, I, toast, tr, T, LANG, VERT, pd, norm,
+    esc, initials, clamp, I, toast, tr, plural, IS_AR, T, LANG, VERT, pd, norm,
     bars, line, heatmap, donut, download, csv, niceMax,
     get db() { return db; }, set db(v) { db = v; }, save: (s) => save(s), seed, migrate, log, can, ROLE,
     planOf, statusOf, STATUS, statusText, paidOf, dueOf, debtors, debtTotal, overdueTotal, unpaidUpcoming, priceFor, agingOf, atRisk,

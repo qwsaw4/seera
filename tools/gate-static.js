@@ -81,6 +81,26 @@ if (fs.existsSync(path.join(root, 'locales'))) {
   }
 }
 
+
+/* ---------- plural gate: a count never interpolates a bare noun ---------- */
+const countNouns = ['p_debtors','p_ops','i_item','c_wait','r_churn','day','members_count','visits','b_overdue','unpaid_rest','nav_invoices','status_expiring'];
+const codeFiles = ['assets/views.js','assets/views2.js','assets/views3.js','assets/views4.js','assets/views5.js','assets/views6.js','assets/views7.js','assets/views8.js','assets/ui.js','assets/bind.js']
+  .filter((f) => fs.existsSync(path.join(root, f)));
+const badPlural = [];
+for (const f of codeFiles) {
+  const src = read(f);
+  for (const key of countNouns) {
+    const re = new RegExp('\\$\\{[^}]*\\}\\s*\\$\\{(?:esc\\()?tr\\(\'' + key + '\'\\)', 'g');
+    let m;
+    while ((m = re.exec(src))) {
+      const line = src.slice(0, m.index).split('\n').length;
+      badPlural.push(f + ':' + line + ' interpolates a count with ' + key);
+    }
+  }
+}
+if (badPlural.length) fail.push('plural: ' + [...new Set(badPlural)].join(' | '));
+else ok.push('plural: no count interpolates a bare noun (' + countNouns.length + ' nouns checked)');
+
 ok.forEach((l) => console.log('OK  ' + l));
 fail.forEach((l) => console.log('FAIL ' + l));
 console.log(fail.length ? 'GATE FAILED' : 'GATE PASSED');

@@ -35,8 +35,8 @@
         <button class="btn" data-bill-run>${I.cash}<span>${esc(tr('b_generate'))}</span></button></div>
       <div class="kpis k4">
         ${window.SEERA.kpi(tr('b_due'), `<span class="num">${due.filter((x) => x.left <= 7).length}</span>`, money(expected), 'flat', 'clock')}
-        ${window.SEERA.kpi(tr('b_overdue'), `<span class="num neg">${money(E.overdueTotal())}</span>`, `${overdue.filter((x) => x.age && x.age !== 'current').length} ${tr('p_debtors')}`, 'flat', 'alert')}
-        ${window.SEERA.kpi(tr('unpaid_rest'), `<span class="num">${money(E.unpaidUpcoming())}</span>`, `${overdue.length - overdue.filter((x) => x.age && x.age !== 'current').length} ${tr('p_debtors')}`, 'flat', 'wallet')}
+        ${window.SEERA.kpi(tr('b_overdue'), `<span class="num neg">${money(E.overdueTotal())}</span>`, `${E.plural('debtor', overdue.filter((x) => x.age && x.age !== 'current').length)}`, 'flat', 'alert')}
+        ${window.SEERA.kpi(tr('unpaid_rest'), `<span class="num">${money(E.unpaidUpcoming())}</span>`, `${E.plural('debtor', overdue.length - overdue.filter((x) => x.age && x.age !== 'current').length)}`, 'flat', 'wallet')}
         ${window.SEERA.kpi(tr('b_failed'), `<span class="num">${failed.length}</span>`, `${money(failed.reduce((s, p) => s + p.amount, 0))}`, 'flat', 'wallet')}
         ${window.SEERA.kpi(tr('b_collected'), money(collected), tr('kpi_rev'), 'up', 'cash')}
       </div>
@@ -48,7 +48,7 @@
         ${tab === 'due' ? (due.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('name'))}</th><th>${esc(tr('e_col_plan'))}</th><th>${esc(tr('b_price'))}</th><th>${esc(tr('e_col_end'))}</th><th>${esc(tr('status'))}</th><th></th></tr></thead><tbody>
           ${due.map(({ m, left }) => `<tr><td>${window.SEERA.person(m.name, m.phone, m.photo)}</td>
             <td>${esc(E.planOf(m).name)}</td><td class="num">${money(E.priceFor(m))}</td>
-            <td class="num">${esc(dt(m.end))}<div class="cell-muted">${left < 0 ? `${Math.abs(left)} ${esc(tr('late_days'))}` : `${left} ${esc(tr('day'))}`}</div></td>
+            <td class="num">${esc(dt(m.end))}<div class="cell-muted">${left < 0 ? `${Math.abs(left)} ${esc(tr('late_days'))}` : `${esc(E.plural('day', left))}`}</div></td>
             <td>${window.SEERA.pill(E.statusOf(m))}</td>
             <td><div class="row-actions"><button class="btn sm mini" data-renew="${m.id}">${esc(tr('e_renew'))}</button>
               <button class="btn ghost sm mini" data-msg="${m.id}">${I.bell}</button></div></td></tr>`).join('')}
@@ -175,7 +175,7 @@
       <div class="modal-body"><form id="pcform">
         <div class="mini-card">${window.SEERA.person(m.name, m.phone, m.photo)}<div class="spacer"></div>
           <div style="text-align:end"><div class="cell-muted">${esc(cur.name)}</div><div class="cell-strong num">${money(E.priceFor(m))}</div>
-          <div class="cell-muted">${leftDays} ${esc(tr('day'))} ${esc(tr('left_days'))}</div></div></div>
+          <div class="cell-muted">${esc(E.plural('day', leftDays))} ${esc(tr('left_days'))}</div></div></div>
         <div class="grid-form">
           <div class="field"><label>${esc(tr('pc_new'))}</label><select name="planId">${d.plans.map((p) => `<option value="${p.id}" ${m.planId === p.id ? 'selected' : ''}>${esc(p.name)} — ${money(p.price)}</option>`).join('')}</select></div>
           <div class="field"><label>${esc(tr('pc_start'))}</label>${M.dateField('start', iso(today()))}</div>

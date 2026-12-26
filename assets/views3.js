@@ -81,7 +81,7 @@
             <span class="pos-stock num">${i.stock} ${esc(tr('i_units'))}</span></button>`).join('') : window.SEERA.emptyBox(tr('noData'), '', 'box')}</div>
         </div>
         <div class="card pos-cart">
-          <div class="card-head"><div><h3 class="card-title">${esc(tr('i_cart'))}</h3><div class="card-sub">${cart.length} ${esc(tr('i_item'))}</div></div>
+          <div class="card-head"><div><h3 class="card-title">${esc(tr('i_cart'))}</h3><div class="card-sub">${esc(E.plural('item', cart.length))}</div></div>
             <div class="spacer"></div>${cart.length ? `<button class="btn ghost sm" data-clear>${I.x}<span>${esc(tr('reset'))}</span></button>` : ''}</div>
           <div class="card-body">
             ${cart.length ? `<div class="cart-list">${cart.map((l, idx) => `<div class="cart-row">
@@ -107,7 +107,7 @@
     const disc = +st.discount || 0;
     const total = Math.max(0, sub - disc);
     M.openModal(`
-      ${M.mHead(tr('i_checkout'), `${cart.length} ${tr('i_item')} — ${money(total)}`)}
+      ${M.mHead(tr('i_checkout'), `${E.plural('item', cart.length)} — ${money(total)}`)}
       <div class="modal-body"><form id="coform">
         <div class="field"><label>${esc(tr('method'))}</label><select name="method">${METHODS.map((k) => `<option value="${k}">${esc(tr('m_' + k))}</option>`).join('')}</select></div>
         <div class="field"><label>${esc(tr('i_customer'))} (${esc(tr('optional'))})</label><input name="customer" /></div>
@@ -193,7 +193,7 @@
         ${window.SEERA.kpi(tr('r_revenue'), money(rev), null, null, 'cash')}
         ${window.SEERA.kpi(tr('r_expenses'), money(exp), null, null, 'wallet')}
         ${window.SEERA.kpi(tr('r_net'), `<span class="num ${net < 0 ? 'neg' : ''}">${money(net)}</span>`, null, null, 'chart')}
-        ${window.SEERA.kpi(tr('r_new'), String(newM), `${expired} ${tr('r_churn')}`, 'flat', 'users')}
+        ${window.SEERA.kpi(tr('r_new'), String(newM), `${E.plural('member', expired)}`, 'flat', 'users')}
       </div>
       <div class="grid-2">
         ${window.SEERA.card(tr('r_by_method'), `${esc(month)}`, `<div class="table-wrap"><table><thead><tr><th>${esc(tr('method'))}</th><th>${esc(tr('amount'))}</th><th>${esc(tr('count'))}</th></tr></thead><tbody>
