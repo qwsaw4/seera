@@ -348,6 +348,46 @@
     log('checkout', memberId); save();
     return true;
   }
+  /* ---------- cash shift: one per person per day ---------- */
+  function shiftMine(userId) {
+    const d0 = iso(today());
+    return (db.shifts || []).find((x) => x.date === d0 && x.userId === userId && !x.closedAt) || null;
+  }
+  function shiftCreate(open, user) {
+    const d0 = iso(today());
+    db.shifts = db.shifts || [];
+    let sh = db.shifts.find((x) => x.date === d0 && x.userId === (user && user.id));
+    if (!sh) {
+      sh = { id: uid('s'), date: d0, userId: (user && user.id) || '', userName: (user && user.name) || '', open: 0, paidIn: 0, paidOut: 0, counted: null, note: '', openedAt: new Date().toISOString(), closedAt: '', closedBy: '' };
+      db.shifts.push(sh);
+    }
+    sh.open = Number(open) || 0;
+    sh.openedAt = new Date().toISOString();
+    log('shift-open', sh.userName + ' ' + sh.open); save();
+    return sh;
+  }
+  function shiftTotals(sh) {
+    if (!sh) return { by: {}, cash: 0, all: 0, open: 0, paidIn: 0, paidOut: 0, expected: 0, counted: null, diff: null };
+    const pays = db.payments.filter((p) => p.date === sh.date && !p.void && (p.by ? p.by === sh.userId : true));
+    const by = {};
+    pays.forEach((p) => { const k = String(p.method || '—'); by[k] = (by[k] || 0) + (Number(p.amount) || 0); });
+    const cashKey = Object.keys(by).find((k) => /كاش|cash/i.test(k));
+    const cash = cashKey ? by[cashKey] : 0;
+    const all = pays.reduce((a, p) => a + (Number(p.amount) || 0), 0);
+    const open = Number(sh.open) || 0, paidIn = Number(sh.paidIn) || 0, paidOut = Number(sh.paidOut) || 0;
+    const expected = open + cash + paidIn - paidOut;
+    const counted = (sh.counted === null || sh.counted === undefined || sh.counted === '') ? null : Number(sh.counted);
+    return { by, cash, all, open, paidIn, paidOut, expected, counted, diff: counted === null ? null : counted - expected, pays: pays.length };
+  }
+  function shiftClose(sh, counted, note, user) {
+    if (!sh) return null;
+    sh.counted = Number(counted) || 0;
+    sh.note = String(note || '');
+    sh.closedAt = new Date().toISOString();
+    sh.closedBy = (user && user.name) || '';
+    log('shift-close', sh.userName + ' counted ' + sh.counted); save();
+    return sh;
+  }
   function shiftToday() {
     const d0 = iso(today());
     const sh = (db.shifts || []).find((x) => x.date === d0);
@@ -522,7 +562,7 @@
     /* what a session is allowed to open at all */
     ALLOW: {
       admin: null,
-      staff: ['dashboard', 'members', 'attendance', 'scan', 'classes', 'payments', 'sell', 'items', 'invoices', 'appointments']
+      staff: ['dashboard', 'members', 'attendance', 'scan', 'classes', 'payments', 'shift', 'sell', 'items', 'invoices', 'appointments']
     },
     canOpen(route) {
       const c = AUTH.current();
@@ -699,7 +739,7 @@
     get db() { return db; }, set db(v) { db = v; }, save: (s) => save(s), seed, migrate, log, can, ROLE,
     planOf, statusOf, STATUS, statusText, paidOf, dueOf, debtors, debtTotal, overdueTotal, unpaidUpcoming, priceFor, agingOf, atRisk,
     riskOf, riskList, riskCount, riskModel, learnChurn, RISK_FACTOR_KEYS,
-    blockReason, insideNow, todayRow, checkOut, shiftToday, shiftSave,
+    blockReason, insideNow, todayRow, checkOut, shiftToday, shiftSave, shiftMine, shiftCreate, shiftTotals, shiftClose,
     get DB() { return db; },
     revenueBetween, expensesBetween, attendOn, activeCount, expiringCount, newBetween, deltaPct,
     CUR, APP, KIND, AUTH, curCfg

@@ -22,6 +22,19 @@
       E.log('delete', m.name); E.save(); toast(tr('deleted')); window.SEERA.go(window.SEERA.view);
     }],
     ['data-checkin', (v) => M().checkin(v)],
+    ['data-shift-open', () => {
+      const el = $('#sh-open');
+      const open = el ? Number(String(el.value).replace(/[^0-9.]/g, '')) || 0 : 0;
+      E.shiftCreate(open, E.AUTH.current() || {});
+      toast(tr('sh_opened')); window.SEERA.go('shift');
+    }],
+    ['data-shift-close', () => {
+      const c = $('#sh-counted'), n = $('#sh-note');
+      if (!c || c.value === '') { toast(tr('sh_need_count'), true); return; }
+      const sh = E.shiftMine((E.AUTH.current() || {}).id);
+      E.shiftClose(sh, Number(String(c.value).replace(/[^0-9.]/g, '')) || 0, n ? n.value : '', E.AUTH.current() || {});
+      toast(tr('sh_closed')); window.SEERA.go('shift');
+    }],
     ['data-checkout', (v) => {
       if (E.checkOut(v)) { toast(tr('co_done')); window.SEERA.go('attendance'); }
       else toast(tr('co_none'), true);

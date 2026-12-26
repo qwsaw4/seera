@@ -26,6 +26,7 @@
         { id: 'trainers', label: 'nav_trainers', icon: 'dumbbell' }] },
       { group: 'nav_group_money', items: [
         { id: 'payments', label: 'nav_payments', icon: 'cash' },
+        { id: 'shift', label: 'nav_shift', icon: 'wallet' },
         { id: 'billing', label: 'nav_billing', icon: 'receipt' },
         { id: 'expenses', label: 'nav_expenses', icon: 'wallet' }] },
       { group: 'nav_group_setup', items: [
@@ -43,6 +44,7 @@
         { id: 'services', label: 'nav_services', icon: 'steth' }] },
       { group: 'nav_group_money', items: [
         { id: 'payments', label: 'nav_payments', icon: 'cash' },
+        { id: 'shift', label: 'nav_shift', icon: 'wallet' },
         { id: 'expenses', label: 'nav_expenses', icon: 'wallet' }] },
       { group: 'nav_group_setup', items: [
         { id: 'risk', label: 'nav_risk', icon: 'alert' },
