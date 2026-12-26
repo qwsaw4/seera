@@ -22,7 +22,10 @@
       E.log('delete', m.name); E.save(); toast(tr('deleted')); window.SEERA.go(window.SEERA.view);
     }],
     ['data-checkin', (v) => M().checkin(v)],
-    ['data-checkout', (v) => M().checkout(v)],
+    ['data-checkout', (v) => {
+      if (E.checkOut(v)) { toast(tr('co_done')); window.SEERA.go('attendance'); }
+      else toast(tr('co_none'), true);
+    }],
     ['data-collect', (v) => M().payModal(v)],
     ['data-print', (v) => M().receiptModal(v)],
     ['data-void', (v) => {

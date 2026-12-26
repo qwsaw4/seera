@@ -166,10 +166,15 @@
     $('#nav').innerHTML = NAV.map((g) => {
       const items = g.items.filter((r) => allowed(r.id));
       if (!items.length) return '';
-      return (g.group ? `<div class="nav-label">${esc(tr(g.group))}</div>` : '') + items.map((r) => `<a class="nav-item ${view === r.id ? 'active' : ''}" href="#${r.id}" data-go="${r.id}" role="link" aria-current="${view === r.id ? 'page' : 'false'}">${I[r.icon]}<span>${esc(tr(r.label))}</span>${badgeFor(r.id)}</a>`).join('');
+      return (g.group ? `<div class="nav-label">${esc(tr(g.group))}</div>` : '') + items.map((r) => `<a class="nav-item ${view === r.id ? 'active' : ''}" href="#${r.id}" data-go="${r.id}" role="link" aria-current="${view === r.id ? 'page' : 'false'}">${I[r.icon]}<span>${esc(tr(navLabel(r)))}</span>${badgeFor(r.id)}</a>`).join('');
     }).join('');
     $('#mbar').innerHTML = flatNav().filter((r) => allowed(r.id)).slice(0, 5).map((r) =>
       `<a href="#${r.id}" data-go="${r.id}" class="${view === r.id ? 'on' : ''}">${I[r.icon]}<span>${esc(tr(r.label))}</span></a>`).join('');
+  }
+  /* the risk screen is the same engine, but each vertical names it for its own trade */
+  function navLabel(r) {
+    if (r.id === 'risk' && (V === 'clinic' || V === 'store')) return 'nav_risk_' + V;
+    return r.label;
   }
   function badgeFor(id) {
     if (id === 'members' && E.expiringCount()) return `<span class="nav-badge">${E.expiringCount()}</span>`;

@@ -49,6 +49,8 @@
     const avgIdle = risky.length ? Math.round(risky.reduce((a, r) => a + r.signals.daysIdle, 0) / risky.length) : 0;
     const learned = model.lapses || 0;
 
+    const isClinic = (window.APP || {}).kind && String(window.APP.kind).indexOf('clinic') === 0;
+    const T = (k) => tr((isClinic ? k + '_clinic' : k));
     const banner = learned < 5
       ? `<div class="card" style="border-color:var(--warn,#e0b252);margin-bottom:14px"><div class="card-body" style="display:flex;gap:12px;align-items:flex-start">
            <b style="color:var(--warn,#b8860b)">${esc(tr('risk_thin_title'))}</b>
@@ -76,15 +78,15 @@
     const weightRows = E.RISK_FACTOR_KEYS.map((k) => `<tr><td>${esc(tr('risk_f_' + k))}</td><td class="num">${Math.round(model.w[k] * 100)}%</td></tr>`).join('');
 
     return `
-      <div class="page-head"><div><h2 class="page-title">${esc(tr('risk_title'))}</h2>
-        <div class="page-sub">${esc(tr('risk_sub'))}</div></div></div>
+      <div class="page-head"><div><h2 class="page-title">${esc(T('risk_title'))}</h2>
+        <div class="page-sub">${esc(T('risk_sub'))}</div></div></div>
       ${banner}
       <div class="kpis">
         ${SEERA().kpi(tr('risk_kpi_high'), num(high), null, null, 'warn', tr('risk_kpi_high_hint'))}
         ${SEERA().kpi(tr('risk_kpi_idle'), num(avgIdle) + ' ' + tr('risk_day'), null, null, 'clock', tr('risk_kpi_idle_hint'))}
         ${SEERA().kpi(tr('risk_kpi_learned'), num(learned), null, null, 'chart', tr('risk_kpi_learned_hint'))}
       </div>
-      ${SEERA().card(tr('risk_table'), tr('risk_table_sub'), shown.length
+      ${SEERA().card(T('risk_table'), T('risk_table_sub'), shown.length
         ? `<div class="table-wrap"><table><thead><tr>
              <th>${esc(tr('nav_members'))}</th><th>${esc(tr('risk_col_score'))}</th><th>${esc(tr('risk_col_band'))}</th>
              <th>${esc(tr('risk_col_why'))}</th><th>${esc(tr('risk_col_end'))}</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>`

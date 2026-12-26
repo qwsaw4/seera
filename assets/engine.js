@@ -337,13 +337,14 @@
   }
   function todayRow(memberId) {
     const d0 = iso(today());
-    return db.attendance.filter((a) => a.memberId === memberId && a.date === d0).slice(-1)[0];
+    const rows = db.attendance.filter((a) => a.memberId === memberId && String(a.date) === d0);
+    return rows.length ? rows[rows.length - 1] : null;
   }
   function checkOut(memberId) {
     const row = todayRow(memberId);
     if (!row) return false;
     const n = new Date();
-    row.out = hm(n.getHours(), n.getMinutes());
+    row.out = String(n.getHours()).padStart(2, '0') + ':' + String(n.getMinutes()).padStart(2, '0');
     log('checkout', memberId); save();
     return true;
   }
