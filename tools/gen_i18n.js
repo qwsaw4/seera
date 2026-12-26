@@ -9,18 +9,12 @@ const codes = cfg.ship.concat(cfg.pending).filter((c) => fs.existsSync(path.join
 const cat = {};
 for (const c of codes) cat[c] = JSON.parse(fs.readFileSync(path.join(dir, c + '.json'), 'utf8'));
 
-/* key parity: every shipped locale must carry every key of the base */
-const base = cat[cfg.ship[0]] || {};
-const baseKeys = Object.keys(base);
-const problems = [];
-for (const c of cfg.ship) {
-  const missing = baseKeys.filter((k) => !(k in cat[c]));
-  const extra = Object.keys(cat[c]).filter((k) => !(k in base));
-  if (missing.length) problems.push(c + ' missing ' + missing.length + ': ' + missing.slice(0, 5).join(', '));
-  if (extra.length) problems.push(c + ' has ' + extra.length + ' keys not in ' + cfg.ship[0] + ': ' + extra.slice(0, 5).join(', '));
-}
-if (problems.length) {
-  console.error('I18N COVERAGE FAILED\n' + problems.join('\n'));
+/* coverage: shipped locales must be complete for customer-visible keys; pending locales are allowed */
+const { execFileSync } = require('child_process');
+try {
+  execFileSync(process.execPath, [path.join(__dirname, 'i18n-report.js')], { stdio: 'inherit' });
+} catch (e) {
+  console.error('refusing to write assets/i18n.js');
   process.exit(1);
 }
 

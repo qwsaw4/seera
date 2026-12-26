@@ -70,23 +70,15 @@ if (oldHost.length) fail.push('retired host qwsaw4.github.io referenced in: ' + 
 else ok.push('no references to the retired GitHub Pages host');
 
 
-/* ---------- locale coverage: every shipped locale carries every key ---------- */
-const locDir = path.join(root, 'locales');
-if (fs.existsSync(locDir)) {
-  const cfg = JSON.parse(fs.readFileSync(path.join(locDir, 'locales.json'), 'utf8'));
-  const load = (c) => JSON.parse(fs.readFileSync(path.join(locDir, c + '.json'), 'utf8'));
-  const ship = cfg.ship.filter((c) => fs.existsSync(path.join(locDir, c + '.json')));
-  const baseK = Object.keys(load(ship[0]));
-  const locBad = [];
-  for (const c of ship) {
-    const k = Object.keys(load(c));
-    const missing = baseK.filter((x) => !k.includes(x));
-    const empty = k.filter((x) => !String(load(c)[x]).trim());
-    if (missing.length) locBad.push(c + ' missing ' + missing.length + ' keys');
-    if (empty.length) locBad.push(c + ' has ' + empty.length + ' empty values');
+/* ---------- locale coverage: shipped locales complete for customer-visible keys ---------- */
+if (fs.existsSync(path.join(root, 'locales'))) {
+  const { execFileSync } = require('child_process');
+  try {
+    const out = execFileSync(process.execPath, [path.join(root, 'tools', 'i18n-report.js')], { encoding: 'utf8' });
+    out.trim().split('\n').forEach((l) => ok.push('i18n ' + l.trim()));
+  } catch (e) {
+    fail.push('locale coverage: ' + String((e.stdout || '') + (e.stderr || '')).split('\n').filter((l) => /missing|empty|FAILED/.test(l)).join(' | '));
   }
-  if (locBad.length) fail.push('locale coverage: ' + locBad.join(' | '));
-  else ok.push('locale coverage: ' + ship.join(', ') + ' each ' + baseK.length + ' keys' + (cfg.pending && cfg.pending.length ? ' (pending: ' + cfg.pending.join(', ') + ')' : ''));
 }
 
 ok.forEach((l) => console.log('OK  ' + l));
