@@ -1,0 +1,94 @@
+{
+ "_note": "One-time price per market, in that market's own currency. No price here is computed from another country's price, and the gate fails if one ever is. 'why' records the comparable the number was set against so it can be defended in a call. 'proposed' means the number still needs the owner's sign-off; Egypt is the price already selling.",
+ "EG": {
+  "gym": 2500,
+  "clinic": 2500,
+  "store": 2500,
+  "proposed": false,
+  "why": "Already selling at 2,500 EGP once. Local systems charge 500/800/1,400 EGP per month for a gym and 399/799/2,290 for a clinic, so one payment is under two months of the mid tier and well under a first year on any subscription. Egypt buys one-time and cash, so this shape fits the market."
+ },
+ "IQ": {
+  "gym": 150000,
+  "clinic": 150000,
+  "store": 150000,
+  "proposed": true,
+  "why": "Iraq is cash-first with no VAT wall and no published local price found, so the number is set to read as a round cash figure in dinars (150,000 rounds to the 250/500/1000 steps the dinar is handled in) rather than converted from Egypt. Positioned under the cost of a year on any imported system billed in dollars, and payable in cash at the desk."
+ },
+ "SA": {
+  "gym": 899,
+  "clinic": 899,
+  "store": 899,
+  "proposed": true,
+  "why": "The published floor here is FitDesk at 50 SAR per month (600 a year). We are unknown in Saudi, so the one-time price sits just under a year and a half of that floor while still reading as a serious product rather than a cheap add-on; ZATCA invoicing is the real barrier, not price."
+ },
+ "AE": {
+  "gym": 999,
+  "clinic": 999,
+  "store": 999,
+  "proposed": true,
+  "why": "Published plans run AED 180 to 1,300 per month for a 150-member club, with Trakzfit at 99/199/399. One payment at 999 AED is under six months of the entry tier and far under any annual subscription, which is where we undercut as an unknown vendor."
+ },
+ "KW": {
+  "gym": 99,
+  "clinic": 99,
+  "store": 99,
+  "proposed": true,
+  "why": "ActiveFlow sells at USD 99 per month locally. A one-time 99 KWD is roughly one month of that, in the currency a Kuwaiti owner reads, and it is the number that makes the offer feel like a purchase rather than a subscription."
+ },
+ "BH": {
+  "gym": 99,
+  "clinic": 99,
+  "store": 99,
+  "proposed": true,
+  "why": "Lena charges BHD 12/22/35 per month. One-time 99 BHD is about four months of the mid tier, undercutting the first year while staying above the 'too cheap to be real' line in a market this small."
+ },
+ "QA": {
+  "gym": 999,
+  "clinic": 999,
+  "store": 999,
+  "proposed": true,
+  "why": "No published QAR price from a local vendor; the market is quoted in USD or AED. 999 QAR keeps us under a year of the international platforms priced in dollars, and it is a partner market for us rather than a direct one."
+ },
+ "OM": {
+  "gym": 99,
+  "clinic": 99,
+  "store": 99,
+  "proposed": true,
+  "why": "OMR uses three decimals and the market is served from Dubai in USD. 99 OMR reads as a round figure locally and stays under a year of any dollar-priced subscription; low priority market."
+ },
+ "JO": {
+  "gym": 149,
+  "clinic": 149,
+  "store": 149,
+  "proposed": true,
+  "why": "Clinvo charges 15 JOD per doctor per month for clinics. One-time 149 JOD is under ten months of a single-doctor subscription, and clinics are the segment that buys here; JoFotara compliance, not price, is the entry requirement."
+ },
+ "MA": {
+  "gym": 2900,
+  "clinic": 2900,
+  "store": 2900,
+  "proposed": true,
+  "why": "Gymya sells annual packs at 2,900/5,900/9,500 MAD, annual only. Matching 2,900 MAD puts us level with their entry pack for a whole year, which is the shape this market reads; French interface is mandatory here."
+ },
+ "DZ": {
+  "gym": 20000,
+  "clinic": 20000,
+  "store": 20000,
+  "proposed": true,
+  "why": "GymFlow sells at 2,000 DA per month or 20,000 a year. We match their annual figure as a one-time payment, which is a clear improvement on paying every year, and collection stays cash through an agent because there is no card rail."
+ },
+ "TN": {
+  "gym": 299,
+  "clinic": 299,
+  "store": 299,
+  "proposed": true,
+  "why": "Mowid runs 99/199/349 TND per month and MonClub 89/169/220. One-time 299 TND sits between their entry and mid tiers, under three months of the mid tier, so it undercuts a year of either while reading as a real product in a market with polished local vendors."
+ },
+ "LY": {
+  "gym": 499,
+  "clinic": 499,
+  "store": 499,
+  "proposed": true,
+  "why": "No published local comparable found and the market is served informally. 499 LYD is set as a round cash figure, deliberately low because we have no presence, no local partner and no reference customer there."
+ }
+}

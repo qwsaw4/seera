@@ -236,7 +236,7 @@
             <select id="langSel">${Object.keys(window.SEERA_I18N || {}).map((c) => `<option value="${esc(c)}" ${c === E.LANG ? 'selected' : ''}>${esc((window.SEERA_LOCALE_NAMES || {})[c] || c)}</option>`).join('')}</select>
           </div>
           <div class="field" style="max-width:260px;margin-top:10px"><label>${esc(tr('s_country'))}</label>
-            <select id="countrySel">${Object.keys(window.SEERA_COUNTRIES || {}).filter((c) => c !== '_note').map((c) => { const m = window.SEERA_COUNTRIES[c]; return `<option value="${esc(c)}" ${c === E.COUNTRY ? 'selected' : ''}>${esc(c)} — ${esc(m.currency)}</option>`; }).join('')}</select>
+            <select id="countrySel">${Object.keys(window.SEERA_COUNTRIES || {}).filter((c) => c !== '_note').map((c) => { const m = window.SEERA_COUNTRIES[c]; const nm = E.IS_AR ? m.name_ar : (E.LANG === 'fr' ? m.name_fr : m.name_en); return `<option value="${esc(c)}" ${c === E.COUNTRY ? 'selected' : ''}>${esc(nm || c)} (${esc(m.currency)})</option>`; }).join('')}</select>
             <div class="hint">${esc(tr('s_country_hint'))}</div>
           </div>
         </div></div>
@@ -250,7 +250,7 @@
           </div></div>
           <div class="field"><label>${esc(tr('s_cur_dec'))}</label><div class="segmented" id="cur-dec">
             <button type="button" data-cur-dec="0" class="${((s.cur && Number(s.cur.dec)) ? false : true) ? 'on' : ''}">0</button>
-            <button type="button" data-cur-dec="2" class="${(s.cur && Number(s.cur.dec)) ? 'on' : ''}">0.00</button>
+            <button type="button" data-cur-dec="2" class="${(s.cur && Number(s.cur.dec)) ? 'on' : ''}">2</button>
           </div></div>
         </div>
         <div class="hint" style="margin:6px 0 12px">${esc(tr('s_cur_preview'))}: <b class="num" id="curPrev">${esc(money(1640))}</b></div>

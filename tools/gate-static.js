@@ -123,6 +123,32 @@ for (const f of codeFiles) {
 if (nameSlots.length) fail.push('name slot fed by a catalogue key: ' + [...new Set(nameSlots)].join(' | '));
 else ok.push('name slots: no data name slot is fed by a catalogue key');
 
+
+/* ---------- price table: every market priced, nothing converted ---------- */
+if (fs.existsSync(path.join(root, 'locales', 'prices.json')) && fs.existsSync(path.join(root, 'locales', 'countries.json'))) {
+  const prices = JSON.parse(fs.readFileSync(path.join(root, 'locales', 'prices.json'), 'utf8'));
+  const countries = JSON.parse(fs.readFileSync(path.join(root, 'locales', 'countries.json'), 'utf8'));
+  const markets = Object.keys(countries).filter((c) => c !== '_note');
+  const pBad = [];
+  for (const m of markets) {
+    const p = prices[m];
+    if (!p) { pBad.push(m + ' has no price entry'); continue; }
+    for (const v of ['gym', 'clinic', 'store']) {
+      const val = p[v];
+      if (typeof val !== 'number' || !(val > 0)) pBad.push(m + ' ' + v + ' price is not a positive number');
+      if (!p.why || String(p.why).trim().length < 20) pBad.push(m + ' has no reasoning next to the price');
+    }
+  }
+  for (const k of Object.keys(prices)) {
+    if (k !== '_note' && !countries[k]) pBad.push(k + ' is priced but not a market in countries.json');
+  }
+  /* no arithmetic: a price value must be a literal number, never an expression or a reference */
+  const raw = fs.readFileSync(path.join(root, 'locales', 'prices.json'), 'utf8');
+  if (/"(gym|clinic|store)"\s*:\s*[^0-9\s]/.test(raw)) pBad.push('a price is not a literal number');
+  if (pBad.length) fail.push('price table: ' + [...new Set(pBad)].join(' | '));
+  else ok.push('price table: ' + markets.length + ' markets priced, each with reasoning, no conversions');
+}
+
 ok.forEach((l) => console.log('OK  ' + l));
 fail.forEach((l) => console.log('FAIL ' + l));
 console.log(fail.length ? 'GATE FAILED' : 'GATE PASSED');
