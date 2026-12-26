@@ -12,7 +12,7 @@ Check the sent folder immediately before sending. Log bounces, never retry on a 
 
 To: contact@twobrothersfurniture.com
 
-Subject: Two Brothers Furniture — صفحة واحدة لـمحلك بـ٥٠٠ جنيه، بكره
+Subject: Two Brothers Furniture — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -76,7 +76,7 @@ Subject: Kafr El Zayat Pesticides — ٥٠٠ جنيه وصفحة شركتك جا
 
 To: efic@efic-eg.com
 
-Subject: Egyptian Financial and Industrial Company — عملت صفحة زي دي لـشركات تانية — تحب واحدة لـشركتك؟
+Subject: Egyptian Financial and Industrial Company — عملت صفحة زي دي لـشركات تانية — تحب واحدة لشركتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -92,7 +92,7 @@ Subject: Egyptian Financial and Industrial Company — عملت صفحة زي د
 
 To: info@kreazdesserts.com
 
-Subject: Kreaz Sweets — صفحة واحدة لـشركتك بـ٥٠٠ جنيه، بكره
+Subject: Kreaz Sweets — صفحة واحدة لشركتك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -156,7 +156,7 @@ Subject: Pharmix — ٥٠٠ جنيه وصفحة شركتك جاهزة بكره
 
 To: info@ntpjewellery.com
 
-Subject: NTP Jewellery (New Turquoise Palace) — عملت صفحة زي دي لـشركات تانية — تحب واحدة لـشركتك؟
+Subject: NTP Jewellery (New Turquoise Palace) — عملت صفحة زي دي لـشركات تانية — تحب واحدة لشركتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -172,7 +172,7 @@ Subject: NTP Jewellery (New Turquoise Palace) — عملت صفحة زي دي ل
 
 To: info@elaglabs.com
 
-Subject: Elag Labs — صفحة واحدة لـعيادتك بـ٥٠٠ جنيه، بكره
+Subject: Elag Labs — صفحة واحدة لعيادتك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -236,7 +236,7 @@ Subject: F Dental Center — ٥٠٠ جنيه وصفحة عيادتك جاهزة 
 
 To: info@curedentalclinics.com
 
-Subject: Cure Dental Clinics — عملت صفحة زي دي لـعيادات تانية — تحب واحدة لـعيادتك؟
+Subject: Cure Dental Clinics — عملت صفحة زي دي لـعيادات تانية — تحب واحدة لعيادتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -252,7 +252,7 @@ Subject: Cure Dental Clinics — عملت صفحة زي دي لـعيادات ت
 
 To: info@maadidental.com
 
-Subject: Maadi Dental Center — صفحة واحدة لـعيادتك بـ٥٠٠ جنيه، بكره
+Subject: Maadi Dental Center — صفحة واحدة لعيادتك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -316,7 +316,7 @@ Subject: One Day Clinic — ٥٠٠ جنيه وصفحة عيادتك جاهزة �
 
 To: info@firstdentalcenters.com
 
-Subject: First Dental Centers — عملت صفحة زي دي لـعيادات تانية — تحب واحدة لـعيادتك؟
+Subject: First Dental Centers — عملت صفحة زي دي لـعيادات تانية — تحب واحدة لعيادتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.

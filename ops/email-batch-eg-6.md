@@ -12,7 +12,7 @@ Check the sent folder immediately before sending. Log bounces, never retry on a 
 
 To: info@ahramco.com
 
-Subject: El Ahram Printing and Packaging — صفحة واحدة لـشركتك بـ٥٠٠ جنيه، بكره
+Subject: El Ahram Printing and Packaging — صفحة واحدة لشركتك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -76,7 +76,7 @@ Subject: Roto House — ٥٠٠ جنيه وصفحة شركتك جاهزة بكر�
 
 To: info@zamzam.eg
 
-Subject: Zamzam Printing — عملت صفحة زي دي لـشركات تانية — تحب واحدة لـشركتك؟
+Subject: Zamzam Printing — عملت صفحة زي دي لـشركات تانية — تحب واحدة لشركتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -92,7 +92,7 @@ Subject: Zamzam Printing — عملت صفحة زي دي لـشركات تاني
 
 To: info@salamaprinting.com
 
-Subject: Salama Printing — صفحة واحدة لـشركتك بـ٥٠٠ جنيه، بكره
+Subject: Salama Printing — صفحة واحدة لشركتك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -156,7 +156,7 @@ Subject: Nacita Auto Care — ٥٠٠ جنيه وصفحة شركتك جاهزة �
 
 To: info@go-mina.com
 
-Subject: Go Mina — عملت صفحة زي دي لـشركات تانية — تحب واحدة لـشركتك؟
+Subject: Go Mina — عملت صفحة زي دي لـشركات تانية — تحب واحدة لشركتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -172,7 +172,7 @@ Subject: Go Mina — عملت صفحة زي دي لـشركات تانية — �
 
 To: sales@speedotrade.com
 
-Subject: Speedo Trade — صفحة واحدة لـشركتك بـ٥٠٠ جنيه، بكره
+Subject: Speedo Trade — صفحة واحدة لشركتك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -236,7 +236,7 @@ Subject: Antwerpen Fine Jewellery — ٥٠٠ جنيه وصفحة شركتك جا
 
 To: info@almalekajewellery.com
 
-Subject: Almaleka Jewellery — عملت صفحة زي دي لـشركات تانية — تحب واحدة لـشركتك؟
+Subject: Almaleka Jewellery — عملت صفحة زي دي لـشركات تانية — تحب واحدة لشركتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -252,7 +252,7 @@ Subject: Almaleka Jewellery — عملت صفحة زي دي لـشركات تا�
 
 To: info@alaaeldinjewelry.com
 
-Subject: Alaaeldin Jewelry — صفحة واحدة لـشركتك بـ٥٠٠ جنيه، بكره
+Subject: Alaaeldin Jewelry — صفحة واحدة لشركتك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -315,7 +315,7 @@ Subject: Tabarak — ٥٠٠ جنيه وصفحة محلك جاهزة بكره
 
 To: info@cairofs.com
 
-Subject: Cairo FS — عملت صفحة زي دي لـشركات تانية — تحب واحدة لـشركتك؟
+Subject: Cairo FS — عملت صفحة زي دي لـشركات تانية — تحب واحدة لشركتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.

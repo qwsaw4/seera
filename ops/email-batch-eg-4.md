@@ -12,7 +12,7 @@ Check the sent folder immediately before sending. Log bounces, never retry on a 
 
 To: info@drahmedabdelsalam.com
 
-Subject: Dr. Ahmed Abdelsalam Clinics — صفحة واحدة لـعيادتك بـ٥٠٠ جنيه، بكره
+Subject: Dr. Ahmed Abdelsalam Clinics — صفحة واحدة لعيادتك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -76,7 +76,7 @@ Subject: Flow Dental — ٥٠٠ جنيه وصفحة عيادتك جاهزة بك
 
 To: info@ultradentalcentre.com
 
-Subject: Ultra Dental Care — عملت صفحة زي دي لـعيادات تانية — تحب واحدة لـعيادتك؟
+Subject: Ultra Dental Care — عملت صفحة زي دي لـعيادات تانية — تحب واحدة لعيادتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -92,7 +92,7 @@ Subject: Ultra Dental Care — عملت صفحة زي دي لـعيادات تا
 
 To: info@nadora-dental.com
 
-Subject: Nadora Dental Clinic — صفحة واحدة لـعيادتك بـ٥٠٠ جنيه، بكره
+Subject: Nadora Dental Clinic — صفحة واحدة لعيادتك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -153,7 +153,7 @@ Subject: PIER88 — ٥٠٠ جنيه وصفحة محلك جاهزة بكره
 
 To: info@gogiegy.com
 
-Subject: Gogi Restaurant — عملت صفحة زي دي لـمحلات تانية — تحب واحدة لـمحلك؟
+Subject: Gogi Restaurant — عملت صفحة زي دي لـمحلات تانية — تحب واحدة لمحلك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -168,7 +168,7 @@ Subject: Gogi Restaurant — عملت صفحة زي دي لـمحلات تاني
 
 To: info@vittorios.restaurant
 
-Subject: Vittorios Restaurant — صفحة واحدة لـمحلك بـ٥٠٠ جنيه، بكره
+Subject: Vittorios Restaurant — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -228,7 +228,7 @@ Subject: Reif Kushiyaki Cairo — ٥٠٠ جنيه وصفحة محلك جاهزة
 
 To: newcairo@ziaameliarestaurant.com
 
-Subject: Zia Amelia — عملت صفحة زي دي لـمحلات تانية — تحب واحدة لـمحلك؟
+Subject: Zia Amelia — عملت صفحة زي دي لـمحلات تانية — تحب واحدة لمحلك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -243,7 +243,7 @@ Subject: Zia Amelia — عملت صفحة زي دي لـمحلات تانية �
 
 To: info@paoeg.com
 
-Subject: PAO — صفحة واحدة لـمحلك بـ٥٠٠ جنيه، بكره
+Subject: PAO — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -305,7 +305,7 @@ Subject: Grand Hypermarket — ٥٠٠ جنيه وصفحة محلك جاهزة ب
 
 To: info@suplyd.app
 
-Subject: Suplyd — عملت صفحة زي دي لـمحلات تانية — تحب واحدة لـمحلك؟
+Subject: Suplyd — عملت صفحة زي دي لـمحلات تانية — تحب واحدة لمحلك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.

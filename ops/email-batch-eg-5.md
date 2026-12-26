@@ -12,7 +12,7 @@ Check the sent folder immediately before sending. Log bounces, never retry on a 
 
 To: sales@sliceanddiceegypt.com
 
-Subject: Slice and Dice — صفحة واحدة لـمحلك بـ٥٠٠ جنيه، بكره
+Subject: Slice and Dice — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -73,7 +73,7 @@ Subject: Sharaf Group — ٥٠٠ جنيه وصفحة محلك جاهزة بكر�
 
 To: customer.service@unitedgroup-ho.com
 
-Subject: United Company for Trading and Distribution — عملت صفحة زي دي لـشركات تانية — تحب واحدة لـشركتك؟
+Subject: United Company for Trading and Distribution — عملت صفحة زي دي لـشركات تانية — تحب واحدة لشركتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -89,7 +89,7 @@ Subject: United Company for Trading and Distribution — عملت صفحة زي 
 
 To: info@bassemmarket.com
 
-Subject: Bassem Market — صفحة واحدة لـمحلك بـ٥٠٠ جنيه، بكره
+Subject: Bassem Market — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -153,7 +153,7 @@ Subject: El Ezaby Pharmacy — ٥٠٠ جنيه وصفحة محلك جاهزة ب
 
 To: contact@alfouadpharmacies.com
 
-Subject: Al Fouad Pharmacies — عملت صفحة زي دي لـمحلات تانية — تحب واحدة لـمحلك؟
+Subject: Al Fouad Pharmacies — عملت صفحة زي دي لـمحلات تانية — تحب واحدة لمحلك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -169,7 +169,7 @@ Subject: Al Fouad Pharmacies — عملت صفحة زي دي لـمحلات تا
 
 To: info@bioegyptgroup.com
 
-Subject: Bio Egypt Group — صفحة واحدة لـشركتك بـ٥٠٠ جنيه، بكره
+Subject: Bio Egypt Group — صفحة واحدة لشركتك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -232,7 +232,7 @@ Subject: TSG Fitness — ٥٠٠ جنيه وصفحة جيمك جاهزة بكره
 
 To: info@cairogyms.com
 
-Subject: Cairo Gyms — عملت صفحة زي دي لـجيمات تانية — تحب واحدة لـجيمك؟
+Subject: Cairo Gyms — عملت صفحة زي دي لـجيمات تانية — تحب واحدة لجيمك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -248,7 +248,7 @@ Subject: Cairo Gyms — عملت صفحة زي دي لـجيمات تانية �
 
 To: info@movegymfitness.com
 
-Subject: Move Gym and Fitness — صفحة واحدة لـجيمك بـ٥٠٠ جنيه، بكره
+Subject: Move Gym and Fitness — صفحة واحدة لجيمك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -312,7 +312,7 @@ Subject: Paper Press — ٥٠٠ جنيه وصفحة شركتك جاهزة بكر
 
 To: info@shorouk.com
 
-Subject: Shorouk Press — عملت صفحة زي دي لـشركات تانية — تحب واحدة لـشركتك؟
+Subject: Shorouk Press — عملت صفحة زي دي لـشركات تانية — تحب واحدة لشركتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.

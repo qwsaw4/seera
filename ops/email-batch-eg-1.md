@@ -12,7 +12,7 @@ Check the sent folder immediately before sending. Log bounces, never retry on a 
 
 To: info@cairoshippingco.com
 
-Subject: Cairo Shipping Company — صفحة واحدة لـشركتك بـ٥٠٠ جنيه، بكره
+Subject: Cairo Shipping Company — صفحة واحدة لشركتك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -76,7 +76,7 @@ Subject: Dental Clinic X — ٥٠٠ جنيه وصفحة عيادتك جاهزة 
 
 To: info@goldensmilecenter.com
 
-Subject: Golden Smile Center — عملت صفحة زي دي لـعيادات تانية — تحب واحدة لـعيادتك؟
+Subject: Golden Smile Center — عملت صفحة زي دي لـعيادات تانية — تحب واحدة لعيادتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -92,7 +92,7 @@ Subject: Golden Smile Center — عملت صفحة زي دي لـعيادات ت
 
 To: info@elsadanyclinics.com
 
-Subject: El Sadany Clinics — صفحة واحدة لـعيادتك بـ٥٠٠ جنيه، بكره
+Subject: El Sadany Clinics — صفحة واحدة لعيادتك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -156,7 +156,7 @@ Subject: Family Care and Cure — ٥٠٠ جنيه وصفحة عيادتك جاه
 
 To: info.masterygym@ahgroupeg.com
 
-Subject: Mastery Gym (AH Group) — عملت صفحة زي دي لـجيمات تانية — تحب واحدة لـجيمك؟
+Subject: Mastery Gym (AH Group) — عملت صفحة زي دي لـجيمات تانية — تحب واحدة لجيمك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -172,7 +172,7 @@ Subject: Mastery Gym (AH Group) — عملت صفحة زي دي لـجيمات �
 
 To: info@treflcafe.com
 
-Subject: Trefl Cafe — صفحة واحدة لـمحلك بـ٥٠٠ جنيه، بكره
+Subject: Trefl Cafe — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -235,7 +235,7 @@ Subject: Hamza Pharmacy — ٥٠٠ جنيه وصفحة محلك جاهزة بك�
 
 To: support@one.pharmacy
 
-Subject: One Pharmacy — عملت صفحة زي دي لـمحلات تانية — تحب واحدة لـمحلك؟
+Subject: One Pharmacy — عملت صفحة زي دي لـمحلات تانية — تحب واحدة لمحلك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -251,7 +251,7 @@ Subject: One Pharmacy — عملت صفحة زي دي لـمحلات تانية 
 
 To: info@hefnypharmagroup.com
 
-Subject: Hefny Pharma Group — صفحة واحدة لـمحلك بـ٥٠٠ جنيه، بكره
+Subject: Hefny Pharma Group — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -315,7 +315,7 @@ Subject: Aswaq El Santawy — ٥٠٠ جنيه وصفحة محلك جاهزة ب�
 
 To: info@eltantawymall.com
 
-Subject: El Tantawy Mall — عملت صفحة زي دي لـشركات تانية — تحب واحدة لـشركتك؟
+Subject: El Tantawy Mall — عملت صفحة زي دي لـشركات تانية — تحب واحدة لشركتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
