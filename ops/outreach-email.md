@@ -34,6 +34,12 @@ Rules in force: only addresses the business publishes on its own site; one short
 
 No estimates. A number appears here only when there is a message or a reply behind it.
 
+## The second conversation (only after they have seen the page)
+
+The first message sells one thing: a one-page site or QR menu, 500 EGP, seen working on their own phone before they pay, delivered in 24 hours. The 2,500 program is never in the same message.
+
+When the page is delivered and they like it, the line is: "دي صفحتك على النت، ونفس الناس دي تقدر تحط النظام كله على جهازك." Then the close is a call, not a date and not a visit: "تحب نكلمك نص ساعة نظبطها؟" The setup is arranged with a real person afterwards.
+
 ## What goes in a reply, once someone answers
 
 The hosted film link for their trade, then one line with the local price:

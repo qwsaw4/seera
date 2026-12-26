@@ -78,6 +78,6 @@ What is actually collectable, best first. Verified against the vendor pages abov
 
 ## Terms of sale (from 27 Dec)
 
-Cash on installation. The owner pays when the program is on his machine and he has watched it work, and nothing is asked of him before that: no online payment, no gateway, no account, no deposit. Every message ends with a time to install, not with an invitation to think about it.
+See it first, pay after. The cheap offer (one-page site or QR menu, 500 EGP) is delivered as a link: the owner opens it on his own phone, sees it working, then pays cash. No installation, no visit, nothing we cannot deliver alone tonight. The 2,500 program is never sold in the same message; it comes after the page, and its close is a half-hour call, not a date and not a visit.
 
 Marketplace work is a slow lane and does not count toward the deadline: Freelancer holds funds 15 days after delivery. Direct conversations with owners who can pay cash this week are the road to 29 December.
