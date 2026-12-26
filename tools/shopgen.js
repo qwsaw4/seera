@@ -94,7 +94,7 @@ ${sample ? `<div class="sample-bar">عرض تجريبي من سيرة — الص
   ${sample ? `<div class="qr"><canvas id="qr" width="120" height="120"></canvas><div class="qr-cap">امسح الكود تفتح الصفحة<br/><span dir="ltr">${esc(url)}</span></div></div>` : ''}
   <div class="foot-note">${sample ? 'صفحة من سيرة' : esc(shop.name)}</div>
 </footer>
-${(wa || tel) ? `<div class="dock">${wa ? `<a class="act primary" href="${esc(wa)}">اطلب على واتساب</a>` : ''}${tel ? `<a class="act" href="${esc(tel)}">اتصل</a>` : ''}</div>` : ''}
+${(wa || tel || maps) ? `<div class="dock">${wa ? `<a class="act primary" href="${esc(wa)}">اطلب على واتساب</a>` : ''}${tel ? `<a class="act" href="${esc(tel)}">اتصل</a>` : ''}${maps ? `<a class="act" href="${esc(maps)}">الوصول</a>` : ''}</div>` : ''}
 ${sample ? `<script src="qrcode.min.js"></script><script>try{QRCode.toCanvas(document.getElementById('qr'),${JSON.stringify(url)},{margin:1,width:120,color:{dark:'#111',light:'#fff'}});}catch(e){}</script>` : ''}
 </body>
 </html>`;

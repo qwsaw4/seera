@@ -10,10 +10,10 @@
  "currency": "ج.م",
  "color": "#111827",
  "sample": true,
- "cover": "01-floor.jpg",
+ "cover": "04-team.jpg",
  "photos": [
-  "02-training.jpg",
-  "04-team.jpg"
+  "01-floor.jpg",
+  "02-training.jpg"
  ],
  "sections": [
   {
