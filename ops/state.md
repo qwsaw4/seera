@@ -54,3 +54,24 @@ Current state:
 - Still to fill on step 1: category + subcategory (custom comboboxes; the label span does not open them, click the combobox control itself), search tags, positive keywords. Then steps 2-6.
 - Copy and images ready: business/fiverr-gig.md, gig-img/site.png, site-mobile.png, gym.png, gym-mobile.png, avatar-seera.png.
 - Fiverr uses its newer AI-assisted flow on step 1: a free-text box that can auto-generate title, category and tags. Set the title by hand instead; a generated one tends to promise things we cannot hold.
+
+## Gig one wizard: exact field inventory and what blocks Continue (26 Dec ~21:21)
+All of the following were filled and verified in the DOM, and Continue still refused to advance:
+- gig[title] = "build a one-page portfolio website in 24 hours" (the form prefixes "I will")
+- gig[category_id] = 10 (PROGRAMMING & TECH), gig[sub_category_id] = 514 (WEBSITE DEVELOPMENT), gig[service_type_id] = 2617 (CUSTOM WEBSITES)
+- gig[tag_list] = "portfolio, landing page, personal website, website design, html css"
+- Gig metadata: WEBSITE TYPE = LANDING PAGE, PROGRAMMING LANGUAGE = HTML & CSS + JavaScript, WEBSITE FEATURES = 6 selected (Form, Social media, Analytics, Portfolio, Landing page, Contact form)
+- The "I declare that I have obtained all necessary licenses" checkbox = checked
+- No red validation message was visible; the only text near the title is the grey hint "Title can contain letters and numbers only"
+
+Then: Save & Continue did nothing on three attempts (by ref, and by clicking its exact centre). A page reload reset every field, so Fiverr is not persisting a draft until step 1 validates.
+
+Most likely remaining cause: the form has TWO tag-style inputs - "Search tags" (left column) and "Positive keywords" (right column). The chips I added landed in Positive keywords and populated gig[tag_list]; the separate Search tags input stayed empty and my typing did not land in it. Next run should fill that input first, then press Continue once.
+
+Coordinates that worked (CSS px, on a 1600x813 viewport):
+- category control centre (698,406); option PROGRAMMING & TECH in the open menu (620,682)
+- subcategory control (976,406); WEBSITE DEVELOPMENT option (890,437)
+- service type control (695,533); CUSTOM WEBSITES via .category-option dispatch of mousedown/mouseup/click
+- metadata tabs: WEBSITE TYPE (620,545), PROGRAMMING LANGUAGE (620,580), WEBSITE FEATURES (620,654)
+- declaration checkbox (544,603)
+Technique that reliably selected react-select options: find the .category-option element and dispatch mousedown, mouseup and click.
