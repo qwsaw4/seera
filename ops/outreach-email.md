@@ -5,9 +5,9 @@ Rules in force: only addresses the business publishes on its own site; one short
 
 ## Sent
 
-| # | Business | Address | Source page | Subject | Date | Result |
-|---|---|---|---|---|---|---|
-| 1 | B3yond (Ghala and Maabela, Oman) | info@b3yond.om | https://b3yond.om/contact | A gym system for both B3yond branches, running on your own machine | 26 Dec 2026, 22:09 EET | sent, message id 1a2b3f87de6634bf, no reply yet |
+| # | Business | Address | Source page | Subject | Date | Result | Replied | Interested | Meeting |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | B3yond (Ghala and Maabela, Oman) | info@b3yond.om | https://b3yond.om/contact | A gym system for both B3yond branches, running on your own machine | 26 Dec 2026, 22:09 EET | sent, message id 1a2b3f87de6634bf | no | no | no |
 
 ## Ready to send next (addresses read from the businesses' own contact pages)
 
@@ -20,3 +20,26 @@ Rules in force: only addresses the business publishes on its own site; one short
 
 - B3yond's message carried no demo link on purpose: the live demos now open on an admin sign-in wall until the trial button lands, and a cold message should not send anyone into that.
 - The stop line used, verbatim: If this is not for you, reply "stop" and I will never write again.
+
+
+## Funnel (real counts only)
+
+| Stage | Count | Where it comes from |
+|---|---|---|
+| Emails sent | 1 | row 1 above |
+| Delivered | 0 confirmed | Gmail gives no delivery receipt; a bounce would be logged here |
+| Replied | 0 | inbox check |
+| Interested | 0 | a reply that asks a question or wants to see the demo |
+| Meeting | 0 | a time agreed |
+
+No estimates. A number appears here only when there is a message or a reply behind it.
+
+## What goes in a reply, once someone answers
+
+The hosted film link for their trade, then one line with the local price:
+
+- Gym: https://qwsaw4.github.io/seera/film/gym.mp4 - 2,500 EGP in Egypt, SAR 3,900 in Saudi, AED 5,500 in the UAE, and so on per ops/pricing-by-country.md
+- Clinic: https://qwsaw4.github.io/seera/film/clinic.mp4 - 2,500 EGP
+- Cafe, bakery or shop: https://qwsaw4.github.io/seera/film/store.mp4 - 750 EGP for the menu, 900 for the inventory work
+
+Never attach the file. The link is the whole point of hosting it.
