@@ -1,0 +1,39 @@
+/* Static gates that catch the two regressions that reached the test team:
+   1) a view file that exists but the built pages never load
+   2) the same delegated action bound twice in bind.js
+   3) a nav item with no view behind it                                          */
+const fs = require('fs');
+const path = require('path');
+const root = path.join(__dirname, '..');
+const read = (p) => fs.readFileSync(path.join(root, p), 'utf8');
+const fail = [];
+const ok = [];
+
+const viewFiles = fs.readdirSync(path.join(root, 'assets')).filter((f) => /^views\d*\.js$/.test(f));
+const gen = read('tools/gen_apps.py');
+viewFiles.forEach((f) => { if (!gen.includes(f)) fail.push('page generator does not load ' + f); });
+ok.push('views files loaded by the generator: ' + viewFiles.join(', '));
+
+const bind = read('assets/bind.js');
+const names = [...bind.matchAll(/\['(data-[a-z0-9-]+)'/g)].map((m) => m[1]);
+const dupes = names.filter((n, i) => names.indexOf(n) !== i);
+if (dupes.length) fail.push('duplicate bind actions: ' + [...new Set(dupes)].join(', '));
+ok.push('bind actions: ' + names.length + ' entries, ' + new Set(names).size + ' distinct');
+
+const ui = read('assets/ui.js');
+const navIds = [...ui.matchAll(/\{ id: '([a-z]+)', label: 'nav_/g)].map((m) => m[1]);
+const viewSources = ['assets/views.js','assets/views2.js','assets/views3.js','assets/views4.js','assets/views5.js','assets/views6.js','assets/views7.js','assets/views8.js','assets/qr.js']
+  .filter((f) => fs.existsSync(path.join(root, f))).map(read).join('\n');
+const special = ['dashboard', 'sell', 'scan'];
+const missing = [...new Set(navIds)].filter((id) => {
+  if (special.includes(id)) return false;
+  const re = new RegExp('SEERA_VIEWS\\.' + id + '\\b|SEERA_VIEWS\\s*\\[[^\\]]*' + id + '|\\b' + id + ':\\s*view');
+  return !re.test(viewSources);
+});
+if (missing.length) fail.push('nav items with no view: ' + missing.join(', '));
+ok.push('nav ids checked: ' + new Set(navIds).size);
+
+ok.forEach((l) => console.log('OK  ' + l));
+fail.forEach((l) => console.log('FAIL ' + l));
+console.log(fail.length ? 'GATE FAILED' : 'GATE PASSED');
+process.exit(fail.length ? 1 : 0);

@@ -1,0 +1,40 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>real page gate</title></head><body>
+<iframe id="fr" src="/gym/index.html" style="width:1400px;height:900px;border:0"></iframe>
+<script>
+(async function () {
+  const log = [];
+  const fr = document.getElementById('fr');
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  try {
+    await new Promise((r) => fr.addEventListener('load', r, { once: true }));
+    await wait(400);
+    const d = fr.contentDocument;
+    const scripts = Array.from(d.querySelectorAll('script[src]')).map((s) => s.getAttribute('src').replace(/^.*\//, '').replace(/\?.*$/, ''));
+    log.push('viewsLoaded=' + scripts.filter((s) => /^views/.test(s)).join(','));
+    const demo = d.querySelector('#demoEnter');
+    log.push('demoBtn=' + !!demo);
+    if (demo) { demo.click(); await wait(900); }
+    log.push('inApp=' + !!d.querySelector('.shell'));
+    const navs = Array.from(d.querySelectorAll('.nav-item'));
+    log.push('navCount=' + navs.length);
+    const blank = [];
+    for (const a of navs) {
+      a.click();
+      await wait(200);
+      const c = d.querySelector('#content');
+      const txt = (c ? c.innerText : '').trim();
+      const route = a.getAttribute('data-go');
+      if (!txt || txt.length < 60) blank.push(route + '(' + txt.length + ')');
+    }
+    log.push('blankRoutes=' + (blank.length ? blank.join(',') : 'none'));
+    const pre = document.createElement('pre'); pre.id = 'res';
+    pre.textContent = 'RESULT ' + log.join(' | ');
+    document.body.appendChild(pre);
+  } catch (e) {
+    const pre = document.createElement('pre'); pre.id = 'res';
+    pre.textContent = 'RESULT ERROR ' + (e && e.message ? e.message : e);
+    document.body.appendChild(pre);
+  }
+})();
+</script></body></html>

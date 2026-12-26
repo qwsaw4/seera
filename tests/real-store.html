@@ -1,0 +1,42 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>real store gate</title></head><body>
+<iframe id="fr" src="/store/index.html" style="width:1400px;height:900px;border:0"></iframe>
+<script>
+(async function () {
+  const log = [];
+  const fr = document.getElementById('fr');
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  try {
+    await new Promise((r) => fr.addEventListener('load', r, { once: true }));
+    await wait(400);
+    const d = fr.contentDocument, w = fr.contentWindow;
+    const demo = d.querySelector('#demoEnter');
+    if (demo) { demo.click(); await wait(900); }
+    const E = w.SeeraEngine;
+    const invBefore = (E.DB.invoices || []).length;
+    const stockBefore = E.DB.items.reduce((a, i) => a + (Number(i.stock) || 0), 0);
+    w.SEERA.go('sell');
+    await wait(400);
+    const card = d.querySelector('[data-addcart]');
+    log.push('itemCard=' + !!card);
+    if (card) { card.click(); await wait(300); }
+    const done = d.querySelector('[data-checkout]');
+    log.push('checkoutBtn=' + !!done);
+    if (done) { done.click(); await wait(500); }
+    const sheetTxt = (d.querySelector('#modal') ? d.querySelector('#modal').innerText : '');
+    log.push('sheetOpened=' + /إتمام|الدفع|الإجمالي|السلة/.test(sheetTxt));
+    log.push('noAttendanceToast=' + (d.body.innerText.indexOf('مفيش حضور مسجل') === -1));
+    const confirm = d.querySelector('#modal [data-docheckout]');
+    if (confirm) { confirm.click(); await wait(600); }
+    log.push('invoices=' + invBefore + '->' + (E.DB.invoices || []).length);
+    log.push('stock=' + stockBefore + '->' + E.DB.items.reduce((a, i) => a + (Number(i.stock) || 0), 0));
+    const pre = document.createElement('pre'); pre.id = 'res';
+    pre.textContent = 'RESULT ' + log.join(' | ');
+    document.body.appendChild(pre);
+  } catch (e) {
+    const pre = document.createElement('pre'); pre.id = 'res';
+    pre.textContent = 'RESULT ERROR ' + (e && e.message ? e.message : e);
+    document.body.appendChild(pre);
+  }
+})();
+</script></body></html>
