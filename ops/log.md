@@ -55,3 +55,11 @@
   screen, untouched, waiting for his confirmation.
 - 20:01 Added real gym prospects (3, with public info@ addresses and sources) and ready-to-send B2B and dev emails to
   the repo. Nothing sent yet: there is still no mailbox that can send.
+- 20:20 Google: second attempt also failed at the device wall ("we couldn't verify your info"); his phone returns
+  "used too many times". Google signup from this network is a dead end - dropped, not retried.
+- 20:22 mail.com: Egypt is not in its 28-country list at signup, so the account could not be created honestly. Dropped.
+- 20:24 Tutanota and Proton: both refuse signup from this network / do not accept an automated password fill. Dropped.
+- 20:27 Owner supplied an existing Gmail for the business (abdelrahman086r@gmail.com); a Google Workspace connect link
+  was generated and sent to main for him to tap. Waiting on the connection before touching Fiverr or sending anything.
+- 20:27 Built a gym-specific sales page (/gym-sell/) with the problem framing, what the app does, the 2,500 EGP price,
+  FAQ and a demo CTA, and linked it from the catalogue. It is the page to send a gym owner.
