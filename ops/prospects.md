@@ -1,5 +1,14 @@
 # Prospects (verified addresses, read from each business's own site)
 
+## DO NOT EMAIL (bounced or dead, confirmed from the inbox on 26 Dec)
+info@olympicgym.com · info@fitnesshubh.com · info@forcafitnessbh.com · info@apexfitness.om · info@fullforcefitness.qa · sales@wavegym-eg.com · hi@strikergymsa.com · contact@gigafitdubai.com · info@wexclusive.co.ke · info@eaglefitness.ae (no MX) · info@nextwellness.club (no MX)
+
+## Sending rules (set by the user on 26 Dec)
+1. No sends until main confirms the build is complete.
+2. Every address must pass `python3 ops/check-mx.py` immediately before its batch.
+3. One message per business, ever. Never retry a bounced address. Drop a domain after its first bounce.
+4. Small batches, spaced out. 10-15 a day, not 38 an hour.
+
 Status values: sent / bounced / replied / queued. Address source is the business's own contact page unless noted.
 
 | # | Address | Business | Country | Type | Status |
