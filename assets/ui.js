@@ -469,7 +469,7 @@
     if (!cur) { loginScreen(E.AUTH.hasAdmin() ? 'login' : 'create'); return; }
     shell();
     /* licence state is checked after first paint so the app never waits on crypto */
-    if (E.loadLicence) E.loadLicence().then(() => window.SEERA.render());
+    if (E.loadLicence) E.loadLicence().then(() => { shell(); window.SEERA.render(); });
     /* live currency preview: delegated so it works on every render of the settings screen */
     document.addEventListener('input', (ev) => {
       const t = ev.target;
