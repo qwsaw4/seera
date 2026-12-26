@@ -38,6 +38,7 @@
   }
 
   /* ================= MEMBERS / PATIENTS ================= */
+  const pastDue = (m) => E.dueOf(m.id) > 0 && E.dayDiff(E.pd(m.end), E.today()) > 0;
   function filtered() {
     const st = S(), d = db();
     let rows = d.members.slice();
@@ -47,7 +48,7 @@
     else if (st.filter === 'expiring') rows = rows.filter((m) => E.statusOf(m) === 'expiring');
     else if (st.filter === 'expired') rows = rows.filter((m) => E.statusOf(m) === 'expired');
     else if (st.filter === 'stopped') rows = rows.filter((m) => E.statusOf(m) === 'stopped');
-    else if (st.filter === 'debt') rows = rows.filter((m) => E.dueOf(m.id) > 0);
+    else if (st.filter === 'debt') rows = rows.filter((m) => pastDue(m));
     if (st.sort === 'name') rows.sort((a, b) => String(a.name).localeCompare(String(b.name)));
     else if (st.sort === 'balance') rows.sort((a, b) => E.dueOf(b.id) - E.dueOf(a.id));
     else rows.sort((a, b) => {
@@ -58,17 +59,16 @@
     return rows;
   }
 
-  const pastDue = (m) => E.dueOf(m.id) > 0 && E.dayDiff(E.pd(m.end), E.today()) > 0;
   function viewMembers() {
     const st = S(), rows = filtered();
     const pages = Math.max(1, Math.ceil(rows.length / st.per));
     st.page = Math.min(st.page, pages);
     const slice = rows.slice((st.page - 1) * st.per, st.page * st.per);
-    const filters = [['all', tr('all')], ['active', tr('status_active')], ['expiring', tr('status_expiring')], ['expired', tr('status_expired')], ['stopped', tr('status_stopped')], ['debt', tr('p_debt')]];
+    const filters = [['all', tr('all')], ['active', tr('status_active')], ['expiring', tr('status_expiring')], ['expired', tr('status_expired')], ['stopped', tr('status_stopped')], ['debt', tr('b_overdue')]];
     return `
       <div class="page-head">
         <div><h2 class="page-title">${esc(ENT())}</h2>
-          <div class="page-sub">${rows.length} ${esc(ENT())} · ${E.expiringCount()} ${esc(tr('status_expiring'))} · ${E.debtors().length} ${esc(tr('p_debtors'))}</div></div>
+          <div class="page-sub">${rows.length} ${esc(ENT())} · ${E.expiringCount()} ${esc(tr('status_expiring'))} · ${db().members.filter(pastDue).length} ${esc(tr('b_overdue'))} · ${db().members.filter((m) => E.dueOf(m.id) > 0 && !pastDue(m)).length} ${esc(tr('unpaid_rest'))}</div></div>
         <div class="spacer"></div>
         <button class="btn ghost" data-exportcsv="members">${I.download}<span>${esc(tr('exportCsv'))}</span></button>
         <button class="btn" data-act="add">${I.plus}<span>${esc(tr('e_new'))} ${esc(ENT())}</span></button>

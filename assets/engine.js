@@ -31,6 +31,12 @@
   /* a plan is either month-based (calendar) or day-based */
   const planEnd = (start, plan) => (plan && plan.months ? addMonths(new Date(start), plan.months) : addDays(new Date(start), (plan && plan.days) || 30));
   const planDays = (plan) => (plan && plan.months ? plan.months * 30 : (plan && plan.days) || 30);
+  /* what a plan's length actually is, in the operator's words */
+  const planLabel = (plan) => {
+    if (!plan) return '—';
+    if (plan.months) return plan.months + ' ' + (LANG === 'en' ? (plan.months === 1 ? 'month' : 'months') : (plan.months === 1 ? 'شهر' : plan.months === 2 ? 'شهرين' : plan.months <= 10 ? 'شهور' : 'شهر'));
+    return (plan.days || 30) + ' ' + (LANG === 'en' ? 'days' : 'يوم');
+  };
   const dayDiff = (a, b) => Math.round((new Date(b) - new Date(a)) / 86400000);
   const iso = (d) => {
     const x = new Date(d);
@@ -465,7 +471,7 @@
 
   window.SeeraEngine = {
     emptyDb, safeSeed,
-    $, $$, uid, today, addDays, addMonths, planEnd, planDays, dayDiff, iso, monthStart, monthEnd, num, money, pct, dt, dtFull, wd, wdLong, mon, hm, WEEK,
+    $, $$, uid, today, addDays, addMonths, planEnd, planDays, planLabel, dayDiff, iso, monthStart, monthEnd, num, money, pct, dt, dtFull, wd, wdLong, mon, hm, WEEK,
     esc, initials, clamp, I, toast, tr, T, LANG, VERT, pd, norm,
     bars, line, heatmap, donut, download, csv, niceMax,
     get db() { return db; }, set db(v) { db = v; }, save: (s) => save(s), seed, migrate, log, can, ROLE,

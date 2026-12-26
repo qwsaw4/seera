@@ -198,6 +198,8 @@
     const d = db(), f = $('#aform');
     const t = (f.time.value || '10:00').split(':');
     const svc = d.plans.find((p) => p.id === f.serviceId.value) || d.plans[0];
+    const clash = (d.classes || []).some((c) => c.patientId === f.patientId.value && c.date === f.date.value && +c.hour === +t[0] && +(c.minute || 0) === +t[1]);
+    if (clash) { toast(tr('ap_clash'), true); return; }
     d.classes.push({ id: 'a' + Date.now().toString().slice(-7), patientId: f.patientId.value, name: svc.name, price: svc.price, date: f.date.value, hour: +t[0], minute: +t[1], duration: +f.duration.value || 20, done: false });
     E.save(); M.closeModal(); S().apptDate = f.date.value; toast(tr('saved')); window.SEERA.go('appointments');
   }
@@ -211,7 +213,7 @@
       <div class="card">
         <div class="table-wrap"><table><thead><tr><th>${esc(tr('name'))}</th><th>${esc(tr('s_plan_price'))}</th><th>${esc(tr('ap_duration'))}</th><th>${esc(tr('count'))}</th><th></th></tr></thead><tbody>
         ${d.plans.map((p) => `<tr><td class="cell-strong">${esc(p.name)}</td><td class="num">${money(p.price)}</td>
-          <td class="num cell-muted">${p.days || 20}</td>
+          <td class="num cell-muted">${esc(E.planLabel(p))}</td>
           <td class="num">${(d.classes || []).filter((c) => c.name === p.name).length}</td>
           <td><div class="row-actions"><button class="btn ghost sm mini" data-plan-del="${p.id}">${I.trash}</button></div></td></tr>`).join('')}
         </tbody></table></div>

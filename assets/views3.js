@@ -237,7 +237,7 @@
         </div></div>
       </div>
       ${window.SEERA.card(tr('s_plans'), '', `<div class="table-wrap"><table><thead><tr><th>${esc(tr('name'))}</th><th>${esc(tr('s_plan_days'))}</th><th>${esc(tr('s_plan_price'))}</th><th>${esc(tr('count'))}</th><th></th></tr></thead><tbody>
-        ${d.plans.map((p) => `<tr><td class="cell-strong">${esc(p.name)}</td><td class="num">${p.days}</td><td class="num">${money(p.price)}</td>
+        ${d.plans.map((p) => `<tr><td class="cell-strong">${esc(p.name)}</td><td class="num">${esc(E.planLabel(p))}</td><td class="num">${money(p.price)}</td>
           <td class="num cell-muted">${d.members.filter((m) => m.planId === p.id).length}</td>
           <td><div class="row-actions"><button class="btn ghost sm mini" data-plan-del="${p.id}">${I.trash}</button></div></td></tr>`).join('')}
         </tbody></table></div>

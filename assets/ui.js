@@ -416,7 +416,13 @@
       toast(n ? `${E.expiringCount()} ${tr('kpi_expiring')} · ${E.debtors().length} ${tr('p_debtors')}` : tr('all_good'), !n);
     };
     const gs = $('#globalSearch');
-    if (gs) gs.onkeydown = (e) => { if (e.key === 'Enter') { state.q = gs.value; go(V === 'store' ? 'items' : 'members'); } };
+    if (gs) {
+      gs.onkeydown = (e) => { if (e.key === 'Enter') { state.q = gs.value; go(V === 'store' ? 'items' : 'members'); } };
+      gs.oninput = () => {
+        if (view !== (V === 'store' ? 'items' : 'members')) return;   /* only mirrors the visible search */
+        state.q = gs.value; state.itemQ = gs.value; state.page = 1; render();
+      };
+    }
     const h = (location.hash || '').slice(1);
     go(flatNav().some((r) => r.id === h) ? h : 'dashboard');
     let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (view === 'dashboard') drawCharts(); }, 180); });
