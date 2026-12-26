@@ -44,3 +44,8 @@ Definitions
 - Sending stopped for tonight. Attempts 49, reached 46, bounced 3.
 - Queue ready for Sunday: Batch A 10 verified addresses (09:00-11:00), Batch B 6 so far (13:00-15:00). Pipeline in ops/prospects.md.
 - Replies 0. Buying intent 0. Paid orders 0. Revenue 0 EGP.
+
+## 2026-12-26 20:52 EET
+- Sends still on hold. No email sent since 20:46.
+- Process change: MX/resolution gate script added (ops/check-mx.py), 18 queued addresses checked, 1 failed and was dropped (info@wexclusive.co.ke).
+- Bounces so far 3 of 49 attempts (6%). Target: zero, by gating every address and never retrying a bounced one.

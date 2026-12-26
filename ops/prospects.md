@@ -106,3 +106,30 @@ Every address below was read from the business's own site today. None of them ha
 - goldsgymegypt.com - the contact page is an unedited store template (info@yourstore.com); do not use the address it shows.
 - spaceclubegypt.com, movegymfitness.com, fitworldegypt.com, strike-gym.com - no email published, form or social only.
 - fitnessfirstme.com (KW) - no email on the contact page.
+
+## MX gate before any batch (added 2026-12-26 after the bounce complaints)
+
+Rule: no address enters a sending batch until `python3 ops/check-mx.py` passes it. The script checks the domain resolves and has MX records over DNS-over-HTTPS. A FAIL is dropped, never retried. A bounce is a process defect, not bad luck.
+
+Result of the first run over the queued addresses (17 pass, 1 fail):
+
+| Address | Gate |
+|---|---|
+| complaints@4kgym.com | PASS (but a complaints address, not for sales) |
+| contact@bournefitness.co.uk | PASS |
+| fitness@iveaghfitness.ie | PASS |
+| hello@circuit.plus | PASS |
+| hello@fitnessempire.co.ke | PASS |
+| hoxton@upliftgym.co.uk | PASS |
+| info@cairogyms.com | PASS (directory, low priority) |
+| info@championsgym.ie | PASS |
+| info@gymonlondon.com | PASS |
+| info@horizondent.com | PASS (clinic, hold) |
+| info@ksc-club.com | PASS |
+| info@londonfieldsfitness.com | PASS |
+| info@smileclinic.sa | PASS (clinic, hold) |
+| info@strongboxqatar.com | PASS |
+| info@wexclusive.co.ke | FAIL - domain does not resolve at all, dropped |
+| info@zarnashgym.com | PASS |
+| spartanfitnesssharjah@gmail.com | PASS |
+| ssc@smashmgmt.com | PASS |
