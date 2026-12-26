@@ -637,5 +637,8 @@
  "msg_freeze": "Hi {name}, your membership has been frozen and extended. Call {phone} with any questions.",
  "msg_hint": "Copy the text or send it on WhatsApp yourself — the app never sends messages on its own.",
  "msg_copy": "Copy",
- "msg_wa": "WhatsApp"
+ "msg_wa": "WhatsApp",
+ "app_title_gym": "Gym Manager — Seera",
+ "app_title_clinic": "Clinic Manager — Seera",
+ "app_title_store": "Shop Manager — Seera"
 }

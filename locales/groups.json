@@ -581,7 +581,10 @@
   "msg_freeze",
   "msg_hint",
   "msg_copy",
-  "msg_wa"
+  "msg_wa",
+  "app_title_gym",
+  "app_title_clinic",
+  "app_title_store"
  ],
  "internal-admin": [
   "exportCsv",

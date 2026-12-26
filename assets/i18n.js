@@ -639,7 +639,10 @@ window.SEERA_I18N = {
   "msg_freeze": "أهلاً {name}، تم تجميد اشتراكك وتمديده. أي استفسار كلّمنا على {phone}.",
   "msg_hint": "انسخ النص أو ابعته على واتساب. البرنامج مش بيبعت لوحده — إنت اللي بتبعت.",
   "msg_copy": "نسخ",
-  "msg_wa": "واتساب"
+  "msg_wa": "واتساب",
+  "app_title_gym": "إدارة الجيم — سيرة",
+  "app_title_clinic": "إدارة العيادة — سيرة",
+  "app_title_store": "إدارة المحل — سيرة"
  },
  "ar-iq": {
   "nav_dashboard": "الرئيسية",
@@ -1280,7 +1283,10 @@ window.SEERA_I18N = {
   "s_restore_confirm": "الاستيراد يستبدل كل البيانات الحالية. تكمل؟",
   "s_plan_used": "هذا الاشتراك مستخدم — غيّر الأعضاء عليه الأول",
   "s_undo": "رجّع البيانات قبل الاستيراد",
-  "s_wrongapp": "هذه النسخة من برنامج ثاني — ما ترجع هنا"
+  "s_wrongapp": "هذه النسخة من برنامج ثاني — ما ترجع هنا",
+  "app_title_gym": "إدارة الجيم — سيرة",
+  "app_title_clinic": "إدارة العيادة — سيرة",
+  "app_title_store": "إدارة المحل — سيرة"
  },
  "ar": {
   "nav_dashboard": "لوحة التحكم",
@@ -1921,7 +1927,10 @@ window.SEERA_I18N = {
   "s_restore_confirm": "الاستيراد يستبدل كل البيانات الحالية. هل تريد المتابعة؟",
   "s_plan_used": "هذا الاشتراك مستخدم — انقل الأعضاء عنه أولًا",
   "s_undo": "إرجاع البيانات قبل الاستيراد",
-  "s_wrongapp": "هذه النسخة من برنامج آخر — لن تُسترجع هنا"
+  "s_wrongapp": "هذه النسخة من برنامج آخر — لن تُسترجع هنا",
+  "app_title_gym": "إدارة النادي — سيرة",
+  "app_title_clinic": "إدارة العيادة — سيرة",
+  "app_title_store": "إدارة المتجر — سيرة"
  },
  "fr": {
   "nav_dashboard": "Tableau de bord",
@@ -2562,7 +2571,10 @@ window.SEERA_I18N = {
   "s_restore_confirm": "L'import remplace toutes les données actuelles. Continuer ?",
   "s_plan_used": "Cet abonnement est utilisé — déplacez d'abord les adhérents",
   "s_undo": "Restaurer les données avant l'import",
-  "s_wrongapp": "Cette sauvegarde vient d'une autre application — elle ne sera pas restaurée"
+  "s_wrongapp": "Cette sauvegarde vient d'une autre application — elle ne sera pas restaurée",
+  "app_title_gym": "Gestion de salle — Seera",
+  "app_title_clinic": "Gestion de cabinet — Seera",
+  "app_title_store": "Gestion de boutique — Seera"
  },
  "en": {
   "nav_dashboard": "Dashboard",
@@ -3203,8 +3215,12 @@ window.SEERA_I18N = {
   "msg_freeze": "Hi {name}, your membership has been frozen and extended. Call {phone} with any questions.",
   "msg_hint": "Copy the text or send it on WhatsApp yourself — the app never sends messages on its own.",
   "msg_copy": "Copy",
-  "msg_wa": "WhatsApp"
+  "msg_wa": "WhatsApp",
+  "app_title_gym": "Gym Manager — Seera",
+  "app_title_clinic": "Clinic Manager — Seera",
+  "app_title_store": "Shop Manager — Seera"
  }
 };
+window.SEERA_LOCALE_NAMES = {"ar-eg":"العربية (مصر)","ar-iq":"العربية (العراق)","ar":"العربية","fr":"Français","en":"English"};
 window.SEERA_PLURALS = {"ar-eg":{"debtor":{"zero":"لا يوجد متأخر","one":"متأخر واحد","two":"متأخران","few":"متأخرين","many":"متأخرًا"},"member":{"zero":"لا يوجد أعضاء","one":"عضو واحد","two":"عضوان","few":"أعضاء","many":"عضوًا"},"patient":{"zero":"لا يوجد مرضى","one":"مريض واحد","two":"مريضان","few":"مرضى","many":"مريضًا"},"customer":{"zero":"لا يوجد عملاء","one":"عميل واحد","two":"عميلان","few":"عملاء","many":"عميلًا"},"invoice":{"zero":"لا يوجد فواتير","one":"فاتورة واحدة","two":"فاتورتان","few":"فواتير","many":"فاتورة"},"day":{"zero":"لا يوجد أيام","one":"يوم واحد","two":"يومان","few":"أيام","many":"يومًا"},"session":{"zero":"لا يوجد حصص","one":"حصة واحدة","two":"حصتان","few":"حصص","many":"حصة"},"payment":{"zero":"لا يوجد دفعات","one":"دفعة واحدة","two":"دفعتان","few":"دفعات","many":"دفعة"},"item":{"zero":"لا يوجد أصناف","one":"صنف واحد","two":"صنفان","few":"أصناف","many":"صنفًا"},"visit":{"zero":"لا يوجد زيارات","one":"زيارة واحدة","two":"زيارتان","few":"زيارات","many":"زيارة"}},"ar-iq":{"debtor":{"zero":"لا يوجد متأخر","one":"متأخر واحد","two":"متأخران","few":"متأخرين","many":"متأخرًا"},"member":{"zero":"لا يوجد أعضاء","one":"عضو واحد","two":"عضوان","few":"أعضاء","many":"عضوًا"},"patient":{"zero":"لا يوجد مرضى","one":"مريض واحد","two":"مريضان","few":"مرضى","many":"مريضًا"},"customer":{"zero":"لا يوجد عملاء","one":"عميل واحد","two":"عميلان","few":"عملاء","many":"عميلًا"},"invoice":{"zero":"لا يوجد فواتير","one":"فاتورة واحدة","two":"فاتورتان","few":"فواتير","many":"فاتورة"},"day":{"zero":"لا يوجد أيام","one":"يوم واحد","two":"يومان","few":"أيام","many":"يومًا"},"session":{"zero":"لا يوجد حصص","one":"حصة واحدة","two":"حصتان","few":"حصص","many":"حصة"},"payment":{"zero":"لا يوجد دفعات","one":"دفعة واحدة","two":"دفعتان","few":"دفعات","many":"دفعة"},"item":{"zero":"لا يوجد أصناف","one":"صنف واحد","two":"صنفان","few":"أصناف","many":"صنفًا"},"visit":{"zero":"لا يوجد زيارات","one":"زيارة واحدة","two":"زيارتان","few":"زيارات","many":"زيارة"}},"ar":{"debtor":{"zero":"لا يوجد متأخر","one":"متأخر واحد","two":"متأخران","few":"متأخرين","many":"متأخرًا"},"member":{"zero":"لا يوجد أعضاء","one":"عضو واحد","two":"عضوان","few":"أعضاء","many":"عضوًا"},"patient":{"zero":"لا يوجد مرضى","one":"مريض واحد","two":"مريضان","few":"مرضى","many":"مريضًا"},"customer":{"zero":"لا يوجد عملاء","one":"عميل واحد","two":"عميلان","few":"عملاء","many":"عميلًا"},"invoice":{"zero":"لا يوجد فواتير","one":"فاتورة واحدة","two":"فاتورتان","few":"فواتير","many":"فاتورة"},"day":{"zero":"لا يوجد أيام","one":"يوم واحد","two":"يومان","few":"أيام","many":"يومًا"},"session":{"zero":"لا يوجد حصص","one":"حصة واحدة","two":"حصتان","few":"حصص","many":"حصة"},"payment":{"zero":"لا يوجد دفعات","one":"دفعة واحدة","two":"دفعتان","few":"دفعات","many":"دفعة"},"item":{"zero":"لا يوجد أصناف","one":"صنف واحد","two":"صنفان","few":"أصناف","many":"صنفًا"},"visit":{"zero":"لا يوجد زيارات","one":"زيارة واحدة","two":"زيارتان","few":"زيارات","many":"زيارة"}},"fr":{"debtor":{"zero":"no overdue","one":"1 overdue","few":"overdue","many":"overdue"},"member":{"zero":"no members","one":"1 member","few":"members","many":"members"},"patient":{"zero":"no patients","one":"1 patient","few":"patients","many":"patients"},"customer":{"zero":"no customers","one":"1 customer","few":"customers","many":"customers"},"invoice":{"zero":"no invoices","one":"1 invoice","few":"invoices","many":"invoices"},"day":{"zero":"no days","one":"1 day","few":"days","many":"days"},"session":{"zero":"no sessions","one":"1 session","few":"sessions","many":"sessions"},"payment":{"zero":"no payments","one":"1 payment","few":"payments","many":"payments"},"item":{"zero":"no items","one":"1 item","few":"items","many":"items"},"visit":{"zero":"no visits","one":"1 visit","few":"visits","many":"visits"}},"en":{"debtor":{"zero":"no overdue","one":"1 overdue","few":"overdue","many":"overdue"},"member":{"zero":"no members","one":"1 member","few":"members","many":"members"},"patient":{"zero":"no patients","one":"1 patient","few":"patients","many":"patients"},"customer":{"zero":"no customers","one":"1 customer","few":"customers","many":"customers"},"invoice":{"zero":"no invoices","one":"1 invoice","few":"invoices","many":"invoices"},"day":{"zero":"no days","one":"1 day","few":"days","many":"days"},"session":{"zero":"no sessions","one":"1 session","few":"sessions","many":"sessions"},"payment":{"zero":"no payments","one":"1 payment","few":"payments","many":"payments"},"item":{"zero":"no items","one":"1 item","few":"items","many":"items"},"visit":{"zero":"no visits","one":"1 visit","few":"visits","many":"visits"}}};
 window.SEERA_I18N_META = {"default":"ar-eg","fallbacks":{"ar-eg":["ar"],"ar-iq":["ar"],"ar":["en"],"fr":["en"],"en":[]},"ship":["ar-eg","ar-iq","ar","fr","en"],"pending":[]};

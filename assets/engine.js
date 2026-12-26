@@ -5,11 +5,26 @@
   const APP = window.APP || {};
   const KIND = APP.kind || 'gym';
   const VERT = KIND.replace(/-en$/, '');
-  const LANG_RAW = APP.lang || (/-en$/.test(KIND) ? 'en' : 'ar');
+  /* language: an explicit choice wins, then the build, then the device country, then the default */
+  const STORED_LANG = (() => { try { return localStorage.getItem('seera:lang'); } catch (e) { return null; } })();
+  const DEVICE_LANG = (() => {
+    const n = String((navigator.language || '') + ' ' + ((navigator.languages || []).join(' '))).toLowerCase();
+    if (/(^|[^a-z])ar-iq/.test(n)) return 'ar-iq';
+    if (/(^|[^a-z])ar-eg/.test(n)) return 'ar-eg';
+    if (/(^|[^a-z])ar([^a-z]|$)/.test(n)) return 'ar';
+    if (/(^|[^a-z])fr([^a-z]|$)/.test(n)) return 'fr';
+    return null;
+  })();
+  const LANG_RAW = STORED_LANG || (/-en$/.test(KIND) ? 'en' : (DEVICE_LANG || 'ar'));
   const I18N = window.SEERA_I18N || {};
   const META = window.SEERA_I18N_META || { default: 'ar-eg', fallbacks: {} };
   /* a code with no catalogue falls back to the default locale, never to another language */
   const LANG = I18N[LANG_RAW] ? LANG_RAW : (LANG_RAW === 'en' ? 'en' : META.default);
+  /* direction follows the language, not the build */
+  try {
+    document.documentElement.lang = LANG;
+    document.documentElement.dir = /^ar/.test(LANG) ? 'rtl' : 'ltr';
+  } catch (e) {}
   const KEY = 'seera:' + KIND + ':v2';
   const OLDKEY = 'seera:' + KIND + ':v1';
   const T = [LANG].concat((META.fallbacks && META.fallbacks[LANG]) || []).reverse()
@@ -18,6 +33,9 @@
   const LOC = APP.locale || (LANG === 'en' ? 'en-US' : 'ar-EG-u-nu-latn');
   const CURPRE = APP.currencyBefore === true;
   const tr = (k, d) => (T[k] != null ? T[k] : (d != null ? d : k));
+
+  /* the browser tab follows the language too */
+  try { const tt = T['app_title_' + VERT]; if (tt) document.title = tt; } catch (e) {}
 
   /* ---- plurals: one helper, the five Arabic forms, used for every count ---- */
   const IS_AR = /^ar/.test(LANG);

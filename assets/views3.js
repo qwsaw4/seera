@@ -232,7 +232,9 @@
           <div class="cell-muted" style="font-size:13px">${esc((E.AUTH.current() || {}).name || '')} · <b>${esc(tr('auth_role_' + (((E.AUTH.current() || {}).role) || 'admin')))}</b></div>
           <div class="hint" style="margin-top:10px">${esc(tr('s_role_hint'))}</div>
           <div class="hr"></div>
-          <div class="cell-muted" style="font-size:12.5px">${esc(tr('s_lang'))}: <b>${E.LANG === 'en' ? 'English' : 'العربية'}</b></div>
+          <div class="field" style="max-width:260px;margin-top:12px"><label>${esc(tr('s_lang'))}</label>
+            <select id="langSel">${Object.keys(window.SEERA_I18N || {}).map((c) => `<option value="${esc(c)}" ${c === E.LANG ? 'selected' : ''}>${esc((window.SEERA_LOCALE_NAMES || {})[c] || c)}</option>`).join('')}</select>
+          </div>
         </div></div>
       </div>
       ${window.SEERA.card(tr('s_currency'), tr('s_currency_hint'), `

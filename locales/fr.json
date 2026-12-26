@@ -637,5 +637,8 @@
  "s_restore_confirm": "L'import remplace toutes les données actuelles. Continuer ?",
  "s_plan_used": "Cet abonnement est utilisé — déplacez d'abord les adhérents",
  "s_undo": "Restaurer les données avant l'import",
- "s_wrongapp": "Cette sauvegarde vient d'une autre application — elle ne sera pas restaurée"
+ "s_wrongapp": "Cette sauvegarde vient d'une autre application — elle ne sera pas restaurée",
+ "app_title_gym": "Gestion de salle — Seera",
+ "app_title_clinic": "Gestion de cabinet — Seera",
+ "app_title_store": "Gestion de boutique — Seera"
 }
