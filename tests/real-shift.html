@@ -1,0 +1,53 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>real shift gate</title></head><body>
+<iframe id="fr" src="../gym/index.html" style="width:1400px;height:900px;border:0"></iframe>
+<script>
+(async function () {
+  const log = [];
+  const fr = document.getElementById('fr');
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  try {
+    await new Promise((r) => fr.addEventListener('load', r, { once: true }));
+    await wait(400);
+    const d = fr.contentDocument, w = fr.contentWindow;
+    const demo = d.querySelector('#demoEnter');
+    if (demo) { demo.click(); await wait(900); }
+    const E = w.SeeraEngine, me = E.AUTH.current();
+    w.SEERA.go('shift');
+    await wait(350);
+    log.push('whoIsInput=' + !!d.querySelector('#content input[value="' + me.name + '"]'));
+    d.querySelector('#sh-open').value = '500';
+    d.querySelector('[data-shift-open]').click();
+    await wait(400);
+    const sh1 = E.shiftMine(me.id);
+    log.push('opened=' + !!sh1 + ' open=' + (sh1 ? sh1.open : ''));
+    E.DB.payments.push({ id: 'pA', memberId: E.DB.members[0].id, amount: 400, expected: 400, method: 'كاش', date: E.iso(E.today()), kind: 'اشتراك', by: me.id });
+    E.save();
+    w.SEERA.go('dashboard'); w.SEERA.go('shift'); await wait(300);
+    d.querySelector('#sh-counted').value = '880';
+    d.querySelector('#sh-counted').dispatchEvent(new Event('input'));
+    await wait(150);
+    d.querySelector('[data-shift-close]').click();
+    await wait(400);
+    const closed = (E.DB.shifts || []).filter((x) => x.closedAt)[0];
+    const t1 = E.shiftTotals(closed);
+    log.push('closed expected=' + t1.expected + ' counted=' + t1.counted + ' diff=' + t1.diff);
+    E.DB.payments.push({ id: 'pB', memberId: E.DB.members[1].id, amount: 300, expected: 300, method: 'كاش', date: E.iso(E.today()), kind: 'اشتراك', by: me.id });
+    E.save();
+    w.SEERA.go('dashboard'); w.SEERA.go('shift'); await wait(300);
+    const t2 = E.shiftTotals(closed);
+    log.push('afterLaterPayment expected=' + t2.expected + ' diff=' + t2.diff + ' unchanged=' + (t2.expected === t1.expected && t2.diff === t1.diff));
+    const before = (E.DB.shifts || []).length;
+    const r = E.shiftCreate(700, me);
+    log.push('secondShiftRefused=' + (r.ok === false) + ' why=' + (r.why || '') + ' rows=' + before + '->' + E.DB.shifts.length);
+    log.push('closedOpenStays=' + (E.DB.shifts[0].open === 500));
+    const pre = document.createElement('pre'); pre.id = 'res';
+    pre.textContent = 'RESULT ' + log.join(' | ');
+    document.body.appendChild(pre);
+  } catch (e) {
+    const pre = document.createElement('pre'); pre.id = 'res';
+    pre.textContent = 'RESULT ERROR ' + (e && e.message ? e.message : e);
+    document.body.appendChild(pre);
+  }
+})();
+</script></body></html>

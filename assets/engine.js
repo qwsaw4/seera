@@ -422,18 +422,25 @@
   function shiftCreate(open, user) {
     const d0 = iso(today());
     db.shifts = db.shifts || [];
-    let sh = db.shifts.find((x) => x.date === d0 && x.userId === (user && user.id));
-    if (!sh) {
-      sh = { id: uid('s'), date: d0, userId: (user && user.id) || '', userName: (user && user.name) || '', open: 0, paidIn: 0, paidOut: 0, counted: null, note: '', openedAt: new Date().toISOString(), closedAt: '', closedBy: '' };
-      db.shifts.push(sh);
-    }
-    sh.open = Number(open) || 0;
-    sh.openedAt = new Date().toISOString();
+    const mine = db.shifts.filter((x) => x.date === d0 && x.userId === (user && user.id));
+    const openOne = mine.find((x) => !x.closedAt);
+    if (openOne) return { ok: false, why: 'already-open', shift: openOne };
+    if (mine.some((x) => x.closedAt)) return { ok: false, why: 'closed-today', shift: mine[mine.length - 1] };
+    const sh = { id: uid('s'), date: d0, userId: (user && user.id) || '', userName: (user && user.name) || '',
+      open: Number(open) || 0, paidIn: 0, paidOut: 0, counted: null, note: '',
+      openedAt: new Date().toISOString(), closedAt: '', closedBy: '' };
+    db.shifts.push(sh);
     log('shift-open', sh.userName + ' ' + sh.open); save();
-    return sh;
+    return { ok: true, shift: sh };
   }
   function shiftTotals(sh) {
     if (!sh) return { by: {}, cash: 0, all: 0, open: 0, paidIn: 0, paidOut: 0, expected: 0, counted: null, diff: null };
+    if (sh.closedAt && sh.snap) {
+      const q = sh.snap;
+      return { by: q.by || {}, cash: q.cash || 0, all: q.all || 0, open: q.open || 0, paidIn: q.paidIn || 0,
+        paidOut: q.paidOut || 0, expected: q.expected || 0, counted: q.counted === null ? null : q.counted,
+        diff: q.diff === null || q.diff === undefined ? null : q.diff, pays: q.pays || 0, closed: true };
+    }
     const pays = db.payments.filter((p) => p.date === sh.date && !p.void && (p.by ? p.by === sh.userId : true));
     const by = {};
     pays.forEach((p) => { const k = String(p.method || '—'); by[k] = (by[k] || 0) + (Number(p.amount) || 0); });
@@ -446,11 +453,14 @@
     return { by, cash, all, open, paidIn, paidOut, expected, counted, diff: counted === null ? null : counted - expected, pays: pays.length };
   }
   function shiftClose(sh, counted, note, user) {
-    if (!sh) return null;
+    if (!sh || sh.closedAt) return null;
+    const t = shiftTotals(sh);
     sh.counted = Number(counted) || 0;
     sh.note = String(note || '');
     sh.closedAt = new Date().toISOString();
     sh.closedBy = (user && user.name) || '';
+    sh.snap = { by: Object.assign({}, t.by), cash: t.cash, all: t.all, open: t.open, paidIn: t.paidIn,
+      paidOut: t.paidOut, expected: t.expected, counted: sh.counted, diff: sh.counted - t.expected, pays: t.pays };
     log('shift-close', sh.userName + ' counted ' + sh.counted); save();
     return sh;
   }

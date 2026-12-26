@@ -242,7 +242,7 @@
     const visits = E.attendOn(t), yVisits = E.attendOn(addDays(t, -1));
     const head = `
       <div class="page-head">
-        <div><h2 class="page-title">${esc(tr('d_welcome'))}، ${esc((((E.AUTH.current() || {}).name) || '').split(' ')[0])}</h2>
+        <div><h2 class="page-title">${esc(tr('d_welcome'))}${E.LANG === 'en' ? ', ' : '، '}${esc((((E.AUTH.current() || {}).name) || '').split(' ')[0])}</h2>
           <div class="page-sub">${esc(dtFull(t))} · ${esc(tr('d_sub'))} ${esc(d.settings.name)}</div></div>
         <div class="spacer"></div>
         ${V === 'gym' ? `<button class="btn" data-go="scan">${I.card}<span>${esc(tr('sc_scan'))}</span></button>
@@ -465,17 +465,19 @@
     const cur = E.AUTH.current();
     if (!cur) { loginScreen(E.AUTH.hasAdmin() ? 'login' : 'create'); return; }
     shell();
-    const curSym = document.querySelector('#cur-sym'), curPrev = document.querySelector('#curPrev');
-    if (curSym && curPrev) {
-      curSym.addEventListener('input', () => {
-        const sym = curSym.value.trim() || E.CUR;
-        const st = db().settings;
-        const before = !!(st.cur && st.cur.before);
-        const dec = (st.cur && Number(st.cur.dec)) || 0;
-        const val = (1640).toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec });
-        curPrev.textContent = before ? sym + ' ' + val : val + ' ' + sym;
-      });
-    }
+    /* live currency preview: delegated so it works on every render of the settings screen */
+    document.addEventListener('input', (ev) => {
+      const t = ev.target;
+      if (!t || t.id !== 'cur-sym') return;
+      const prev = document.querySelector('#curPrev');
+      if (!prev) return;
+      const sym = t.value.trim() || E.CUR;
+      const st = db().settings;
+      const before = !!(st.cur && st.cur.before);
+      const dec = (st.cur && Number(st.cur.dec)) || 0;
+      const val = (1640).toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+      prev.textContent = before ? sym + ' ' + val : val + ' ' + sym;
+    });
     document.querySelectorAll('#signOut').forEach((b) => b.onclick = () => { E.AUTH.logout(); location.reload(); });
     const dx = document.querySelector('#demoExit');
     if (dx) dx.onclick = () => { const st = db().settings; st.demo = false; E.save(); E.AUTH.logout(); location.reload(); };

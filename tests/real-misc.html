@@ -1,0 +1,51 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>real misc gate</title></head><body>
+<iframe id="a" src="../gym/index.html" style="width:1300px;height:800px;border:0"></iframe>
+<iframe id="b" src="../gym-en/index.html" style="width:1300px;height:800px;border:0"></iframe>
+<script>
+(async function () {
+  const log = [];
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  const load = (f) => new Promise((r) => f.addEventListener('load', r, { once: true }));
+  try {
+    await Promise.all([load(document.getElementById('a')), load(document.getElementById('b'))]);
+    await wait(500);
+    const A = document.getElementById('a'), da = A.contentDocument, wa = A.contentWindow;
+    const B = document.getElementById('b'), db = B.contentDocument;
+    [da, db].forEach((d) => { const btn = d.querySelector('#demoEnter'); if (btn) btn.click(); });
+    await wait(1100);
+    wa.SEERA.go('settings');
+    await wait(400);
+    const sym = da.querySelector('#cur-sym'), prev = da.querySelector('#curPrev');
+    log.push('curFields=' + !!sym + '/' + !!prev);
+    if (sym && prev) {
+      const before = prev.textContent.trim();
+      sym.value = 'USD';
+      sym.dispatchEvent(new Event('input', { bubbles: true }));
+      await wait(150);
+      log.push('previewLive=' + (before !== prev.textContent.trim()) + ' now=' + prev.textContent.trim());
+    }
+    wa.SEERA.go('cards'); await wait(300);
+    const cardsTxt = da.querySelector('#content').innerText;
+    log.push('cardsWording=' + (cardsTxt.indexOf('كود فريد') !== -1 && cardsTxt.indexOf('مسلسلة') === -1));
+    const E = wa.SeeraEngine;
+    E.DB.members.forEach((m, i) => { if (i > 0) { m.active = true; m.end = E.iso(E.addDays(E.today(), 30)); } });
+    E.DB.members[0].active = true;
+    E.DB.members[0].end = E.iso(E.addDays(E.today(), -5));
+    E.save();
+    wa.SEERA.go('members'); await wait(350);
+    const head = (da.querySelector('.page-sub') || {}).innerText || '';
+    log.push('header=' + head.replace(/\s+/g, ' ').slice(0, 70));
+    log.push('singular=' + (head.indexOf('1 متأخرات') === -1 && /1 متأخر/.test(head)));
+    const greet = db.querySelector('.page-title') ? db.querySelector('.page-title').textContent : '';
+    log.push('enGreeting=' + JSON.stringify(greet) + ' noArabicComma=' + (greet.indexOf('،') === -1));
+    const pre = document.createElement('pre'); pre.id = 'res';
+    pre.textContent = 'RESULT ' + log.join(' | ');
+    document.body.appendChild(pre);
+  } catch (e) {
+    const pre = document.createElement('pre'); pre.id = 'res';
+    pre.textContent = 'RESULT ERROR ' + (e && e.message ? e.message : e);
+    document.body.appendChild(pre);
+  }
+})();
+</script></body></html>

@@ -50,7 +50,8 @@
     ['data-shift-open', () => {
       const el = $('#sh-open');
       const open = el ? Number(String(el.value).replace(/[^0-9.]/g, '')) || 0 : 0;
-      E.shiftCreate(open, E.AUTH.current() || {});
+      const r = E.shiftCreate(open, E.AUTH.current() || {});
+      if (!r.ok) { toast(r.why === 'already-open' ? tr('sh_err_open') : tr('sh_err_closed'), true); window.SEERA.go('shift'); return; }
       toast(tr('sh_opened')); window.SEERA.go('shift');
     }],
     ['data-shift-close', () => {

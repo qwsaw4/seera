@@ -93,6 +93,10 @@
     return rows;
   }
 
+  function lateWord(n) {
+    if (E.LANG !== 'ar') return tr('b_overdue');
+    return n === 1 ? tr('b_overdue_one') : tr('b_overdue');
+  }
   function viewMembers() {
     const st = S(), rows = filtered();
     const pages = Math.max(1, Math.ceil(rows.length / st.per));
@@ -102,7 +106,7 @@
     return `
       <div class="page-head">
         <div><h2 class="page-title">${esc(ENT())}</h2>
-          <div class="page-sub">${rows.length} ${esc(ENT())} · ${E.expiringCount()} ${esc(tr('status_expiring'))} · ${db().members.filter(pastDue).length} ${esc(tr('b_overdue'))} · ${db().members.filter((m) => E.dueOf(m.id) > 0 && !pastDue(m)).length} ${esc(tr('unpaid_rest'))}</div></div>
+          <div class="page-sub">${rows.length} ${esc(ENT())} · ${E.expiringCount()} ${esc(tr('status_expiring'))} · ${db().members.filter(pastDue).length} ${esc(lateWord(db().members.filter(pastDue).length))} · ${db().members.filter((m) => E.dueOf(m.id) > 0 && !pastDue(m)).length} ${esc(tr('unpaid_rest'))}</div></div>
         <div class="spacer"></div>
         <button class="btn" data-go="scan">${I.card}<span>${esc(tr('sc_scan'))}</span></button>
         <button class="btn ghost" data-exportcsv="members">${I.download}<span>${esc(tr('exportCsv'))}</span></button>

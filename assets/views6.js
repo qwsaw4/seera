@@ -21,15 +21,21 @@
     const history = (E.DB.shifts || []).filter((x) => x.closedAt).slice(-10).reverse();
     const isAdmin = E.AUTH.seesMoney();
 
+    const mineToday = (E.DB.shifts || []).filter((x) => x.date === iso(today()) && x.userId === user.id);
+    const closedToday = mineToday.filter((x) => x.closedAt).slice(-1)[0] || null;
+    const closedNote = closedToday
+      ? `<div class="alert" style="margin-bottom:12px">${esc(tr('sh_closed_today'))} ${esc(money(E.shiftTotals(closedToday).expected))}</div>`
+      : '';
     const openCard = `
       <div class="card"><div class="card-head"><div><h3 class="card-title">${esc(tr('sh_open_title'))}</h3>
         <div class="card-sub">${esc(tr('sh_open_sub'))}</div></div></div>
         <div class="card-body">
           <div class="grid-form">
             <div class="field"><label>${esc(tr('sh_opening'))}</label><input id="sh-open" inputmode="numeric" placeholder="0" /></div>
-            <div class="field"><label>${esc(tr('sh_who'))}</label><input value="${esc(user.name)}" disabled /></div>
+            <div class="field"><label>${esc(tr('sh_who'))}</label><div class="cell-strong" style="padding:9px 0">${esc(user.name)}</div></div>
           </div>
-          <button class="btn" type="button" data-shift-open>${I.cash}<span>${esc(tr('sh_open_btn'))}</span></button>
+          ${closedNote}
+          <button class="btn" type="button" data-shift-open ${closedToday ? 'disabled' : ''}>${I.cash}<span>${esc(tr('sh_open_btn'))}</span></button>
         </div></div>`;
 
     const liveCard = sh ? `
