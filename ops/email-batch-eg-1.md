@@ -1,327 +1,307 @@
 # Egyptian email batch 1
 
-One offer only: one-page site or QR menu, 500 EGP, seen working on their phone before they pay, 24 hours.
+One offer only: one-page site or QR menu, 500 EGP, seen working on their phone before they pay, delivered in 24 hours. No sample link in these messages yet - the final ones come from main.
 
-Built from ops/prospects-email-master.csv (the reconciled file): already-emailed rows excluded, duplicates removed.
+Built from ops/prospects-email-master.csv: do_not_contact rows out, duplicates dropped, Delta and the canal towns first, freemail and supplier desks last.
 
-Before sending, check the sent folder once more; anyone already written to is dropped, not marked.
+Check the sent folder immediately before sending; anyone already written to is dropped, not marked.
 
-## 1. Powerhouse Egypt (جيم) — variant A
+## 1. Rolex Dent (dental clinic, Shebin El Kom, Menoufia) — variant A
 
-To: info@thepowerhouseeg.com
+To: info@rolexdent.com
 
-Subject: Powerhouse Egypt — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+Subject: Rolex Dent — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم جيم في القاهرة.
-بعمل صفحة واحدة لجيمك: الأجهزة والحصص والمواعيد والأسعار وصور المكان، تفتح على الموبايل وتبعتها للأعضاء.
+شفت إن Contact page places the clinic at Midan Sharaf, Borg El Kawthar, third floor, and lists implants, root canal treatment and Hollywood smile among its services..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 2. KSC Club (جيم) — variant B
+## 2. Dental Clinic X (dental clinic, Mahalla El Kubra, Gharbia) — variant B
 
-To: info@ksc-club.com
+To: info@dentalclinicx.com
 
-Subject: KSC Club — موقعك على النت بكره بـ٥٠٠ جنيه
+Subject: Dental Clinic X — موقعك على النت بكره بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم جيم وسبا للسيدات.
-بعمل صفحة واحدة لجيمك: الأجهزة والحصص والمواعيد والأسعار وصور المكان، تفتح على الموبايل وتبعتها للأعضاء.
+شفت إن Contact page gives the address as 95 Mahalla Secondary School for Boys Street, first floor, apartment 2, Mahalla El Kubra..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 3. Ignite Gym (جيم) — variant C
+## 3. Golden Smile Center (dental clinic, Mansoura, Dakahlia) — variant C
 
-To: Info@ignitegypt.com
+To: info@goldensmilecenter.com
 
-Subject: Ignite Gym — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: Golden Smile Center — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم جيم في القاهرة.
-بعمل صفحة واحدة لجيمك: الأجهزة والحصص والمواعيد والأسعار وصور المكان، تفتح على الموبايل وتبعتها للأعضاء.
+شفت إن Contact details give Al Andalus Tower, first floor, Gehan Street, Mansoura, with orthodontics, implants and cosmetic dentistry..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 4. Fitness Factory (جيم) — variant D
+## 4. El Sadany Clinics (dental clinic, Mansoura, Dakahlia) — variant D
 
-To: info@fitness-factory.org
+To: info@elsadanyclinics.com
 
-Subject: Fitness Factory — ٥٠٠ جنيه وصفحة جاهزة بكره
+Subject: El Sadany Clinics — ٥٠٠ جنيه وصفحة جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم فرع في مدينة نصر.
-بعمل صفحة واحدة لجيمك: الأجهزة والحصص والمواعيد والأسعار وصور المكان، تفتح على الموبايل وتبعتها للأعضاء.
+شفت إن Clinic address on the site is 24 Suez Canal Street, above El Mohamady restaurant, sixth floor, Mansoura..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 5. City Asnan (عيادة) — variant E
+## 5. Souq Tanta (supermarket, Tanta, Gharbia) — variant E
 
-To: info@cityasnan.com
+To: info@souqtanta.com
 
-Subject: City Asnan — عملت صفحة زي دي لمحلات تانية
+Subject: Souq Tanta — عملت صفحة زي دي لمحلات تانية
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم عيادة أسنان.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+شفت إن Contact page gives Tanta, Gharbia as its location and offers WhatsApp ordering alongside the form..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 6. Dental 360 (عيادة) — variant A
+## 6. Gannet El Fawakeh (fruit and vegetable market, Tanta, Gharbia) — variant A
 
-To: info@dental360eg.com
+To: info@gannetelfawakeh.com
 
-Subject: Dental 360 — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+Subject: Gannet El Fawakeh — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم عيادة أسنان.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+شفت إن Chain lists seven branches across Tanta, Kafr El Zayat, Kafr El Sheikh and Qutour, starting with 21 El Geish Street..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 7. Bright and White (عيادة) — variant B
+## 7. Family Care and Cure (medical laboratory, Gharbia) — variant B
 
-To: info@brightandwhiteclinic.com
+To: info@familycare-fcc.com
 
-Subject: Bright and White — موقعك على النت بكره بـ٥٠٠ جنيه
+Subject: Family Care and Cure — موقعك على النت بكره بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم عيادة أسنان.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+شفت إن Main branch address on the page is 8 Fouad Street, Holding Company building, next to the Ahram office..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 8. Dental Care Egypt (عيادة) — variant C
+## 8. Mastery Gym (AH Group) (gym, Shebin El Kom, Menoufia) — variant C
 
-To: info@dentalcareegypt.com
+To: info.masterygym@ahgroupeg.com
 
-Subject: Dental Care Egypt — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: Mastery Gym (AH Group) — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم عيادة أسنان.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+شفت إن AH Group gives its main office as City Mall, third floor, El Galaa El Bahary Street, Shebin El Kom..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 9. QDC Centers (عيادة) — variant D
+## 9. Trefl Cafe (cafe and restaurant chain, Shebin El Kom, Menoufia) — variant D
 
-To: info@qdccenters.com
+To: info@treflcafe.com
 
-Subject: QDC Centers — ٥٠٠ جنيه وصفحة جاهزة بكره
+Subject: Trefl Cafe — ٥٠٠ جنيه وصفحة جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم مركز أسنان.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+شفت إن Chain says it was founded in 2016 and opened its first branch in Shebin El Kom, Menoufia..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 10. Degla Dental Clinic (عيادة) — variant E
+## 10. 7Day Gym (gym, Sadat City, Menoufia) — variant E
 
-To: info@degladentalclinic.com
+To: info@7daygym.com
 
-Subject: Degla Dental Clinic — عملت صفحة زي دي لمحلات تانية
+Subject: 7Day Gym — عملت صفحة زي دي لمحلات تانية
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم عيادة أسنان في المعادي.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+شفت إن Contact page describes a full gym in Sadat City with SPA and sports rehabilitation, with one WhatsApp line for membership offers..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 11. Smile Confident (عيادة) — variant A
+## 11. El Tarshouby Pharmacies (pharmacy chain, Mansoura, Dakahlia) — variant A
 
-To: info@confidentsmiledc.com
+To: info@eltarshouby-eg.com
 
-Subject: Smile Confident — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+Subject: El Tarshouby Pharmacies — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم عيادة أسنان.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+شفت إن Company profile describes a large Dr. Nabil El Tarshouby pharmacy group based in Mansoura with home delivery..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 12. Al Jawhara Dental (عيادة) — variant B
+## 12. Hamza Pharmacy (pharmacy, Mansoura, Dakahlia) — variant B
 
-To: hello@aljawharadental.com
+To: info@hamzapharmacyeg.com
 
-Subject: Al Jawhara Dental — موقعك على النت بكره بـ٥٠٠ جنيه
+Subject: Hamza Pharmacy — موقعك على النت بكره بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم مركز أسنان في الإسكندرية للزراعة والتقويم.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+شفت إن About page presents the pharmacy's Mansoura branch and its patient-care story..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 13. Lilac Clinic (عيادة) — variant C
+## 13. One Pharmacy (pharmacy, Tanta, Gharbia) — variant C
 
-To: info@lilacclinic.com
+To: support@one.pharmacy
 
-Subject: Lilac Clinic — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: One Pharmacy — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عيادتكم بدأت في أبريل ٢٠١٩.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+شفت إن Contact page gives the pharmacy address as Tanta, Qatni Street..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 14. Royal Dental (عيادة) — variant D
+## 14. Hefny Pharma Group (pharmacy chain, Damietta and Banha) — variant D
 
-To: info@royal.dental
+To: info@hefnypharmagroup.com
 
-Subject: Royal Dental — ٥٠٠ جنيه وصفحة جاهزة بكره
+Subject: Hefny Pharma Group — ٥٠٠ جنيه وصفحة جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم خط ساخن ١٧٥٣٨ وشغل من السبت للخميس من ١٠ لـ ١٠.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+شفت إن Branch page lists Salah Salem in Damietta and Banha in Qalyubia among its Yasser Hefny pharmacies..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 15. Change Me Clinic (عيادة) — variant E
+## 15. PharmaOverseas (pharmacy chain, Kafr El Zayat and Shebin El Kom) — variant E
 
-To: info@changemeclinic.net
+To: info@pharmaoverseas.com
 
-Subject: Change Me Clinic — عملت صفحة زي دي لمحلات تانية
+Subject: PharmaOverseas — عملت صفحة زي دي لمحلات تانية
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم مركز تجميل.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+شفت إن Branches page lists Kafr El Zayat and Shebin El Kom among its locations across Egypt..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 16. Diamond Aesthetics (عيادة) — variant A
+## 16. Gomla Market (wholesale grocery, Delta) — variant A
 
-To: info@diamondaesthetics.com.eg
+To: info@gomlamarket.com
 
-Subject: Diamond Aesthetics — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+Subject: Gomla Market — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم عيادات تجميل في القاهرة لزراعة الشعر ونحت القوام.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+شفت إن Branches page lists store locations with Google Maps links, including El Montazah..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 17. Sadek Clinics (عيادة) — variant B
+## 17. Aswaq El Santawy (grocery markets, Delta) — variant B
 
-To: secretary@sadekclinics.com
+To: info@aswaqelsantawy.com
 
-Subject: Sadek Clinics — موقعك على النت بكره بـ٥٠٠ جنيه
+Subject: Aswaq El Santawy — موقعك على النت بكره بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم عيادات في القاهرة.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+شفت إن Contact page invites enquiries about its fresh produce, dairy and spices and lists branch contacts..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 18. Mabella Clinics (عيادة) — variant C
+## 18. El Tantawy Mall (mall, Mansoura, Dakahlia) — variant C
 
-To: info@mabella-clinics.com
+To: info@eltantawymall.com
 
-Subject: Mabella Clinics — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: El Tantawy Mall — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم عيادات تجميل.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+شفت إن Contact page places the mall on El Mashaya El Olwya, Mansoura, opposite the Ramada Hotel..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 19. Mya Cafe (كافيه/مطعم/حلواني) — variant D
+## 19. European Hospital and Medical Center (hospital, Shebin El Kom, Menoufia) — variant D
 
-To: info@myacafecairo.com
+To: info@europeanh.com
 
-Subject: Mya Cafe — ٥٠٠ جنيه وصفحة جاهزة بكره
+Subject: European Hospital and Medical Center — ٥٠٠ جنيه وصفحة جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم كافيه في القاهرة.
-بعمل منيو إلكتروني لمحلك: أصنافك وأسعارك وصورك في صفحة واحدة، وفيها QR تطبعه وتحطه على الطربيزة وتغيّر السعر بنفسك.
+شفت إن Site identifies the European Hospital and Medical Center in Shebin El Kom, Menoufia..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 20. Saudi Kaeif (كافيه/مطعم/حلواني) — variant E
+## 20. Mansoura Medical Center (THG) (private hospital, Mansoura, Dakahlia) — variant E
 
-To: info@saudikaeif.com
+To: tayseer.hospital@thg-egypt.com
 
-Subject: Saudi Kaeif — عملت صفحة زي دي لمحلات تانية
+Subject: Mansoura Medical Center (THG) — عملت صفحة زي دي لمحلات تانية
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم كافيه.
-بعمل منيو إلكتروني لمحلك: أصنافك وأسعارك وصورك في صفحة واحدة، وفيها QR تطبعه وتحطه على الطربيزة وتغيّر السعر بنفسك.
+شفت إن Page describes MMC as the only independent private hospital in Mansoura..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```

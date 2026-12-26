@@ -1,327 +1,307 @@
 # Egyptian email batch 2
 
-One offer only: one-page site or QR menu, 500 EGP, seen working on their phone before they pay, 24 hours.
+One offer only: one-page site or QR menu, 500 EGP, seen working on their phone before they pay, delivered in 24 hours. No sample link in these messages yet - the final ones come from main.
 
-Built from ops/prospects-email-master.csv (the reconciled file): already-emailed rows excluded, duplicates removed.
+Built from ops/prospects-email-master.csv: do_not_contact rows out, duplicates dropped, Delta and the canal towns first, freemail and supplier desks last.
 
-Before sending, check the sent folder once more; anyone already written to is dropped, not marked.
+Check the sent folder immediately before sending; anyone already written to is dropped, not marked.
 
-## 1. Caffee Egypt (كافيه/مطعم/حلواني) — variant A
+## 1. Hyper Makka (supermarket, Tanta, Gharbia) — variant A
 
-To: info@caffeeegy.com
+To: info@hypermakka.com
 
-Subject: Caffee Egypt — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+Subject: Hyper Makka — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم كافيه.
-بعمل منيو إلكتروني لمحلك: أصنافك وأسعارك وصورك في صفحة واحدة، وفيها QR تطبعه وتحطه على الطربيزة وتغيّر السعر بنفسك.
+شفت إن Site presents Hyper Makka as a Tanta shopping hypermarket..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 2. Seelaz (كافيه/مطعم/حلواني) — variant B
+## 2. Set El Kol (online grocery, Tanta, Gharbia) — variant B
 
-To: info@seelaz.com
+To: support@setelkol.com
 
-Subject: Seelaz — موقعك على النت بكره بـ٥٠٠ جنيه
+Subject: Set El Kol — موقعك على النت بكره بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم كافيه.
-بعمل منيو إلكتروني لمحلك: أصنافك وأسعارك وصورك في صفحة واحدة، وفيها QR تطبعه وتحطه على الطربيزة وتغيّر السعر بنفسك.
+شفت إن Site offers weekly grocery shopping with home delivery in Tanta..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 3. Moca Coffee (كافيه/مطعم/حلواني) — variant C
+## 3. F Dental Center (dental clinic, Cairo) — variant C
 
-To: info@mocacoffee.net
+To: info@fdentalcenter.com
 
-Subject: Moca Coffee — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: F Dental Center — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم كافيه.
-بعمل منيو إلكتروني لمحلك: أصنافك وأسعارك وصورك في صفحة واحدة، وفيها QR تطبعه وتحطه على الطربيزة وتغيّر السعر بنفسك.
+شفت إن About page says the clinic was founded by two Russian partners including Dr. Vadim Feoktistov..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 4. Puro Coffee (كافيه/مطعم/حلواني) — variant D
+## 4. Cure Dental Clinics (dental clinic, Mohandessin, Giza and Maadi) — variant D
 
-To: info@purocoffee.shop
+To: info@curedentalclinics.com
 
-Subject: Puro Coffee — ٥٠٠ جنيه وصفحة جاهزة بكره
+Subject: Cure Dental Clinics — ٥٠٠ جنيه وصفحة جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم كافيه.
-بعمل منيو إلكتروني لمحلك: أصنافك وأسعارك وصورك في صفحة واحدة، وفيها QR تطبعه وتحطه على الطربيزة وتغيّر السعر بنفسك.
+شفت إن Branches page lists Mohandessin on Gameat El Dowal, Masr El Gedida, New Maadi and Dolphin Mall in 6 October..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 5. Al Hallab Egypt (كافيه/مطعم/حلواني) — variant E
+## 5. Maadi Dental Center (dental clinic, Maadi and New Cairo) — variant E
 
-To: info@alhallabeg.com
+To: info@maadidental.com
 
-Subject: Al Hallab Egypt — عملت صفحة زي دي لمحلات تانية
+Subject: Maadi Dental Center — عملت صفحة زي دي لمحلات تانية
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم فرع للحلويات في مصر.
-بعمل منيو إلكتروني لمحلك: أصنافك وأسعارك وصورك في صفحة واحدة، وفيها QR تطبعه وتحطه على الطربيزة وتغيّر السعر بنفسك.
+شفت إن Contact page lists Maadi at 4 Road 209, Digla, and a New Cairo clinic at United Medical Center..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 6. Bonalqahera (كافيه/مطعم/حلواني) — variant A
+## 6. Asnan Dental (Dr. Kareem Bakeer) (dental clinic, Cairo) — variant A
 
-To: hello@bonalqahera.com
+To: info@asnan-dental.com
 
-Subject: Bonalqahera — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+Subject: Asnan Dental (Dr. Kareem Bakeer) — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم مطعم.
-بعمل منيو إلكتروني لمحلك: أصنافك وأسعارك وصورك في صفحة واحدة، وفيها QR تطبعه وتحطه على الطربيزة وتغيّر السعر بنفسك.
+شفت إن About page presents Dr. Kareem Bakeer as a consultant in aesthetic and restorative dentistry..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 7. The Gourmand Bakery (كافيه/مطعم/حلواني) — variant B
+## 7. Sorriso Dental Clinics (dental clinic, Sheikh Zayed, Giza) — variant B
 
-To: hello@thegourmandbakery.com
+To: info@sorrisoclinics.com
 
-Subject: The Gourmand Bakery — موقعك على النت بكره بـ٥٠٠ جنيه
+Subject: Sorriso Dental Clinics — موقعك على النت بكره بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم مخبز خالي من الجلوتين في مدينتي.
-بعمل منيو إلكتروني لمحلك: أصنافك وأسعارك وصورك في صفحة واحدة، وفيها QR تطبعه وتحطه على الطربيزة وتغيّر السعر بنفسك.
+شفت إن Homepage gives its location at The Gate Plaza Mall, Sheikh Zayed City..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 8. Freedom Bakery (كافيه/مطعم/حلواني) — variant C
+## 8. One Day Clinic (dental clinic, Sheikh Zayed, Giza) — variant C
 
-To: info@freedom-bakery.com
+To: info@onedayclinic.net
 
-Subject: Freedom Bakery — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: One Day Clinic — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم خط ساخن ١٩١٥٠.
-بعمل منيو إلكتروني لمحلك: أصنافك وأسعارك وصورك في صفحة واحدة، وفيها QR تطبعه وتحطه على الطربيزة وتغيّر السعر بنفسك.
+شفت إن Site gives the clinic address as Shalz Mall, second floor, seventh district, El Sheikh Zayed..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 9. El Rashidy (كافيه/مطعم/حلواني) — variant D
+## 9. First Dental Centers (dental clinic, Sheikh Zayed and Maadi) — variant D
 
-To: info@elrashidy.com
+To: info@firstdentalcenters.com
 
-Subject: El Rashidy — ٥٠٠ جنيه وصفحة جاهزة بكره
+Subject: First Dental Centers — ٥٠٠ جنيه وصفحة جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم محل حلويات.
-بعمل منيو إلكتروني لمحلك: أصنافك وأسعارك وصورك في صفحة واحدة، وفيها QR تطبعه وتحطه على الطربيزة وتغيّر السعر بنفسك.
+شفت إن Contact page lists four branches including Karma 1 Business Complex in Sheikh Zayed and Road 21 in Maadi..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 10. Pistachio (كافيه/مطعم/حلواني) — variant E
+## 10. Dr. Ahmed Abdelsalam Clinics (dental clinic, Mohandessin, New Cairo and Sheikh Zayed) — variant E
 
-To: info@pistachio.com.eg
+To: info@drahmedabdelsalam.com
 
-Subject: Pistachio — عملت صفحة زي دي لمحلات تانية
+Subject: Dr. Ahmed Abdelsalam Clinics — عملت صفحة زي دي لمحلات تانية
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم حلويات في مصر.
-بعمل منيو إلكتروني لمحلك: أصنافك وأسعارك وصورك في صفحة واحدة، وفيها QR تطبعه وتحطه على الطربيزة وتغيّر السعر بنفسك.
+شفت إن Contact page gives clinics in Mohandessin, New Cairo and Sheikh Zayed, open 5 to 9 pm, at 46 El Batal Ahmed Abdel Aziz Street..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 11. عيادات موسى لطب الأسنان (عيادة) — variant A
+## 11. Nadim Orthodontic Clinic (orthodontic clinic, Maadi and Dokki) — variant A
 
-To: info@mousadental.com
+To: info@nadimorthodontics.com
 
-Subject: عيادات موسى لطب الأسنان — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+Subject: Nadim Orthodontic Clinic — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم عيادات أسنان.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+شفت إن Sitemap lists Maadi hours and a Dokki clinic at 19 Wezaret El Zeraa Street, Banque du Caire building..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 12. Royal Dent 6 October (عيادة) — variant B
+## 12. Dream Dental Clinic (dental clinic, New Cairo) — variant B
 
-To: royaldent6october@gmail.com
+To: contact@dreamdental-eg.com
 
-Subject: Royal Dent 6 October — موقعك على النت بكره بـ٥٠٠ جنيه
+Subject: Dream Dental Clinic — موقعك على النت بكره بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عيادتكم متخصصة في تقويم وتجميل الأسنان في ٦ أكتوبر.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+شفت إن Clinic address is Clinic 213, South 90, UMC Mall, New Cairo 1..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 13. د. أحمد فتحي الشيمي (عيادة) — variant C
+## 13. Flow Dental (dental clinic, Cairo) — variant C
 
-To: info@ahmadfathy.com
+To: info@flowdentalclinic.com
 
-Subject: د. أحمد فتحي الشيمي — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: Flow Dental — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن حضرتك استشاري جراحة وعلاج آلام العمود الفقري بالقصر العيني.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+شفت إن Contact page publishes the clinic's email and phone for bookings..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 14. مركز د. إسراء السعيد (عيادة) — variant D
+## 14. Ultra Dental Care (dental clinic, Cairo) — variant D
 
-To: info@drisraadentalcenter.com
+To: info@ultradentalcentre.com
 
-Subject: مركز د. إسراء السعيد — ٥٠٠ جنيه وصفحة جاهزة بكره
+Subject: Ultra Dental Care — ٥٠٠ جنيه وصفحة جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن المركز في التجمع الخامس، كمبوند ميفيدا.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+شفت إن Site publishes the clinic's contact email on its homepage..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 15. عيادة د. ياسين للأسنان (عيادة) — variant E
+## 15. Nadora Dental Clinic (dental clinic, Cairo) — variant E
 
-To: info@yassinortho.com
+To: info@nadora-dental.com
 
-Subject: عيادة د. ياسين للأسنان — عملت صفحة زي دي لمحلات تانية
+Subject: Nadora Dental Clinic — عملت صفحة زي دي لمحلات تانية
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم عيادة أسنان.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+شفت إن Site describes a dental team using current equipment and a wide range of treatments under one roof..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 16. عيادات دنتيكا (عيادة) — variant A
+## 16. Deals Restobar (restaurant, Zamalek, Cairo) — variant A
 
-To: info@dentika.com
+To: info@dealsrestobar.com
 
-Subject: عيادات دنتيكا — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+Subject: Deals Restobar — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم فروع في مدينة نصر.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+شفت إن Site names Zamalek as its main branch..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 17. عيادات د. باسم الفحل (عيادة) — variant B
+## 17. Al Saraya Group (restaurant group, Cairo) — variant B
 
-To: info@bassemelfah.com
+To: admin@alsarayagroup.com
 
-Subject: عيادات د. باسم الفحل — موقعك على النت بكره بـ٥٠٠ جنيه
+Subject: Al Saraya Group — موقعك على النت بكره بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عياداتكم متخصصة في تجميل وزراعة الأسنان.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+شفت إن Contact page lists branches at Salah Salem, Zamalek, Maadi, Shubra El Kheima and Amereya..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 18. X Dental Clinic (عيادة) — variant C
+## 18. PIER88 (restaurant group, Zamalek, Cairo) — variant C
 
-To: xdentalclinic6@gmail.com
+To: info@pier88group.com
 
-Subject: X Dental Clinic — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: PIER88 — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عيادتكم في طنطا.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+شفت إن Reservations page gives 19 Saray El Gezira Street, Zamalek, and a Pyramid Hills location..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 19. د. أيمن أبو حمر (عيادة) — variant D
+## 19. Gogi Restaurant (restaurant, Maadi and New Cairo) — variant D
 
-To: info@aymanabohamer.com
+To: info@gogiegy.com
 
-Subject: د. أيمن أبو حمر — ٥٠٠ جنيه وصفحة جاهزة بكره
+Subject: Gogi Restaurant — ٥٠٠ جنيه وصفحة جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن مواعيدكم من السبت للخميس من ٢:٣٠ لـ ٥.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+شفت إن Contact page lists Maadi at 27 Demshq Street and a Rehab City branch in East Court..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 20. مركز د. أحمد ماهر للأسنان (عيادة) — variant E
+## 20. Vittorios Restaurant (restaurant, Maadi, Cairo) — variant E
 
-To: info@ahmedmaherclinics.com
+To: info@vittorios.restaurant
 
-Subject: مركز د. أحمد ماهر للأسنان — عملت صفحة زي دي لمحلات تانية
+Subject: Vittorios Restaurant — عملت صفحة زي دي لمحلات تانية
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم مركز أسنان.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+شفت إن Contact page gives 19 Road 231, Degla, Maadi..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-شوف شكل الصفحة هنا: https://seera-deploy.vercel.app/portfolio/
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
