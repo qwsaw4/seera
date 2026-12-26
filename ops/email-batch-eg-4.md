@@ -1,10 +1,10 @@
 # Egyptian email batch 4
 
-One offer only: one-page site or QR menu, 500 EGP, seen working on their phone before they pay, delivered in 24 hours. No sample link in these messages yet - the final ones come from main.
+One offer only: one-page site or QR menu, 500 EGP, seen working on their phone before they pay, delivered in 24 hours. No sample link yet; it follows in the second message.
 
-Built from ops/prospects-email-master.csv: do_not_contact rows out, duplicates dropped, Delta and the canal towns first, freemail and supplier desks last.
+Built from ops/prospects-email-master.csv (162 rows, all re-checked today): do-not-contact out, already-written out, the two unverified addresses out, duplicates dropped. Delta first, Gmails and supplier desks last.
 
-Check the sent folder immediately before sending; anyone already written to is dropped, not marked.
+Check the sent folder immediately before sending.
 
 ## 1. Agiad Hospital (psychiatric hospital, Cairo) — variant A
 
@@ -276,7 +276,7 @@ Subject: Powerhouse Egypt — صفحة تفتح على الموبايل بـ٥٠
 عبدالله، سيرة
 ```
 
-## 19. KSC Club (جيم) — variant D
+## 19. KSC Club (جيم, Cairo, New Cairo) — variant D
 
 To: info@ksc-club.com
 
@@ -291,7 +291,7 @@ Subject: KSC Club — ٥٠٠ جنيه وصفحة جاهزة بكره
 عبدالله، سيرة
 ```
 
-## 20. Ignite Gym (جيم) — variant E
+## 20. Ignite Gym (جيم, Cairo) — variant E
 
 To: info@ignitegypt.com
 
