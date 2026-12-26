@@ -588,3 +588,5 @@ tbody tr:hover td{background:color-mix(in srgb,var(--accent) 4%,transparent)}
 .demo-banner .btn{margin-inline-start:8px}
 body:has(.demo-banner) .shell{padding-top:34px}
 body:has(.demo-banner) .sidebar{top:34px;height:calc(100vh - 34px)}
+.alert{padding:11px 13px;border-radius:11px;font-size:13px;line-height:1.7}
+.alert.bad{background:#fdecec;color:#b3261e;border:1px solid #f3c9c9}

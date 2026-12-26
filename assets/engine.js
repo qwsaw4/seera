@@ -321,6 +321,50 @@
   const newBetween = (from, to) => db.members.filter((m) => { const d = pd(m.start); return d >= from && d <= to; }).length;
   const deltaPct = (now, prev) => (prev ? Math.round(((now - prev) / prev) * 100) : (now ? 100 : 0));
 
+  /* ---------- entry control, inside-now, cash shift ---------- */
+  function blockReason(m) {
+    if (!m) return null;
+    const t = today(), d0 = iso(t);
+    const fr = (m.frozen || []).find((f) => f && f.from && f.to && d0 >= f.from && d0 <= f.to);
+    if (fr) return { code: 'frozen', fix: 'unfreeze', until: fr.to };
+    if (m.active === false) return { code: 'inactive', fix: 'renew' };
+    if (m.end && pd(m.end) < t) return { code: 'expired', fix: 'renew', since: m.end };
+    return null;
+  }
+  function insideNow() {
+    const d0 = iso(today());
+    return db.attendance.filter((a) => a.date === d0 && !a.out).length;
+  }
+  function todayRow(memberId) {
+    const d0 = iso(today());
+    return db.attendance.filter((a) => a.memberId === memberId && a.date === d0).slice(-1)[0];
+  }
+  function checkOut(memberId) {
+    const row = todayRow(memberId);
+    if (!row) return false;
+    const n = new Date();
+    row.out = hm(n.getHours(), n.getMinutes());
+    log('checkout', memberId); save();
+    return true;
+  }
+  function shiftToday() {
+    const d0 = iso(today());
+    const sh = (db.shifts || []).find((x) => x.date === d0);
+    const cash = db.payments.filter((p) => p.date === d0 && !p.void && /كاش|cash/i.test(String(p.method || ''))).reduce((a, p) => a + (Number(p.amount) || 0), 0);
+    const all = db.payments.filter((p) => p.date === d0 && !p.void).reduce((a, p) => a + (Number(p.amount) || 0), 0);
+    const open = sh ? Number(sh.open) || 0 : 0;
+    return { date: d0, shift: sh || null, open, cash, all, expected: open + cash };
+  }
+  function shiftSave(patch) {
+    const d0 = iso(today());
+    db.shifts = db.shifts || [];
+    let sh = db.shifts.find((x) => x.date === d0);
+    if (!sh) { sh = { id: uid('s'), date: d0, open: 0, counted: null, closedAt: '' }; db.shifts.push(sh); }
+    Object.assign(sh, patch || {});
+    save();
+    return sh;
+  }
+
   /* ---------- on-device churn model ----------
      A small weighted score over data the shop already has. No network, no keys.
      Weights start from a hand-set prior and move slowly toward what the shop's own
@@ -654,6 +698,8 @@
     get db() { return db; }, set db(v) { db = v; }, save: (s) => save(s), seed, migrate, log, can, ROLE,
     planOf, statusOf, STATUS, statusText, paidOf, dueOf, debtors, debtTotal, overdueTotal, unpaidUpcoming, priceFor, agingOf, atRisk,
     riskOf, riskList, riskCount, riskModel, learnChurn, RISK_FACTOR_KEYS,
+    blockReason, insideNow, todayRow, checkOut, shiftToday, shiftSave,
+    get DB() { return db; },
     revenueBetween, expensesBetween, attendOn, activeCount, expiringCount, newBetween, deltaPct,
     CUR, APP, KIND, AUTH, curCfg
   };

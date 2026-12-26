@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>entry control</title>
+<link rel="stylesheet" href="../assets/engine.css"></head><body><div id="app"></div>
+<script src="../assets/i18n.js"></script>
+<script>
+try { for (const k of Object.keys(localStorage)) if (k.indexOf('seera:') === 0) localStorage.removeItem(k); sessionStorage.clear(); } catch (e) {}
+window.APP = { kind:'gym', lang:'ar', codePrefix:'GM', user:'', defaultName:'جيم النخبة', currency:'ج.م',
+  plans:[{id:'m',name:'شهر واحد',months:1,price:400}], seed:{ names:['أحمد سيد','كريم فتحي','محمد علي'], methods:['كاش'] } };
+</script>
+<script src="../assets/engine.js"></script>
+<script src="../assets/ui.js"></script>
+<script src="../assets/views.js"></script>
+<script src="../assets/views2.js"></script>
+<script src="../assets/views3.js"></script>
+<script src="../assets/views4.js"></script>
+<script src="../assets/views5.js"></script>
+<script src="../assets/bind.js"></script>
+<script>
+(async function () {
+ try {
+  const E = window.SeeraEngine;
+  const log = [];
+  const KEY = () => Object.keys(localStorage).find((k) => k.indexOf('seera:') === 0);
+  window.SEERA_BOOT();
+  await new Promise((r) => setTimeout(r, 100));
+  document.querySelector('#demoEnter').click();
+  await new Promise((r) => setTimeout(r, 300));
+  const M = window.SEERA_MODALS;
+  const before = E.DB.attendance.length;
+  const db0 = E.DB;
+  const victim = db0.members[0];
+  db0.members[0].end = '2026-11-01';
+  E.save();
+  window.SEERA.go('dashboard');
+  window.SEERA.go('attendance');
+  M.checkin(victim.id);
+  await new Promise((r) => setTimeout(r, 150));
+  const modalTxt = (document.querySelector('#modal') || {}).innerText || '';
+  log.push('blocked=' + (modalTxt.indexOf('الدخول مرفوض') !== -1));
+  log.push('reasonShown=' + (modalTxt.indexOf('الاشتراك خلص') !== -1));
+  log.push('fixBtn=' + !!document.querySelector('#modal [data-renew]'));
+  const after = E.DB.attendance.length;
+  log.push('noAttendanceAdded=' + (after === before));
+  const db1 = E.DB;
+  db1.members[1].frozen = [{ from: E.iso(E.addDays(E.today(), -2)), to: E.iso(E.addDays(E.today(), 5)) }];
+  db1.members[1].end = E.iso(E.addDays(E.today(), 20));
+  E.save();
+  window.SEERA.go('dashboard');
+  window.SEERA.go('attendance');
+  M.checkin(db1.members[1].id);
+  await new Promise((r) => setTimeout(r, 150));
+  const t2 = (document.querySelector('#modal') || {}).innerText || '';
+  log.push('frozenBlocked=' + (t2.indexOf('مجمّد') !== -1));
+  log.push('unfreezeBtn=' + !!document.querySelector('#modal [data-unfreeze]'));
+  window.SEERA.go('attendance');
+  const ok = db1.members[2];
+  M.checkin(ok.id);
+  await new Promise((r) => setTimeout(r, 250));
+  log.push('insideAfterIn=' + E.insideNow());
+  M.checkout(ok.id);
+  await new Promise((r) => setTimeout(r, 250));
+  log.push('insideAfterOut=' + E.insideNow());
+  const pre = document.createElement('pre'); pre.id = 'res';
+  pre.textContent = 'RESULT ' + log.join(' | ');
+  document.body.appendChild(pre);
+ } catch (err) {
+  const pre = document.createElement('pre'); pre.id = 'res';
+  pre.textContent = 'RESULT ERROR ' + (err && err.message ? err.message : String(err));
+  document.body.appendChild(pre);
+ }
+})();
+</script></body></html>

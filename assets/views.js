@@ -326,7 +326,8 @@
     return `
       <div class="page-head"><div><h2 class="page-title">${esc(tr('a_title'))}</h2>
         <div class="page-sub">${rows.length} ${esc(tr('visits'))} ${esc(tr('today'))} · ${E.activeCount()} ${esc(tr('kpi_active'))}</div></div>
-        <div class="spacer"></div><button class="btn ghost" data-exportcsv="attendance">${I.download}<span>${esc(tr('exportCsv'))}</span></button></div>
+        <div class="spacer"></div><span class="pill ok"><i></i>${esc(tr('inside_now'))}: ${E.insideNow()}</span>
+        <button class="btn ghost" data-exportcsv="attendance">${I.download}<span>${esc(tr('exportCsv'))}</span></button></div>
       <div class="grid-2">
         <div class="card"><div class="card-head"><div><h3 class="card-title">${esc(tr('a_checkin'))}</h3><div class="card-sub">${esc(tr('a_checkin_sub'))}</div></div></div>
           <div class="card-body">
@@ -342,7 +343,8 @@
           <div class="card-body list-scroll">${rows.length ? rows.map((a) => {
             const m = d.members.find((x) => x.id === a.memberId);
             return `<div class="today-row">${window.SEERA.person(m ? m.name : '—', m ? E.planOf(m).name : '', m && m.photo)}
-              <div class="spacer"></div><div class="cell-muted num">${esc(a.time)}</div></div>`;
+              <div class="spacer"></div><div class="cell-muted num">${esc(a.time)}${a.out ? ' → ' + esc(a.out) : ''}</div>
+              ${a.out ? '' : `<button class="btn ghost sm mini" data-checkout="${a.memberId}">${esc(tr('co_btn'))}</button>`}</div>`;
           }).join('') : window.SEERA.emptyBox(tr('a_none_today'), tr('a_none_today_sub'), 'check')}</div></div>
       </div>
       ${window.SEERA.card(tr('a_missed'), tr('a_missed_sub'), missed.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('name'))}</th><th>${esc(tr('phone'))}</th><th>${esc(tr('e_col_end'))}</th><th>${esc(tr('status'))}</th><th></th></tr></thead><tbody>
@@ -354,12 +356,39 @@
 
   function checkin(id) {
     const d = db();
+    const mem = d.members.find((x) => x.id === id);
+    const blocked = E.blockReason(mem);
+    if (blocked) { blockedModal(mem, blocked); return; }
     if (d.attendance.some((a) => a.memberId === id && a.date === iso(today()))) { toast(tr('a_already'), true); return; }
     const now = new Date();
     d.attendance.push({ id: E.uid('a'), memberId: id, date: iso(today()), time: E.hm(now.getHours(), now.getMinutes()) });
     const m = d.members.find((x) => x.id === id);
     E.log('checkin', m ? m.name : id); E.save(); toast(tr('a_checkin_done') + (m ? ' — ' + m.name : ''));
     S().ciQ = ''; window.SEERA.go('attendance');
+  }
+
+  /* entry refused: say why in one line and offer the one-tap fix */
+  function blockedModal(m, b) {
+    const why = b.code === 'frozen'
+      ? tr('blk_frozen').replace('{d}', dt(E.pd(b.until)))
+      : b.code === 'inactive'
+        ? tr('blk_inactive')
+        : tr('blk_expired').replace('{d}', dt(E.pd(b.since)));
+    openModal(`${mHead(tr('blk_title'), m.name)}
+      <div class="modal-body">
+        <div class="alert bad" style="margin-bottom:14px"><b>${esc(tr('blk_why'))}</b> ${esc(why)}</div>
+        <div class="cell-muted" style="font-size:13px">${esc(tr('blk_fix_hint'))}</div>
+      </div>
+      <div class="modal-foot">
+        <button class="btn ghost" data-close>${esc(tr('cancel'))}</button>
+        ${b.fix === 'unfreeze'
+          ? `<button class="btn" data-unfreeze="${m.id}">${I.check}<span>${esc(tr('blk_unfreeze'))}</span></button>`
+          : `<button class="btn" data-renew="${m.id}">${I.cash}<span>${esc(tr('blk_renew'))}</span></button>`}
+      </div>`);
+  }
+  function checkout(id) {
+    if (E.checkOut(id)) { toast(tr('co_done')); window.SEERA.go('attendance'); }
+    else toast(tr('co_none'), true);
   }
 
   /* ================= PAYMENTS ================= */
@@ -517,5 +546,5 @@
 
   window.SEERA_VIEWS = { members: viewMembers, attendance: viewAttendance, payments: viewPayments, expenses: viewExpenses };
   window.SEERA_MODALS = { memberModal, saveMember, renewModal, doRenew, freezeModal, doFreeze, cardModal,
-    payModal, doPay, receiptModal, expModal, doExp, checkin, closeModal, openModal, readPhoto, mHead, mFoot, dateField, wireDateFields, dmy, toIso };
+    payModal, doPay, receiptModal, expModal, doExp, checkin, checkout, blockedModal, closeModal, openModal, readPhoto, mHead, mFoot, dateField, wireDateFields, dmy, toIso };
 })();
