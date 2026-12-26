@@ -668,5 +668,7 @@
  "x_count": "Entries",
  "x_entries": "entries",
  "x_month": "This month's expenses",
- "risk_no_data": "Still learning — it needs a few weeks of membership history before it can count anyone"
+ "risk_no_data": "Still learning — it needs a few weeks of membership history before it can count anyone",
+ "chart_sales14": "Sales, last 14 days",
+ "chart_sales14_sub": "Total invoices recorded each day"
 }

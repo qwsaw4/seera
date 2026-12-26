@@ -668,5 +668,7 @@
  "x_count": "Nombre d'écritures",
  "x_entries": "écritures",
  "x_month": "Dépenses du mois",
- "risk_no_data": "Encore en apprentissage — il faut quelques semaines d'historique pour compter quelqu'un"
+ "risk_no_data": "Encore en apprentissage — il faut quelques semaines d'historique pour compter quelqu'un",
+ "chart_sales14": "Ventes sur 14 jours",
+ "chart_sales14_sub": "Total des factures enregistrées chaque jour"
 }

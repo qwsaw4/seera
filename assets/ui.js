@@ -372,7 +372,7 @@
       </div>
       <div class="grid-2">
         ${card(tr('chart_rev'), tr('chart_rev_sub'), `<div id="chartRev"></div>`)}
-        ${card(tr('chart_att'), 'مبيعات آخر ١٤ يوم', `<div id="chartAtt"></div>`)}
+        ${card(tr('chart_sales14'), tr('chart_sales14_sub'), `<div id="chartAtt"></div>`)}
       </div>
       <div class="grid-3">
         ${card(tr('chart_mix'), 'المبيعات حسب الصنف', `<div id="chartMix"></div><div class="legend wrap" id="mixLegend"></div>`)}
