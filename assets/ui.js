@@ -232,12 +232,18 @@
   function lowStock() { return (db().items || []).filter((i) => i.stock <= (i.low || 0)); }
   function items() { return db().items || []; }
   function invoices() { return db().invoices || []; }
+  /* store has no payments: its revenue is the invoice list */
+  function revOf(from, to) {
+    if (V !== 'store') return E.revenueBetween(from, to);
+    const a = iso(from), b = iso(to);
+    return invoices().filter((x) => x.date >= a && x.date <= b).reduce((s2, x) => s2 + (Number(x.total) || 0), 0);
+  }
 
   /* ---------- dashboard ---------- */
   function viewDash() {
     const d = db(), t = today();
     const ms = E.monthStart(t), me = E.monthEnd(t);
-    const rev = E.revenueBetween(ms, me), prevMs = E.monthStart(addDays(ms, -1)), prevRev = E.revenueBetween(prevMs, addDays(ms, -1));
+    const rev = revOf(ms, me), prevMs = E.monthStart(addDays(ms, -1)), prevRev = revOf(prevMs, addDays(ms, -1));
     const exp = E.expensesBetween(ms, me), net = rev - exp;
     const visits = E.attendOn(t), yVisits = E.attendOn(addDays(t, -1));
     const head = `
@@ -324,7 +330,7 @@
       <div class="kpis">
         ${kpi(tr('kpi_patients'), `<span class="num">${E.activeCount()}</span> <small>/ ${d.members.length}</small>`, `${E.newBetween(ms, me)} ${tr('new_month')}`, 'up', 'users')}
         ${kpi(tr('kpi_appts'), `<span class="num">${appts.length}</span>`, `${appts.filter((a) => a.done).length} ${tr('status_done')}`, 'flat', 'cal')}
-        ${kpi(tr('kpi_rev'), money0(rev), `${E.pct(E.deltaPct(rev, E.revenueBetween(E.monthStart(addDays(ms, -1)), addDays(ms, -1))))} ${tr('vs_prev')}`, 'up', 'cash')}
+        ${kpi(tr('kpi_rev'), money0(rev), `${E.pct(E.deltaPct(rev, revOf(E.monthStart(addDays(ms, -1)), addDays(ms, -1))))} ${tr('vs_prev')}`, 'up', 'cash')}
         ${kpi(tr('b_overdue'), money0(E.overdueTotal()), `${tr('unpaid_rest')}: ${money(E.unpaidUpcoming())}`, 'flat', 'wallet')}
         ${kpi(tr('kpi_net'), money0(net), `${tr('kpi_expenses')}: ${money(exp)}`, net >= 0 ? 'up' : 'down', 'chart')}
       </div>
@@ -363,7 +369,7 @@
         ${kpi(tr('kpi_sales'), money0(rev), `${inv.filter((i) => i.date.slice(0, 7) === iso(ms).slice(0, 7)).length} ${tr('nav_invoices')}`, 'up', 'cash')}
         ${kpi(tr('i_sales_today'), money0(todayTotal), `${todayInv.length} ${tr('i_invoice')}`, 'flat', 'receipt')}
         ${kpi(tr('kpi_expenses'), money0(exp), '', 'flat', 'wallet')}
-        ${kpi(tr('kpi_net'), money0(net), `${E.pct(E.deltaPct(rev, E.revenueBetween(E.monthStart(addDays(ms, -1)), addDays(ms, -1))))} ${tr('vs_prev')}`, net >= 0 ? 'up' : 'down', 'chart')}
+        ${kpi(tr('kpi_net'), money0(net), `${E.pct(E.deltaPct(rev, revOf(E.monthStart(addDays(ms, -1)), addDays(ms, -1))))} ${tr('vs_prev')}`, net >= 0 ? 'up' : 'down', 'chart')}
         ${kpi(tr('kpi_low'), `<span class="num">${low.length}</span>`, low.length ? tr('need_follow') : tr('all_good'), 'flat', 'box')}
       </div>
       <div class="grid-2">
