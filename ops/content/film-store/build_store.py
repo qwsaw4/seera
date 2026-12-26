@@ -8,8 +8,8 @@ print('beats', [round(x,2) for x in d], 'sum', round(sum(d),2))
 GAP=0.5; HEAD=1.0; TAIL=5.0
 # (source, start) video segments for beats 1-6, stills for 7-9
 seg_src = {
- 1:('video',4.5), 2:('video',9.4), 3:('video',12.9), 4:('video',15.5),
- 5:('video',18.0), 6:('video',20.0), 7:('video',22.8), 8:('still',None), 9:('still',None)}
+ 1:('video',4.5), 2:('video',9.4), 3:('video',13.4), 4:('video',16.8),
+ 5:('video',19.6), 6:('video',21.6), 7:('video',24.0), 8:('still',None), 9:('still',None)}
 RAW=f'{D}/film_raw.webm'; STILL=f'{D}/last.png'
 vdurs=[]
 SEGS=[1,2,3,4,5,6,7,8,9,10]
