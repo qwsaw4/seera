@@ -37,3 +37,13 @@ Tested directly, in this order:
 2. The onboarding review step has no edit control for country. Country comes from the account address captured at signup (US) and shows as read-only text with no button around it.
 3. Gig creation is gated: /gigs/create redirects to the marketplace, and /seller_onboarding/gig_create redirects to the "Upload your experience (8 min) Recommended / Add experience from LinkedIn" step. Choosing "Complete profile manually" returns to the review page, but Continue still does not advance.
 Conclusion: the gate is the experience/CV step, and the country and email fixes sit behind it. Options in order of honesty: complete the experience step manually using only his real facts, take the country/email change to him if Fiverr demands verification, or ask Fiverr support to change country and email.
+
+## Fiverr: UNBLOCKED (26 Dec ~21:02)
+The blocker was the team/agency question, not the CV step. On the review page the hidden required field was `agencySelection`: the page showed "You need to add your agencySelection to continue." under a new "Are you part of a team?" question with two cards, No (I work independently) and Yes (I'm part of a team). Selecting No and pressing Continue cleared it, and the account moved from PRE_ONBOARDED to the seller dashboard.
+
+Current state:
+- Logged in as @abdullah_seera, seller dashboard reachable, profile strength 7/12, "You're not visible yet".
+- Gig wizard open at /users/abdullah_seera/manage_gigs/new?wizard=0&tab=general with 6 steps: Overview, Pricing, Description & FAQ, Requirements, Gallery, Publish.
+- Profile photo uploaded and served by Fiverr's CDN.
+- Account email is still abdullahm1140@tempe-mail.online and country still US: /settings, /settings/profile, /settings/security and /settings/personal_info all redirect to a marketplace shell, so the email/country change still has no reachable screen. Next routes to try: the account menu inside the seller dashboard, or a support ticket asking Fiverr to set country Egypt and the business email.
+- Techniques that worked and should be reused: set a hidden file input by DOM (DataTransfer + input/change events); fill/select Fiverr controls by clicking the ref of the actual control, not the text label, and read document.body.innerText for "You need to add ..." to find the real blocking field.
