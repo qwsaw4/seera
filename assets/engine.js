@@ -5,10 +5,15 @@
   const APP = window.APP || {};
   const KIND = APP.kind || 'gym';
   const VERT = KIND.replace(/-en$/, '');
-  const LANG = APP.lang || (/-en$/.test(KIND) ? 'en' : 'ar');
+  const LANG_RAW = APP.lang || (/-en$/.test(KIND) ? 'en' : 'ar');
+  const I18N = window.SEERA_I18N || {};
+  const META = window.SEERA_I18N_META || { default: 'ar-eg', fallbacks: {} };
+  /* a code with no catalogue falls back to the default locale, never to another language */
+  const LANG = I18N[LANG_RAW] ? LANG_RAW : (LANG_RAW === 'en' ? 'en' : META.default);
   const KEY = 'seera:' + KIND + ':v2';
   const OLDKEY = 'seera:' + KIND + ':v1';
-  const T = (window.SEERA_I18N || {})[LANG] || {};
+  const T = [LANG].concat((META.fallbacks && META.fallbacks[LANG]) || []).reverse()
+    .reduce((acc, c) => Object.assign(acc, I18N[c] || {}), {});
   const CUR = APP.currency || (LANG === 'en' ? '$' : 'ج.م');
   const LOC = APP.locale || (LANG === 'en' ? 'en-US' : 'ar-EG-u-nu-latn');
   const CURPRE = APP.currencyBefore === true;

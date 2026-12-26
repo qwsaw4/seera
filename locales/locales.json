@@ -1,0 +1,6 @@
+{
+  "default": "ar-eg",
+  "fallbacks": { "ar-eg": ["ar"], "ar": ["en"], "fr": ["en"], "en": [] },
+  "ship": ["ar-eg", "en"],
+  "pending": ["ar", "fr"]
+}
