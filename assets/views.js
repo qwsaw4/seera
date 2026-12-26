@@ -106,16 +106,16 @@
         <div><h2 class="page-title">${esc(ENT())}</h2>
           <div class="page-sub">${esc(E.plural(ENTK, rows.length))} · ${esc(tr('status_expiring'))}: ${esc(E.plural(ENTK, E.expiringCount()))} · ${esc(lateWord(db().members.filter(pastDue).length))} · ${esc(tr('unpaid_rest'))}: ${esc(E.plural(ENTK, db().members.filter((m) => E.dueOf(m.id) > 0 && !pastDue(m)).length))}</div></div>
         <div class="spacer"></div>
-        <button class="btn" data-go="scan">${I.card}<span>${esc(tr('sc_scan'))}</span></button>
+        ${V === 'gym' ? `<button class="btn" data-go="scan">${I.card}<span>${esc(tr('sc_scan'))}</span></button>` : ''}
         <button class="btn ghost" data-exportcsv="members">${I.download}<span>${esc(tr('exportCsv'))}</span></button>
         <button class="btn" data-act="add">${I.plus}<span>${esc(tr('e_new'))} ${esc(ENT())}</span></button>
       </div>
-      <div class="card" style="margin-bottom:14px"><div class="card-body" style="display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap">
+      ${V === 'gym' ? `<div class="card" style="margin-bottom:14px"><div class="card-body" style="display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap">
         <div class="field" style="flex:1;min-width:220px;margin:0"><label>${esc(tr('cd_claim'))}</label>
           <input id="cardSerial" placeholder="${esc(tr('cd_claim_ph'))}" autocomplete="off" /></div>
         <button class="btn ghost" type="button" data-card-claim>${I.card}<span>${esc(tr('cd_claim'))}</span></button>
         <div class="hint" style="flex-basis:100%">${esc(tr('cd_claim_hint'))}</div>
-      </div></div>
+      </div></div>` : ''}
       <div class="card">
         <div class="toolbar">
           <label class="search">${I.search}<input id="mq" value="${esc(st.q)}" placeholder="${esc(tr('e_search_ph'))}" /></label>

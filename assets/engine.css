@@ -596,3 +596,33 @@ body:has(.demo-banner) .sidebar{top:34px;height:calc(100vh - 34px)}
 .preview .row{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:13px;padding:3px 0}
 .preview .row span{color:var(--muted)}
 .preview .row b{font-weight:800}
+
+/* ================= clinic skin: the Dentolize shape (measured in ops/shapes/clinic/LOOK.md) =================
+   Scoped to the clinic build only. Gym and store keep their own shell.
+   Rules from the LOOK file: status is a light fill plus a coloured border, never a chip;
+   the orange in the guide screenshots is annotation and never appears here. */
+html[data-kind="clinic"]{
+  --accent:#0077b9; --accent-strong:#005f95; --accent-soft:#0077b914;
+  --bg:#fbfcfe; --surface:#ffffff; --surface-2:#f0f3f8; --surface-3:#e8edf4;
+  --text:#12263a; --text-2:#3a4b5c; --muted:#6b7b8c; --border:#e2e5ea;
+  --rail:#044d80; --rail-2:#03233c; --rail-text:#ffffff; --rail-muted:#a9c6de;
+  --r-sm:6px; --r:8px; --r-lg:12px;
+  --sidebar:220px; --row-h:30px;
+}
+html[data-kind="clinic"] .sidebar{background:var(--rail);border-inline-end:0;padding:14px 10px 10px}
+html[data-kind="clinic"] .nav-item{border-radius:999px;padding:7px 12px;font-size:13px;font-weight:600}
+html[data-kind="clinic"] .nav-item.active,html[data-kind="clinic"] .nav-item[aria-current="page"]{background:var(--rail-2)}
+html[data-kind="clinic"] .nav-label{color:#9dbfda;letter-spacing:.4px}
+html[data-kind="clinic"] .brand-sub{color:var(--rail-muted)}
+html[data-kind="clinic"] table thead th{background:#f0f3f8;font-size:12px;font-weight:600;color:#42566a}
+html[data-kind="clinic"] table tbody td{padding-top:5px;padding-bottom:5px;font-size:13px}
+html[data-kind="clinic"] table tbody tr:nth-child(even){background:#fafbfd}
+html[data-kind="clinic"] .card,html[data-kind="clinic"] .panel{border-color:var(--border);box-shadow:none}
+html[data-kind="clinic"] .pill{border-radius:6px;padding:2px 8px;font-weight:600;background:#fff;border:1px solid currentColor}
+html[data-kind="clinic"] .pill.ok{background:#f2fbf3;border-color:#8dec42;color:#2f6b12}
+html[data-kind="clinic"] .pill.warn{background:#fef7e5;border-color:#efdbb5;color:#8a5a06}
+html[data-kind="clinic"] .pill.bad{background:#fff0f5;border-color:#f3c0d0;color:#a1234a}
+html[data-kind="clinic"] .pill.neutral{background:#f0f3f8;border-color:#dfe4ea;color:#4b5f72}
+html[data-kind="clinic"] .pill i{display:none}
+html[data-kind="clinic"] .btn-primary{background:var(--accent)}
+html[data-kind="clinic"] .kpi{border-color:var(--border);box-shadow:none}

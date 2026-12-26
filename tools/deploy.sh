@@ -18,6 +18,8 @@ SITE_PARTS="index.html portfolio gym clinic store gym-en clinic-en store-en gym-
 
 echo "== gate"
 node "$ROOT/tools/gate-static.js"
+echo "== clinic render gate (real rendered text, headless Chrome)"
+node "$ROOT/tools/probe-clinic.mjs" ar
 
 echo "== assemble $SITE"
 rm -rf "$SITE"; mkdir -p "$SITE"

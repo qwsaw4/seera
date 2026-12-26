@@ -1,5 +1,5 @@
 {
- "_note": "Clinic vocabulary. These keys are shared with the gym in the base catalogues; in the clinic build the override below wins, so no gym word can reach a clinic screen. A screen whose gym concept was removed gets the clinic replacement here, not an empty panel.",
+ "_note": "Clinic vocabulary. These keys are shared with the gym in the base catalogues; in the clinic build the override below wins, so no gym word can reach a clinic screen. A screen whose gym concept was removed gets the clinic replacement here, not an empty panel. Plurals are overridden too, because a count word is a rendered string: the clinic counts patients, never members.",
  "banned": [
   "حضور",
   "مرتجع",
@@ -57,7 +57,9 @@
    "blk_inactive": "الترخيص موقوف.",
    "blk_fix_hint": "تقدر تحل الموضوع من هنا على طول، وبعدها يشتغل البرنامج عادي.",
    "blk_renew": "جدّد الترخيص",
-   "blk_unfreeze": "رجّع الترخيص"
+   "blk_unfreeze": "رجّع الترخيص",
+   "chart_heat": "خريطة الزيارات — الأيام × الساعات",
+   "chart_heat_sub": "كل خلية ساعة في يوم. اللون الغامق = وقت مزدحم"
   },
   "ar-iq": {
    "chart_att": "الزيارات آخر ١٤ يوم",
@@ -86,7 +88,9 @@
    "blk_inactive": "الترخيص موقوف.",
    "blk_fix_hint": "تكدر تحل الموضوع من هنا على طول، وبعدها يشتغل البرنامج عادي.",
    "blk_renew": "جدّد الترخيص",
-   "blk_unfreeze": "رجّع الترخيص"
+   "blk_unfreeze": "رجّع الترخيص",
+   "chart_heat": "خريطة الزيارات — الأيام × الساعات",
+   "chart_heat_sub": "كل خلية ساعة بيوم. اللون الغامق = وقت مزدحم"
   },
   "ar": {
    "chart_att": "الزيارات خلال ١٤ يومًا",
@@ -115,7 +119,9 @@
    "blk_inactive": "الترخيص موقوف.",
    "blk_fix_hint": "يمكنك حل الأمر من هنا مباشرة، وبعدها يعمل البرنامج عاديًا.",
    "blk_renew": "جدّد الترخيص",
-   "blk_unfreeze": "أعد تفعيل الترخيص"
+   "blk_unfreeze": "أعد تفعيل الترخيص",
+   "chart_heat": "خريطة الزيارات — الأيام × الساعات",
+   "chart_heat_sub": "كل خلية ساعة في يوم. اللون الغامق = وقت مزدحم"
   },
   "fr": {
    "chart_att": "Visites sur 14 jours",
@@ -144,7 +150,9 @@
    "blk_inactive": "Licence suspendue.",
    "blk_fix_hint": "Vous pouvez régler cela ici, puis le programme fonctionne normalement.",
    "blk_renew": "Renouveler la licence",
-   "blk_unfreeze": "Réactiver la licence"
+   "blk_unfreeze": "Réactiver la licence",
+   "chart_heat": "Carte des visites — jours × heures",
+   "chart_heat_sub": "Chaque case est une heure d'une journée. Plus la couleur est foncée, plus c'est chargé"
   },
   "en": {
    "chart_att": "Visits, last 14 days",
@@ -173,7 +181,9 @@
    "blk_inactive": "Licence suspended.",
    "blk_fix_hint": "You can settle this right here, and the program works normally after that.",
    "blk_renew": "Renew the licence",
-   "blk_unfreeze": "Reactivate the licence"
+   "blk_unfreeze": "Reactivate the licence",
+   "chart_heat": "Visits heatmap — days × hours",
+   "chart_heat_sub": "Each cell is an hour of a day. Darker means busier"
   }
  },
  "gym_only_prefixes": [
@@ -207,5 +217,50 @@
   "s_plan_used",
   "camp_",
   "coupon_"
- ]
+ ],
+ "plurals": {
+  "ar-eg": {
+   "member": {
+    "zero": "لا يوجد مرضى",
+    "one": "مريض واحد",
+    "two": "مريضان",
+    "few": "مرضى",
+    "many": "مريضًا"
+   }
+  },
+  "ar-iq": {
+   "member": {
+    "zero": "ماكو مرضى",
+    "one": "مريض واحد",
+    "two": "مريضان",
+    "few": "مرضى",
+    "many": "مريضًا"
+   }
+  },
+  "ar": {
+   "member": {
+    "zero": "لا يوجد مرضى",
+    "one": "مريض واحد",
+    "two": "مريضان",
+    "few": "مرضى",
+    "many": "مريضًا"
+   }
+  },
+  "fr": {
+   "member": {
+    "zero": "aucun patient",
+    "one": "1 patient",
+    "few": "patients",
+    "many": "patients"
+   }
+  },
+  "en": {
+   "member": {
+    "zero": "no patients",
+    "one": "1 patient",
+    "few": "patients",
+    "many": "patients"
+   }
+  }
+ }
 }

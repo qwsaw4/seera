@@ -26,6 +26,8 @@
     document.documentElement.lang = LANG;
     document.documentElement.dir = /^ar/.test(LANG) ? 'rtl' : 'ltr';
   } catch (e) {}
+  /* the vertical is on the root element so the skin can differ per trade without touching the logic */
+  try { document.documentElement.dataset.kind = VERT; } catch (e) {}
   const KEY = 'seera:' + KIND + ':v2';
   const OLDKEY = 'seera:' + KIND + ':v1';
   const T = [LANG].concat((META.fallbacks && META.fallbacks[LANG]) || []).reverse()
@@ -33,8 +35,9 @@
   /* per-vertical vocabulary: the clinic's own words replace any shared key the gym also uses */
   try {
     const V = (window.SEERA_VERTICAL || {})[VERT] || {};
+    const OV = V.overrides || V;
     const chain = [LANG].concat((META.fallbacks && META.fallbacks[LANG]) || []).reverse();
-    for (const c of chain) Object.assign(T, V[c] || {});
+    for (const c of chain) Object.assign(T, OV[c] || {});
   } catch (e) {}
   /* the market decides how money looks; a saved setting in the app still overrides it */
   const COUNTRIES = window.SEERA_COUNTRIES || {};
@@ -58,7 +61,9 @@
 
   /* ---- plurals: one helper, the five Arabic forms, used for every count ---- */
   const IS_AR = /^ar/.test(LANG);
-  const PL = (window.SEERA_PLURALS || {})[LANG] || (window.SEERA_PLURALS || {}).en || {};
+  const PL = Object.assign({},
+    (window.SEERA_PLURALS || {})[LANG] || (window.SEERA_PLURALS || {}).en || {},
+    (((window.SEERA_VERTICAL || {})[VERT] || {}).plurals || {})[LANG] || {});
   const NUM = (n) => new Intl.NumberFormat(LOC, { useGrouping: false }).format(n);
   function plural(kind, n) {
     const v = Number(n) || 0;

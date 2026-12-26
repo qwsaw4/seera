@@ -251,8 +251,7 @@
         ${V === 'gym' ? `<button class="btn" data-go="scan">${I.card}<span>${esc(tr('sc_scan'))}</span></button>
         <button class="btn ghost" data-go="attendance">${I.check}<span>${esc(tr('a_checkin'))}</span></button>
         <button class="btn" data-act="add">${I.plus}<span>${esc(tr('add'))} ${esc(tr('nav_members'))}</span></button>`
-      : V === 'clinic' ? `<button class="btn" data-go="scan">${I.card}<span>${esc(tr('sc_scan'))}</span></button>
-        <button class="btn ghost" data-go="appointments">${I.cal}<span>${esc(tr('ap_title'))}</span></button>
+      : V === 'clinic' ? `<button class="btn" data-go="appointments">${I.cal}<span>${esc(tr('nav_day'))}</span></button>
         <button class="btn" data-act="add">${I.plus}<span>${esc(tr('add'))} ${esc(tr('nav_patients'))}</span></button>`
       : `<button class="btn ghost" data-go="items">${I.box}<span>${esc(tr('nav_items'))}</span></button>
         <button class="btn" data-act="sell">${I.cash}<span>${esc(tr('nav_sell'))}</span></button>`}
