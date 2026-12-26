@@ -449,7 +449,7 @@
             <td class="num">${esc(dtFull(p.date))}</td>
             <td>${m ? window.SEERA.person(m.name, m.code, m.photo) : '—'}</td>
             <td class="cell-muted">${esc(p.kind || '')}</td>
-            <td><span class="pill neutral">${esc(tr('m_' + (p.methodKey || 'cash')))}</span></td>
+            <td><span class="pill neutral">${esc(E.methodName(p.methodKey || p.method || 'cash'))}</span></td>
             <td class="num cell-muted">${money(p.expected || p.amount)}</td>
             <td class="cell-strong num">${money(p.amount)}${rest ? `<div class="cell-muted neg">${esc(tr('p_remaining'))} ${money(rest)}</div>` : ''}</td>
             <td><div class="row-actions"><button class="btn ghost sm mini" data-print="${p.id}" title="${esc(tr('print'))}">${I.print}</button>
@@ -531,7 +531,7 @@
         <div class="toolbar"><div class="segmented">${['all'].concat(CATS).map((c) => `<button data-cat="${c}" class="${st.cat === c ? 'on' : ''}">${esc(c === 'all' ? tr('all') : tr('x_cat_' + c))}</button>`).join('')}</div></div>
         ${rows.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('date'))}</th><th>${esc(tr('x_category'))}</th><th>${esc(tr('notes'))}</th><th>${esc(tr('method'))}</th><th>${esc(tr('amount'))}</th><th></th></tr></thead><tbody>
           ${rows.slice(0, 80).map((x) => `<tr><td class="num">${esc(dtFull(x.date))}</td><td><span class="pill neutral">${esc(tr('x_cat_' + x.category))}</span></td>
-            <td class="cell-muted">${esc(x.note || '')}</td><td class="cell-muted">${esc(tr('m_' + (x.method || 'cash')))}</td>
+            <td class="cell-muted">${esc(x.note || '')}</td><td class="cell-muted">${esc(E.methodName(x.method || 'cash'))}</td>
             <td class="cell-strong num">${money(x.amount)}</td>
             <td><div class="row-actions"><button class="btn ghost sm mini danger" data-xdel="${x.id}">${I.trash}</button></div></td></tr>`).join('')}
           </tbody></table></div>` : window.SEERA.emptyBox(tr('x_none'), '', 'wallet')}

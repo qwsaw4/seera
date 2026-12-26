@@ -146,7 +146,7 @@
         <div class="spacer"></div><button class="btn ghost" data-exportcsv="invoices">${I.download}<span>${esc(tr('exportCsv'))}</span></button></div>
       <div class="card">${list.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('i_invoice'))}</th><th>${esc(tr('date'))}</th><th>${esc(tr('i_customer'))}</th><th>${esc(tr('method'))}</th><th>${esc(tr('total'))}</th><th></th></tr></thead><tbody>
         ${list.slice(0, 60).map((i) => `<tr><td class="num cell-strong">${esc(i.no)}</td><td class="num">${esc(dtFull(i.date))}</td>
-          <td>${esc(i.customer || '—')}</td><td><span class="pill neutral">${esc(tr('m_' + (i.method || 'cash')))}</span></td>
+          <td>${esc(i.customer || '—')}</td><td><span class="pill neutral">${esc(E.methodName(i.method || 'cash'))}</span></td>
           <td class="cell-strong num">${money(i.total)}</td>
           <td><div class="row-actions"><button class="btn ghost sm mini" data-inv="${i.id}">${I.print}</button></div></td></tr>`).join('')}
         </tbody></table></div>` : window.SEERA.emptyBox(tr('i_no_invoices'), '', 'receipt')}</div>`;
