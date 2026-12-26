@@ -108,6 +108,12 @@
         <button class="btn ghost" data-exportcsv="members">${I.download}<span>${esc(tr('exportCsv'))}</span></button>
         <button class="btn" data-act="add">${I.plus}<span>${esc(tr('e_new'))} ${esc(ENT())}</span></button>
       </div>
+      <div class="card" style="margin-bottom:14px"><div class="card-body" style="display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap">
+        <div class="field" style="flex:1;min-width:220px;margin:0"><label>${esc(tr('cd_claim'))}</label>
+          <input id="cardSerial" placeholder="${esc(tr('cd_claim_ph'))}" autocomplete="off" /></div>
+        <button class="btn ghost" type="button" data-card-claim>${I.card}<span>${esc(tr('cd_claim'))}</span></button>
+        <div class="hint" style="flex-basis:100%">${esc(tr('cd_claim_hint'))}</div>
+      </div></div>
       <div class="card">
         <div class="toolbar">
           <label class="search">${I.search}<input id="mq" value="${esc(st.q)}" placeholder="${esc(tr('e_search_ph'))}" /></label>
@@ -146,8 +152,9 @@
       </div>`;
   }
 
-  function memberModal(id) {
+  function memberModal(id, opts) {
     const d = db(), m = id ? d.members.find((x) => x.id === id) : null;
+    const preSerial = (opts && opts.serial) || '';
     openModal(`
       ${mHead(m ? `${tr('e_edit')} — ${m.name}` : `${tr('e_new')} ${ENT()}`)}
       <div class="modal-body"><form id="mform" novalidate>
@@ -164,7 +171,8 @@
           <div class="field"><label>${esc(tr('method'))}</label><select name="method">${METHODS.map((k) => `<option value="${k}">${esc(tr('m_' + k))}</option>`).join('')}</select></div>
         </div>`}
         <div class="grid-form">
-          <div class="field"><label>${esc(tr('f_code'))}</label><input name="code" value="${esc(m ? m.code || '' : '')}" /></div>
+          <div class="field"><label>${esc(tr('f_code'))}</label><input name="code" value="${esc(m ? m.code || '' : preSerial)}" ${preSerial ? 'readonly' : ''} />
+            ${preSerial ? `<div class="hint">${esc(tr('cd_attached'))}</div>` : ''}</div>
           <div class="field"><label>${esc(tr('f_photo'))}</label>
             <div class="photo-row"><div class="avatar lg" id="phPrev">${m && m.photo ? `<img src="${m.photo}" alt="">` : esc(initials(m ? m.name : '?'))}</div>
             <label class="file-btn">${esc(tr('upload'))}<input type="file" name="photo" accept="image/*" /></label>
@@ -219,6 +227,14 @@
       d.members.push({ id: nid, name, phone, planId: plan.id, start, end, notes: f.notes.value.trim(), code, photo, active: true, frozen: [] });
       if (paid > 0) d.payments.push({ id: 'p' + Date.now().toString().slice(-7), memberId: nid, amount: Math.min(paid, E.priceFor({ planId: plan.id })), expected: E.priceFor({ planId: plan.id }), method: f.method.value, methodKey: f.method.value, date: iso(today()), kind: tr('kindSub') + ' ' + plan.name });
       else d.payments.push({ id: 'p' + Date.now().toString().slice(-7), memberId: nid, amount: 0, expected: E.priceFor({ planId: plan.id }), method: f.method.value, methodKey: f.method.value, date: iso(today()), kind: tr('kindSub') + ' ' + plan.name });
+      const card = E.cardFind(code);
+      if (card && card.status === 'unused') {
+        const r = E.cardClaim(code, nid);
+        if (r.ok) toast(tr('cd_bound') + ' ' + code);
+      } else if (card && card.status !== 'unused') {
+        toast(tr('cd_taken').replace('{who}', (d.members.find((x) => x.id === card.memberId) || {}).name || '—'), true);
+        return;
+      }
       E.log('add', name); toast(tr('e_added'));
     }
     E.save(); closeModal(); window.SEERA.go(window.SEERA.view);

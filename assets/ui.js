@@ -33,6 +33,7 @@
         { id: 'leads', label: 'nav_leads', icon: 'tag' },
         { id: 'risk', label: 'nav_risk', icon: 'alert' },
         { id: 'renewals', label: 'nav_renewals', icon: 'bell' },
+        { id: 'cards', label: 'nav_cards', icon: 'card' },
         { id: 'reports', label: 'nav_reports', icon: 'chart' },
         { id: 'settings', label: 'nav_settings', icon: 'settings' }] }
     ],
@@ -50,6 +51,7 @@
       { group: 'nav_group_setup', items: [
         { id: 'risk', label: 'nav_risk', icon: 'alert' },
         { id: 'renewals', label: 'nav_renewals', icon: 'bell' },
+        { id: 'cards', label: 'nav_cards', icon: 'card' },
         { id: 'reports', label: 'nav_reports', icon: 'chart' },
         { id: 'settings', label: 'nav_settings', icon: 'settings' }] }
     ],

@@ -22,6 +22,31 @@
       E.log('delete', m.name); E.save(); toast(tr('deleted')); window.SEERA.go(window.SEERA.view);
     }],
     ['data-checkin', (v) => M().checkin(v)],
+    ['data-card-gen', (v) => {
+      const made = E.cardGenerate(Number(v) || 50);
+      toast(tr('cd_generated') + ' ' + made.length); window.SEERA.go('cards');
+    }],
+    ['data-card-print', () => {
+      const unused = E.cards().filter((c) => c.status === 'unused').map((c) => c.serial);
+      const all = E.cards().map((c) => c.serial);
+      window.SEERA_CARDS.printSheet(unused.length ? unused : all);
+    }],
+    ['data-card-void', (v) => {
+      if (!confirm(tr('cd_void_confirm'))) return;
+      E.cardVoid(v, tr('cd_void_note')); toast(tr('cd_voided')); window.SEERA.go('cards');
+    }],
+    ['data-card-replace', (v) => {
+      if (!confirm(tr('cd_replace_confirm'))) return;
+      const fresh = E.cardReplace(v);
+      toast(fresh ? tr('cd_replaced') + ' ' + fresh.serial : tr('cd_unknown'), !fresh);
+      window.SEERA.go('cards');
+    }],
+    ['data-card-claim', () => {
+      const el = $('#cardSerial');
+      const val = el ? el.value : '';
+      if (!val) { toast(tr('cd_need_serial'), true); return; }
+      window.SEERA_CARDS.claimModal(val);
+    }],
     ['data-shift-open', () => {
       const el = $('#sh-open');
       const open = el ? Number(String(el.value).replace(/[^0-9.]/g, '')) || 0 : 0;

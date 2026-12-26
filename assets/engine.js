@@ -321,6 +321,72 @@
   const newBetween = (from, to) => db.members.filter((m) => { const d = pd(m.start); return d >= from && d <= to; }).length;
   const deltaPct = (now, prev) => (prev ? Math.round(((now - prev) / prev) * 100) : (now ? 100 : 0));
 
+  /* ---------- pre-printed membership cards ----------
+     Serials are created before any member exists, stored as unused, and bound to a
+     member exactly once. A used serial can never be claimed again. */
+  const CARD_ALPHABET = '23456789ABCDEFGHJKLMNPQRSTUVWXYZ';
+  function cardSerial() {
+    let out = '';
+    for (let i = 0; i < 6; i++) out += CARD_ALPHABET[Math.floor(Math.random() * CARD_ALPHABET.length)];
+    return (APP.codePrefix || 'SR') + '-' + out;
+  }
+  function cards() { db.cards = db.cards || []; return db.cards; }
+  function cardFind(serial) {
+    const key = String(serial || '').trim().toUpperCase();
+    return cards().find((c) => String(c.serial || '').toUpperCase() === key) || null;
+  }
+  function cardGenerate(n) {
+    const count = Math.max(1, Math.min(500, Number(n) || 50));
+    const made = [];
+    for (let i = 0; i < count; i++) {
+      let serial = cardSerial(), guard = 0;
+      while (cardFind(serial) && guard++ < 20) serial = cardSerial();
+      const c = { serial, status: 'unused', memberId: '', issuedAt: new Date().toISOString(), usedAt: '', note: '' };
+      cards().push(c); made.push(c);
+    }
+    log('cards-generate', String(count)); save();
+    return made;
+  }
+  function cardClaim(serial, memberId) {
+    const c = cardFind(serial);
+    if (!c) return { ok: false, why: 'unknown' };
+    if (c.status !== 'unused') return { ok: false, why: c.status, card: c, holder: db.members.find((m) => m.id === c.memberId) || null };
+    const m = db.members.find((x) => x.id === memberId);
+    if (!m) return { ok: false, why: 'nomember' };
+    c.status = 'used'; c.memberId = memberId; c.usedAt = new Date().toISOString();
+    m.code = c.serial;
+    log('card-claim', c.serial + ' -> ' + m.name); save();
+    return { ok: true, card: c };
+  }
+  function cardVoid(serial, why) {
+    const c = cardFind(serial);
+    if (!c) return null;
+    c.status = 'void'; c.note = why || '';
+    log('card-void', c.serial); save();
+    return c;
+  }
+  function cardReplace(serial) {
+    const c = cardFind(serial);
+    if (!c) return null;
+    const fresh = cardGenerate(1)[0];
+    fresh.status = c.status === 'used' ? 'used' : 'unused';
+    fresh.memberId = c.memberId; fresh.usedAt = c.usedAt;
+    const m = db.members.find((x) => x.id === c.memberId);
+    if (m) m.code = fresh.serial;
+    c.status = 'replaced'; c.note = '→ ' + fresh.serial;
+    log('card-replace', c.serial + ' → ' + fresh.serial); save();
+    return fresh;
+  }
+  function cardStats() {
+    const list = cards();
+    return {
+      total: list.length,
+      unused: list.filter((c) => c.status === 'unused').length,
+      used: list.filter((c) => c.status === 'used').length,
+      void: list.filter((c) => c.status === 'void' || c.status === 'replaced').length
+    };
+  }
+
   /* ---------- entry control, inside-now, cash shift ---------- */
   function blockReason(m) {
     if (!m) return null;
@@ -740,6 +806,7 @@
     planOf, statusOf, STATUS, statusText, paidOf, dueOf, debtors, debtTotal, overdueTotal, unpaidUpcoming, priceFor, agingOf, atRisk,
     riskOf, riskList, riskCount, riskModel, learnChurn, RISK_FACTOR_KEYS,
     blockReason, insideNow, todayRow, checkOut, shiftToday, shiftSave, shiftMine, shiftCreate, shiftTotals, shiftClose,
+    cards, cardFind, cardGenerate, cardClaim, cardVoid, cardReplace, cardStats,
     get DB() { return db; },
     revenueBetween, expensesBetween, attendOn, activeCount, expiringCount, newBetween, deltaPct,
     CUR, APP, KIND, AUTH, curCfg
