@@ -6,7 +6,7 @@ Continue after batch 1 in the same order, two minutes apart.
 
 To: hello@aljawharadental.com
 
-Subject: برنامج إدارة عيادة لـ Al Jawhara Dental
+Subject: برنامج إدارة عيادة — Al Jawhara Dental
 
 ```
 مساء الخير،
@@ -21,7 +21,7 @@ Subject: برنامج إدارة عيادة لـ Al Jawhara Dental
 
 To: info@lilacclinic.com
 
-Subject: برنامج إدارة عيادة لـ Lilac Clinic
+Subject: برنامج إدارة عيادة — Lilac Clinic
 
 ```
 مساء الخير،
@@ -36,7 +36,7 @@ Subject: برنامج إدارة عيادة لـ Lilac Clinic
 
 To: info@royal.dental
 
-Subject: برنامج إدارة عيادة لـ Royal Dental
+Subject: برنامج إدارة عيادة — Royal Dental
 
 ```
 مساء الخير،
@@ -51,7 +51,7 @@ Subject: برنامج إدارة عيادة لـ Royal Dental
 
 To: info@changemeclinic.net
 
-Subject: برنامج إدارة عيادة لـ Change Me Clinic
+Subject: برنامج إدارة عيادة — Change Me Clinic
 
 ```
 مساء الخير،
@@ -66,7 +66,7 @@ Subject: برنامج إدارة عيادة لـ Change Me Clinic
 
 To: info@diamondaesthetics.com.eg
 
-Subject: برنامج إدارة عيادة لـ Diamond Aesthetics
+Subject: برنامج إدارة عيادة — Diamond Aesthetics
 
 ```
 مساء الخير،
@@ -81,7 +81,7 @@ Subject: برنامج إدارة عيادة لـ Diamond Aesthetics
 
 To: secretary@sadekclinics.com
 
-Subject: برنامج إدارة عيادة لـ Sadek Clinics
+Subject: برنامج إدارة عيادة — Sadek Clinics
 
 ```
 مساء الخير،
@@ -96,7 +96,7 @@ Subject: برنامج إدارة عيادة لـ Sadek Clinics
 
 To: info@mabella-clinics.com
 
-Subject: برنامج إدارة عيادة لـ Mabella Clinics
+Subject: برنامج إدارة عيادة — Mabella Clinics
 
 ```
 مساء الخير،
@@ -111,7 +111,7 @@ Subject: برنامج إدارة عيادة لـ Mabella Clinics
 
 To: info@myacafecairo.com
 
-Subject: منيو إلكتروني لـ Mya Cafe
+Subject: منيو إلكتروني — Mya Cafe
 
 ```
 مساء الخير،
@@ -126,7 +126,7 @@ Subject: منيو إلكتروني لـ Mya Cafe
 
 To: info@saudikaeif.com
 
-Subject: منيو إلكتروني لـ Saudi Kaeif
+Subject: منيو إلكتروني — Saudi Kaeif
 
 ```
 مساء الخير،
@@ -141,7 +141,7 @@ Subject: منيو إلكتروني لـ Saudi Kaeif
 
 To: info@caffeeegy.com
 
-Subject: منيو إلكتروني لـ Caffee Egypt
+Subject: منيو إلكتروني — Caffee Egypt
 
 ```
 مساء الخير،
@@ -156,7 +156,7 @@ Subject: منيو إلكتروني لـ Caffee Egypt
 
 To: info@seelaz.com
 
-Subject: منيو إلكتروني لـ Seelaz
+Subject: منيو إلكتروني — Seelaz
 
 ```
 مساء الخير،
@@ -171,7 +171,7 @@ Subject: منيو إلكتروني لـ Seelaz
 
 To: info@mocacoffee.net
 
-Subject: منيو إلكتروني لـ Moca Coffee
+Subject: منيو إلكتروني — Moca Coffee
 
 ```
 مساء الخير،
@@ -186,7 +186,7 @@ Subject: منيو إلكتروني لـ Moca Coffee
 
 To: info@purocoffee.shop
 
-Subject: منيو إلكتروني لـ Puro Coffee
+Subject: منيو إلكتروني — Puro Coffee
 
 ```
 مساء الخير،
@@ -201,7 +201,7 @@ Subject: منيو إلكتروني لـ Puro Coffee
 
 To: info@alhallabeg.com
 
-Subject: منيو إلكتروني لـ Al Hallab Egypt
+Subject: منيو إلكتروني — Al Hallab Egypt
 
 ```
 مساء الخير،
@@ -216,7 +216,7 @@ Subject: منيو إلكتروني لـ Al Hallab Egypt
 
 To: hello@bonalqahera.com
 
-Subject: منيو إلكتروني لـ Bonalqahera
+Subject: منيو إلكتروني — Bonalqahera
 
 ```
 مساء الخير،

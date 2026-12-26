@@ -6,7 +6,7 @@ Send in this order, two minutes apart, from abdelrahman086r@gmail.com. Bodies ar
 
 To: info@thepowerhouseeg.com
 
-Subject: برنامج إدارة جيم لـ Powerhouse Egypt
+Subject: برنامج إدارة جيم — Powerhouse Egypt
 
 ```
 مساء الخير،
@@ -21,7 +21,7 @@ Subject: برنامج إدارة جيم لـ Powerhouse Egypt
 
 To: info@ksc-club.com
 
-Subject: برنامج إدارة جيم لـ KSC Club
+Subject: برنامج إدارة جيم — KSC Club
 
 ```
 مساء الخير،
@@ -36,7 +36,7 @@ Subject: برنامج إدارة جيم لـ KSC Club
 
 To: Info@ignitegypt.com
 
-Subject: برنامج إدارة جيم لـ Ignite Gym
+Subject: برنامج إدارة جيم — Ignite Gym
 
 ```
 مساء الخير،
@@ -51,7 +51,7 @@ Subject: برنامج إدارة جيم لـ Ignite Gym
 
 To: info@fitness-factory.org
 
-Subject: برنامج إدارة جيم لـ Fitness Factory
+Subject: برنامج إدارة جيم — Fitness Factory
 
 ```
 مساء الخير،
@@ -66,7 +66,7 @@ Subject: برنامج إدارة جيم لـ Fitness Factory
 
 To: fclubegypt@gmail.com
 
-Subject: برنامج إدارة جيم لـ F Club
+Subject: برنامج إدارة جيم — F Club
 
 ```
 مساء الخير،
@@ -81,7 +81,7 @@ Subject: برنامج إدارة جيم لـ F Club
 
 To: info@tdc-eg.com
 
-Subject: برنامج إدارة عيادة لـ TDC
+Subject: برنامج إدارة عيادة — TDC
 
 ```
 مساء الخير،
@@ -96,7 +96,7 @@ Subject: برنامج إدارة عيادة لـ TDC
 
 To: info@cityasnan.com
 
-Subject: برنامج إدارة عيادة لـ City Asnan
+Subject: برنامج إدارة عيادة — City Asnan
 
 ```
 مساء الخير،
@@ -111,7 +111,7 @@ Subject: برنامج إدارة عيادة لـ City Asnan
 
 To: info@dental360eg.com
 
-Subject: برنامج إدارة عيادة لـ Dental 360
+Subject: برنامج إدارة عيادة — Dental 360
 
 ```
 مساء الخير،
@@ -126,7 +126,7 @@ Subject: برنامج إدارة عيادة لـ Dental 360
 
 To: info@brightandwhiteclinic.com
 
-Subject: برنامج إدارة عيادة لـ Bright and White
+Subject: برنامج إدارة عيادة — Bright and White
 
 ```
 مساء الخير،
@@ -141,7 +141,7 @@ Subject: برنامج إدارة عيادة لـ Bright and White
 
 To: info@dentalcareegypt.com
 
-Subject: برنامج إدارة عيادة لـ Dental Care Egypt
+Subject: برنامج إدارة عيادة — Dental Care Egypt
 
 ```
 مساء الخير،
@@ -156,7 +156,7 @@ Subject: برنامج إدارة عيادة لـ Dental Care Egypt
 
 To: info@qdccenters.com
 
-Subject: برنامج إدارة عيادة لـ QDC Centers
+Subject: برنامج إدارة عيادة — QDC Centers
 
 ```
 مساء الخير،
@@ -171,7 +171,7 @@ Subject: برنامج إدارة عيادة لـ QDC Centers
 
 To: info@dentalcdc.com
 
-Subject: برنامج إدارة عيادة لـ Dental CDC
+Subject: برنامج إدارة عيادة — Dental CDC
 
 ```
 مساء الخير،
@@ -186,7 +186,7 @@ Subject: برنامج إدارة عيادة لـ Dental CDC
 
 To: info@degladentalclinic.com
 
-Subject: برنامج إدارة عيادة لـ Degla Dental Clinic
+Subject: برنامج إدارة عيادة — Degla Dental Clinic
 
 ```
 مساء الخير،
@@ -201,7 +201,7 @@ Subject: برنامج إدارة عيادة لـ Degla Dental Clinic
 
 To: info@perfectsmileegypt.com
 
-Subject: برنامج إدارة عيادة لـ Perfect Smile Egypt
+Subject: برنامج إدارة عيادة — Perfect Smile Egypt
 
 ```
 مساء الخير،
@@ -216,7 +216,7 @@ Subject: برنامج إدارة عيادة لـ Perfect Smile Egypt
 
 To: info@confidentsmiledc.com
 
-Subject: برنامج إدارة عيادة لـ Smile Confident
+Subject: برنامج إدارة عيادة — Smile Confident
 
 ```
 مساء الخير،
