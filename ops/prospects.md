@@ -94,3 +94,15 @@ Every address below was read from the business's own site today. None of them ha
 
 ### Follow-up
 - ops/followup.md holds the 48-hour follow-up in Arabic and English. One follow-up per business, never more; skipped for anyone who replied, declined or bounced.
+
+### Batch B - added after further verification
+
+| Address | Business | Country | Type | Lang | Source page |
+|---|---|---|---|---|---|
+| ssc@smashmgmt.com | Smash Sporting Club (fitness centre) | EG | club | AR | smashsportingclub.com/ssc-fitness-center/ |
+| info@ksc-club.com | KSC Club | KW | club | AR | ksc-club.com/ar/ladies-gym-spa/ |
+
+### Checked and rejected (no usable published address)
+- goldsgymegypt.com - the contact page is an unedited store template (info@yourstore.com); do not use the address it shows.
+- spaceclubegypt.com, movegymfitness.com, fitworldegypt.com, strike-gym.com - no email published, form or social only.
+- fitnessfirstme.com (KW) - no email on the contact page.
