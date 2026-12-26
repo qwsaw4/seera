@@ -1,6 +1,27 @@
 {
-  "default": "ar-eg",
-  "fallbacks": { "ar-eg": ["ar"], "ar-iq": ["ar"], "ar": ["en"], "fr": ["en"], "en": [] },
-  "ship": ["ar-eg", "en"],
-  "pending": ["ar-iq", "ar", "fr"]
+ "default": "ar-eg",
+ "fallbacks": {
+  "ar-eg": [
+   "ar"
+  ],
+  "ar-iq": [
+   "ar"
+  ],
+  "ar": [
+   "en"
+  ],
+  "fr": [
+   "en"
+  ],
+  "en": []
+ },
+ "ship": [
+  "ar-eg",
+  "ar-iq",
+  "en"
+ ],
+ "pending": [
+  "ar",
+  "fr"
+ ]
 }
