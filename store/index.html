@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مخزون وفواتير — نسخة تجريبية</title>
+<style>
+:root{--ink:#0c1116;--muted:#61707e;--line:#e3e8ee;--bg:#f5f7f9;--card:#fff;--accent:#b45309;--accent-soft:#fef3c7;
+--bad:#b91c1c;--bad-soft:#fee2e2;--ok:#15803d;--ok-soft:#dcfce7;--r:14px;
+--font:"Segoe UI","Noto Sans Arabic",Tahoma,system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.7;font-size:15px}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.hwrap{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:18px}.brand span{color:var(--accent)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-inline-start:auto}
+.tab{border:1px solid var(--line);background:#fff;padding:7px 13px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer;color:var(--muted)}
+.tab.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+main{max-width:1180px;margin:0 auto;padding:18px 16px 70px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:760px){.grid{grid-template-columns:repeat(4,1fr)}}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
+.stat b{display:block;font-size:26px;line-height:1.2}.stat span{color:var(--muted);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin-top:14px}
+.card h2{margin:0 0 12px;font-size:16px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+input,select,button{font:inherit}
+input,select{padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:#fff;color:inherit;min-width:0}
+input:focus,select:focus{outline:2px solid var(--accent-soft);border-color:var(--accent)}
+button{background:var(--accent);color:#fff;border:1px solid var(--accent);padding:9px 15px;border-radius:10px;cursor:pointer;font-weight:700}
+button.ghost{background:#fff;color:var(--ink);border-color:var(--line);font-weight:600}
+button.sm{padding:5px 10px;font-size:13px;border-radius:8px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:start;padding:10px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{color:var(--muted);font-size:12.5px;font-weight:700}tr:last-child td{border-bottom:0}
+.pill{display:inline-block;font-size:12px;padding:2px 9px;border-radius:999px;font-weight:700}
+.p-ok{background:var(--ok-soft);color:var(--ok)}.p-bad{background:var(--bad-soft);color:var(--bad)}
+.empty{color:var(--muted);padding:18px 0;text-align:center}
+.hide{display:none}
+.dialog{position:fixed;inset:0;background:rgba(12,17,22,.45);display:none;place-items:center;padding:16px;z-index:50}
+.dialog.on{display:grid}
+.sheet{background:#fff;border-radius:16px;padding:20px;width:min(560px,100%);max-height:90vh;overflow:auto}
+.sheet h3{margin:0 0 14px;font-size:17px}
+label{display:block;font-size:13px;color:var(--muted);margin:10px 0 4px}
+label input,label select{width:100%}
+.demo-note{background:#fff8e6;border:1px solid #f2dfae;color:#7c5a12;padding:9px 13px;border-radius:12px;font-size:13px;margin-bottom:14px}
+.demo-note a{color:#7c5a12}
+.toast{position:fixed;inset-inline:0;bottom:18px;margin:auto;width:max-content;background:var(--ink);color:#fff;padding:9px 16px;border-radius:999px;font-size:14px;opacity:0;transition:.25s;pointer-events:none}
+.toast.on{opacity:1}
+</style>
+</head>
+<body>
+<header><div class="hwrap">
+  <div class="brand">مخزون <span>وفواتير</span></div>
+  <div class="tabs">
+    <button class="tab on" data-view="dash">الرئيسية</button>
+    <button class="tab" data-view="sell">فاتورة جديدة</button>
+    <button class="tab" data-view="items">الأصناف</button>
+    <button class="tab" data-view="invoices">الفواتير</button>
+    <button class="tab" data-view="settings">الإعدادات</button>
+  </div>
+</div></header>
+<main>
+  <div class="demo-note">نسخة تجريبية تعمل بالكامل على جهازك — البيانات في المتصفح فقط. اطلب نسخة باسم محلك من <a href="../index.html">سيرة</a>.</div>
+
+  <section id="view-dash">
+    <div class="grid" id="stats"></div>
+    <div class="card"><h2>أصناف قربت تخلص</h2><div id="low"></div></div>
+    <div class="card"><h2>آخر الفواتير</h2><div id="recent"></div></div>
+  </section>
+
+  <section id="view-sell" class="hide">
+    <div class="card">
+      <h2>فاتورة جديدة</h2>
+      <div class="row" style="margin-bottom:12px">
+        <select id="pickItem" style="flex:1;min-width:220px"></select>
+        <input id="pickQty" type="number" value="1" min="1" style="width:90px">
+        <button id="addLine">إضافة</button>
+      </div>
+      <div id="lines"></div>
+      <div class="row" style="margin-top:12px;justify-content:space-between">
+        <div><b>الإجمالي: <span id="total">0 ج</span></b></div>
+        <div class="row"><input id="custName" placeholder="اسم العميل (اختياري)" style="width:200px"><button id="saveInvoice">حفظ الفاتورة</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="view-items" class="hide">
+    <div class="card">
+      <div class="row" style="margin-bottom:12px">
+        <input id="iSearch" placeholder="ابحث بالاسم" style="flex:1;min-width:200px">
+        <button id="addItem">صنف جديد</button>
+      </div>
+      <div id="itemList"></div>
+    </div>
+  </section>
+
+  <section id="view-invoices" class="hide">
+    <div class="card"><h2>الفواتير</h2><div id="invList"></div></div>
+  </section>
+
+  <section id="view-settings" class="hide">
+    <div class="card">
+      <h2>بيانات المحل</h2>
+      <label>اسم المحل<input id="storeName"></label>
+      <label>التليفون<input id="storePhone"></label>
+      <div class="row" style="margin-top:14px"><button id="saveStore">حفظ</button></div>
+    </div>
+    <div class="card"><h2>النسخ الاحتياطي</h2>
+      <div class="row"><button class="ghost" id="exportBtn">تصدير نسخة</button><button class="ghost" id="importBtn">استيراد نسخة</button><input type="file" id="importFile" accept="application/json" style="display:none"></div>
+    </div>
+    <div class="card"><h2>إعادة تعيين البيانات</h2><div class="row"><button class="ghost" id="resetBtn">استعادة البيانات التجريبية</button></div></div>
+  </section>
+</main>
+<div class="dialog" id="dlg"><div class="sheet" id="sheet"></div></div>
+<div class="toast" id="toast"></div>
+<script>
+const KEY='seera_store_v1';
+const todayISO=()=>new Date().toISOString().slice(0,10);
+const money=n=>Number(n||0).toLocaleString('ar-EG')+' ج';
+const fmt=iso=>iso?iso.split('-').reverse().join('/'):'—';
+function seed(){
+  const t=todayISO();
+  const items=[
+    {id:'it1',name:'شامبو ٤٠٠ مل',cost:45,price:70,stock:24,min:6},
+    {id:'it2',name:'صابون جليسرين',cost:12,price:20,stock:60,min:10},
+    {id:'it3',name:'كريم مرطب',cost:60,price:95,stock:4,min:5},
+    {id:'it4',name:'معجون أسنان',cost:18,price:30,stock:31,min:8},
+    {id:'it5',name:'زيت شعر',cost:55,price:85,stock:2,min:4}
+  ];
+  const invoices=[
+    {id:'in1',no:1,date:t,customer:'عميل نقدي',lines:[{itemId:'it1',qty:2,price:70},{itemId:'it4',qty:1,price:30}],total:170},
+    {id:'in2',no:2,date:t,customer:'م. سيد',lines:[{itemId:'it2',qty:5,price:20}],total:100}
+  ];
+  return {store:{name:'محل النور',phone:'01000000000'},items,invoices,nextNo:3};
+}
+let db=load(),draft=[];
+function load(){try{const r=localStorage.getItem(KEY);if(r)return JSON.parse(r)}catch(e){}return seed()}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){toast('المتصفح مش بيسمح بالحفظ')}}
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1800)}
+const item=id=>db.items.find(i=>i.id===id)||{name:'—',price:0};
+function table(head,rows){return `<div style="overflow:auto"><table><thead><tr>${head.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`}
+
+function renderDash(){
+  const t=todayISO(), m=t.slice(0,7);
+  const sales=db.invoices.filter(i=>i.date.startsWith(m)).reduce((s,i)=>s+Number(i.total),0);
+  const low=db.items.filter(i=>i.stock<=i.min);
+  const stockValue=db.items.reduce((s,i)=>s+i.stock*i.cost,0);
+  document.getElementById('stats').innerHTML=[[money(sales),'مبيعات الشهر'],[db.invoices.filter(i=>i.date.startsWith(m)).length,'فواتير الشهر'],[low.length,'أصناف قربت تخلص'],[money(stockValue),'قيمة المخزون']]
+    .map(([b,s])=>`<div class="stat"><b>${b}</b><span>${s}</span></div>`).join('');
+  document.getElementById('low').innerHTML=low.length?table(['الصنف','المتبقي','الحد الأدنى',''],
+    low.map(i=>[i.name,i.stock,i.min,`<button class="sm" onclick="restock('${i.id}')">توريد</button>`])):'<div class="empty">المخزون تمام</div>';
+  const recent=[...db.invoices].sort((a,b)=>b.no-a.no).slice(0,5);
+  document.getElementById('recent').innerHTML=recent.length?table(['رقم','التاريخ','العميل','الإجمالي'],
+    recent.map(i=>['#'+i.no,fmt(i.date),i.customer||'—',money(i.total)])):'<div class="empty">مفيش فواتير</div>';
+}
+function renderSell(){
+  const sel=document.getElementById('pickItem');
+  sel.innerHTML=db.items.map(i=>`<option value="${i.id}">${i.name} — ${money(i.price)} (متاح ${i.stock})</option>`).join('');
+  const rows=draft.map((l,idx)=>[item(l.itemId).name,l.qty,money(l.price*l.qty),`<button class="sm ghost" onclick="rmLine(${idx})">حذف</button>`]);
+  document.getElementById('lines').innerHTML=draft.length?table(['الصنف','الكمية','الإجمالي',''],rows):'<div class="empty">ضيف أصناف للفاتورة</div>';
+  document.getElementById('total').textContent=money(draft.reduce((s,l)=>s+l.price*l.qty,0));
+}
+function renderItems(){
+  const q=(document.getElementById('iSearch').value||'').trim();
+  const list=db.items.filter(i=>!q||i.name.includes(q));
+  document.getElementById('itemList').innerHTML=list.length?table(['الصنف','التكلفة','السعر','المخزون',''],
+    list.map(i=>[i.name,money(i.cost),money(i.price),`<span class="pill ${i.stock<=i.min?'p-bad':'p-ok'}">${i.stock}</span>`,`<button class="sm ghost" onclick="editItem('${i.id}')">تعديل</button>`])):'<div class="empty">مفيش أصناف</div>';
+}
+function renderInvoices(){
+  document.getElementById('invList').innerHTML=db.invoices.length?table(['رقم','التاريخ','العميل','عدد الأصناف','الإجمالي'],
+    [...db.invoices].sort((a,b)=>b.no-a.no).map(i=>['#'+i.no,fmt(i.date),i.customer||'—',i.lines.length,money(i.total)])):'<div class="empty">مفيش فواتير</div>';
+}
+function renderSettings(){
+  document.getElementById('storeName').value=db.store.name;
+  document.getElementById('storePhone').value=db.store.phone;
+}
+const dlg=document.getElementById('dlg'),sheet=document.getElementById('sheet');
+function closeDlg(){dlg.classList.remove('on')}
+dlg.addEventListener('click',e=>{if(e.target===dlg)closeDlg()});
+window.closeDlg=closeDlg;
+window.rmLine=i=>{draft.splice(i,1);renderSell()};
+window.restock=id=>{
+  const it=item(id);
+  sheet.innerHTML=`<h3>توريد — ${it.name}</h3><label>الكمية المضافة<input id="r_qty" type="number" value="10"></label>
+  <div class="row" style="margin-top:16px"><button id="r_save">إضافة للمخزون</button><button class="ghost" onclick="closeDlg()">إلغاء</button></div>`;
+  dlg.classList.add('on');
+  document.getElementById('r_save').onclick=()=>{
+    const q=Number(document.getElementById('r_qty').value)||0;
+    const itm=db.items.find(x=>x.id===id); itm.stock+=q; save();closeDlg();renderAll();toast('تم التوريد');
+  };
+};
+function itemForm(it){
+  const isNew=!it; it=it||{id:'',name:'',cost:0,price:0,stock:0,min:5};
+  sheet.innerHTML=`<h3>${isNew?'صنف جديد':'تعديل صنف'}</h3>
+    <label>الاسم<input id="i_name" value="${it.name||''}"></label>
+    <label>التكلفة<input id="i_cost" type="number" value="${it.cost||0}"></label>
+    <label>سعر البيع<input id="i_price" type="number" value="${it.price||0}"></label>
+    <label>المخزون<input id="i_stock" type="number" value="${it.stock||0}"></label>
+    <label>الحد الأدنى للتنبيه<input id="i_min" type="number" value="${it.min||5}"></label>
+    <div class="row" style="margin-top:16px"><button id="i_save">حفظ</button><button class="ghost" onclick="closeDlg()">إلغاء</button></div>`;
+  dlg.classList.add('on');
+  document.getElementById('i_save').onclick=()=>{
+    const name=document.getElementById('i_name').value.trim();
+    if(!name){toast('اكتب اسم الصنف');return}
+    const o={name,cost:Number(document.getElementById('i_cost').value)||0,price:Number(document.getElementById('i_price').value)||0,
+      stock:Number(document.getElementById('i_stock').value)||0,min:Number(document.getElementById('i_min').value)||0};
+    if(isNew){db.items.push(Object.assign({id:'it'+Date.now()},o))}else{Object.assign(db.items.find(x=>x.id===it.id),o)}
+    save();closeDlg();renderAll();toast('تم الحفظ');
+  };
+}
+window.editItem=id=>itemForm(db.items.find(i=>i.id===id));
+document.getElementById('addItem').onclick=()=>itemForm(null);
+document.getElementById('iSearch').oninput=renderItems;
+document.getElementById('addLine').onclick=()=>{
+  const itemId=document.getElementById('pickItem').value;
+  const qty=Number(document.getElementById('pickQty').value)||1;
+  const it=db.items.find(i=>i.id===itemId);
+  if(!it) return;
+  if(qty>it.stock){toast('الكمية أكبر من المخزون المتاح');return}
+  draft.push({itemId,qty,price:it.price}); renderSell();
+};
+document.getElementById('saveInvoice').onclick=()=>{
+  if(!draft.length){toast('الفاتورة فاضية');return}
+  const total=draft.reduce((s,l)=>s+l.price*l.qty,0);
+  draft.forEach(l=>{const it=db.items.find(i=>i.id===l.itemId); if(it) it.stock-=l.qty});
+  db.invoices.push({id:'in'+Date.now(),no:db.nextNo++,date:todayISO(),customer:document.getElementById('custName').value.trim(),lines:draft.slice(),total});
+  draft=[];document.getElementById('custName').value='';save();renderAll();toast('تم حفظ الفاتورة');
+};
+document.getElementById('saveStore').onclick=()=>{db.store.name=document.getElementById('storeName').value;db.store.phone=document.getElementById('storePhone').value;save();toast('تم الحفظ')};
+document.getElementById('exportBtn').onclick=()=>{const b=new Blob([JSON.stringify(db,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='store-backup-'+todayISO()+'.json';a.click()};
+document.getElementById('importBtn').onclick=()=>document.getElementById('importFile').click();
+document.getElementById('importFile').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{db=JSON.parse(r.result);save();renderAll();toast('تم الاستيراد')}catch(err){toast('الملف مش صالح')}};r.readAsText(f)};
+document.getElementById('resetBtn').onclick=()=>{db=seed();draft=[];save();renderAll();toast('تم استرجاع البيانات')};
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x===b));
+  ['dash','sell','items','invoices','settings'].forEach(v=>document.getElementById('view-'+v).classList.toggle('hide',v!==b.dataset.view));
+  ({dash:renderDash,sell:renderSell,items:renderItems,invoices:renderInvoices,settings:renderSettings})[b.dataset.view]();
+});
+function renderAll(){renderDash();renderSell();renderItems();renderInvoices();renderSettings()}
+renderAll();
+</script>
+</body>
+</html>
