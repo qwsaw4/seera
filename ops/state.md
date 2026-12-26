@@ -47,3 +47,10 @@ Current state:
 - Profile photo uploaded and served by Fiverr's CDN.
 - Account email is still abdullahm1140@tempe-mail.online and country still US: /settings, /settings/profile, /settings/security and /settings/personal_info all redirect to a marketplace shell, so the email/country change still has no reachable screen. Next routes to try: the account menu inside the seller dashboard, or a support ticket asking Fiverr to set country Egypt and the business email.
 - Techniques that worked and should be reused: set a hidden file input by DOM (DataTransfer + input/change events); fill/select Fiverr controls by clicking the ref of the actual control, not the text label, and read document.body.innerText for "You need to add ..." to find the real blocking field.
+
+## Gig one draft (26 Dec ~21:03) - saved, not published
+- Wizard URL: /users/abdullah_seera/manage_gigs/new?wizard=0&tab=general, step 1 of 6 (Overview, Pricing, Description & FAQ, Requirements, Gallery, Publish).
+- Gig title SET and SAVED: "I will build a one-page portfolio website in 24 hours" (56 chars, within the 80 limit).
+- Still to fill on step 1: category + subcategory (custom comboboxes; the label span does not open them, click the combobox control itself), search tags, positive keywords. Then steps 2-6.
+- Copy and images ready: business/fiverr-gig.md, gig-img/site.png, site-mobile.png, gym.png, gym-mobile.png, avatar-seera.png.
+- Fiverr uses its newer AI-assisted flow on step 1: a free-text box that can auto-generate title, category and tags. Set the title by hand instead; a generated one tends to promise things we cannot hold.
