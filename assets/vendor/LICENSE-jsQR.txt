@@ -1,0 +1,4 @@
+jsQR 1.4.0 — https://github.com/cozmo/jsQR
+MIT License. Copyright (c) 2016 Cosmo Wolfe.
+Vendored as the QR decoder used when the browser has no BarcodeDetector, so scanning works offline
+and in every Chrome/Edge/Firefox build.

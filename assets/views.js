@@ -104,6 +104,7 @@
         <div><h2 class="page-title">${esc(ENT())}</h2>
           <div class="page-sub">${rows.length} ${esc(ENT())} · ${E.expiringCount()} ${esc(tr('status_expiring'))} · ${db().members.filter(pastDue).length} ${esc(tr('b_overdue'))} · ${db().members.filter((m) => E.dueOf(m.id) > 0 && !pastDue(m)).length} ${esc(tr('unpaid_rest'))}</div></div>
         <div class="spacer"></div>
+        <button class="btn" data-go="scan">${I.card}<span>${esc(tr('sc_scan'))}</span></button>
         <button class="btn ghost" data-exportcsv="members">${I.download}<span>${esc(tr('exportCsv'))}</span></button>
         <button class="btn" data-act="add">${I.plus}<span>${esc(tr('e_new'))} ${esc(ENT())}</span></button>
       </div>

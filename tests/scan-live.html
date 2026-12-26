@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>scan-live</title>
+<link rel="stylesheet" href="../assets/engine.css"></head><body><div id="app"></div>
+<script src="../assets/i18n.js"></script>
+<script>
+try { for (const k of Object.keys(localStorage)) if (k.indexOf('seera:') === 0) localStorage.removeItem(k); } catch (e) {}
+window.APP = { kind:'gym', lang:'ar', codePrefix:'GM', user:'أحمد المصري', defaultName:'جيم النخبة', currency:'ج.م',
+  plans:[{id:'m',name:'شهر واحد',months:1,price:400}],
+  seed:{ names:['أحمد سيد','كريم فتحي','محمود عبد الله'], methods:['كاش'] } };
+</script>
+<script src="../assets/engine.js"></script>
+<script src="../assets/ui.js"></script>
+<script src="../assets/views.js"></script>
+<script src="../assets/views2.js"></script>
+<script src="../assets/views3.js"></script>
+<script src="../assets/views4.js"></script>
+<script src="../assets/bind.js"></script>
+<script src="../assets/vendor/qrcode.min.js"></script>
+<script src="../assets/vendor/jsQR.js"></script>
+<script src="../assets/qr.js"></script>
+<script>
+(function () {
+  const log = [];
+  const E = window.SeeraEngine;
+  window.SEERA_SHELL(); window.SEERA_INIT();
+  const target = E.db.members[0];
+  const today = E.iso(new Date());
+  E.db.attendance = E.db.attendance.filter((a) => !(a.memberId === target.id && a.date === today));
+  E.save();
+  const before = E.db.attendance.filter((a) => a.date === today).length;
+  window.SEERA.go('scan');
+  setTimeout(() => {
+    const inp = document.getElementById('scanCode'), go = document.getElementById('scanGo');
+    if (inp && go) { inp.value = target.code; go.click(); }
+    const start = document.getElementById('camStart');
+    if (start) setTimeout(() => start.click(), 400);
+    let tries = 0;
+    const timer = setInterval(() => {
+      tries++;
+      const now = E.db.attendance.filter((a) => a.date === today);
+      const hit = now.find((a) => a.memberId === target.id);
+      if (hit || tries > 40) {
+        clearInterval(timer);
+        log.push('member=' + target.name + ' code=' + target.code);
+        log.push('todayBefore=' + before + ' after=' + now.length);
+        log.push('checkedIn=' + (hit ? ('YES via ' + (hit.via || 'qr') + ' at ' + hit.time) : 'NO'));
+        const pre = document.createElement('pre'); pre.id = 'res';
+        pre.textContent = 'RESULT ' + log.join(' | ');
+        document.body.appendChild(pre);
+      }
+    }, 250);
+  }, 700);
+})();
+</script></body></html>

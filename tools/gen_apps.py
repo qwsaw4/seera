@@ -54,6 +54,7 @@ window.addEventListener('error', function (e) { window.__errs.push((e.message ||
 <script src="../assets/views4.js?v=__VER__"></script>
 <script src="../assets/bind.js?v=__VER__"></script>
 <script src="../assets/vendor/qrcode.min.js?v=__VER__"></script>
+<script src="../assets/vendor/jsQR.js?v=__VER__"></script>
 <script src="../assets/qr.js?v=__VER__"></script>
 <script>
 (function () {

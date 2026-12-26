@@ -97,14 +97,32 @@
       } catch (e) { toast(tr('sc_nocam'), true); return; }
       v.srcObject = stream; v.play();
       if (idle) idle.hidden = true;
-      if (!('BarcodeDetector' in window)) { toast(tr('sc_nodetector'), true); return; }
-      const det = new window.BarcodeDetector({ formats: ['qr_code'] });
+      const hasNative = ('BarcodeDetector' in window);
+      const det = hasNative ? new window.BarcodeDetector({ formats: ['qr_code'] }) : null;
+      if (!det && !window.jsQR) { toast(tr('sc_nodetector'), true); return; }
+      const cv = document.createElement('canvas');
+      const cx = cv.getContext('2d', { willReadFrequently: true });
+      let last = 0;
       const tick = async () => {
         if (!stream) return;
+        let code = null;
         try {
-          const codes = await det.detect(v);
-          if (codes && codes.length) { checkinByCode(codes[0].rawValue); return; }
+          if (det) {
+            const codes = await det.detect(v);
+            if (codes && codes.length) code = codes[0].rawValue;
+          } else if (window.jsQR && v.videoWidth) {
+            const now = Date.now();
+            if (now - last > 120) {                 /* ~8 decodes a second is plenty and keeps the CPU cool */
+              last = now;
+              cv.width = v.videoWidth; cv.height = v.videoHeight;
+              cx.drawImage(v, 0, 0, cv.width, cv.height);
+              const img = cx.getImageData(0, 0, cv.width, cv.height);
+              const res = window.jsQR(img.data, img.width, img.height);
+              if (res && res.data) code = res.data;
+            }
+          }
         } catch (e) {}
+        if (code) { checkinByCode(code); return; }
         loop = requestAnimationFrame(tick);
       };
       tick();
