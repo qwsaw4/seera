@@ -2,7 +2,7 @@
 
 One offer only: one-page site or QR menu, 500 EGP, seen working on their phone before they pay, delivered in 24 hours. No sample link yet; it follows in the second message.
 
-Built from ops/prospects-email-master.csv (162 rows, all re-checked today): do-not-contact out, already-written out, the two unverified addresses out, duplicates dropped. Delta first, Gmails and supplier desks last.
+Built from ops/prospects-email-master.csv (177 rows, all re-checked today): do-not-contact out, already-written out, the two unverified addresses out, duplicates dropped. Delta first, Gmails and supplier desks last. 168 usable in total.
 
 Check the sent folder immediately before sending.
 

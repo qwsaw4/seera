@@ -2,7 +2,7 @@
 
 One offer only: one-page site or QR menu, 500 EGP, seen working on their phone before they pay, delivered in 24 hours. No sample link yet; it follows in the second message.
 
-Built from ops/prospects-email-master.csv (162 rows, all re-checked today): do-not-contact out, already-written out, the two unverified addresses out, duplicates dropped. Delta first, Gmails and supplier desks last.
+Built from ops/prospects-email-master.csv (177 rows, all re-checked today): do-not-contact out, already-written out, the two unverified addresses out, duplicates dropped. Delta first, Gmails and supplier desks last. 168 usable in total.
 
 Check the sent folder immediately before sending.
 
@@ -36,11 +36,176 @@ Subject: Set El Kol — موقعك على النت بكره بـ٥٠٠ جنيه
 عبدالله، سيرة
 ```
 
-## 3. F Dental Center (dental clinic, Cairo) — variant C
+## 3. Smart Clinic Dental (dental clinic, Zagazig, Sharqia) — variant C
+
+To: info@smartclinic-dental.com
+
+Subject: Smart Clinic Dental — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن Site says it runs dental clinics in Zagazig and Badr City covering dental and cosmetic specialties..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+عبدالله، سيرة
+```
+
+## 4. Elnaggar Pharmacy (pharmacy, Zagazig, Sharqia) — variant D
+
+To: info@elnaggarpharmacy.com
+
+Subject: Elnaggar Pharmacy — ٥٠٠ جنيه وصفحة جاهزة بكره
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن Site publishes three direct Zagazig phone lines for the pharmacy..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+عبدالله، سيرة
+```
+
+## 5. Lab Clinic (Marei Lab) (medical laboratory, Zagazig, Sharqia) — variant E
+
+To: info@labclinicegypt.com
+
+Subject: Lab Clinic (Marei Lab) — عملت صفحة زي دي لمحلات تانية
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن Page says the lab was founded in 1996 as Marei Lab by Dr. Ayman Marei, with a Zagazig branch at El Tawhed Tower 2 behind Aziza filling station..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+عبدالله، سيرة
+```
+
+## 6. El Obour Specialized Hospital (hospital, Zagazig, Sharqia) — variant A
+
+To: support@elobourhospital.com
+
+Subject: El Obour Specialized Hospital — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن Site advertises a 24/7 emergency department in Zagazig on Ahmed Maher Street by El Obour Square..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+عبدالله، سيرة
+```
+
+## 7. Estilo de Vida (EDV) (gym and spa, Mansoura, Dakahlia) — variant B
+
+To: info@edveg.com
+
+Subject: Estilo de Vida (EDV) — موقعك على النت بكره بـ٥٠٠ جنيه
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن Site describes EDV as one of the biggest fitness health clubs in Mansoura, for men and women, with a spa..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+عبدالله، سيرة
+```
+
+## 8. Dr. Ahmed Nassef ENT (ENT clinic, Mansoura, Dakahlia) — variant C
+
+To: info@drnassefent.com
+
+Subject: Dr. Ahmed Nassef ENT — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن Contact page presents Dr. Ahmed Nassef as a consultant in rhinoplasty and ENT endoscopy..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+عبدالله، سيرة
+```
+
+## 9. Dr. Mohamed Taha Handawy (dental clinic, Kafr El Sheikh) — variant D
+
+To: info@drmohammadtaha.com
+
+Subject: Dr. Mohamed Taha Handawy — ٥٠٠ جنيه وصفحة جاهزة بكره
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن Site says he specialises in dental implants, is an ESOI implantology member and trains others in the field..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+عبدالله، سيرة
+```
+
+## 10. Bayt El Riyada (sports retailer, Damietta) — variant E
+
+To: info@baytryada.com
+
+Subject: Bayt El Riyada — عملت صفحة زي دي لمحلات تانية
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن Site says the sports store has traded since 1950 and lists a Damietta branch line with wallet payment..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+عبدالله، سيرة
+```
+
+## 11. Fathalla Market (supermarket chain, Delta) — variant A
+
+To: cs@fathallamarket.com.eg
+
+Subject: Fathalla Market — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن Site offers a branch finder and says it has multiple branches across Egypt..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+عبدالله، سيرة
+```
+
+## 12. Mypharmacy (pharmacy chain, Delta and Cairo branches) — variant B
+
+To: info@mypharmacyeg.com
+
+Subject: Mypharmacy — موقعك على النت بكره بـ٥٠٠ جنيه
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن Branch locator lists pharmacy branches with street addresses across governorates, including Damanhour and Giza..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+عبدالله، سيرة
+```
+
+## 13. Mukha Cafe (coffee shop, Mansoura, Dakahlia) — variant C
+
+To: info@mukhaeg.com
+
+Subject: Mukha Cafe — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن Site lists Turkish and French coffee beans and hot chocolate on its menu..
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+عبدالله، سيرة
+```
+
+## 14. F Dental Center (dental clinic, Cairo) — variant D
 
 To: info@fdentalcenter.com
 
-Subject: F Dental Center — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: F Dental Center — ٥٠٠ جنيه وصفحة جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -51,11 +216,11 @@ Subject: F Dental Center — صفحة تفتح على الموبايل بـ٥٠�
 عبدالله، سيرة
 ```
 
-## 4. Cure Dental Clinics (dental clinic, Mohandessin, Giza and Maadi) — variant D
+## 15. Cure Dental Clinics (dental clinic, Mohandessin, Giza and Maadi) — variant E
 
 To: info@curedentalclinics.com
 
-Subject: Cure Dental Clinics — ٥٠٠ جنيه وصفحة جاهزة بكره
+Subject: Cure Dental Clinics — عملت صفحة زي دي لمحلات تانية
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -66,11 +231,11 @@ Subject: Cure Dental Clinics — ٥٠٠ جنيه وصفحة جاهزة بكره
 عبدالله، سيرة
 ```
 
-## 5. Maadi Dental Center (dental clinic, Maadi and New Cairo) — variant E
+## 16. Maadi Dental Center (dental clinic, Maadi and New Cairo) — variant A
 
 To: info@maadidental.com
 
-Subject: Maadi Dental Center — عملت صفحة زي دي لمحلات تانية
+Subject: Maadi Dental Center — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -81,11 +246,11 @@ Subject: Maadi Dental Center — عملت صفحة زي دي لمحلات تان
 عبدالله، سيرة
 ```
 
-## 6. Asnan Dental (Dr. Kareem Bakeer) (dental clinic, Cairo) — variant A
+## 17. Asnan Dental (Dr. Kareem Bakeer) (dental clinic, Cairo) — variant B
 
 To: info@asnan-dental.com
 
-Subject: Asnan Dental (Dr. Kareem Bakeer) — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+Subject: Asnan Dental (Dr. Kareem Bakeer) — موقعك على النت بكره بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -96,11 +261,11 @@ Subject: Asnan Dental (Dr. Kareem Bakeer) — صفحة واحدة لمحلك ب�
 عبدالله، سيرة
 ```
 
-## 7. Sorriso Dental Clinics (dental clinic, Sheikh Zayed, Giza) — variant B
+## 18. Sorriso Dental Clinics (dental clinic, Sheikh Zayed, Giza) — variant C
 
 To: info@sorrisoclinics.com
 
-Subject: Sorriso Dental Clinics — موقعك على النت بكره بـ٥٠٠ جنيه
+Subject: Sorriso Dental Clinics — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -111,11 +276,11 @@ Subject: Sorriso Dental Clinics — موقعك على النت بكره بـ٥٠
 عبدالله، سيرة
 ```
 
-## 8. One Day Clinic (dental clinic, Sheikh Zayed, Giza) — variant C
+## 19. One Day Clinic (dental clinic, Sheikh Zayed, Giza) — variant D
 
 To: info@onedayclinic.net
 
-Subject: One Day Clinic — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: One Day Clinic — ٥٠٠ جنيه وصفحة جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -126,180 +291,15 @@ Subject: One Day Clinic — صفحة تفتح على الموبايل بـ٥٠٠
 عبدالله، سيرة
 ```
 
-## 9. First Dental Centers (dental clinic, Sheikh Zayed and Maadi) — variant D
+## 20. First Dental Centers (dental clinic, Sheikh Zayed and Maadi) — variant E
 
 To: info@firstdentalcenters.com
 
-Subject: First Dental Centers — ٥٠٠ جنيه وصفحة جاهزة بكره
+Subject: First Dental Centers — عملت صفحة زي دي لمحلات تانية
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
 شفت إن Contact page lists four branches including Karma 1 Business Complex in Sheikh Zayed and Road 21 in Maadi..
-بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-عبدالله، سيرة
-```
-
-## 10. Dr. Ahmed Abdelsalam Clinics (dental clinic, Mohandessin, New Cairo and Sheikh Zayed) — variant E
-
-To: info@drahmedabdelsalam.com
-
-Subject: Dr. Ahmed Abdelsalam Clinics — عملت صفحة زي دي لمحلات تانية
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن Contact page gives clinics in Mohandessin, New Cairo and Sheikh Zayed, open 5 to 9 pm, at 46 El Batal Ahmed Abdel Aziz Street..
-بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-عبدالله، سيرة
-```
-
-## 11. Nadim Orthodontic Clinic (orthodontic clinic, Maadi and Dokki) — variant A
-
-To: info@nadimorthodontics.com
-
-Subject: Nadim Orthodontic Clinic — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن Sitemap lists Maadi hours and a Dokki clinic at 19 Wezaret El Zeraa Street, Banque du Caire building..
-بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-عبدالله، سيرة
-```
-
-## 12. Dream Dental Clinic (dental clinic, New Cairo) — variant B
-
-To: contact@dreamdental-eg.com
-
-Subject: Dream Dental Clinic — موقعك على النت بكره بـ٥٠٠ جنيه
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن Clinic address is Clinic 213, South 90, UMC Mall, New Cairo 1..
-بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-عبدالله، سيرة
-```
-
-## 13. Flow Dental (dental clinic, Cairo) — variant C
-
-To: info@flowdentalclinic.com
-
-Subject: Flow Dental — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن Contact page publishes the clinic's email and phone for bookings..
-بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-عبدالله، سيرة
-```
-
-## 14. Ultra Dental Care (dental clinic, Cairo) — variant D
-
-To: info@ultradentalcentre.com
-
-Subject: Ultra Dental Care — ٥٠٠ جنيه وصفحة جاهزة بكره
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن Site publishes the clinic's contact email on its homepage..
-بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-عبدالله، سيرة
-```
-
-## 15. Nadora Dental Clinic (dental clinic, Cairo) — variant E
-
-To: info@nadora-dental.com
-
-Subject: Nadora Dental Clinic — عملت صفحة زي دي لمحلات تانية
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن Site describes a dental team using current equipment and a wide range of treatments under one roof..
-بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-عبدالله، سيرة
-```
-
-## 16. Deals Restobar (restaurant, Zamalek, Cairo) — variant A
-
-To: info@dealsrestobar.com
-
-Subject: Deals Restobar — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن Site names Zamalek as its main branch..
-بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-عبدالله، سيرة
-```
-
-## 17. Al Saraya Group (restaurant group, Cairo) — variant B
-
-To: admin@alsarayagroup.com
-
-Subject: Al Saraya Group — موقعك على النت بكره بـ٥٠٠ جنيه
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن Contact page lists branches at Salah Salem, Zamalek, Maadi, Shubra El Kheima and Amereya..
-بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-عبدالله، سيرة
-```
-
-## 18. PIER88 (restaurant group, Zamalek, Cairo) — variant C
-
-To: info@pier88group.com
-
-Subject: PIER88 — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن Reservations page gives 19 Saray El Gezira Street, Zamalek, and a Pyramid Hills location..
-بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-عبدالله، سيرة
-```
-
-## 19. Gogi Restaurant (restaurant, Maadi and New Cairo) — variant D
-
-To: info@gogiegy.com
-
-Subject: Gogi Restaurant — ٥٠٠ جنيه وصفحة جاهزة بكره
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن Contact page lists Maadi at 27 Demshq Street and a Rehab City branch in East Court..
-بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-عبدالله، سيرة
-```
-
-## 20. Vittorios Restaurant (restaurant, Maadi, Cairo) — variant E
-
-To: info@vittorios.restaurant
-
-Subject: Vittorios Restaurant — عملت صفحة زي دي لمحلات تانية
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن Contact page gives 19 Road 231, Degla, Maadi..
 بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
