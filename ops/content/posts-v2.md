@@ -1,4 +1,4 @@
-# سيرة — post copy + Google Business Profile pack
+# سيرة — post copy for the three vertical videos
 
 For the build team to commit as `ops/content/posts-v2.md` and `ops/google-business-profile.md`.
 Nothing here is published: there is no Facebook page and no TikTok account yet.
