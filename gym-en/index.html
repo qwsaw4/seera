@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Gym Manager — Seera</title>
+<meta name="description" content="Gym management software: members, plans, attendance, payments and receipts. Live demo by Seera." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/engine.css" />
+<style>
+  body{font-family:'Inter','Segoe UI',system-ui,sans-serif;font-size:14.5px;letter-spacing:-.01em}
+  .demo-strip{background:var(--accent-soft);color:var(--accent);font-size:12px;font-weight:700;padding:8px 16px;text-align:center;border-bottom:1px solid color-mix(in srgb,var(--accent) 20%,transparent)}
+  .boot{min-height:100vh;display:grid;place-items:center;gap:18px;padding:40px}
+  .boot-card{width:min(520px,100%);background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:22px;box-shadow:var(--sh-2)}
+  .boot-row{display:flex;gap:12px;align-items:center;margin-bottom:14px}
+</style>
+</head>
+<body>
+<div id="app">
+  <div class="boot">
+    <div class="boot-card">
+      <div class="boot-row"><div class="sk" style="width:44px;height:44px;border-radius:14px"></div><div style="flex:1"><div class="sk" style="width:45%;margin-bottom:8px"></div><div class="sk" style="width:30%;height:10px"></div></div></div>
+      <div class="sk" style="width:100%;height:14px;margin-bottom:10px"></div>
+      <div class="sk" style="width:80%;height:14px;margin-bottom:10px"></div>
+      <div class="sk" style="width:60%;height:14px"></div>
+    </div>
+  </div>
+</div>
+<script>
+window.APP = {
+  kind: 'gym-en',
+  locale: 'en-US',
+  defaultName: 'Elite Fitness Club',
+  mark: 'E',
+  tagline: 'Members, plans and payments',
+  user: 'Omar Khaled',
+  role: 'Gym owner',
+  currency: '$',
+  currencyBefore: true,
+  methods: ['Cash', 'Card', 'Bank transfer'],
+  kindPlan: 'Plan: ',
+  kindNew: 'Plan: ',
+  kindRenew: 'Renewal: ',
+  labels: {
+    entity: 'member', entities: 'Members', plan: 'Plan', plans: 'Plans',
+    renew: 'Renew', attendance: 'Attendance', payments: 'Payments',
+    checkin: 'Check in', visitToday: "Today's check-ins", memberSince: 'Member since'
+  },
+  plans: [
+    { id: 'm', name: 'Monthly', days: 30, price: 29 },
+    { id: 'q', name: 'Quarterly', days: 90, price: 75 },
+    { id: 'h', name: 'Half-year', days: 180, price: 135 }
+  ],
+  seedNames: ['Omar Khaled','Ahmed Sayed','Mahmoud Abdallah','Karim Fathy','Mostafa Nasser','Youssef Hassan','Hesham Refaat','Sarah Ahmed','Nada Sami','Nour Mahmoud','Reem Amr','Hossam Eldin','Tarek Ibrahim','Ziad Sherif','Amir Walid','Farida Ali','Salma Youssef','Marwan Ashraf']
+};
+</script>
+<script src="../assets/engine.js"></script>
+<script src="../assets/en/ui.js"></script>
+<script src="../assets/en/views.js"></script>
+<script>
+(function(){
+  var strip = document.createElement('div');
+  strip.className = 'demo-strip';
+  strip.textContent = 'Live demo, fully working — data stays in this browser only. Ask Seera for a copy branded for your business.';
+  setTimeout(function(){
+    window.SEERA_SHELL();
+    document.querySelector('.shell').prepend(strip);
+    window.SEERA_INIT();
+  }, 350);
+})();
+</script>
+</body>
+</html>
