@@ -122,6 +122,7 @@
     }],
     ['data-cur-side', (v) => { const st = db().settings; st.cur = Object.assign({}, st.cur, { before: v === 'before' }); E.save(); toast(tr('saved')); window.SEERA.go('settings'); }],
     ['data-cur-dec', (v) => { const st = db().settings; st.cur = Object.assign({}, st.cur, { dec: Number(v) || 0 }); E.save(); toast(tr('saved')); window.SEERA.go('settings'); }],
+    ['data-vat-on', (v) => { const st = db().settings; st.vat = Object.assign({}, st.vat, { on: v === '1' }); E.save(); toast(tr('saved')); window.SEERA.go('settings'); }],
     ['data-savecur', () => {
       const st = db().settings, el = $('#cur-sym');
       const sym = (el && el.value.trim()) || E.CUR;
@@ -249,6 +250,7 @@
     const disc = $('#disc'); if (disc) disc.oninput = () => { S().discount = parseInt(disc.value, 10) || 0; window.SEERA.render(); };
     const imp = $('#impFile'); if (imp) imp.onchange = () => { if (imp.files[0]) M().doImport(imp.files[0]); };
     const langSel = $('#langSel'); if (langSel) langSel.onchange = () => { try { localStorage.setItem('seera:lang', langSel.value); } catch (e) {} location.reload(); };
+    const vatRate = $('#vat-rate'); if (vatRate) vatRate.onchange = () => { const st = db().settings; st.vat = Object.assign({}, st.vat, { rate: Number(vatRate.value) || 0 }); E.save(); toast(tr('saved')); window.SEERA.go('settings'); };
     const countrySel = $('#countrySel'); if (countrySel) countrySel.onchange = () => { try { localStorage.setItem('seera:country', countrySel.value); } catch (e) {} location.reload(); };
   }
 

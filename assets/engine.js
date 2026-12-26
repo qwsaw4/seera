@@ -129,6 +129,17 @@
   const money = (n) => (window.SEERA_MONEY
     ? window.SEERA_MONEY.fmt(n, MARKET, LANG)
     : String(Number(n || 0)));
+  /* VAT is a statement about the owner's own registration, not a tax engine: it labels the receipt */
+  const vatCfg = () => {
+    let v = {};
+    try { v = ((typeof db !== 'undefined' && db && db.settings) || {}).vat || {}; } catch (e) { v = {}; }
+    const defRate = Number(MARKET.vatRate || 0);
+    return { on: v.on != null ? v.on === true : MARKET.vatInclusive === true, rate: v.rate != null ? Number(v.rate) : defRate };
+  };
+  const vatLabel = () => {
+    const v = vatCfg();
+    return v.on ? tr('vat_incl', '').replace('{rate}', String(v.rate || 0)) : tr('vat_excl');
+  };
   const pct = (n) => (n > 0 ? '+' : '') + Math.round(n) + '%';
   const fmtSafe = (d, opts) => {
     const x = new Date(d);
@@ -890,6 +901,6 @@
     cards, cardFind, cardGenerate, cardClaim, cardVoid, cardReplace, cardStats,
     get DB() { return db; },
     revenueBetween, expensesBetween, attendOn, activeCount, expiringCount, newBetween, deltaPct,
-    CUR, COUNTRY, MARKET, APP, KIND, AUTH, curCfg, hijri
+    CUR, COUNTRY, MARKET, APP, KIND, AUTH, curCfg, hijri, vatCfg, vatLabel
   };
 })();

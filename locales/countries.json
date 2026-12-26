@@ -11,7 +11,8 @@
   "date": "dd/mm/yyyy",
   "name_ar": "مصر",
   "name_en": "Egypt",
-  "name_fr": "Égypte"
+  "name_fr": "Égypte",
+  "vatRate": 14
  },
  "SA": {
   "currency": "SAR",
@@ -25,7 +26,8 @@
   "hijri": true,
   "name_ar": "السعودية",
   "name_en": "Saudi Arabia",
-  "name_fr": "Arabie saoudite"
+  "name_fr": "Arabie saoudite",
+  "vatRate": 15
  },
  "AE": {
   "currency": "AED",
@@ -38,7 +40,8 @@
   "date": "dd/mm/yyyy",
   "name_ar": "الإمارات",
   "name_en": "UAE",
-  "name_fr": "Émirats arabes unis"
+  "name_fr": "Émirats arabes unis",
+  "vatRate": 5
  },
  "KW": {
   "currency": "KWD",
@@ -51,7 +54,8 @@
   "date": "dd/mm/yyyy",
   "name_ar": "الكويت",
   "name_en": "Kuwait",
-  "name_fr": "Koweït"
+  "name_fr": "Koweït",
+  "vatRate": 0
  },
  "BH": {
   "currency": "BHD",
@@ -64,7 +68,8 @@
   "date": "dd/mm/yyyy",
   "name_ar": "البحرين",
   "name_en": "Bahrain",
-  "name_fr": "Bahreïn"
+  "name_fr": "Bahreïn",
+  "vatRate": 10
  },
  "QA": {
   "currency": "QAR",
@@ -77,7 +82,8 @@
   "date": "dd/mm/yyyy",
   "name_ar": "قطر",
   "name_en": "Qatar",
-  "name_fr": "Qatar"
+  "name_fr": "Qatar",
+  "vatRate": 0
  },
  "OM": {
   "currency": "OMR",
@@ -90,7 +96,8 @@
   "date": "dd/mm/yyyy",
   "name_ar": "عُمان",
   "name_en": "Oman",
-  "name_fr": "Oman"
+  "name_fr": "Oman",
+  "vatRate": 5
  },
  "JO": {
   "currency": "JOD",
@@ -103,7 +110,8 @@
   "date": "dd/mm/yyyy",
   "name_ar": "الأردن",
   "name_en": "Jordan",
-  "name_fr": "Jordanie"
+  "name_fr": "Jordanie",
+  "vatRate": 16
  },
  "IQ": {
   "currency": "IQD",
@@ -116,7 +124,8 @@
   "date": "dd/mm/yyyy",
   "name_ar": "العراق",
   "name_en": "Iraq",
-  "name_fr": "Irak"
+  "name_fr": "Irak",
+  "vatRate": 0
  },
  "MA": {
   "currency": "MAD",
@@ -129,7 +138,8 @@
   "date": "dd/mm/yyyy",
   "name_ar": "المغرب",
   "name_en": "Morocco",
-  "name_fr": "Maroc"
+  "name_fr": "Maroc",
+  "vatRate": 20
  },
  "DZ": {
   "currency": "DZD",
@@ -142,7 +152,8 @@
   "date": "dd/mm/yyyy",
   "name_ar": "الجزائر",
   "name_en": "Algeria",
-  "name_fr": "Algérie"
+  "name_fr": "Algérie",
+  "vatRate": 19
  },
  "TN": {
   "currency": "TND",
@@ -155,7 +166,8 @@
   "date": "dd/mm/yyyy",
   "name_ar": "تونس",
   "name_en": "Tunisia",
-  "name_fr": "Tunisie"
+  "name_fr": "Tunisie",
+  "vatRate": 19
  },
  "LY": {
   "currency": "LYD",
@@ -168,6 +180,7 @@
   "date": "dd/mm/yyyy",
   "name_ar": "ليبيا",
   "name_en": "Libya",
-  "name_fr": "Libye"
+  "name_fr": "Libye",
+  "vatRate": 0
  }
 }

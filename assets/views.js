@@ -500,6 +500,7 @@
         <div class="row"><span>${esc(tr('notes'))}</span><span>${esc(p.kind || '')}</span></div>
         <div class="row"><span>${esc(tr('method'))}</span><span>${esc(tr('m_' + (p.methodKey || 'cash')))}</span></div>
         <hr/>
+        <div class="row"><span>${esc(tr('s_vat'))}</span><span>${esc(E.vatLabel())}</span></div>
         <div class="row total"><span>${esc(tr('amount'))}</span><span class="num">${money(p.amount)}</span></div>
         ${(p.expected || 0) > p.amount ? `<div class="row"><span>${esc(tr('p_remaining'))}</span><span class="num">${money(p.expected - p.amount)}</span></div>` : ''}
         <div class="rc-foot muted">${esc(tr('powered'))}</div>

@@ -254,6 +254,15 @@
           </div></div>
         </div>
         <div class="hint" style="margin:6px 0 12px">${esc(tr('s_cur_preview'))}: <b class="num" id="curPrev">${esc(money(1640))}</b></div>
+        <div class="hr"></div>
+        <div class="grid-form" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+          <div class="field"><label>${esc(tr('s_vat'))}</label><div class="segmented" id="vat-on">
+            <button type="button" data-vat-on="1" class="${E.vatCfg().on ? 'on' : ''}">${esc(tr('s_vat_on'))}</button>
+            <button type="button" data-vat-on="0" class="${E.vatCfg().on ? '' : 'on'}">${esc(tr('vat_excl'))}</button>
+          </div></div>
+          <div class="field"><label>${esc(tr('s_vat_rate'))}</label><input id="vat-rate" class="num" value="${esc(String(E.vatCfg().rate || 0))}" style="max-width:110px" /></div>
+        </div>
+        <div class="hint">${esc(tr('s_vat_hint'))}</div>
         <button class="btn" type="button" data-savecur>${I.check}<span>${esc(tr('save'))}</span></button>`)}
       ${window.SEERA.card(tr('s_plans'), '', `<div class="table-wrap"><table><thead><tr><th>${esc(tr('name'))}</th><th>${esc(tr('s_plan_days'))}</th><th>${esc(tr('s_plan_price'))}</th><th>${esc(tr('count'))}</th><th></th></tr></thead><tbody>
         ${d.plans.map((p) => `<tr><td class="cell-strong">${esc(p.name)}</td><td class="num">${esc(E.planLabel(p))}</td><td class="num">${money(p.price)}</td>

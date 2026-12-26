@@ -587,7 +587,9 @@
   "app_title_store",
   "brand_sub_gym",
   "brand_sub_clinic",
-  "brand_sub_store"
+  "brand_sub_store",
+  "vat_incl",
+  "vat_excl"
  ],
  "internal-admin": [
   "exportCsv",
@@ -648,6 +650,10 @@
   "s_undo",
   "s_wrongapp",
   "s_country",
-  "s_country_hint"
+  "s_country_hint",
+  "s_vat",
+  "s_vat_on",
+  "s_vat_rate",
+  "s_vat_hint"
  ]
 }

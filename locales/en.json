@@ -645,5 +645,11 @@
  "brand_sub_clinic": "Clinic manager",
  "brand_sub_store": "Shop manager",
  "s_country": "Country",
- "s_country_hint": "The country sets the currency, decimals and week start."
+ "s_country_hint": "The country sets the currency, decimals and week start.",
+ "s_vat": "VAT",
+ "s_vat_on": "Prices include VAT",
+ "s_vat_rate": "Rate %",
+ "s_vat_hint": "Shown on the receipt and invoice. The app does not calculate VAT - it states what is recorded.",
+ "vat_incl": "VAT {rate}% included",
+ "vat_excl": "VAT excluded"
 }
