@@ -30,3 +30,10 @@
 - profile image: uploaded and served from Fiverr's CDN (confirmed in profileImageUrl), so the avatar blocker is genuinely gone.
 - session is flagged knownCrawler: true by Fiverr's own context, so keep activity slow and human-paced.
 - onboarding Continue does not advance while status is PRE_ONBOARDED; the required pieces are the country/address and whatever the review step still marks missing.
+
+## Fiverr: the real blocker, mapped (26 Dec ~21:00)
+Tested directly, in this order:
+1. /settings and /settings/account both redirect to the marketplace home while the account status is PRE_ONBOARDED. The account email cannot be changed yet: there is no reachable settings screen before onboarding completes.
+2. The onboarding review step has no edit control for country. Country comes from the account address captured at signup (US) and shows as read-only text with no button around it.
+3. Gig creation is gated: /gigs/create redirects to the marketplace, and /seller_onboarding/gig_create redirects to the "Upload your experience (8 min) Recommended / Add experience from LinkedIn" step. Choosing "Complete profile manually" returns to the review page, but Continue still does not advance.
+Conclusion: the gate is the experience/CV step, and the country and email fixes sit behind it. Options in order of honesty: complete the experience step manually using only his real facts, take the country/email change to him if Fiverr demands verification, or ask Fiverr support to change country and email.
