@@ -1,0 +1,30 @@
+{
+  "slug": "demo-grad",
+  "lang": "en",
+  "accent": "#0f766e",
+  "demo": true,
+  "badgeText": "Sample site — Seera",
+  "kicker": "Open to junior roles",
+  "name": "Omar Khaled",
+  "role": "Data Analyst",
+  "tagline": "I turn messy spreadsheets into dashboards people actually use. Python, SQL and Power BI, with a habit of checking the numbers twice.",
+  "location": "Cairo, Egypt · Remote-friendly",
+  "about": [
+    "Fresh graduate in statistics and computer science. I spent my last year building dashboards for a small retail chain and an A/B test report for a student startup.",
+    "I care about the boring parts: clean data, documented queries, and a chart that answers one question instead of five."
+  ],
+  "projects": [
+    {"title": "Retail sales dashboard", "desc": "Weekly sales and stock dashboard for 6 branches. Cut the manual reporting time from 4 hours to 10 minutes.", "tags": ["Power BI", "SQL", "DAX"]},
+    {"title": "A/B test analysis", "desc": "Designed the test, sized the sample, and reported a 6% lift in sign-ups with confidence intervals.", "tags": ["Python", "pandas", "Statistics"]},
+    {"title": "Churn exploration", "desc": "Exploratory analysis on 12k subscription records; found one onboarding step linked to most early churn.", "tags": ["Python", "scikit-learn"]}
+  ],
+  "skills": ["Python", "pandas", "SQL", "Power BI", "Excel", "Statistics", "Data cleaning", "Git"],
+  "timeline": [
+    {"when": "2026", "what": "BSc Statistics & Computer Science", "where": "Menoufia University"},
+    {"when": "2025", "what": "Data analysis internship", "where": "Retail group, 6 branches"},
+    {"when": "2024", "what": "Freelance dashboard project", "where": "Student startup"}
+  ],
+  "contact": {"email": "demo@example.com", "emailLabel": "Email me"},
+  "contactHeading": "Looking for a junior analyst?",
+  "contactNote": "Send me the role and the data you work with, and I will reply with two examples closest to it."
+}

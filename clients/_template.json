@@ -1,0 +1,22 @@
+{
+  "slug": "client-slug",
+  "lang": "ar",
+  "accent": "#2563eb",
+  "demo": false,
+  "kicker": "",
+  "name": "",
+  "role": "",
+  "tagline": "",
+  "location": "",
+  "about": ["", ""],
+  "projects": [
+    {"title": "", "desc": "", "tags": ["", ""], "link": "", "linkLabel": ""}
+  ],
+  "skills": [],
+  "timeline": [
+    {"when": "", "what": "", "where": ""}
+  ],
+  "contact": {"email": "", "emailLabel": "", "linkedin": "", "github": "", "whatsapp": ""},
+  "contactHeading": "",
+  "contactNote": ""
+}

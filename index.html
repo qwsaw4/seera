@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سيرة — موقعك الشخصي الاحترافي جاهز في ٢٤ ساعة</title>
+<meta name="description" content="بنبني لك موقع شخصي احترافي في ٢٤ ساعة: صفحة واحدة، لينك شغّال، عربي وإنجليزي. تدفع بعد ما تشوف المعاينة.">
+<meta property="og:title" content="سيرة — موقعك الشخصي في ٢٤ ساعة">
+<meta property="og:description" content="صفحة شخصية احترافية، لينك شغّال، وتسليم في ٢٤ ساعة. تدفع بعد ما تشوف المعاينة.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>س</text></svg>">
+<style>
+:root{
+  --ink:#0b0f14; --muted:#5b6573; --line:#e6e9ef; --soft:#f7f8fa;
+  --accent:#0f766e; --accent-soft:#ecfdf5; --radius:18px;
+  --font:"Segoe UI","Noto Sans Arabic","Noto Kufi Arabic",Tahoma,system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);color:var(--ink);background:#fff;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{margin:0;line-height:1.25;letter-spacing:-.01em}
+p{margin:0 0 14px}
+
+/* header */
+header.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-weight:800;font-size:20px;letter-spacing:-.02em}
+.logo span{color:var(--accent)}
+.top nav{display:none;gap:26px;font-size:15px;color:var(--muted)}
+@media(min-width:820px){.top nav{display:flex}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;border-radius:12px;
+  font-weight:700;font-size:15px;border:1px solid var(--ink);background:var(--ink);color:#fff;transition:.16s;cursor:pointer}
+.btn:hover{transform:translateY(-1px);opacity:.93}
+.btn-sm{padding:9px 16px;font-size:14px;border-radius:10px}
+.btn-accent{background:var(--accent);border-color:var(--accent)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--ink)}
+
+/* hero */
+.hero{padding:64px 0 40px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-50% 40% 30% -30%;
+  background:radial-gradient(closest-side,rgba(15,118,110,.13),transparent);pointer-events:none}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:700;color:var(--accent);
+  background:var(--accent-soft);border:1px solid #d3f2e3;padding:6px 14px;border-radius:999px;margin-bottom:20px}
+h1{font-size:clamp(32px,6.4vw,58px);font-weight:800;margin-bottom:18px}
+h1 em{font-style:normal;color:var(--accent);white-space:nowrap}
+.lede{font-size:clamp(16.5px,2.4vw,20px);color:var(--muted);max-width:58ch;margin-bottom:26px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:18px}
+.note{font-size:14.5px;color:var(--muted);display:flex;gap:18px;flex-wrap:wrap}
+.note b{color:var(--ink)}
+
+/* section shell */
+section{padding:56px 0;border-top:1px solid var(--line)}
+.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:12px}
+h2{font-size:clamp(24px,3.6vw,34px);font-weight:800;margin-bottom:14px}
+.sub{color:var(--muted);max-width:62ch;margin-bottom:34px}
+
+/* problem cards */
+.grid3{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:760px){.grid3{grid-template-columns:repeat(3,1fr)}}
+.pcard{border:1px solid var(--line);border-radius:var(--radius);padding:24px;background:#fff}
+.pcard h3{font-size:17px;margin-bottom:8px}
+.pcard p{color:var(--muted);font-size:15px;margin:0}
+.pcard .ico{display:block;width:34px;height:34px;color:var(--accent);margin-bottom:12px}
+.pcard .ico svg{width:100%;height:100%;display:block}
+
+/* what you get */
+.gets{display:grid;gap:14px;grid-template-columns:1fr;list-style:none;padding:0;margin:0}
+@media(min-width:760px){.gets{grid-template-columns:1fr 1fr}}
+.gets li{display:flex;gap:12px;align-items:flex-start;font-size:16px}
+.tick{flex:0 0 22px;width:22px;height:22px;border-radius:50%;background:var(--accent-soft);color:var(--accent);
+  display:grid;place-items:center;font-size:13px;font-weight:800;margin-top:5px}
+
+/* pricing */
+.prices{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:860px){.prices{grid-template-columns:repeat(3,1fr);align-items:stretch}}
+.plan{border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;background:#fff}
+.plan.hot{border:2px solid var(--accent);position:relative;box-shadow:0 10px 30px rgba(15,118,110,.10)}
+.plan.hot:after{content:"الأكثر طلبًا";position:absolute;top:-13px;inset-inline-start:24px;background:var(--accent);color:#fff;
+  font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px}
+.plan h3{font-size:18px;margin-bottom:6px}
+.plan .price{font-size:34px;font-weight:800;margin:10px 0 4px}
+.plan .price small{font-size:15px;font-weight:600;color:var(--muted)}
+.plan .when{font-size:13.5px;color:var(--accent);font-weight:700;margin-bottom:16px}
+.plan ul{list-style:none;padding:0;margin:0 0 22px;flex:1}
+.plan li{font-size:15px;color:#2b3340;padding:6px 0;border-bottom:1px dashed var(--line)}
+.plan li:last-child{border:0}
+
+/* demos */
+.demos{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:860px){.demos{grid-template-columns:repeat(3,1fr)}}
+.demo{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;transition:.18s}
+.demo:hover{box-shadow:0 10px 26px rgba(11,15,20,.08);transform:translateY(-2px)}
+.demo img{display:block;width:100%;height:210px;object-fit:cover;object-position:top;border-bottom:1px solid var(--line);background:var(--soft)}
+.demo .body{padding:16px 18px}
+.demo h3{font-size:16px;margin-bottom:4px}
+.demo p{font-size:14px;color:var(--muted);margin:0}
+
+/* steps */
+.steps{display:grid;gap:18px;grid-template-columns:1fr;counter-reset:s}
+@media(min-width:860px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{border-top:2px solid var(--accent);padding-top:16px}
+.step .n{font-size:13px;font-weight:800;color:var(--accent);letter-spacing:.08em}
+.step h3{font-size:16.5px;margin:6px 0}
+.step p{font-size:14.5px;color:var(--muted);margin:0}
+
+/* faq */
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq summary{cursor:pointer;font-weight:700;font-size:16.5px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:before{content:"+";color:var(--accent);font-weight:800;margin-inline-end:10px}
+.faq details[open] summary:before{content:"–"}
+.faq p{color:var(--muted);margin:10px 0 0;font-size:15.5px}
+
+/* final cta */
+.final{background:var(--ink);color:#fff;border-radius:24px;padding:44px 30px;text-align:center;margin:10px 0 0}
+.final h2{color:#fff;margin-bottom:10px}
+.final p{color:#c3cad4;max-width:52ch;margin:0 auto 24px}
+.final .btn{background:#fff;color:var(--ink);border-color:#fff}
+.final .btn-ghost{background:transparent;color:#fff;border-color:#3a424d}
+
+footer{padding:40px 0 60px;color:var(--muted);font-size:14px;text-align:center}
+footer a{color:var(--accent);font-weight:700}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="logo">سيرة<span>.</span></div>
+    <nav>
+      <a href="#what">الخدمة</a>
+      <a href="#prices">الأسعار</a>
+      <a href="#work">أمثلة</a>
+      <a href="#how">إزاي بيشتغل</a>
+      <a href="#faq">أسئلة</a>
+    </nav>
+    <a class="btn btn-sm" href="https://www.linkedin.com/in/abdullah7u/" target="_blank" rel="noopener">اطلب موقعك</a>
+  </div>
+</header>
+
+<main>
+<div class="hero"><div class="wrap">
+  <span class="pill">● أول ٥ عملاء بسعر الإطلاق</span>
+  <h1>موقعك الشخصي الاحترافي<br>جاهز في <em>٢٤ ساعة</em></h1>
+  <p class="lede">بتقدّم على تدريب أو شغل، وبتتبعت CV بس؟ الموقع الشخصي بيخلي اللي بيقرأ عنك يشوف شغلك في نص دقيقة. إحنا بنبنيه لك من الصفر، وبنسلّمه على لينك شغّال باسمك.</p>
+  <div class="hero-cta">
+    <a class="btn btn-accent" href="https://www.linkedin.com/in/abdullah7u/" target="_blank" rel="noopener">احجز موقعك — ٤٩٩ ج</a>
+    <a class="btn btn-ghost" href="#work">شوف نماذج حقيقية</a>
+  </div>
+  <div class="note">
+    <span>✓ <b>تدفع بعد ما تشوف المعاينة</b></span>
+    <span>✓ لينك شغّال + الكود ملكك</span>
+    <span>✓ عربي وإنجليزي</span>
+  </div>
+</div></div>
+
+<section id="what"><div class="wrap">
+  <div class="eyebrow">ليه موقع شخصي؟</div>
+  <h2>لأن الـ CV لوحده مش كفاية</h2>
+  <p class="sub">اللي بيوظّف بيقرأ عشرات السير الذاتية في اليوم. اللي بيفرّقك إنه يلاقي شغلك في مكان واحد، بسرعة، وبشكل يليق بيك.</p>
+  <div class="grid3">
+    <div class="pcard"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></span><h3>بتوصل أسرع</h3><p>لينك واحد في الـ CV أو رسالة اللينكدإن، بدل ما تشرح شغلك في سطور.</p></div>
+    <div class="pcard"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/></svg></span><h3>بتوضّح تخصصك</h3><p>صفحة مرتّبة بتقول إنت مين وبتعمل إيه، بدل ملف مليان حاجات مش لها علاقة.</p></div>
+    <div class="pcard"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Z"/><path d="M9 8h6M9 12h6"/></svg></span><h3>بتفضل موجود</h3><p>الشغل على جيت هاب أو درايف بيتوه. اللينك بيفضل شغّال وتقدر تبعته في أي وقت.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="eyebrow">إيه اللي بتاخده</div>
+  <h2>صفحة واحدة، كل حاجة مهمة فيها</h2>
+  <p class="sub">مفيش قوالب جاهزة بأسامي تانية. كل صفحة بتتبني بمحتواك إنت: اسمك، شغلك، مهاراتك، وطريقة التواصل معاك.</p>
+  <ul class="gets">
+    <li><span class="tick">✓</span><span><b>صفحة شخصية كاملة</b> — نبذة، شغل مختار، مهارات، وخبرة/تعليم.</span></li>
+    <li><span class="tick">✓</span><span><b>عربي وإنجليزي</b> — حسب هدفك، مع اتجاه كتابة صح للعربي (RTL).</span></li>
+    <li><span class="tick">✓</span><span><b>لينك شغّال باسمك</b> — تبعته في الـ CV واللينكدإن وفي أي تقديم.</span></li>
+    <li><span class="tick">✓</span><span><b>سريع ومتوافق مع الموبايل</b> — بيفتح في ثانية على أي تليفون.</span></li>
+    <li><span class="tick">✓</span><span><b>الكود كامل ملكك</b> — ملفات الموقع تتبعتلك، مش محبوسة عندنا.</span></li>
+    <li><span class="tick">✓</span><span><b>تعديلين مجانًا</b> — بعد التسليم، خلال ٧ أيام.</span></li>
+  </ul>
+</div></section>
+
+<section id="prices"><div class="wrap">
+  <div class="eyebrow">الأسعار</div>
+  <h2>سعر واضح، من غير مفاجآت</h2>
+  <p class="sub">الدفع بعد ما تشوف المعاينة وتوافق عليها. مفيش مقدم، ومفيش اشتراك شهري.</p>
+  <div class="prices">
+    <div class="plan">
+      <h3>السريعة</h3>
+      <div class="price">١٩٩ <small>جنيه</small></div>
+      <div class="when">تسليم خلال ١٢ ساعة</div>
+      <ul>
+        <li>سيرة ذاتية عربي أو إنجليزي (PDF)</li>
+        <li>تحسين عنوان ونبذة اللينكدإن</li>
+        <li>مراجعة إملائية وتنسيق</li>
+      </ul>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/abdullah7u/" target="_blank" rel="noopener">اطلب</a>
+    </div>
+    <div class="plan hot">
+      <h3>الموقع الشخصي</h3>
+      <div class="price">٤٩٩ <small>جنيه</small></div>
+      <div class="when">تسليم خلال ٢٤ ساعة</div>
+      <ul>
+        <li>صفحة شخصية كاملة (نبذة + شغل + مهارات + تواصل)</li>
+        <li>لينك شغّال + الكود كامل</li>
+        <li>عربي أو إنجليزي</li>
+        <li>تعديلين مجانًا</li>
+      </ul>
+      <a class="btn btn-accent" href="https://www.linkedin.com/in/abdullah7u/" target="_blank" rel="noopener">احجز الآن</a>
+    </div>
+    <div class="plan">
+      <h3>باقة التقديم</h3>
+      <div class="price">٨٩٩ <small>جنيه</small></div>
+      <div class="when">تسليم خلال ٤٨ ساعة</div>
+      <ul>
+        <li>كل اللي في باقة الموقع</li>
+        <li>سيرة ذاتية عربي + إنجليزي</li>
+        <li>تحسين اللينكدإن بالكامل</li>
+        <li>صياغة رسالة تقديم جاهزة</li>
+      </ul>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/abdullah7u/" target="_blank" rel="noopener">اطلب</a>
+    </div>
+  </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <div class="eyebrow">أمثلة</div>
+  <h2>شوف الشكل قبل ما تدفع</h2>
+  <p class="sub">دي نماذج كاملة بنفس الطريقة اللي بنسلّم بيها. افتح أي واحدة وشوفها على تليفونك كمان.</p>
+  <div class="demos">
+    <a class="demo" href="demos/demo-dev/index.html">
+      <img src="img/demo-dev.png" alt="نموذج موقع لمطور واجهات">
+      <div class="body"><h3>مطوّر واجهات</h3><p>عربي · أزرق · تركيز على المشاريع</p></div>
+    </a>
+    <a class="demo" href="demos/demo-designer/index.html">
+      <img src="img/demo-designer.png" alt="نموذج موقع لمصممة واجهات">
+      <div class="body"><h3>مصممة واجهات</h3><p>عربي · وردي · هوية وشغل بصري</p></div>
+    </a>
+    <a class="demo" href="demos/demo-grad/index.html">
+      <img src="img/demo-grad.png" alt="Sample site for a data analyst">
+      <div class="body"><h3>Data analyst</h3><p>English · أخضر · تقديم لوظيفة</p></div>
+    </a>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <div class="eyebrow">إزاي بيشتغل</div>
+  <h2>أربع خطوات، ومش هتسأل تاني</h2>
+  <div class="steps">
+    <div class="step"><div class="n">١</div><h3>ابعت رسالة</h3><p>على لينكدإن: اسمك، مجالك، واللينك بتاع شغلك (جيت هاب، درايف، أو ملف).</p></div>
+    <div class="step"><div class="n">٢</div><h3>نسألك ٥ أسئلة</h3><p>أسئلة قصيرة عن هدفك من الموقع، واللي عايز تبرزه. ٥ دقايق من وقتك.</p></div>
+    <div class="step"><div class="n">٣</div><h3>تشوف المعاينة</h3><p>خلال ٢٤ ساعة بيوصلك لينك معاينة كامل. تعدّل براحتك قبل الدفع.</p></div>
+    <div class="step"><div class="n">٤</div><h3>تدفع وتستلم</h3><p>InstaPay أو فودافون كاش. بعدها الموقع بينشر على لينك باسمك، والكود يوصلك.</p></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="eyebrow">أسئلة</div>
+  <h2>اللي بيتسأل أكتر</h2>
+  <div class="faq">
+    <details><summary>أنا مش عندي شغل أعرضه. ينفع؟</summary><p>ينفع. بنبني الصفحة على مشاريعك الدراسية، المشاريع الجانبية، أو الكورسات اللي خلّصتها — بشرط تكون حقيقية. مبنكتبش شغل مش بتاعك.</p></details>
+    <details><summary>هستلم إيه بالظبط؟</summary><p>لينك الموقع شغّال، وملفات الموقع كاملة (HTML/CSS) تقدر تعدّلها أو تنقلها لأي مكان بعدين.</p></details>
+    <details><summary>أدفع إمتى وإزاي؟</summary><p>بعد ما تشوف المعاينة وتوافق. الدفع InstaPay أو فودافون كاش. مفيش مقدم ولا اشتراك شهري.</p></details>
+    <details><summary>لو مش عاجبني؟</summary><p>بتقولّي التعديل، وبنعدّل. لو لسه مش عاجبك قبل الدفع، مفيش حاجة تدفعها وبنقفل الموضوع عادي.</p></details>
+    <details><summary>بتشتغلوا لمين؟</summary><p>لطلبة وخريجين جدد، وفريلانسرز، وأي حد بيقدّم على فرصة ومحتاج صفحة تعرّف بيه بشكل احترافي.</p></details>
+    <details><summary>الاسم في اللينك بيتغير؟</summary><p>اللينك بيبقى فيه اسمك. لو عندك دومين خاص بيك، بنربطه بيه بخطوات بسيطة تشرحها لك.</p></details>
+  </div>
+</div></section>
+
+<section style="border-top:0"><div class="wrap">
+  <div class="final">
+    <h2>جاهز تبدأ؟</h2>
+    <p>ابعتلي رسالة على لينكدإن فيها اسمك ومجالك. هرد عليك بنفس اليوم، ولو مناسب نبدأ فورًا.</p>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+      <a class="btn" href="https://www.linkedin.com/in/abdullah7u/" target="_blank" rel="noopener">كلّمني على لينكدإن</a>
+      <a class="btn btn-ghost" href="#prices">شوف الباقات تاني</a>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer>
+  <div class="wrap">
+    سيرة — مواقع شخصية للطلبة والخريجين في مصر. · <a href="https://www.linkedin.com/in/abdullah7u/" target="_blank" rel="noopener">لينكدإن</a>
+  </div>
+</footer>
+
+</body>
+</html>
