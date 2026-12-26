@@ -72,6 +72,18 @@ Full detail: [business/runbook.md](business/runbook.md).
 
 Updated in [ops/metrics.md](ops/metrics.md). A sale is recorded only after the money is confirmed received.
 
+## Catalogue (26 Dec)
+
+| Offer | Price | Turnaround | Demo |
+|---|---|---|---|
+| Personal site (one page) | 499 EGP | 24 h | /demos/demo-dev/ |
+| Application pack (site + CV + LinkedIn) | 899 EGP | 48 h | /demos/ |
+| CV + LinkedIn polish | 199 EGP | 12 h | — |
+| Gym management app | 2,500 EGP | 72 h | /gym/ |
+| Clinic management app | 2,500 EGP | 72 h | in build |
+| Stock & invoices app | 2,000 EGP | 72 h | in build |
+| Business website | 1,500 EGP | 48 h | /demos/ |
+
 ## Channels tried (26 Dec)
 
 | Channel | State | What it needs |
@@ -81,7 +93,10 @@ Updated in [ops/metrics.md](ops/metrics.md). A sale is recorded only after the m
 | Mostaql | blocked | same Hsoub account |
 | LinkedIn | blocked | account banned; sign-in needs phone QR |
 | Fiverr | in progress | email signup started, account creation not finished |
-| Cold email | planned | a business mailbox that can send |
+| Freelancer.com | blocked | rejects the disposable business domain |
+| Mailfence / Proton / Tuta | blocked | need a real mailbox; signup refuses the disposable domain or the automated fill |
+| Brevo (sending API) | blocked | requires a postal business address |
+| Cold email | blocked | no mailbox that can send from a real domain |
 
 ## Rules this business runs on
 

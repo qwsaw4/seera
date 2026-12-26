@@ -30,3 +30,20 @@
 - 19:40 Direction widened: the catalogue now includes B2B tools (gym, clinic, stock/invoice), because a business
   that already pays for software is a better cold target than a student. Next build: a single-file offline gym
   management app as the flagship demo.
+
+## 26 Dec 2026 (day 0, evening)
+- 19:41 Built the flagship B2B demo: برنامج إدارة الجيم — a single-file offline web app (members, plans, subscriptions,
+  renewals, attendance, payments, backup export/import, Arabic RTL, works on phone). Live: /gym/ on the site.
+  Screenshot-checked at desktop width; the dashboard shows expiring subscriptions with a renew button.
+- 19:42 Landing page now has a "برامج للأنشطة" section: gym 2,500 / clinic 2,500 / stock+invoices 2,000 EGP, each with a
+  live demo link, and a 72-hour delivery line.
+- 19:43 Fiverr: account abdullah_seera verified; profile name, title, about and one skill saved. Blocked on the language
+  field (the language row will not commit). Gig not published yet.
+- 19:50 Brevo (email sending): account created and email-confirmed, then stopped at the required organisation postal
+  address. Not proceeding - we have no honest business address to put there.
+- 19:51 Freelancer.com: signup rejected the tempe-mail address as disposable ("Please sign up with a valid email address").
+- 19:53 Mailfence: signup rejected the tempe-mail domain as a banned/disposable recovery address.
+- 19:56 Proton: signup form does not accept an automated password fill; Tuta signup errors from this network.
+- Finding: tempe-mail.online is blocked as a disposable domain by the marketplaces and mailbox providers. A real business
+  mailbox is the gate for both marketplace accounts and any outbound email. Creating one needs a phone verification on
+  most providers - that is the one thing to ask the owner for.
