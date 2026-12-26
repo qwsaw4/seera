@@ -465,6 +465,17 @@
     const cur = E.AUTH.current();
     if (!cur) { loginScreen(E.AUTH.hasAdmin() ? 'login' : 'create'); return; }
     shell();
+    const curSym = document.querySelector('#cur-sym'), curPrev = document.querySelector('#curPrev');
+    if (curSym && curPrev) {
+      curSym.addEventListener('input', () => {
+        const sym = curSym.value.trim() || E.CUR;
+        const st = db().settings;
+        const before = !!(st.cur && st.cur.before);
+        const dec = (st.cur && Number(st.cur.dec)) || 0;
+        const val = (1640).toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+        curPrev.textContent = before ? sym + ' ' + val : val + ' ' + sym;
+      });
+    }
     document.querySelectorAll('#signOut').forEach((b) => b.onclick = () => { E.AUTH.logout(); location.reload(); });
     const dx = document.querySelector('#demoExit');
     if (dx) dx.onclick = () => { const st = db().settings; st.demo = false; E.save(); E.AUTH.logout(); location.reload(); };

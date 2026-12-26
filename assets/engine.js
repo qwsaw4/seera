@@ -73,7 +73,7 @@
   const money = (n) => {
     const c = curCfg(), v0 = Number(n || 0);
     const v = v0.toLocaleString('en-US', { minimumFractionDigits: c.dec, maximumFractionDigits: c.dec });
-    return c.before ? c.symbol + v : v + ' ' + c.symbol;
+    return c.before ? c.symbol + ' ' + v : v + ' ' + c.symbol;
   };
   const pct = (n) => (n > 0 ? '+' : '') + Math.round(n) + '%';
   const fmtSafe = (d, opts) => {
