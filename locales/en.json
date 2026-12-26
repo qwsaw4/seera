@@ -664,5 +664,9 @@
  "s_licence_ok": "Activated",
  "ro_banner": "Read-only — the trial ended. Your data is all here and backup still works.",
  "s_licence_hint": "The key arrives by email after purchase. Paste it here and activate: the licence is checked on this machine itself, with no internet and no account.",
- "s_licence_key_ph": "Paste your licence key"
+ "s_licence_key_ph": "Paste your licence key",
+ "x_count": "Entries",
+ "x_entries": "entries",
+ "x_month": "This month's expenses",
+ "risk_no_data": "Still learning — it needs a few weeks of membership history before it can count anyone"
 }

@@ -273,8 +273,8 @@
         ${kpi(tr('kpi_visits'), `<span class="num">${visits}</span>`, `${E.pct(E.deltaPct(visits, yVisits))} ${tr('vs_yest')}`, E.deltaPct(visits, yVisits) >= 0 ? 'up' : 'down', 'check')}
         <div class="kpi" data-go="risk" style="cursor:pointer" role="link" tabindex="0" title="${esc(tr('risk_kpi_card_hint'))}">
           <div class="kpi-top"><span class="kpi-label">${esc(tr('risk_kpi_card'))}</span><span class="kpi-ico">${I.alert}</span></div>
-          <div class="kpi-val num">${E.riskCount(60)}</div>
-          <span class="delta flat">${esc(tr('risk_kpi_card_hint'))}</span>
+          <div class="kpi-val num">${(() => { const rm = E.riskModel(); return rm.samples ? String(E.riskCount(60)) : '—'; })()}</div>
+          <span class="delta flat">${esc(E.riskModel().samples ? tr('risk_kpi_card_hint') : tr('risk_no_data'))}</span>
         </div>
       </div>
       <div class="grid-2"${E.AUTH.seesMoney() ? '' : ' style="grid-template-columns:1fr"'}>
@@ -366,7 +366,8 @@
         ${kpi(tr('kpi_sales'), money0(rev), `${E.plural('invoice', inv.filter((i) => i.date.slice(0, 7) === iso(ms).slice(0, 7)).length)}`, 'up', 'cash')}
         ${kpi(tr('i_sales_today'), money0(todayTotal), `${todayInv.length} ${tr('i_invoice')}`, 'flat', 'receipt')}
         ${kpi(tr('kpi_expenses'), money0(exp), '', 'flat', 'wallet')}
-        ${kpi(tr('kpi_net'), money0(net), `${E.pct(E.deltaPct(rev, revOf(E.monthStart(addDays(ms, -1)), addDays(ms, -1))))} ${tr('vs_prev')}`, net >= 0 ? 'up' : 'down', 'chart')}
+        ${(() => { const dlt = E.deltaPct(rev, revOf(new Date(ms.getFullYear(), ms.getMonth() - 1, 1), new Date(ms.getFullYear(), ms.getMonth() - 1, t.getDate())));
+          return kpi(tr('kpi_net'), money0(net), `${E.pct(dlt)} ${tr('vs_prev')}`, net >= 0 ? 'up' : 'down', 'chart'); })()}
         ${kpi(tr('kpi_low'), `<span class="num">${low.length}</span>`, low.length ? tr('need_follow') : tr('all_good'), 'flat', 'box')}
       </div>
       <div class="grid-2">

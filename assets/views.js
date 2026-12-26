@@ -523,10 +523,9 @@
         <div class="spacer"></div>
         <button class="btn ghost" data-exportcsv="expenses">${I.download}<span>${esc(tr('exportCsv'))}</span></button>
         <button class="btn" data-exp-add>${I.plus}<span>${esc(tr('x_add'))}</span></button></div>
-      <div class="kpis k3">
-        ${window.SEERA.kpi(tr('x_total'), money(monthTotal), null, null, 'wallet')}
-        ${window.SEERA.kpi(tr('r_revenue'), money(E.revenueBetween(ms, me)), null, null, 'cash')}
-        ${window.SEERA.kpi(tr('r_net'), `<span class="num ${E.revenueBetween(ms, me) - monthTotal < 0 ? 'neg' : ''}">${money(E.revenueBetween(ms, me) - monthTotal)}</span>`, null, null, 'chart')}
+      <div class="kpis k2">
+        ${window.SEERA.kpi(tr('x_total'), money(monthTotal), tr('x_month'), 'flat', 'wallet')}
+        ${window.SEERA.kpi(tr('x_count'), String(rows.filter((x) => String(x.date).slice(0, 7) === iso(ms).slice(0, 7)).length), tr('x_entries'), 'flat', 'receipt')}
       </div>
       <div class="card">
         <div class="toolbar"><div class="segmented">${['all'].concat(CATS).map((c) => `<button data-cat="${c}" class="${st.cat === c ? 'on' : ''}">${esc(c === 'all' ? tr('all') : tr('x_cat_' + c))}</button>`).join('')}</div></div>

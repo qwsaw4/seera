@@ -664,5 +664,9 @@
  "s_licence_ok": "Activée",
  "ro_banner": "Lecture seule — essai terminé. Vos données sont là et la sauvegarde fonctionne.",
  "s_licence_hint": "La clé arrive par e-mail après l'achat. Collez-la ici et activez : la licence se vérifie sur la machine elle-même, sans internet ni compte.",
- "s_licence_key_ph": "Collez la clé de licence"
+ "s_licence_key_ph": "Collez la clé de licence",
+ "x_count": "Nombre d'écritures",
+ "x_entries": "écritures",
+ "x_month": "Dépenses du mois",
+ "risk_no_data": "Encore en apprentissage — il faut quelques semaines d'historique pour compter quelqu'un"
 }

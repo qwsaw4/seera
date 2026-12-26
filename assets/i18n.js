@@ -667,7 +667,11 @@ window.SEERA_I18N = {
   "s_licence_ok": "تم التفعيل",
   "ro_banner": "القراءة فقط — التجربة انتهت. بياناتك كلها موجودة والنسخ الاحتياطي شغال.",
   "s_licence_hint": "المفتاح بيوصلك على الإيميل بعد الشراء. الصقه هنا وشغّله — الترخيص بيتحقق على الجهاز نفسه، من غير إنترنت ولا تسجيل دخول.",
-  "s_licence_key_ph": "الصق مفتاح الترخيص"
+  "s_licence_key_ph": "الصق مفتاح الترخيص",
+  "x_count": "عدد الحركات",
+  "x_entries": "حركة",
+  "x_month": "مصروفات الشهر",
+  "risk_no_data": "لسه بيتعلّم — محتاج شوية أسابيع من بيانات العضويات قبل ما يعدّ حد"
  },
  "ar-iq": {
   "nav_dashboard": "الرئيسية",
@@ -1335,7 +1339,11 @@ window.SEERA_I18N = {
   "s_licence_ok": "تم التفعيل",
   "ro_banner": "قراءة فقط — خلصت التجربة. بياناتك موجودة والنسخ الاحتياطي شغال.",
   "s_licence_hint": "المفتاح يوصلك على الإيميل بعد الشراء. الصقه هنا وشغّله — الترخيص يتحقق على الجهاز نفسه، بلا إنترنت ولا تسجيل دخول.",
-  "s_licence_key_ph": "الصق مفتاح الترخيص"
+  "s_licence_key_ph": "الصق مفتاح الترخيص",
+  "x_count": "عدد الحركات",
+  "x_entries": "حركة",
+  "x_month": "مصروفات الشهر",
+  "risk_no_data": "لسه يتعلم — يحتاج كم أسبوع من بيانات العضويات قبل ما يعدّ أحد"
  },
  "ar": {
   "nav_dashboard": "لوحة التحكم",
@@ -2003,7 +2011,11 @@ window.SEERA_I18N = {
   "s_licence_ok": "تم التفعيل",
   "ro_banner": "قراءة فقط — انتهت التجربة. بياناتك محفوظة والنسخ الاحتياطي يعمل.",
   "s_licence_hint": "يصلك المفتاح على البريد بعد الشراء. الصقه هنا وشغّله — يتحقق الترخيص على الجهاز نفسه، بلا إنترنت ولا تسجيل دخول.",
-  "s_licence_key_ph": "الصق مفتاح الترخيص"
+  "s_licence_key_ph": "الصق مفتاح الترخيص",
+  "x_count": "عدد الحركات",
+  "x_entries": "حركة",
+  "x_month": "مصروفات الشهر",
+  "risk_no_data": "لا يزال يتعلّم — يحتاج أسابيع من بيانات العضويات قبل أن يعدّ أحدًا"
  },
  "fr": {
   "nav_dashboard": "Tableau de bord",
@@ -2671,7 +2683,11 @@ window.SEERA_I18N = {
   "s_licence_ok": "Activée",
   "ro_banner": "Lecture seule — essai terminé. Vos données sont là et la sauvegarde fonctionne.",
   "s_licence_hint": "La clé arrive par e-mail après l'achat. Collez-la ici et activez : la licence se vérifie sur la machine elle-même, sans internet ni compte.",
-  "s_licence_key_ph": "Collez la clé de licence"
+  "s_licence_key_ph": "Collez la clé de licence",
+  "x_count": "Nombre d'écritures",
+  "x_entries": "écritures",
+  "x_month": "Dépenses du mois",
+  "risk_no_data": "Encore en apprentissage — il faut quelques semaines d'historique pour compter quelqu'un"
  },
  "en": {
   "nav_dashboard": "Dashboard",
@@ -3339,7 +3355,11 @@ window.SEERA_I18N = {
   "s_licence_ok": "Activated",
   "ro_banner": "Read-only — the trial ended. Your data is all here and backup still works.",
   "s_licence_hint": "The key arrives by email after purchase. Paste it here and activate: the licence is checked on this machine itself, with no internet and no account.",
-  "s_licence_key_ph": "Paste your licence key"
+  "s_licence_key_ph": "Paste your licence key",
+  "x_count": "Entries",
+  "x_entries": "entries",
+  "x_month": "This month's expenses",
+  "risk_no_data": "Still learning — it needs a few weeks of membership history before it can count anyone"
  }
 };
 window.SEERA_COUNTRIES = {"_note":"One entry per market. Prices are set per country in prices.json; this file only says how money, dates and weeks look there.","EG":{"currency":"EGP","symbol_ar":"ج.م","symbol_fr":"EGP","decimals":0,"side":"after","weekStart":6,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"مصر","name_en":"Egypt","name_fr":"Égypte","vatRate":14},"SA":{"currency":"SAR","symbol_ar":"ر.س","symbol_fr":"SAR","decimals":0,"side":"after","weekStart":0,"vatInclusive":true,"date":"dd/mm/yyyy","hijri":true,"name_ar":"السعودية","name_en":"Saudi Arabia","name_fr":"Arabie saoudite","vatRate":15},"AE":{"currency":"AED","symbol_ar":"د.إ","symbol_fr":"AED","decimals":0,"side":"after","weekStart":1,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"الإمارات","name_en":"UAE","name_fr":"Émirats arabes unis","vatRate":5},"KW":{"currency":"KWD","symbol_ar":"د.ك","symbol_fr":"KWD","decimals":3,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"الكويت","name_en":"Kuwait","name_fr":"Koweït","vatRate":0},"BH":{"currency":"BHD","symbol_ar":"د.ب","symbol_fr":"BHD","decimals":3,"side":"after","weekStart":0,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"البحرين","name_en":"Bahrain","name_fr":"Bahreïn","vatRate":10},"QA":{"currency":"QAR","symbol_ar":"ر.ق","symbol_fr":"QAR","decimals":0,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"قطر","name_en":"Qatar","name_fr":"Qatar","vatRate":0},"OM":{"currency":"OMR","symbol_ar":"ر.ع","symbol_fr":"OMR","decimals":3,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"عُمان","name_en":"Oman","name_fr":"Oman","vatRate":5},"JO":{"currency":"JOD","symbol_ar":"د.أ","symbol_fr":"JOD","decimals":3,"side":"after","weekStart":0,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"الأردن","name_en":"Jordan","name_fr":"Jordanie","vatRate":16},"IQ":{"currency":"IQD","symbol_ar":"د.ع","symbol_fr":"IQD","decimals":0,"side":"after","weekStart":6,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"العراق","name_en":"Iraq","name_fr":"Irak","vatRate":0},"MA":{"currency":"MAD","symbol_ar":"د.م","symbol_fr":"MAD","decimals":0,"side":"after","weekStart":1,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"المغرب","name_en":"Morocco","name_fr":"Maroc","vatRate":20},"DZ":{"currency":"DZD","symbol_ar":"د.ج","symbol_fr":"DZD","decimals":0,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"الجزائر","name_en":"Algeria","name_fr":"Algérie","vatRate":19},"TN":{"currency":"TND","symbol_ar":"د.ت","symbol_fr":"TND","decimals":3,"side":"after","weekStart":1,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"تونس","name_en":"Tunisia","name_fr":"Tunisie","vatRate":19},"LY":{"currency":"LYD","symbol_ar":"د.ل","symbol_fr":"LYD","decimals":3,"side":"after","weekStart":6,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"ليبيا","name_en":"Libya","name_fr":"Libye","vatRate":0}};

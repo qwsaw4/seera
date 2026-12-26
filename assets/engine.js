@@ -340,9 +340,11 @@
     const items = (S.items || []).map((x, i) => Object.assign({ id: 'i' + (500 + i) }, x));
     const invoices = [];
     if (items.length) {
+      /* a shop that has been open since morning: 10-18 tickets a day, spread over the hours,
+         and today only up to the hour it is now, so the day reads like a working day */
       for (let d2 = 60; d2 >= 0; d2--) {
         const date = addDays(t, -d2);
-        const n = 1 + ((d2 * 3) % 4);
+        const n = 10 + ((d2 * 3) % 9);
         for (let k = 0; k < n; k++) {
           const lines = [];
           const count = 1 + ((d2 + k) % 3);
@@ -353,7 +355,8 @@
             if (ex) ex.qty += qty; else lines.push({ id: it.id, name: it.name, qty, price: it.price });
           }
           const sub = lines.reduce((a, l) => a + l.price * l.qty, 0);
-          invoices.push({ id: 'v' + (9000 + invoices.length), no: 'INV-' + (1000 + invoices.length), date: iso(date), ts: date.getTime() + k * 3600000, items: lines, sub, discount: 0, total: sub, method: S.methods[(d2 + k) % 3] || 'cash', methodKey: S.methodKeys ? S.methodKeys[(d2 + k) % 3] : 'cash', customer: '', paid: sub, change: 0 });
+          const hour = d2 === 0 ? 9 + (k % 10) : 9 + (k % 12);
+          invoices.push({ id: 'v' + (9000 + invoices.length), no: 'INV-' + (1000 + invoices.length), date: iso(date), ts: date.getTime() + hour * 3600000 + (k * 7 % 60) * 60000, items: lines, sub, discount: 0, total: sub, method: S.methods[(d2 + k) % 3] || 'cash', methodKey: S.methodKeys ? S.methodKeys[(d2 + k) % 3] : 'cash', customer: '', paid: sub, change: 0 });
         }
       }
     }
