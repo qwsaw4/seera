@@ -49,3 +49,20 @@ The hosted film link for their trade, then one line with the local price:
 - Cafe, bakery or shop: https://seera-deploy.vercel.app/film/store.mp4 - 750 EGP for the menu, 900 for the inventory work
 
 Never attach the file. The link is the whole point of hosting it.
+
+## If a business asks why its name is on a page it never asked for
+
+The samples are real Delta businesses, built from what they already publish, with a line at the top saying it is a demo made by us and not their official site. If the owner writes in asking about it, the answer is the truth, in one message, no arguing:
+
+"الصفحة دي عيّنة عملتها سيرة توضيح شكل صفحة محلك، ومكتوب فوقها إنها نموذج مش موقعك الرسمي. فيها حاجات منشورة عندكم أصلًا بس. لو مش عايزها أنزّلها فورًا ومش هبعت تاني."
+
+Then take it down the same day and log it. No defence of the practice, no second message.
+
+## Sample links by trade (verified 200 at build time, 27 Dec 01:16)
+
+| Trade | Link |
+|---|---|
+| Shops, retail, furniture, pharmacies, supermarkets, companies | https://seera-deploy.vercel.app/sites/elmahalawy/ |
+| Gyms, clubs, fitness | https://seera-deploy.vercel.app/sites/gabal-gym/ |
+| Clinics, dental, labs, hospitals | https://seera-deploy.vercel.app/portfolio/ |
+| Restaurants and cafes | none yet - the offer and the ask carry the message |
