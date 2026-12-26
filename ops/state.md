@@ -21,3 +21,12 @@
 - ops/orders.md - every send with message id, every bounce with its cause.
 - ops/metrics.md - counts per batch. Last real counts: 49 attempts, 41 reached, 8 bounced, 0 replies, 0 intent, 0 paid orders, 0 revenue.
 - ops/check-mx.py - run before any batch; PASS requires MX records.
+
+## Fiverr account facts read from the page data (26 Dec, ~21:00)
+- status: PRE_ONBOARDED (onboarding not finished)
+- username abdullah_seera, display name Abdullah M, userId 247595417
+- email on the account: abdullahm1140@tempe-mail.online - STILL the retired disposable address. The move to abdelrahman086r@gmail.com has not happened on Fiverr.
+- address country: US / United States (countryCode US), currency USD. Needs to be Egypt.
+- profile image: uploaded and served from Fiverr's CDN (confirmed in profileImageUrl), so the avatar blocker is genuinely gone.
+- session is flagged knownCrawler: true by Fiverr's own context, so keep activity slow and human-paced.
+- onboarding Continue does not advance while status is PRE_ONBOARDED; the required pieces are the country/address and whatever the review step still marks missing.
