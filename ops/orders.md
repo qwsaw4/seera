@@ -65,3 +65,22 @@ Screenshot attached: en-1.png (English build, USD). No price quoted yet; no date
 ## Repo publish
 
 - 2026-12-26 20:42 — pushed to github.com/qwsaw4/seera main (6191a38, then 83d1d90). Live https://qwsaw4.github.io/seera/gym/ and /gym-en/ verified 200 and serving the new build.
+
+## 2026-12-26 20:44 — gym outreach, batch 3 (live link + price)
+
+| # | Recipient | Business | Country | Lang | Gmail message id |
+|---|-----------|----------|---------|------|------------------|
+| 21 | info@olympicgym.com | Olympic Gym | EG | AR | 1a2b3aac90c0450d |
+| 22 | info@fit90gym.com | Fit 90 | EG | AR | 1a2b3aae1d7865e2 |
+| 23 | info@emmaclub.net | Emma Club | EG | AR | 1a2b3aaf836ad985 |
+| 24 | info@fitnessegyptonline.com | Fitness Egypt | EG | AR | 1a2b3ab11c5d51ef |
+| 25 | info@tsport.sa | TSport | SA | EN | 1a2b3ab291b1df15 |
+| 26 | hi@strikergymsa.com | Striker Gym | SA | EN | 1a2b3ab404856319 |
+| 27 | info@arena.sa | Arena | SA | EN | 1a2b3ab5990b149d |
+| 28 | info@powerfitksa.com | Power Fit | SA | EN | 1a2b3ab70f7f2c4e |
+| 29 | info@nextfitness.center | Next Fitness | SA | EN | 1a2b3ab891cf0915 |
+
+Each carried: live demo link (AR: /gym/ , EN: /gym-en/), matching screenshot, price (2,500 EGP / USD 149), no delivery date, opt-out line.
+
+### Bounces (undeliverable, do not reuse)
+- info@olympicgym.com — 550 No such person at this address (message 1a2b3ab6d140af2b). No alternative address on olympic-gym.com; dropped.
