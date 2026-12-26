@@ -171,6 +171,12 @@
     const defRate = Number(MARKET.vatRate || 0);
     return { on: v.on != null ? v.on === true : MARKET.vatInclusive === true, rate: v.rate != null ? Number(v.rate) : defRate };
   };
+  /* a method saved as its own name (كاش, فودافون كاش) is shown as typed; a method saved as a key is translated */
+  const methodName = (v) => {
+    const k = 'm_' + String(v || '');
+    const t = tr(k);
+    return t === k ? String(v || '') : t;
+  };
   const vatLabel = () => {
     const v = vatCfg();
     return v.on ? tr('vat_incl', '').replace('{rate}', String(v.rate || 0)) : tr('vat_excl');
@@ -578,7 +584,8 @@
     const mine = db.shifts.filter((x) => x.date === d0 && x.userId === (user && user.id));
     const openOne = mine.find((x) => !x.closedAt);
     if (openOne) return { ok: false, why: 'already-open', shift: openOne };
-    if (mine.some((x) => x.closedAt)) return { ok: false, why: 'closed-today', shift: mine[mine.length - 1] };
+    /* a closed shift no longer blocks a new one: a period starts when it starts */
+
     const sh = { id: uid('s'), date: d0, userId: (user && user.id) || '', userName: (user && user.name) || '',
       open: Number(open) || 0, paidIn: 0, paidOut: 0, counted: null, note: '',
       openedAt: new Date().toISOString(), closedAt: '', closedBy: '' };
@@ -594,7 +601,17 @@
         paidOut: q.paidOut || 0, expected: q.expected || 0, counted: q.counted === null ? null : q.counted,
         diff: q.diff === null || q.diff === undefined ? null : q.diff, pays: q.pays || 0, closed: true };
     }
-    const pays = db.payments.filter((p) => p.date === sh.date && !p.void && (p.by ? p.by === sh.userId : true));
+    /* a shift is a period: what counts is the money taken from the moment it was opened,
+       across every till in the app - payments for a clinic or a gym, invoices for a shop */
+    const openedTs = sh.openedAt ? Date.parse(sh.openedAt) : null;
+    const stamp = (row) => (row.ts ? Number(row.ts) : Date.parse(String(row.date) + 'T12:00:00'));
+    const afterOpen = (row) => {
+      if (row.date !== sh.date) return false;
+      if (openedTs && !isNaN(openedTs)) return stamp(row) >= openedTs;
+      return true;
+    };
+    const pays = db.payments.filter((p) => !p.void && afterOpen(p) && (p.by ? p.by === sh.userId : true))
+      .concat((db.invoices || []).filter((i) => afterOpen(i)).map((i) => ({ amount: i.total, method: i.method, methodKey: i.method })));
     const by = {};
     pays.forEach((p) => { const k = String(p.method || '—'); by[k] = (by[k] || 0) + (Number(p.amount) || 0); });
     const cashKey = Object.keys(by).find((k) => /كاش|cash/i.test(k));
@@ -972,6 +989,6 @@
     cards, cardFind, cardGenerate, cardClaim, cardVoid, cardReplace, cardStats,
     get DB() { return db; },
     revenueBetween, expensesBetween, attendOn, activeCount, expiringCount, newBetween, deltaPct,
-    CUR, COUNTRY, MARKET, APP, KIND, AUTH, curCfg, hijri, vatCfg, vatLabel, LIC, licenceReadOnly, loadLicence, firstRun
+    CUR, COUNTRY, MARKET, APP, KIND, AUTH, curCfg, hijri, vatCfg, vatLabel, methodName, LIC, licenceReadOnly, loadLicence, firstRun
   };
 })();

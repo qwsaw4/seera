@@ -168,7 +168,8 @@
         <div class="row"><span>${esc(tr('total'))}</span><span class="num">${money(i.sub)}</span></div>
         ${i.discount ? `<div class="row"><span>${esc(tr('i_discount'))}</span><span class="num">−${money(i.discount)}</span></div>` : ''}
         <div class="row total"><span>${esc(tr('i_total'))}</span><span class="num">${money(i.total)}</span></div>
-        <div class="row"><span>${esc(tr('method'))}</span><span>${esc(tr('m_' + (i.method || 'cash')))}</span></div>
+        <div class="row"><span>${esc(tr('method'))}</span><span>${esc(E.methodName(i.method || 'cash'))}</span></div>
+        <div class="row"><span>${esc(tr('s_vat'))}</span><span>${esc(E.vatLabel())}</span></div>
         <div class="rc-foot muted">${esc(tr('powered'))}</div>
       </div></div>
       ${M.mFoot('data-printnow', tr('print'))}`);
@@ -203,6 +204,7 @@
           ${cats.map((x) => `<tr><td>${esc(tr('x_cat_' + x.k))}</td><td class="cell-strong num">${money(x.v)}</td><td class="num cell-muted">${Math.round((x.v / (exp || 1)) * 100)}%</td></tr>`).join('') || `<tr><td colspan="3" class="cell-muted">${esc(tr('noData'))}</td></tr>`}
           <tr class="sum"><td>${esc(tr('total'))}</td><td class="cell-strong num">${money(exp)}</td><td></td></tr></tbody></table></div>`)}
       </div>
+      <div class="hint" style="margin:10px 0 0">${esc(tr('s_vat'))}: ${esc(E.vatLabel())}</div>
       ${window.SEERA.card(tr('r_pnl'), `${esc(mon(ms))} ${ms.getFullYear()}`, `<div class="pnl">
         <div class="row"><span>${esc(tr('r_revenue'))}</span><b class="num">${money(rev)}</b></div>
         <div class="row"><span>${esc(tr('r_expenses'))}</span><b class="num neg">−${money(exp)}</b></div>
