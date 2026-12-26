@@ -29,7 +29,16 @@
   const OLDKEY = 'seera:' + KIND + ':v1';
   const T = [LANG].concat((META.fallbacks && META.fallbacks[LANG]) || []).reverse()
     .reduce((acc, c) => Object.assign(acc, I18N[c] || {}), {});
-  const CUR = APP.currency || (LANG === 'en' ? '$' : 'ج.م');
+  /* the market decides how money looks; a saved setting in the app still overrides it */
+  const COUNTRIES = window.SEERA_COUNTRIES || {};
+  const DEVICE_COUNTRY = (() => {
+    const m = String(navigator.language || '').toUpperCase().split('-')[1];
+    return m && COUNTRIES[m] ? m : 'EG';
+  })();
+  const COUNTRY = (() => { try { return localStorage.getItem('seera:country') || DEVICE_COUNTRY; } catch (e) { return DEVICE_COUNTRY; } })();
+  const MARKET = COUNTRIES[COUNTRY] || COUNTRIES.EG || {};
+  /* the market wins over the build default; a symbol the user typed in settings still wins over both */
+  const CUR = (/^ar/.test(LANG) ? MARKET.symbol_ar : (MARKET.symbol_fr || MARKET.currency)) || APP.currency || 'EGP';
   /* dates and month names follow the language: Arabic keeps Western digits, French and English use dd/mm */
   const LOC = APP.locale || (/^ar/.test(LANG) ? 'ar-EG-u-nu-latn' : LANG === 'fr' ? 'fr-FR' : 'en-GB');
   const CURPRE = APP.currencyBefore === true;
@@ -115,8 +124,11 @@
     };
   }
   const money = (n) => {
-    const c = curCfg(), v0 = Number(n || 0);
-    const v = v0.toLocaleString('en-US', { minimumFractionDigits: c.dec, maximumFractionDigits: c.dec });
+    const c = curCfg();
+    let v0 = Number(n || 0);
+    if (MARKET.roundTo) v0 = Math.round(v0 / MARKET.roundTo) * MARKET.roundTo;
+    const dec = Math.max(c.dec, Number(MARKET.decimals) || 0);
+    const v = v0.toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec });
     return c.before ? c.symbol + ' ' + v : v + ' ' + c.symbol;
   };
   const pct = (n) => (n > 0 ? '+' : '') + Math.round(n) + '%';
@@ -131,7 +143,12 @@
   const wdLong = (d) => fmtSafe(d, { weekday: 'long' });
   const mon = (d) => fmtSafe(d, { month: 'short' });
   const hm = (h, m) => String(h).padStart(2, '0') + ':' + String(m || 0).padStart(2, '0');
-  const WEEK = LANG === 'en' ? ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'] : ['الإثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت', 'الأحد'];
+  const WEEK = (() => {
+    const base = [];
+    for (let i = 0; i < 7; i++) base.push(wd(new Date(2024, 0, 7 + i)));   /* 2024-01-07 is a Sunday */
+    const start = Number(MARKET.weekStart != null ? MARKET.weekStart : 6);
+    return base.slice(start).concat(base.slice(0, start));
+  })();
 
   /* ---------- icons ---------- */
   const sv = (d) => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + d + '</svg>';
