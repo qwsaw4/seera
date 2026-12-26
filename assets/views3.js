@@ -288,6 +288,14 @@
         const list = window.SEERA.state;
         d.members.forEach((m) => rows.push([m.name, m.phone, m.code || '', E.planOf(m).name, m.end, E.statusText(E.statusOf(m)), E.dueOf(m.id)]));
       })();
+    } else if (kind === 'renewals') {
+      rows = [[tr('name'), tr('phone'), tr('e_col_end'), tr('rq_bucket'), tr('p_debt'), tr('status')]];
+      d.members.forEach((m) => {
+        if (m.active === false) return;
+        const left = E.dayDiff(E.today(), E.pd(m.end));
+        const b = left < 0 ? tr('rq_b_expired') : left <= 7 ? tr('rq_b_soon') : tr('rq_b_paid');
+        rows.push([m.name, m.phone, m.end, b, E.dueOf(m.id), E.statusText(E.statusOf(m))]);
+      });
     } else if (kind === 'payments') {
       rows = [[tr('date'), tr('name'), tr('notes'), tr('method'), tr('p_expected'), tr('amount')]];
       d.payments.forEach((p) => { const m = d.members.find((x) => x.id === p.memberId); rows.push([p.date, m ? m.name : '', p.kind || '', tr('m_' + (p.methodKey || 'cash')), p.expected || p.amount, p.amount]); });

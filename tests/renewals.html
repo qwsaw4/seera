@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>renewals</title>
+<link rel="stylesheet" href="../assets/engine.css"></head><body><div id="app"></div>
+<script src="../assets/i18n.js"></script>
+<script>
+try { for (const k of Object.keys(localStorage)) if (k.indexOf('seera:') === 0) localStorage.removeItem(k); sessionStorage.clear(); } catch (e) {}
+window.APP = { kind:'gym', lang:'ar', codePrefix:'GM', user:'', defaultName:'جيم النخبة', currency:'ج.م',
+  plans:[{id:'m',name:'شهر واحد',months:1,price:400}], seed:{ names:['أحمد سيد','كريم فتحي','محمد علي','سارة أحمد'], methods:['كاش'] } };
+</script>
+<script src="../assets/engine.js"></script>
+<script src="../assets/ui.js"></script>
+<script src="../assets/views.js"></script>
+<script src="../assets/views2.js"></script>
+<script src="../assets/views3.js"></script>
+<script src="../assets/views4.js"></script>
+<script src="../assets/views5.js"></script>
+<script src="../assets/views6.js"></script>
+<script src="../assets/views7.js"></script>
+<script src="../assets/bind.js"></script>
+<script>
+(async function () {
+ try {
+  const E = window.SeeraEngine, log = [];
+  window.SEERA_BOOT();
+  await new Promise((r) => setTimeout(r, 100));
+  document.querySelector('#demoEnter').click();
+  await new Promise((r) => setTimeout(r, 300));
+  E.DB.members[0].end = E.iso(E.addDays(E.today(), -10)); E.DB.members[0].active = true;
+  E.DB.members[1].end = E.iso(E.addDays(E.today(), 3)); E.DB.members[1].active = true;
+  E.DB.members[2].end = E.iso(E.addDays(E.today(), 40)); E.DB.members[2].active = true;
+  E.save();
+  window.SEERA.go('renewals');
+  await new Promise((r) => setTimeout(r, 250));
+  const txt = document.querySelector('#content').innerText;
+  log.push('threeBuckets=' + ['اشتراكه خلص', 'قرب يخلص', 'مدفوع وساري'].every((t) => txt.indexOf(t) !== -1));
+  log.push('rows=' + document.querySelectorAll('#content table tbody tr').length);
+  log.push('msgBtns=' + document.querySelectorAll('#content [data-msg]').length);
+  log.push('renewBtns=' + document.querySelectorAll('#content [data-renew]').length);
+  log.push('callLinks=' + document.querySelectorAll('#content a[href^="tel:"]').length);
+  await E.AUTH.addUser('كريم', 'staff1234', 'staff');
+  await E.AUTH.login('كريم', 'staff1234');
+  window.SEERA.go('renewals');
+  await new Promise((r) => setTimeout(r, 200));
+  log.push('staffCanOpen=' + E.AUTH.canOpen('renewals'));
+  log.push('staffLandedOn=' + (document.querySelector('#pgTitle') || {}).textContent);
+  const pre = document.createElement('pre'); pre.id = 'res';
+  pre.textContent = 'RESULT ' + log.join(' | ');
+  document.body.appendChild(pre);
+ } catch (err) {
+  const pre = document.createElement('pre'); pre.id = 'res';
+  pre.textContent = 'RESULT ERROR ' + (err && err.message ? err.message : String(err));
+  document.body.appendChild(pre);
+ }
+})();
+</script></body></html>
