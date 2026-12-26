@@ -81,7 +81,7 @@
       <div class="shell">
         <aside class="sidebar" id="sidebar">
           <div class="brand">
-            <div class="brand-mark">${esc((s.name || 'س').trim()[0])}</div>
+            <div class="brand-mark"><img src="../assets/logo.svg" alt="سيرة" width="34" height="34" /></div>
             <div style="min-width:0"><div class="brand-name">${esc(s.name)}</div><div class="brand-sub">${esc(tr(E.APP.taglineKey || 'nav_dashboard'))}</div></div>
           </div>
           <nav class="nav" id="nav"></nav>

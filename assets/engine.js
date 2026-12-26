@@ -425,7 +425,8 @@
     rows.forEach((r, ri) => {
       const y = topH + ri * (cellH + gap);
       const lx = rtl ? W - 8 : 8;
-      svg += '<text class="ax strong" x="' + lx + '" y="' + (y + cellH / 2 + 4) + '" text-anchor="' + (rtl ? 'end' : 'start') + '">' + esc(r.label) + '</text>';
+      /* RTL text starts on the right: anchor "start" keeps the whole label inside the box */
+      svg += '<text class="ax strong" x="' + lx + '" y="' + (y + cellH / 2 + 4) + '" text-anchor="' + (rtl ? 'start' : 'end') + '">' + esc(r.label) + '</text>';
       r.values.forEach((v, ci) => {
         const x = xOf(ci);
         svg += '<rect class="hc h' + stepOf(v) + '" x="' + x.toFixed(1) + '" y="' + y + '" width="' + cw.toFixed(1) + '" height="' + cellH + '" rx="4" data-t="' + esc(r.label + ' · ' + String(hours[ci]).padStart(2, '0') + ':00 — ' + v + ' ' + unit) + '"/>';

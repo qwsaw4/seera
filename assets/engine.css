@@ -485,3 +485,79 @@ textarea{width:100%;padding:10px 12px;border:1px solid var(--border);border-radi
 .cam-status{margin-top:10px;font-size:12.5px;font-weight:700;color:var(--muted)}
 .cam-status.ok{color:var(--ok)}
 .cam-status.bad{color:var(--bad)}
+
+/* ================= look pass v8: paid-product shell ================= */
+:root{
+  --rail:#0b1f1d; --rail-2:#0f2a27; --rail-text:#cfe3df; --rail-muted:#7f9c97;
+  --btn-h:40px; --row-h:52px;
+}
+/* dark rail, like the strong gym products */
+.sidebar{background:var(--rail);border-inline-end:1px solid #0a1716;padding:16px 12px 12px}
+.sidebar .brand{padding:4px 6px 14px;border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:12px}
+.brand-mark{background:transparent!important;box-shadow:none!important;width:34px;height:34px;border-radius:10px}
+.brand-mark img{display:block;border-radius:10px}
+.brand-name{color:#fff;font-size:15.5px;letter-spacing:-.2px}
+.brand-sub{color:var(--rail-muted);font-size:11px}
+.nav-label{color:var(--rail-muted);font-size:10.5px;letter-spacing:.6px;text-transform:uppercase}
+.nav-item{color:var(--rail-text);border-radius:10px;padding:10px 11px;font-size:13.5px;font-weight:600}
+.nav-item svg{opacity:.75}
+.nav-item:hover{background:rgba(255,255,255,.06);color:#fff}
+.nav-item.active{background:var(--accent);color:#fff;border-color:transparent}
+.nav-item.active svg{opacity:1}
+.nav-badge{background:#fff;color:var(--rail)}
+.nav-badge.warn{background:var(--warn);color:#fff}
+.sidebar-foot{border-top-color:rgba(255,255,255,.08)}
+.user-chip{color:#fff}
+.user-chip .avatar{background:rgba(255,255,255,.12);color:#fff}
+.user-chip div[style*="color:var(--muted)"]{color:var(--rail-muted)!important}
+
+/* top bar: compact, business name first */
+.topbar{height:62px;box-shadow:none;border-bottom:1px solid var(--border);background:var(--surface)}
+.tb-title h1{font-size:16px;font-weight:800}
+.crumbs{font-size:11.5px;color:var(--muted)}
+
+/* button system: one primary, everything else quieter */
+.btn{height:var(--btn-h);padding:0 16px;border-radius:10px;font-weight:700;font-size:13.5px;gap:8px;display:inline-flex;align-items:center;justify-content:center;box-shadow:0 1px 2px rgba(15,23,42,.08)}
+.btn svg{width:16px;height:16px}
+.btn.ghost{background:var(--surface);border:1px solid var(--border);box-shadow:none;font-weight:600}
+.btn.ghost:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--border));color:var(--accent)}
+.btn.sm{height:32px;padding:0 11px;font-size:12.5px;border-radius:8px}
+.btn.mini{height:30px;padding:0 9px}
+.page-head .btn{height:40px}
+.page-head .btn.ghost{height:40px}
+
+/* tables: sticky header, denser rows, clear hover */
+.table-wrap{max-height:640px;overflow:auto;border-radius:var(--r)}
+table{font-size:13.5px}
+thead th{position:sticky;top:0;z-index:2;background:var(--surface-2);border-bottom:1px solid var(--border);padding:11px 10px;font-size:11.5px;letter-spacing:.2px;text-transform:none}
+tbody td{padding:11px 10px;border-bottom:1px solid var(--border)}
+tbody tr:hover td{background:color-mix(in srgb,var(--accent) 4%,transparent)}
+.person .avatar{width:34px;height:34px;border-radius:10px}
+
+/* KPI cards read like a product dashboard */
+.kpis{gap:14px}
+.kpi{padding:16px 16px 14px;border-radius:16px}
+.kpi-label{font-size:11.5px;letter-spacing:.2px;text-transform:none}
+.kpi-val{font-size:26px;font-weight:800;margin-top:2px}
+.kpi-ico{width:30px;height:30px;border-radius:9px;background:var(--surface-2);display:grid;place-items:center}
+.kpi-ico svg{width:16px;height:16px}
+.delta{font-size:11.5px;font-weight:700;padding:2px 7px;border-radius:99px;display:inline-flex;align-items:center;gap:3px}
+.delta.up{background:var(--ok-soft);color:var(--ok)}
+.delta.down{background:var(--bad-soft);color:var(--bad)}
+.delta.flat{background:var(--surface-3);color:var(--muted)}
+.delta svg{width:12px;height:12px}
+
+/* cards + modal */
+.card{border-radius:16px;box-shadow:var(--sh-1)}
+.card-head{padding-bottom:12px;border-bottom:1px solid var(--border);margin-bottom:0}
+.card-title{font-size:14px;font-weight:800}
+.card-sub{font-size:11.5px}
+.modal{border-radius:18px;box-shadow:var(--sh-3)}
+.modal-head{padding:18px 20px;border-bottom:1px solid var(--border)}
+.modal-head h3{font-size:15.5px}
+.modal-body{padding:18px 20px}
+.modal-foot{padding:14px 20px;border-top:1px solid var(--border);background:var(--surface-2);border-radius:0 0 18px 18px}
+.segmented{background:var(--surface-2);border:1px solid var(--border);border-radius:11px;padding:3px;gap:2px}
+.segmented button{border:0;background:transparent;border-radius:8px;padding:7px 12px;font-size:12.5px;font-weight:700;color:var(--muted)}
+.segmented button.on{background:var(--surface);color:var(--text);box-shadow:var(--sh-1)}
+.toolbar{padding-bottom:12px}
