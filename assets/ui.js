@@ -41,7 +41,6 @@
       { group: null, items: [{ id: 'dashboard', label: 'nav_dashboard', icon: 'dash' }] },
       { group: 'nav_group_manage', items: [
         { id: 'members', label: 'nav_patients', icon: 'users' },
-        { id: 'scan', label: 'nav_scan', icon: 'card' },
         { id: 'appointments', label: 'nav_appointments', icon: 'cal' },
         { id: 'services', label: 'nav_services', icon: 'steth' }] },
       { group: 'nav_group_money', items: [
@@ -49,9 +48,6 @@
         { id: 'shift', label: 'nav_shift', icon: 'wallet' },
         { id: 'expenses', label: 'nav_expenses', icon: 'wallet' }] },
       { group: 'nav_group_setup', items: [
-        { id: 'risk', label: 'nav_risk', icon: 'alert' },
-        { id: 'renewals', label: 'nav_renewals', icon: 'bell' },
-        { id: 'cards', label: 'nav_cards', icon: 'card' },
         { id: 'reports', label: 'nav_reports', icon: 'chart' },
         { id: 'settings', label: 'nav_settings', icon: 'settings' }] }
     ],
@@ -127,6 +123,7 @@
   function shell() {
     const s = db().settings;
     document.body.innerHTML = `
+      ${E.licenceReadOnly && E.licenceReadOnly() ? `<div class="demo-banner" id="roBanner" style="background:#fff4e5;color:#8a4b00"><b>${esc(tr('s_licence'))}</b><span>${esc(tr('ro_banner'))}</span></div>` : ''}
       ${E.AUTH.isDemo() ? `<div class="demo-banner" id="demoBanner">
         <b>${esc(tr('demo_badge'))}</b><span>${esc(tr('demo_banner'))}</span>
         <button class="btn ghost sm" id="demoExit">${esc(tr('demo_exit'))}</button>
@@ -471,6 +468,8 @@
     const cur = E.AUTH.current();
     if (!cur) { loginScreen(E.AUTH.hasAdmin() ? 'login' : 'create'); return; }
     shell();
+    /* licence state is checked after first paint so the app never waits on crypto */
+    if (E.loadLicence) E.loadLicence().then(() => window.SEERA.render());
     /* live currency preview: delegated so it works on every render of the settings screen */
     document.addEventListener('input', (ev) => {
       const t = ev.target;

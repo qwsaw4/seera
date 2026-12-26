@@ -47,6 +47,8 @@ window.addEventListener('error', function (e) { window.__errs.push((e.message ||
 })();
 </script>
 <script src="../assets/money.js?v=__VER__"></script>
+<script src="../assets/licence.pub.js?v=__VER__"></script>
+<script src="../assets/licence.js?v=__VER__"></script>
 <script src="../assets/engine.js?v=__VER__"></script>
 <script src="../assets/ui.js?v=__VER__"></script>
 <script src="../assets/views.js?v=__VER__"></script>

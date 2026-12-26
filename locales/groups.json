@@ -590,7 +590,13 @@
   "brand_sub_store",
   "vat_incl",
   "vat_excl",
-  "date_ph"
+  "date_ph",
+  "s_licence_trial",
+  "s_licence_expired",
+  "s_licence_active",
+  "s_licence_bad",
+  "s_licence_ok",
+  "ro_banner"
  ],
  "internal-admin": [
   "exportCsv",
@@ -655,6 +661,9 @@
   "s_vat",
   "s_vat_on",
   "s_vat_rate",
-  "s_vat_hint"
+  "s_vat_hint",
+  "s_licence",
+  "s_licence_key",
+  "s_licence_enter"
  ]
 }

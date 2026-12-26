@@ -130,6 +130,26 @@
   const money = (n) => (window.SEERA_MONEY
     ? window.SEERA_MONEY.fmt(n, MARKET, LANG)
     : String(Number(n || 0)));
+  /* ---- licence: 14 days full, then read-only; backup, restore and export stay free in every state ---- */
+  const LIC = { state: 'unknown', left: 0, biz: '', reason: '' };
+  const licenceCfg = () => { try { return (db().settings || {}).licence || {}; } catch (e) { return {}; } };
+  function firstRun() {
+    let t = null;
+    try { t = localStorage.getItem('seera:firstrun:' + KIND); } catch (e) {}
+    if (!t) { t = String(Date.now()); try { localStorage.setItem('seera:firstrun:' + KIND, t); } catch (e) {} }
+    return Number(t);
+  }
+  const licenceReadOnly = () => LIC.state !== 'licensed' && LIC.left <= 0;
+  async function loadLicence() {
+    const key = licenceCfg().key;
+    const t = window.SEERA_LICENCE ? window.SEERA_LICENCE.trialState(firstRun()) : { left: 0 };
+    if (!key) { LIC.state = 'trial'; LIC.left = t.left; LIC.biz = ''; LIC.reason = ''; return LIC; }
+    const r = window.SEERA_LICENCE ? await window.SEERA_LICENCE.verify(key) : { ok: false, reason: 'unsupported' };
+    if (r.ok) { LIC.state = 'licensed'; LIC.left = 0; LIC.biz = (r.payload && r.payload.biz) || ''; LIC.reason = ''; }
+    else { LIC.state = 'invalid'; LIC.left = t.left; LIC.biz = ''; LIC.reason = r.reason || 'signature'; }
+    return LIC;
+  }
+
   /* VAT is a statement about the owner's own registration, not a tax engine: it labels the receipt */
   const vatCfg = () => {
     let v = {};
@@ -333,10 +353,13 @@
     } catch (e) {}
     const s = safeSeed(); save(s); return s;
   }
-  function save(s) {
+  function save(s, opts) {
+    /* read-only after the trial: nothing new can be written, but the owner can always keep their data */
+    if (!(opts && opts.force) && licenceReadOnly()) return false;
     const target = s || db;
     if (target) { target.meta = target.meta || {}; target.meta.version = 2; target.meta.kind = KIND; }
     try { localStorage.setItem(KEY, JSON.stringify(target)); } catch (e) { console.warn('save failed', e); }
+    return true;
   }
 
   /* ---------- audit ---------- */
@@ -902,6 +925,6 @@
     cards, cardFind, cardGenerate, cardClaim, cardVoid, cardReplace, cardStats,
     get DB() { return db; },
     revenueBetween, expensesBetween, attendOn, activeCount, expiringCount, newBetween, deltaPct,
-    CUR, COUNTRY, MARKET, APP, KIND, AUTH, curCfg, hijri, vatCfg, vatLabel
+    CUR, COUNTRY, MARKET, APP, KIND, AUTH, curCfg, hijri, vatCfg, vatLabel, LIC, licenceReadOnly, loadLicence, firstRun
   };
 })();

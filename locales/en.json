@@ -652,5 +652,14 @@
  "s_vat_hint": "Shown on the receipt and invoice. The app does not calculate VAT - it states what is recorded.",
  "vat_incl": "VAT {rate}% included",
  "vat_excl": "VAT excluded",
- "date_ph": "dd/mm/yyyy"
+ "date_ph": "dd/mm/yyyy",
+ "s_licence": "Licence",
+ "s_licence_trial": "{n} days left in the trial",
+ "s_licence_expired": "Trial ended — the app is read-only. Backup and export still work.",
+ "s_licence_active": "Licensed to {biz}",
+ "s_licence_key": "Licence key",
+ "s_licence_enter": "Activate",
+ "s_licence_bad": "That key is not valid — check it, or contact us for one",
+ "s_licence_ok": "Activated",
+ "ro_banner": "Read-only — the trial ended. Your data is all here and backup still works."
 }

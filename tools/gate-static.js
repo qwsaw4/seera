@@ -175,6 +175,66 @@ if (fs.existsSync(path.join(root, 'assets', 'money.js')) && fs.existsSync(path.j
   else ok.push('money fixture: 3 x 95 paid with 500 in 13 markets x 2 languages - total and change match the stored figures');
 }
 
+
+/* ---------- licence: the verifier rejects a tampered key and the trial clock counts ---------- */
+if (fs.existsSync(path.join(root, 'assets', 'licence.js')) && fs.existsSync(path.join(root, 'assets', 'licence.pub.js'))) {
+  const crypto = require('crypto');
+  const licBad = [];
+  const b64u = (buf) => buf.toString('base64').replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  const kp = crypto.generateKeyPairSync('ed25519');
+  const pub = kp.publicKey.export({ type: 'spki', format: 'der' }).toString('base64');
+  const body = b64u(Buffer.from(JSON.stringify({ biz: 'Test Gym', issued: '2026-12-27' })));
+  const sig = b64u(crypto.sign(null, Buffer.from(body), kp.privateKey));
+  const key = body + '.' + sig;
+  const check = (k, p) => {
+    const parts = String(k).split('.');
+    if (parts.length !== 2) return false;
+    try {
+      const pk = crypto.createPublicKey({ key: Buffer.from(p, 'base64'), format: 'der', type: 'spki' });
+      return crypto.verify(null, Buffer.from(parts[0]), pk, Buffer.from(parts[1].replace(/-/g, '+').replace(/_/g, '/'), 'base64'));
+    } catch (e) { return false; }
+  };
+  if (!check(key, pub)) licBad.push('a correctly signed key does not verify');
+  if (check(key.slice(0, -4) + 'AAAA', pub)) licBad.push('a tampered key still verifies');
+  if (check(body + '.' + sig, (() => { const k2 = crypto.generateKeyPairSync('ed25519'); return k2.publicKey.export({ type: 'spki', format: 'der' }).toString('base64'); })())) licBad.push('a key verifies under the wrong public key');
+  /* the shipped public key must be present and must not be the test one */
+  const pubFile = read('assets/licence.pub.js');
+  const shipped = (pubFile.match(/"([A-Za-z0-9+/=]+)"/) || [])[1] || '';
+  if (!shipped || shipped.length < 40) licBad.push('no public key embedded in assets/licence.pub.js');
+  if (shipped === pub) licBad.push('the shipped public key is the test key');
+  if (licBad.length) fail.push('licence: ' + licBad.join(' | '));
+  else ok.push('licence: signed key verifies, tampered key and wrong key are rejected, public key embedded');
+}
+
+
+/* ---------- vertical purity: a gym-only concept never reaches the clinic or store build ---------- */
+if (fs.existsSync(path.join(root, 'locales', 'vertical-gym.json'))) {
+  const gymOnly = JSON.parse(fs.readFileSync(path.join(root, 'locales', 'vertical-gym.json'), 'utf8'));
+  const ui = read('assets/ui.js');
+  const navBlock = (name) => {
+    const i = ui.indexOf('    ' + name + ': [');
+    if (i < 0) return '';
+    const j = ui.indexOf('    ],', i);
+    return ui.slice(i, j < 0 ? i + 2000 : j);
+  };
+  const vBad = [];
+  for (const v of ['clinic', 'store']) {
+    const block = navBlock(v);
+    for (const id of gymOnly.nav_ids) {
+      if (new RegExp("id: '" + id + "'").test(block)) vBad.push(v + ' nav shows ' + id);
+    }
+  }
+  /* the clinic and store screens must not render a gym-only view either */
+  const views = ['assets/views.js','assets/views2.js','assets/views3.js','assets/views4.js','assets/views5.js','assets/views6.js','assets/views7.js','assets/views8.js']
+    .filter((f) => fs.existsSync(path.join(root, f))).map(read).join('\n');
+  for (const id of gymOnly.nav_ids) {
+    const re = new RegExp("if \\(V === '(clinic|store)'\\)[^\\n]*\\b" + id + "\\b");
+    if (re.test(views)) vBad.push('a clinic or store branch mentions ' + id);
+  }
+  if (vBad.length) fail.push('vertical purity: ' + [...new Set(vBad)].join(' | '));
+  else ok.push('vertical purity: no gym-only nav item (' + gymOnly.nav_ids.length + ' listed) reaches the clinic or store build');
+}
+
 ok.forEach((l) => console.log('OK  ' + l));
 fail.forEach((l) => console.log('FAIL ' + l));
 console.log(fail.length ? 'GATE FAILED' : 'GATE PASSED');

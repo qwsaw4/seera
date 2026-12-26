@@ -654,7 +654,16 @@ window.SEERA_I18N = {
   "s_vat_hint": "تظهر على الإيصال والفاتورة. البرنامج مبيحسبش ضريبة لوحده — بيقول للعميل إيه اللي متسجل.",
   "vat_incl": "شامل ضريبة القيمة المضافة {rate}%",
   "vat_excl": "غير شامل الضريبة",
-  "date_ph": "يوم/شهر/سنة"
+  "date_ph": "يوم/شهر/سنة",
+  "s_licence": "الترخيص",
+  "s_licence_trial": "فاضل {n} يوم في التجربة",
+  "s_licence_expired": "انتهت التجربة — البرنامج للقراءة بس. النسخ الاحتياطي والتصدير شغالين عادي.",
+  "s_licence_active": "مرخّص لـ {biz}",
+  "s_licence_key": "مفتاح الترخيص",
+  "s_licence_enter": "تفعيل",
+  "s_licence_bad": "المفتاح مش صالح — راجع المفتاح، أو كلّمنا ونبعتلك واحد",
+  "s_licence_ok": "تم التفعيل",
+  "ro_banner": "القراءة فقط — التجربة انتهت. بياناتك كلها موجودة والنسخ الاحتياطي شغال."
  },
  "ar-iq": {
   "nav_dashboard": "الرئيسية",
@@ -1310,7 +1319,16 @@ window.SEERA_I18N = {
   "s_vat_hint": "تظهر على الوصل والفاتورة. البرنامج ما يحسب ضريبة لحاله — يقول للعميل شنو المسجل.",
   "vat_incl": "شامل ضريبة القيمة المضافة {rate}%",
   "vat_excl": "غير شامل الضريبة",
-  "date_ph": "يوم/شهر/سنة"
+  "date_ph": "يوم/شهر/سنة",
+  "s_licence": "الترخيص",
+  "s_licence_trial": "باقي {n} يوم بالتجربة",
+  "s_licence_expired": "خلصت التجربة — البرنامج للقراءة بس. النسخ الاحتياطي والتصدير شغالين.",
+  "s_licence_active": "مرخّص لـ {biz}",
+  "s_licence_key": "مفتاح الترخيص",
+  "s_licence_enter": "تفعيل",
+  "s_licence_bad": "المفتاح مو صالح — راجع المفتاح، أو كلمنا ونرسله",
+  "s_licence_ok": "تم التفعيل",
+  "ro_banner": "قراءة فقط — خلصت التجربة. بياناتك موجودة والنسخ الاحتياطي شغال."
  },
  "ar": {
   "nav_dashboard": "لوحة التحكم",
@@ -1966,7 +1984,16 @@ window.SEERA_I18N = {
   "s_vat_hint": "تظهر على الإيصال والفاتورة. البرنامج لا يحسب الضريبة من تلقاء نفسه — يوضح ما هو مسجل فقط.",
   "vat_incl": "شامل ضريبة القيمة المضافة {rate}%",
   "vat_excl": "غير شامل الضريبة",
-  "date_ph": "يوم/شهر/سنة"
+  "date_ph": "يوم/شهر/سنة",
+  "s_licence": "الترخيص",
+  "s_licence_trial": "بقيت {n} يومًا في التجربة",
+  "s_licence_expired": "انتهت التجربة — البرنامج للقراءة فقط. النسخ الاحتياطي والتصدير يعملان.",
+  "s_licence_active": "مرخّص لـ {biz}",
+  "s_licence_key": "مفتاح الترخيص",
+  "s_licence_enter": "تفعيل",
+  "s_licence_bad": "المفتاح غير صالح — راجع المفتاح، أو تواصل معنا لنرسله",
+  "s_licence_ok": "تم التفعيل",
+  "ro_banner": "قراءة فقط — انتهت التجربة. بياناتك محفوظة والنسخ الاحتياطي يعمل."
  },
  "fr": {
   "nav_dashboard": "Tableau de bord",
@@ -2622,7 +2649,16 @@ window.SEERA_I18N = {
   "s_vat_hint": "Affiché sur le reçu et la facture. L'application ne calcule pas la TVA : elle indique ce qui est enregistré.",
   "vat_incl": "TVA {rate}% incluse",
   "vat_excl": "Hors TVA",
-  "date_ph": "jj/mm/aaaa"
+  "date_ph": "jj/mm/aaaa",
+  "s_licence": "Licence",
+  "s_licence_trial": "{n} jours restants dans l’essai",
+  "s_licence_expired": "Essai terminé — l'application passe en lecture seule. La sauvegarde et l'export fonctionnent toujours.",
+  "s_licence_active": "Sous licence pour {biz}",
+  "s_licence_key": "Clé de licence",
+  "s_licence_enter": "Activer",
+  "s_licence_bad": "Clé non valide — vérifiez-la, ou contactez-nous pour en recevoir une",
+  "s_licence_ok": "Activée",
+  "ro_banner": "Lecture seule — essai terminé. Vos données sont là et la sauvegarde fonctionne."
  },
  "en": {
   "nav_dashboard": "Dashboard",
@@ -3278,7 +3314,16 @@ window.SEERA_I18N = {
   "s_vat_hint": "Shown on the receipt and invoice. The app does not calculate VAT - it states what is recorded.",
   "vat_incl": "VAT {rate}% included",
   "vat_excl": "VAT excluded",
-  "date_ph": "dd/mm/yyyy"
+  "date_ph": "dd/mm/yyyy",
+  "s_licence": "Licence",
+  "s_licence_trial": "{n} days left in the trial",
+  "s_licence_expired": "Trial ended — the app is read-only. Backup and export still work.",
+  "s_licence_active": "Licensed to {biz}",
+  "s_licence_key": "Licence key",
+  "s_licence_enter": "Activate",
+  "s_licence_bad": "That key is not valid — check it, or contact us for one",
+  "s_licence_ok": "Activated",
+  "ro_banner": "Read-only — the trial ended. Your data is all here and backup still works."
  }
 };
 window.SEERA_COUNTRIES = {"_note":"One entry per market. Prices are set per country in prices.json; this file only says how money, dates and weeks look there.","EG":{"currency":"EGP","symbol_ar":"ج.م","symbol_fr":"EGP","decimals":0,"side":"after","weekStart":6,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"مصر","name_en":"Egypt","name_fr":"Égypte","vatRate":14},"SA":{"currency":"SAR","symbol_ar":"ر.س","symbol_fr":"SAR","decimals":0,"side":"after","weekStart":0,"vatInclusive":true,"date":"dd/mm/yyyy","hijri":true,"name_ar":"السعودية","name_en":"Saudi Arabia","name_fr":"Arabie saoudite","vatRate":15},"AE":{"currency":"AED","symbol_ar":"د.إ","symbol_fr":"AED","decimals":0,"side":"after","weekStart":1,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"الإمارات","name_en":"UAE","name_fr":"Émirats arabes unis","vatRate":5},"KW":{"currency":"KWD","symbol_ar":"د.ك","symbol_fr":"KWD","decimals":3,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"الكويت","name_en":"Kuwait","name_fr":"Koweït","vatRate":0},"BH":{"currency":"BHD","symbol_ar":"د.ب","symbol_fr":"BHD","decimals":3,"side":"after","weekStart":0,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"البحرين","name_en":"Bahrain","name_fr":"Bahreïn","vatRate":10},"QA":{"currency":"QAR","symbol_ar":"ر.ق","symbol_fr":"QAR","decimals":0,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"قطر","name_en":"Qatar","name_fr":"Qatar","vatRate":0},"OM":{"currency":"OMR","symbol_ar":"ر.ع","symbol_fr":"OMR","decimals":3,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"عُمان","name_en":"Oman","name_fr":"Oman","vatRate":5},"JO":{"currency":"JOD","symbol_ar":"د.أ","symbol_fr":"JOD","decimals":3,"side":"after","weekStart":0,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"الأردن","name_en":"Jordan","name_fr":"Jordanie","vatRate":16},"IQ":{"currency":"IQD","symbol_ar":"د.ع","symbol_fr":"IQD","decimals":0,"side":"after","weekStart":6,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"العراق","name_en":"Iraq","name_fr":"Irak","vatRate":0},"MA":{"currency":"MAD","symbol_ar":"د.م","symbol_fr":"MAD","decimals":0,"side":"after","weekStart":1,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"المغرب","name_en":"Morocco","name_fr":"Maroc","vatRate":20},"DZ":{"currency":"DZD","symbol_ar":"د.ج","symbol_fr":"DZD","decimals":0,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"الجزائر","name_en":"Algeria","name_fr":"Algérie","vatRate":19},"TN":{"currency":"TND","symbol_ar":"د.ت","symbol_fr":"TND","decimals":3,"side":"after","weekStart":1,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"تونس","name_en":"Tunisia","name_fr":"Tunisie","vatRate":19},"LY":{"currency":"LYD","symbol_ar":"د.ل","symbol_fr":"LYD","decimals":3,"side":"after","weekStart":6,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"ليبيا","name_en":"Libya","name_fr":"Libye","vatRate":0}};

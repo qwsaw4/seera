@@ -241,6 +241,13 @@
           </div>
         </div></div>
       </div>
+      ${window.SEERA.card(tr('s_licence'), '', `
+        <div class="cell-muted" style="font-size:13px">${esc(E.LIC.state === 'licensed' ? tr('s_licence_active').replace('{biz}', E.LIC.biz || '') : (E.LIC.left > 0 ? tr('s_licence_trial').replace('{n}', String(E.LIC.left)) : tr('s_licence_expired')))}</div>
+        <div class="grid-form" style="grid-template-columns:2fr auto;margin-top:12px;align-items:end">
+          <div class="field"><label>${esc(tr('s_licence_key'))}</label><input id="licKey" autocomplete="off" value="${esc((s.licence && s.licence.key) || '')}" /></div>
+          <button class="btn" type="button" data-lic-activate>${esc(tr('s_licence_enter'))}</button>
+        </div>
+      `)}
       ${window.SEERA.card(tr('s_currency'), tr('s_currency_hint'), `
         <div class="grid-form" style="grid-template-columns:repeat(3,minmax(0,1fr))">
           <div class="field"><label>${esc(tr('s_cur_symbol'))}</label><input id="cur-sym" value="${esc((s.cur && s.cur.symbol) || E.CUR)}" style="max-width:160px" /></div>

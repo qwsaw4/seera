@@ -652,5 +652,14 @@
  "s_vat_hint": "Affiché sur le reçu et la facture. L'application ne calcule pas la TVA : elle indique ce qui est enregistré.",
  "vat_incl": "TVA {rate}% incluse",
  "vat_excl": "Hors TVA",
- "date_ph": "jj/mm/aaaa"
+ "date_ph": "jj/mm/aaaa",
+ "s_licence": "Licence",
+ "s_licence_trial": "{n} jours restants dans l’essai",
+ "s_licence_expired": "Essai terminé — l'application passe en lecture seule. La sauvegarde et l'export fonctionnent toujours.",
+ "s_licence_active": "Sous licence pour {biz}",
+ "s_licence_key": "Clé de licence",
+ "s_licence_enter": "Activer",
+ "s_licence_bad": "Clé non valide — vérifiez-la, ou contactez-nous pour en recevoir une",
+ "s_licence_ok": "Activée",
+ "ro_banner": "Lecture seule — essai terminé. Vos données sont là et la sauvegarde fonctionne."
 }
