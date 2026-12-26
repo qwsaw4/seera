@@ -63,3 +63,11 @@
   was generated and sent to main for him to tap. Waiting on the connection before touching Fiverr or sending anything.
 - 20:27 Built a gym-specific sales page (/gym-sell/) with the problem framing, what the app does, the 2,500 EGP price,
   FAQ and a demo CTA, and linked it from the catalogue. It is the page to send a gym owner.
+
+## 2026-12-26 20:36 — Fiverr onboarding progress
+The onboarding "Review your new profile" screen would not let Continue through. Found the real reason from its own tooltip: it requires a profile picture AND an experience headline. Fixed the other fields while there:
+- Language: added English (Fluent) + Arabic (Native/Bilingual) via the dropdown list. The earlier failure was clicking the row instead of the dropdown options.
+- Experience headline: 2 years / "building one-page websites" (Fiverr's own validation: <=32 chars, lowercase start, must start with an -ing verb).
+- Still missing: profile picture. The camera opens the OS file chooser and the hidden input[type=file] (accept image/png,image/jpeg) is not exposed to the accessibility tree, so upload-file has no ref to target. Avatar image ready at gig-img/avatar-seera.png (teal "S" monogram, 512x512).
+- Country still shows United States; no way to change it on this screen.
+- Account email is still abdullahm1140@tempe-mail.online; the move to abdelrahman086r@gmail.com waits on onboarding finishing.
