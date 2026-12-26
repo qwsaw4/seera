@@ -55,3 +55,50 @@ Rules: one message, no attachments, no price in the first line, no "dear sir". I
 
 Every contact goes into `ops/orders.md` with date, channel, name/handle, and outcome. Counts in `ops/metrics.md`
 must match that log — no estimate, no rounding up.
+
+## B2B email — gyms (first contact, Arabic)
+
+Subject: برنامج إدارة الجيم بتاعكم — نسخة تجريبية جاهزة
+
+> مساء الخير،
+>
+> أنا عبدالله، ببني برامج صغيرة لأصحاب الجيمات في مصر.
+>
+> عملت برنامج لإدارة الجيم: الأعضاء والاشتراكات، تنبيه بالاشتراكات اللي قربت تخلص، تسجيل الحضور،
+> والمدفوعات مع إيراد كل شهر. بيشتغل على أي جهاز من غير إنترنت، والبيانات بتفضل عندكم مش عندنا،
+> وفيه تصدير نسخة احتياطية بضغطة.
+>
+> النسخة التجريبية شغالة هنا وجاهزة للتجربة من غير تسجيل: https://qwsaw4.github.io/seera/gym/
+>
+> لو عجبتكم، بظبطها باسم الجيم بتاعكم واشتراكاتكم وأسعاركم، وأسلّمها في ٣ أيام بـ ٢٥٠٠ جنيه،
+> ومعاها شهر دعم مجاني.
+>
+> لو مش محتاجينها، آسف على الإزعاج — وقولوا لي وأنا مش هبعت تاني.
+>
+> عبدالله محمد
+> https://qwsaw4.github.io/seera/
+
+Rules: one email per gym, send from the business address only, never more than one follow-up (after 4 days),
+always keep the opt-out line, never claim a customer or a review that does not exist.
+
+## B2B email — clinics (same shape)
+
+Subject: برنامج مواعيد وملفات مرضى للعيادة — نسخة تجريبية
+
+> مساء الخير، أنا عبدالله، ببني برامج إدارة صغيرة للعيادات.
+> البرنامج بيمسك المواعيد وملفات المرضى والمدفوعات، بيشتغل على أي جهاز من غير إنترنت،
+> والبيانات بتفضل في العيادة. التسليم في ٣ أيام بـ ٢٥٠٠ جنيه، وشهر دعم مجاني.
+> نسخة تجريبية: https://qwsaw4.github.io/seera/gym/ (نفس الشكل، وبتتبني للعيادة على مقاسها).
+> لو مش محتاجينها آسف على الإزعاج، وقولوا لي وأنا مش هبعت تاني.
+
+## Dev/student email (the personalised preview play)
+
+Subject: عملتلك نسخة من صفحة شخصية بمشاريعك
+
+> أهلاً [الاسم]،
+> شفت بروفايلك على جيت هاب وعجبني [مشروع]. عملتلك نسخة سريعة من صفحة شخصية بمشاريعك عشان تشوف الشكل:
+> [preview link]
+> لو عجبتك، بنشرها على لينك باسمك بـ ٤٩٩ جنيه، وتقدر تعدل أي حاجة فيها. ولو مش مهتم، ارميها ومفيش مشكلة.
+> عبدالله
+
+These are ready to send the moment a working mailbox exists.
