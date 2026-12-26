@@ -135,7 +135,7 @@
         <aside class="sidebar" id="sidebar">
           <div class="brand">
             <div class="brand-mark"><img src="../assets/logo.svg" alt="سيرة" width="34" height="34" /></div>
-            <div style="min-width:0"><div class="brand-name">${esc(s.name)}</div><div class="brand-sub">${esc(tr(E.APP.taglineKey || 'nav_dashboard'))}</div></div>
+            <div style="min-width:0"><div class="brand-name">${esc(s.name)}</div><div class="brand-sub">${esc(tr('brand_sub_' + V) || '')}</div></div>
           </div>
           <nav class="nav" id="nav"></nav>
           <div class="sidebar-foot">
@@ -248,7 +248,7 @@
     const visits = E.attendOn(t), yVisits = E.attendOn(addDays(t, -1));
     const head = `
       <div class="page-head">
-        <div><h2 class="page-title">${esc(tr('d_welcome'))}${E.LANG === 'en' ? ', ' : '، '}${esc((((E.AUTH.current() || {}).name) || '').split(' ')[0])}</h2>
+        <div><h2 class="page-title">${esc(tr('d_welcome'))}${E.IS_AR ? '، ' : ', '}${esc((((E.AUTH.current() || {}).name) || '').split(' ')[0])}</h2>
           <div class="page-sub">${esc(dtFull(t))} · ${esc(tr('d_sub'))} ${esc(d.settings.name)}</div></div>
         <div class="spacer"></div>
         ${V === 'gym' ? `<button class="btn" data-go="scan">${I.card}<span>${esc(tr('sc_scan'))}</span></button>

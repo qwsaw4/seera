@@ -30,7 +30,8 @@
   const T = [LANG].concat((META.fallbacks && META.fallbacks[LANG]) || []).reverse()
     .reduce((acc, c) => Object.assign(acc, I18N[c] || {}), {});
   const CUR = APP.currency || (LANG === 'en' ? '$' : 'ج.م');
-  const LOC = APP.locale || (LANG === 'en' ? 'en-US' : 'ar-EG-u-nu-latn');
+  /* dates and month names follow the language: Arabic keeps Western digits, French and English use dd/mm */
+  const LOC = APP.locale || (/^ar/.test(LANG) ? 'ar-EG-u-nu-latn' : LANG === 'fr' ? 'fr-FR' : 'en-GB');
   const CURPRE = APP.currencyBefore === true;
   const tr = (k, d) => (T[k] != null ? T[k] : (d != null ? d : k));
 

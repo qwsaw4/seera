@@ -640,5 +640,8 @@
  "s_wrongapp": "Cette sauvegarde vient d'une autre application — elle ne sera pas restaurée",
  "app_title_gym": "Gestion de salle — Seera",
  "app_title_clinic": "Gestion de cabinet — Seera",
- "app_title_store": "Gestion de boutique — Seera"
+ "app_title_store": "Gestion de boutique — Seera",
+ "brand_sub_gym": "Gestion de salle",
+ "brand_sub_clinic": "Gestion de cabinet",
+ "brand_sub_store": "Gestion de boutique"
 }

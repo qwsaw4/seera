@@ -640,5 +640,8 @@
  "s_wrongapp": "هذه النسخة من برنامج ثاني — ما ترجع هنا",
  "app_title_gym": "إدارة الجيم — سيرة",
  "app_title_clinic": "إدارة العيادة — سيرة",
- "app_title_store": "إدارة المحل — سيرة"
+ "app_title_store": "إدارة المحل — سيرة",
+ "brand_sub_gym": "إدارة الجيم",
+ "brand_sub_clinic": "إدارة العيادة",
+ "brand_sub_store": "إدارة المحل"
 }

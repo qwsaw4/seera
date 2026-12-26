@@ -101,6 +101,28 @@ for (const f of codeFiles) {
 if (badPlural.length) fail.push('plural: ' + [...new Set(badPlural)].join(' | '));
 else ok.push('plural: no count interpolates a bare noun (' + countNouns.length + ' nouns checked)');
 
+
+/* ---------- name slots: a data name never comes from the catalogue ---------- */
+const nameSlots = [];
+for (const f of codeFiles) {
+  const src = read(f);
+  /* brand and person slots carry a data name, never a catalogue key */
+  const re = /class="(?:brand-name|brand-sub|person|cell-strong)"[^>]*>\$\{([^}]*)\}/g;
+  let m;
+  while ((m = re.exec(src))) {
+    if (/tr\(/.test(m[1]) && !/brand_sub_/.test(m[1])) {
+      nameSlots.push(f + ':' + src.slice(0, m.index).split('\n').length + ' name slot fed by tr()');
+    }
+  }
+  /* a page subtitle may be a translated line, but never a nav label standing in for a name */
+  const re2 = /class="page-sub"[^>]*>\$\{([^}]*)\}/g;
+  while ((m = re2.exec(src))) {
+    if (/tr\('nav_/.test(m[1])) nameSlots.push(f + ':' + src.slice(0, m.index).split('\n').length + ' page subtitle fed by a nav label');
+  }
+}
+if (nameSlots.length) fail.push('name slot fed by a catalogue key: ' + [...new Set(nameSlots)].join(' | '));
+else ok.push('name slots: no data name slot is fed by a catalogue key');
+
 ok.forEach((l) => console.log('OK  ' + l));
 fail.forEach((l) => console.log('FAIL ' + l));
 console.log(fail.length ? 'GATE FAILED' : 'GATE PASSED');

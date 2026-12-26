@@ -642,7 +642,10 @@ window.SEERA_I18N = {
   "msg_wa": "واتساب",
   "app_title_gym": "إدارة الجيم — سيرة",
   "app_title_clinic": "إدارة العيادة — سيرة",
-  "app_title_store": "إدارة المحل — سيرة"
+  "app_title_store": "إدارة المحل — سيرة",
+  "brand_sub_gym": "إدارة الجيم",
+  "brand_sub_clinic": "إدارة العيادة",
+  "brand_sub_store": "إدارة المحل"
  },
  "ar-iq": {
   "nav_dashboard": "الرئيسية",
@@ -1286,7 +1289,10 @@ window.SEERA_I18N = {
   "s_wrongapp": "هذه النسخة من برنامج ثاني — ما ترجع هنا",
   "app_title_gym": "إدارة الجيم — سيرة",
   "app_title_clinic": "إدارة العيادة — سيرة",
-  "app_title_store": "إدارة المحل — سيرة"
+  "app_title_store": "إدارة المحل — سيرة",
+  "brand_sub_gym": "إدارة الجيم",
+  "brand_sub_clinic": "إدارة العيادة",
+  "brand_sub_store": "إدارة المحل"
  },
  "ar": {
   "nav_dashboard": "لوحة التحكم",
@@ -1930,7 +1936,10 @@ window.SEERA_I18N = {
   "s_wrongapp": "هذه النسخة من برنامج آخر — لن تُسترجع هنا",
   "app_title_gym": "إدارة النادي — سيرة",
   "app_title_clinic": "إدارة العيادة — سيرة",
-  "app_title_store": "إدارة المتجر — سيرة"
+  "app_title_store": "إدارة المتجر — سيرة",
+  "brand_sub_gym": "إدارة النادي",
+  "brand_sub_clinic": "إدارة العيادة",
+  "brand_sub_store": "إدارة المتجر"
  },
  "fr": {
   "nav_dashboard": "Tableau de bord",
@@ -2574,7 +2583,10 @@ window.SEERA_I18N = {
   "s_wrongapp": "Cette sauvegarde vient d'une autre application — elle ne sera pas restaurée",
   "app_title_gym": "Gestion de salle — Seera",
   "app_title_clinic": "Gestion de cabinet — Seera",
-  "app_title_store": "Gestion de boutique — Seera"
+  "app_title_store": "Gestion de boutique — Seera",
+  "brand_sub_gym": "Gestion de salle",
+  "brand_sub_clinic": "Gestion de cabinet",
+  "brand_sub_store": "Gestion de boutique"
  },
  "en": {
   "nav_dashboard": "Dashboard",
@@ -3218,7 +3230,10 @@ window.SEERA_I18N = {
   "msg_wa": "WhatsApp",
   "app_title_gym": "Gym Manager — Seera",
   "app_title_clinic": "Clinic Manager — Seera",
-  "app_title_store": "Shop Manager — Seera"
+  "app_title_store": "Shop Manager — Seera",
+  "brand_sub_gym": "Gym manager",
+  "brand_sub_clinic": "Clinic manager",
+  "brand_sub_store": "Shop manager"
  }
 };
 window.SEERA_LOCALE_NAMES = {"ar-eg":"العربية (مصر)","ar-iq":"العربية (العراق)","ar":"العربية","fr":"Français","en":"English"};

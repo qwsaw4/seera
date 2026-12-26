@@ -584,7 +584,10 @@
   "msg_wa",
   "app_title_gym",
   "app_title_clinic",
-  "app_title_store"
+  "app_title_store",
+  "brand_sub_gym",
+  "brand_sub_clinic",
+  "brand_sub_store"
  ],
  "internal-admin": [
   "exportCsv",

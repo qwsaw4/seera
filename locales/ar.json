@@ -640,5 +640,8 @@
  "s_wrongapp": "هذه النسخة من برنامج آخر — لن تُسترجع هنا",
  "app_title_gym": "إدارة النادي — سيرة",
  "app_title_clinic": "إدارة العيادة — سيرة",
- "app_title_store": "إدارة المتجر — سيرة"
+ "app_title_store": "إدارة المتجر — سيرة",
+ "brand_sub_gym": "إدارة النادي",
+ "brand_sub_clinic": "إدارة العيادة",
+ "brand_sub_store": "إدارة المتجر"
 }

@@ -640,5 +640,8 @@
  "msg_wa": "WhatsApp",
  "app_title_gym": "Gym Manager — Seera",
  "app_title_clinic": "Clinic Manager — Seera",
- "app_title_store": "Shop Manager — Seera"
+ "app_title_store": "Shop Manager — Seera",
+ "brand_sub_gym": "Gym manager",
+ "brand_sub_clinic": "Clinic manager",
+ "brand_sub_store": "Shop manager"
 }
