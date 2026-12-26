@@ -58,3 +58,30 @@ Status: waiting on one clarifying answer. No follow-up after that either way.
 
 ### XSports, Platinum Club, EMMA Club
 No replies as of 21:52. Chat list previews still show our own messages.
+
+## Batch 2 (26 Dec, 22:03-22:06 EET) - ten sent in total today
+
+Sending method note: batch 1 went out through execCommand insertText, which dropped the line breaks and delivered each message as one paragraph. From City Star onward the text is pasted through a ClipboardEvent, which keeps the five lines. Batch 1 was not resent.
+
+| # | Business | Number | Source of the number | Hook used | Time | Status |
+|---|---|---|---|---|---|---|
+| 5 | City Star Fitness (Zaytoun / Heliopolis) | +201063404545 | their own contact page, listed as the WhatsApp number | address on Mostafa Pasha St, Zaytoun | 22:03 | sent, no reply yet |
+| 6 | 4K Gym & Fitness (El Nozha) | +201007302504 | https://4kgym.com/ar/contact | branch open 24 hours | 22:04 | sent, no reply yet |
+| 7 | Wave Gym | +201116444241 | https://wavegym-eg.com/ | classes: yoga, cycling, MMA, pilates | 22:05 | sent, no reply yet |
+| 8 | MOVE (Lakehouse, New Cairo) | +201096604857 | https://www.movegymfitness.com/ | eleven locations across Cairo and the coast | 22:05 | sent, no reply yet |
+| 9 | EMS Body Fit | +201000825905 | https://emsbody.fit/ | 20 minutes a week, session packages | 22:05 | sent, no reply yet |
+| 10 | 88 Padel Academy | +201000497222 | https://www.88padelacademy.com/ | academy, sessions, player packages | 22:06 | sent, no reply yet |
+
+Price in all six: 2,500 EGP for the gym program including data entry, an hour of training and a month of support.
+
+## Numbers checked and NOT messaged, batch 2
+
+| Business | Number | Result |
+|---|---|---|
+| Eve's Gym (second line) | +201227496577 | not on WhatsApp ("الرقم غير موجود على واتساب") |
+| Eve's Gym (third line) | +201224444714 | not tried |
+| Cairo Gyms | +201001458328 | skipped: it is a gym directory site, not a gym |
+| Gold's Gym Elite (Sheikh Zayed) | - | site has no phone number on the page fetched |
+| MOVE Green Heights | +201050902192 | held: same chain as #8, one message per business |
+| MOVE The Field (Maadi) | +201025550923 | held: same chain |
+| MOVE Gezira Club (Zamalek) | +201013386333 | held: same chain |
