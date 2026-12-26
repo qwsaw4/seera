@@ -139,7 +139,8 @@
     if (!t) { t = String(Date.now()); try { localStorage.setItem('seera:firstrun:' + KIND, t); } catch (e) {} }
     return Number(t);
   }
-  const licenceReadOnly = () => LIC.state !== 'licensed' && LIC.left <= 0;
+  /* only a trial we have actually evaluated can lock writes: before that the app must behave normally */
+  const licenceReadOnly = () => LIC.state !== 'unknown' && LIC.state !== 'licensed' && LIC.left <= 0;
   async function loadLicence() {
     const key = licenceCfg().key;
     const t = window.SEERA_LICENCE ? window.SEERA_LICENCE.trialState(firstRun()) : { left: 0 };
