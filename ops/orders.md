@@ -101,3 +101,25 @@ Each carried: live demo link (AR: /gym/ , EN: /gym-en/), matching screenshot, pr
 | 39 | info@athletesgym.qa | Athletes Gym | 1a2b3acd0ac90062 |
 
 Live pipeline list now kept in ops/prospects.md (every address, country, type, status, source).
+
+## 2026-12-26 20:46 — gym outreach, batch 5 (Bahrain, Oman, Jordan, Egypt, UAE)
+
+| # | Recipient | Business | Gmail message id |
+|---|-----------|----------|------------------|
+| 40 | info@fitnesshubh.com | Fitness Hub Bahrain | 1a2b3ad406617417 |
+| 41 | info@gymbahrain.com | Gym Bahrain | 1a2b3ad58441f7d1 |
+| 42 | info@forcafitnessbh.com | Forca Fitness | 1a2b3ad718588482 |
+| 43 | contact@ajfitnessmuscat.com | AJ Fitness Muscat | 1a2b3ad888f19736 |
+| 44 | info@apexfitness.om | Apex Fitness Oman | 1a2b3ada0fc2edcd |
+| 45 | info@b3yond.om | B3yond | 1a2b3adb85223f20 |
+| 46 | info@rizeupgym.com | Rize Up Gym (JO) | 1a2b3add14ced4ac |
+| 47 | sales@wavegym-eg.com | Wave Gym (EG, AR) | 1a2b3ade9fbd6314 |
+| 48 | info@crossfitengine38.com | CrossFit Engine 38 (EG) | 1a2b3ae00a9a4cd0 |
+| 49 | info@xfitgym.ae | XFit Gym (AE) | 1a2b3ae1aa6893a6 |
+
+Last sending batch of the night, per instruction: weekend timing and deliverability. Next sends Sunday 09:00-11:00 and 13:00-15:00 EET, about 10 per batch, spaced.
+
+### Bounces (undeliverable, do not reuse)
+- info@fitnesshubh.com — 554 5.7.1 relay access denied, remote server misconfigured (1a2b3ad47e8fc491).
+- info@forcafitnessbh.com — 550 5.1.1 no such user (1a2b3ad7486ebfd5).
+- info@apexfitness.om — NXDOMAIN, domain apexfitness.om does not resolve MX (1a2b3ada4294560b).

@@ -34,3 +34,8 @@ Definitions
 - Gyms contacted: 32. Clinics contacted: 7 (old clinic demo).
 - Replies: 0. Buying intent: 0. Paid orders: 0. Revenue: 0 EGP.
 - Pipeline file: ops/prospects.md (39 rows + 6 queued).
+
+## 2026-12-26 20:47 EET
+- Attempts: 49. Reached: 46. Bounced: 3 (olympicgym, forcafitnessbh, apexfitness.om; fitnesshubh relay-denied).
+- Replies: 0. Buying intent: 0. Paid orders: 0. Revenue: 0 EGP.
+- Sending stopped for tonight by instruction. Next batches queued for Sunday 09:00-11:00 and 13:00-15:00 EET.
