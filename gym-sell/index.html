@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>برنامج إدارة الجيم — سيرة</title>
+<meta name="description" content="برنامج بسيط لإدارة الجيم: أعضاء، اشتراكات، تجديدات، حضور، ومدفوعات. يشتغل من غير إنترنت، والتسليم في ٣ أيام.">
+<style>
+:root{--ink:#0b0f14;--muted:#5b6573;--line:#e6e9ef;--soft:#f7f8fa;--accent:#0f766e;--accent-soft:#ecfdf5;--r:18px;
+--font:"Segoe UI","Noto Sans Arabic","Noto Kufi Arabic",Tahoma,system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--font);color:var(--ink);background:#fff;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{margin:0;line-height:1.25;letter-spacing:-.01em}
+p{margin:0 0 14px}
+header.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;font-size:19px}.logo span{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;border-radius:12px;font-weight:700;font-size:15px;border:1px solid var(--ink);background:var(--ink);color:#fff;transition:.16s}
+.btn:hover{transform:translateY(-1px);opacity:.93}
+.btn-accent{background:var(--accent);border-color:var(--accent)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-sm{padding:9px 16px;font-size:14px;border-radius:10px}
+.hero{padding:64px 0 40px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-50% 45% 30% -25%;background:radial-gradient(closest-side,rgba(15,118,110,.14),transparent);pointer-events:none}
+.pill{display:inline-flex;gap:8px;font-size:13.5px;font-weight:700;color:var(--accent);background:var(--accent-soft);border:1px solid #d3f2e3;padding:6px 14px;border-radius:999px;margin-bottom:18px}
+h1{font-size:clamp(30px,6vw,52px);font-weight:800;margin-bottom:16px}
+h1 em{font-style:normal;color:var(--accent)}
+.lede{font-size:clamp(16px,2.3vw,19px);color:var(--muted);max-width:56ch;margin-bottom:26px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.note{font-size:14.5px;color:var(--muted);display:flex;gap:18px;flex-wrap:wrap}
+.note b{color:var(--ink)}
+section{padding:52px 0;border-top:1px solid var(--line)}
+.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:10px}
+h2{font-size:clamp(23px,3.4vw,32px);font-weight:800;margin-bottom:12px}
+.sub{color:var(--muted);max-width:60ch;margin-bottom:30px}
+.grid3{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:700px){.grid3{grid-template-columns:1fr 1fr}}
+.card{border:1px solid var(--line);border-radius:var(--r);padding:22px;background:#fff}
+.card h3{font-size:17px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:15px;margin:0}
+.compare{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:760px){.compare{grid-template-columns:1fr 1fr}}
+.box{border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.box.bad{background:#fff5f5;border-color:#fbd5d5}
+.box.good{background:var(--accent-soft);border-color:#c9f0e2}
+.box h3{margin-bottom:10px;font-size:16px}
+.box ul{margin:0;padding-inline-start:18px;color:#2b3340;font-size:15px}
+.box li{margin:6px 0}
+.price{border:2px solid var(--accent);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;gap:8px;max-width:520px}
+.price .amount{font-size:36px;font-weight:800}
+.price .amount small{font-size:15px;font-weight:600;color:var(--muted)}
+.price ul{margin:6px 0 18px;padding-inline-start:18px}
+.price li{margin:6px 0;font-size:15.5px}
+.faq details{border-bottom:1px solid var(--line);padding:15px 0}
+.faq summary{cursor:pointer;font-weight:700;font-size:16px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:before{content:"+";color:var(--accent);font-weight:800;margin-inline-end:10px}
+.faq details[open] summary:before{content:"–"}
+.faq p{color:var(--muted);margin:8px 0 0;font-size:15.5px}
+.final{background:var(--ink);color:#fff;border-radius:24px;padding:42px 28px;text-align:center}
+.final h2{color:#fff;margin-bottom:8px}
+.final p{color:#c3cad4;max-width:52ch;margin:0 auto 22px}
+.final .btn{background:#fff;color:var(--ink);border-color:#fff}
+footer{padding:36px 0 60px;color:var(--muted);font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="logo">سيرة<span>.</span></div>
+  <a class="btn btn-sm" href="mailto:abdelrahman086r@gmail.com?subject=%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D9%8A%D9%85">اطلب نسخة</a>
+</div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+  <span class="pill">● نسخة تجريبية جاهزة للتجربة الآن</span>
+  <h1>برنامج إدارة الجيم بتاعك<br>جاهز في <em>٣ أيام</em></h1>
+  <p class="lede">الأعضاء والاشتراكات والتجديدات والحضور والمدفوعات — في مكان واحد، على أي جهاز، من غير إنترنت ومن غير اشتراك شهري.</p>
+  <div class="cta">
+    <a class="btn btn-accent" href="../gym/index.html">جرّب النسخة التجريبية</a>
+    <a class="btn btn-ghost" href="mailto:abdelrahman086r@gmail.com?subject=%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D9%8A%D9%85">اطلب نسخة باسم جيمك</a>
+  </div>
+  <div class="note"><span>✓ <b>بياناتك عندك</b> مش عندنا</span><span>✓ بيشتغل بدون إنترنت</span><span>✓ ٢٥٠٠ جنيه مرة واحدة</span></div>
+</div></div>
+
+<section><div class="wrap">
+  <div class="eyebrow">المشكلة</div>
+  <h2>الدفتر والإكسيل بيضيّعوا فلوس</h2>
+  <p class="sub">اشتراك خلص ومحدش كلّمه، أو عضو دفع ومفيش أثر، أو مش عارف الشهر ده دخل كام. المشكلة مش في الإدارة، المشكلة إن مفيش نظام.</p>
+  <div class="compare">
+    <div class="box bad"><h3>بطريقة الدفتر</h3><ul>
+      <li>الاشتراك بيخلص والعضو بيدخل عادي</li>
+      <li>مفيش تنبيه مين قرب يخلص</li>
+      <li>التحصيل بالذاكرة</li>
+      <li>مش عارف إيراد الشهر غير بالتقريب</li>
+    </ul></div>
+    <div class="box good"><h3>بالبرنامج</h3><ul>
+      <li>قايمة بالاشتراكات اللي بتخلص خلال ٧ أيام</li>
+      <li>تجديد بضغطة، والدفع بيتسجل تلقائي</li>
+      <li>حضور مسجل بالوقت والتاريخ</li>
+      <li>إيراد الشهر محسوب لحظيًا</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="eyebrow">إيه اللي بيعمله</div>
+  <h2>أربع شاشات بتغطي شغل الجيم اليومي</h2>
+  <div class="grid3">
+    <div class="card"><h3>الأعضاء</h3><p>كل عضو ببياناته واشتراكه وتاريخ البداية والانتهاء، وبحث فوري بالاسم أو التليفون.</p></div>
+    <div class="card"><h3>التجديدات</h3><p>تنبيه بالأعضاء اللي اشتراكهم قرب يخلص، وتجديد بضغطة مع تسجيل الدفع وطريقته.</p></div>
+    <div class="card"><h3>الحضور</h3><p>تسجيل حضور بالاسم أو الرقم، وقايمة حضور اليوم كاملة.</p></div>
+    <div class="card"><h3>الفلوس</h3><p>مدفوعات الشهر وإجماليه، ونسخة احتياطية بضغطة على ملف تفتحه في أي وقت.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="eyebrow">السعر</div>
+  <h2>سعر واحد، من غير اشتراك</h2>
+  <p class="sub">بتدفع مرة واحدة. مفيش رسوم شهرية ومفيش نسبة على الاشتراكات.</p>
+  <div class="price">
+    <div class="amount">٢٥٠٠ <small>جنيه — مرة واحدة</small></div>
+    <ul>
+      <li>البرنامج باسم الجيم بتاعك واشتراكاتك وأسعارك</li>
+      <li>بياناتك الحالية تدخل معاك (الأعضاء والاشتراكات)</li>
+      <li>تسليم خلال ٣ أيام + تدريب قصير على الاستخدام</li>
+      <li>شهر دعم مجاني بعد التسليم</li>
+      <li>البيانات بتفضل على جهازك، وتقدر تصدّرها في أي وقت</li>
+    </ul>
+    <a class="btn btn-accent" href="mailto:abdelrahman086r@gmail.com?subject=%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D9%8A%D9%85">احجز نسختك</a>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="eyebrow">أسئلة</div>
+  <h2>اللي بيتسأل قبل الدفع</h2>
+  <div class="faq">
+    <details><summary>البيانات بتتخزن فين؟</summary><p>على الجهاز اللي بتستخدمه، في المتصفح. مفيش سيرفر ومفيش حد بيشوفها. وفي زرار تصدير بيعمل ملف نسخة احتياطية تحفظه على درايف أو فلاشة.</p></details>
+    <details><summary>محتاج إنترنت؟</summary><p>لأ. البرنامج بيفتح ويشتغل من غير نت. النت بيتحتاج بس لو هتفتحه من لينك.</p></details>
+    <details><summary>بيشتغل على الموبايل؟</summary><p>أيوة، الشاشات متظبطة للموبايل والتابلت واللابتوب. معظم الجيمات بتستخدمه على تابلت أو لابتوب على الاستقبال.</p></details>
+    <details><summary>لو الجهاز باظ؟</summary><p>بترجّع ملف النسخة الاحتياطية على أي جهاز تاني في دقيقة. عشان كده بنخلي التصدير عادة أسبوعية.</p></details>
+    <details><summary>أقدر أضيف حاجة خاصة بجيمي؟</summary><p>التعديلات الصغيرة خلال الشهر الأول مجانية. أي إضافة كبيرة بتتسعّر لوحدها قبل ما تبدأ.</p></details>
+  </div>
+</div></section>
+
+<section style="border-top:0"><div class="wrap">
+  <div class="final">
+    <h2>جرّبه الأول</h2>
+    <p>النسخة التجريبية شغالة بالكامل ومجانية. جرّبها على تليفونك، ولو عجبتك ابعتلي وهنظبطها على جيمك.</p>
+    <div class="cta" style="justify-content:center">
+      <a class="btn" href="../gym/index.html">افتح النسخة التجريبية</a>
+      <a class="btn btn-ghost" style="background:transparent;color:#fff;border-color:#3a424d" href="mailto:abdelrahman086r@gmail.com?subject=%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D9%8A%D9%85">كلّمني</a>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">سيرة — برامج إدارة صغيرة للأنشطة في مصر. <a href="../index.html">كل الخدمات</a></div></footer>
+</body>
+</html>
