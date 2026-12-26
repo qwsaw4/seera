@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>clinic modal</title>
+<link rel="stylesheet" href="../assets/engine.css"></head><body><div id="app"></div>
+<script src="../assets/i18n.js"></script>
+<script>
+try { for (const k of Object.keys(localStorage)) if (k.indexOf('seera:') === 0) localStorage.removeItem(k); sessionStorage.clear(); } catch (e) {}
+window.APP = { kind:'clinic', lang:'ar', codePrefix:'PT', user:'', defaultName:'عيادة النور', currency:'ج.م',
+  plans:[{id:'m',name:'كشف',months:1,price:300}], seed:{ names:['أحمد سيد','سارة أحمد'], methods:['كاش'] } };
+</script>
+<script src="../assets/engine.js"></script>
+<script src="../assets/ui.js"></script>
+<script src="../assets/views.js"></script>
+<script src="../assets/views2.js"></script>
+<script src="../assets/views3.js"></script>
+<script src="../assets/views4.js"></script>
+<script src="../assets/views5.js"></script>
+<script src="../assets/views6.js"></script>
+<script src="../assets/bind.js"></script>
+<script>
+(async function () {
+ try {
+  const log = [];
+  window.onerror = (m) => log.push('ERR:' + m);
+  window.SEERA_BOOT();
+  await new Promise((r) => setTimeout(r, 100));
+  document.querySelector('#demoEnter').click();
+  await new Promise((r) => setTimeout(r, 300));
+  window.SEERA.go('members');
+  await new Promise((r) => setTimeout(r, 200));
+  const addBtn = document.querySelector('[data-act="add"]');
+  log.push('addBtn=' + !!addBtn);
+  addBtn.click();
+  await new Promise((r) => setTimeout(r, 250));
+  const mo = document.querySelector('#modal');
+  log.push('modalOpen=' + document.querySelector('#overlay').classList.contains('open'));
+  log.push('inputsInModal=' + mo.querySelectorAll('input,select,textarea').length);
+  log.push('namedInputs=' + mo.querySelectorAll('input[name],select[name]').length);
+  log.push('labels=' + mo.querySelectorAll('label').length);
+  log.push('hasNameField=' + !!mo.querySelector('input[name=name]'));
+  const nav = Array.from(document.querySelectorAll('.nav-item span')).map((x) => x.textContent.trim());
+  log.push('navRisk=' + nav.filter((t) => /متابعة|يسيبوا/.test(t)).join(','));
+  log.push('errors=' + log.filter((x) => x.indexOf('ERR:') === 0).join(';'));
+  const pre = document.createElement('pre'); pre.id = 'res';
+  pre.textContent = 'RESULT ' + log.filter((x) => x.indexOf('ERR:') !== 0).join(' | ');
+  document.body.appendChild(pre);
+ } catch (err) {
+  const pre = document.createElement('pre'); pre.id = 'res';
+  pre.textContent = 'RESULT ERROR ' + (err && err.message ? err.message : String(err));
+  document.body.appendChild(pre);
+ }
+})();
+</script></body></html>
