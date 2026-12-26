@@ -56,7 +56,7 @@ else ok.push('internal links resolve: ' + marketing.join(', '));
 
 
 /* ---------- retired host: no page may point at the old GitHub Pages site ---------- */
-const scanDirs = ['index.html','portfolio','gym','clinic','store','gym-en','clinic-en','store-en','demos','gym-sell','assets'];
+const scanDirs = ['index.html','portfolio','gym','clinic','store','gym-en','clinic-en','store-en','demos','gym-sell','assets','film'];
 const oldHost = [];
 function walk(p) {
   let st; try { st = fs.statSync(p); } catch (e) { return; }
