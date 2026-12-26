@@ -15,7 +15,7 @@ What you get: home, about, the books with a page each, speaking, testimonials, c
 
 Fixed price $220, delivered in seven days, two rounds of changes included, and you own the files.
 
-My own work, so you can judge the finish: https://qwsaw4.github.io/seera/portfolio/
+My own work, so you can judge the finish: https://seera-deploy.vercel.app/portfolio/
 
 If the fit is right, message me and I will send the page list for your approval before I start.
 

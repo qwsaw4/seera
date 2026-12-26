@@ -22,7 +22,7 @@ Stages: `contacted` → `replied` → `intent` → `preview-sent` → `paid` →
 | 2 | Platinum Club | platinumclub.eg/gym/ | 20:31 | 1a2b39ee4d2d185d | sent, awaiting reply |
 | 3 | LA7 Gym (New Giza) | la7gym.com/new-giza | 20:31 | 1a2b39ee937507a5 | sent, awaiting reply |
 
-Each email: Arabic, personalised opening, demo link https://qwsaw4.github.io/seera/gym/, price 2,500 EGP, 3-day delivery, one month support, opt-out line, screenshot of the gym app attached (seera-gym-demo.png).
+Each email: Arabic, personalised opening, demo link https://seera-deploy.vercel.app/gym/, price 2,500 EGP, 3-day delivery, one month support, opt-out line, screenshot of the gym app attached (seera-gym-demo.png).
 
 ## 2026-12-26 20:32 — clinic outreach (same inbox, clinic demo)
 
@@ -64,7 +64,7 @@ Screenshot attached: en-1.png (English build, USD). No price quoted yet; no date
 
 ## Repo publish
 
-- 2026-12-26 20:42 — pushed to github.com/qwsaw4/seera main (6191a38, then 83d1d90). Live https://qwsaw4.github.io/seera/gym/ and /gym-en/ verified 200 and serving the new build.
+- 2026-12-26 20:42 — pushed to github.com/qwsaw4/seera main (6191a38, then 83d1d90). Live https://seera-deploy.vercel.app/gym/ and /gym-en/ verified 200 and serving the new build.
 
 ## 2026-12-26 20:44 — gym outreach, batch 3 (live link + price)
 

@@ -45,9 +45,9 @@ One offer per message. Never a price list.
 
 ## 5. Proof
 
-- Gym demo: https://qwsaw4.github.io/seera/gym/ (Arabic) and /gym-en/ (English)
-- Clinic demo: https://qwsaw4.github.io/seera/clinic/
-- One-page sample: https://qwsaw4.github.io/seera/portfolio/
+- Gym demo: https://seera-deploy.vercel.app/gym/ (Arabic) and /gym-en/ (English)
+- Clinic demo: https://seera-deploy.vercel.app/clinic/
+- One-page sample: https://seera-deploy.vercel.app/portfolio/
 - Always add, as a tip and not a condition: افتحها من اللابتوب عشان تشوف التجربة كاملة.
 - Always offer: ابعتلي ملف الأعضاء وأنا أدخّلهم عندك في نسخة تجريبية، تشوف بياناتك انت فيها. That is the strongest step we have, because it costs them nothing and they see themselves in it.
 

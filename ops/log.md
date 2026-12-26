@@ -12,7 +12,7 @@
 - Pending: owner's approval for the LinkedIn channel and his payment details. No contact made yet.
 
 ## 26 Dec 2026 (day 0, continued)
-- 19:31 Site live on GitHub Pages: https://qwsaw4.github.io/seera/ (200 OK), samples live under /demos/.
+- 19:31 Site live on GitHub Pages: https://seera-deploy.vercel.app/ (200 OK), samples live under /demos/.
 - 19:32 Khamsat: his existing Hsoub account is restricted — "حسابك ممنوع من المشاركة في المجتمع وطلبات الخدمات", and adding services returns
   "إضافة خدمات جديدة غير متاحة لحسابك". Not usable, and a replacement account would be ban evasion. Dropped.
 - 19:32 Mostaql shares the same Hsoub account, so it carries the same restriction. Dropped.

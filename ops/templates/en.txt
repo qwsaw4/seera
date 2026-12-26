@@ -9,7 +9,7 @@ What makes it different from an off-the-shelf subscription:
 - Delivered in days, with a month of support after.
 - One payment of USD 149. No monthly fee, no cut of your memberships.
 
-Live demo (sample data): https://qwsaw4.github.io/seera/gym-en/
+Live demo (sample data): https://seera-deploy.vercel.app/gym-en/
 
 If it's not for you, reply "no" and I won't write again.
 

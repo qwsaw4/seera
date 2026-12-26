@@ -15,7 +15,7 @@ closest demo with their labels, their prices, their seed data removed and their 
 4. **Check** on the device they named: open it at phone width and at tablet width, add one member/patient/item, take
    one payment, export a backup, re-import it. Screenshot each of those four steps.
 5. **Deploy**: copy the folder into the site repo under `clients/<slug>/` and push; the live link is
-   `https://qwsaw4.github.io/seera/clients/<slug>/`. For offline use, also send the single HTML file so they can save it
+   `https://seera-deploy.vercel.app/clients/<slug>/`. For offline use, also send the single HTML file so they can save it
    on the device and open it without internet.
 6. **Train**: a 10-minute call or voice note walking through the four actions they will do daily, plus where the
    backup button is. Tell them plainly: data lives on that device, so back up weekly and keep the file in Drive.

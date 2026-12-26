@@ -25,7 +25,7 @@ Check both screenshots before sending anything: Arabic line breaks, project card
 ```bash
 git add demos/<slug> clients/<slug>.json && git commit -m "client: <slug>" && git push
 ```
-- Send the live URL (`https://qwsaw4.github.io/seera/demos/<slug>/`) and a zip of `demos/<slug>/`.
+- Send the live URL (`https://seera-deploy.vercel.app/demos/<slug>/`) and a zip of `demos/<slug>/`.
 - Log the payment and the delivery date in `ops/orders.md`; update `ops/metrics.md`.
 
 ## 6. Aftercare

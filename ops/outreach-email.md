@@ -38,8 +38,8 @@ No estimates. A number appears here only when there is a message or a reply behi
 
 The hosted film link for their trade, then one line with the local price:
 
-- Gym: https://qwsaw4.github.io/seera/film/gym.mp4 - 2,500 EGP in Egypt, SAR 3,900 in Saudi, AED 5,500 in the UAE, and so on per ops/pricing-by-country.md
-- Clinic: https://qwsaw4.github.io/seera/film/clinic.mp4 - 2,500 EGP
-- Cafe, bakery or shop: https://qwsaw4.github.io/seera/film/store.mp4 - 750 EGP for the menu, 900 for the inventory work
+- Gym: https://seera-deploy.vercel.app/film/gym.mp4 - 2,500 EGP in Egypt, SAR 3,900 in Saudi, AED 5,500 in the UAE, and so on per ops/pricing-by-country.md
+- Clinic: https://seera-deploy.vercel.app/film/clinic.mp4 - 2,500 EGP
+- Cafe, bakery or shop: https://seera-deploy.vercel.app/film/store.mp4 - 750 EGP for the menu, 900 for the inventory work
 
 Never attach the file. The link is the whole point of hosting it.

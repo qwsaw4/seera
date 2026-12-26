@@ -20,7 +20,7 @@ Everything below is prepared so the profile can be created in one sitting. It ca
 
 - **Service area (if the address is hidden):** أشمون، منوف، شبين الكوم، القاهرة، الجيزة، طنطا، المنصورة، الإسكندرية
 - **Phone:** +20 103 016 2567
-- **Website:** the offer page (the gym landing page, `https://qwsaw4.github.io/seera/gym-sell/` once it is the page we want, otherwise the home page)
+- **Website:** the offer page (the gym landing page, `https://seera-deploy.vercel.app/gym-sell/` once it is the page we want, otherwise the home page)
 - **Opening date:** the day he creates it. Do not backdate.
 
 **Services to list (each with the price we actually charge):**

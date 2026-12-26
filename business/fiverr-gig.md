@@ -27,7 +27,7 @@ experience and contact — in Arabic or English, and it works properly on a phon
 and any colours you like. If you have nothing written, I will draft it from a 10-minute chat.
 
 **Why me:** I build these with a generator I wrote, so the layout is consistent and the delivery time is real,
-not a promise. Live samples: https://qwsaw4.github.io/seera/demos/demo-dev/
+not a promise. Live samples: https://seera-deploy.vercel.app/demos/demo-dev/
 
 **Not included:** domain purchase, logo design, blog or CMS, ongoing content updates.
 
@@ -44,6 +44,6 @@ not a promise. Live samples: https://qwsaw4.github.io/seera/demos/demo-dev/
 
 **Title:** I will build a simple offline management app for your gym or clinic
 **Price:** Basic $60 / Standard $110 / Premium $180
-**Proof:** https://qwsaw4.github.io/seera/gym/ (working demo, no signup)
+**Proof:** https://seera-deploy.vercel.app/gym/ (working demo, no signup)
 **Angle:** members/patients, subscriptions or appointments, renewals, attendance, payments, monthly revenue,
 backup file. Runs offline on any device, data stays with the owner. 72-hour delivery, one month of support.

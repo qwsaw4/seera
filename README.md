@@ -3,8 +3,8 @@
 A real, operating micro-business: one clear service, one price list, one delivery pipeline.
 Built and run in 72 hours as a first-sale exercise. Every number in this repo is real; nothing here is simulated.
 
-- **Live site:** https://qwsaw4.github.io/seera/
-- **Sample work:** https://qwsaw4.github.io/seera/demos/demo-dev/ · [/demo-designer/](https://qwsaw4.github.io/seera/demos/demo-designer/) · [/demo-grad/](https://qwsaw4.github.io/seera/demos/demo-grad/)
+- **Live site:** https://seera-deploy.vercel.app/
+- **Sample work:** https://seera-deploy.vercel.app/demos/demo-dev/ · [/demo-designer/](https://seera-deploy.vercel.app/demos/demo-designer/) · [/demo-grad/](https://seera-deploy.vercel.app/demos/demo-grad/)
 
 ## What it sells
 

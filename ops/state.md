@@ -7,7 +7,7 @@
 
 ## Fiverr state (resume here)
 - Session: cloud browser lease L-b7dd3q54g2sswz3uud7pd3d6ccq5vnrq, tab 4, signed in as @abdullah_seera, on /seller_onboarding/overview.
-- Profile picture: SOLVED. The file input is hidden and has no accessibility ref, so it cannot be uploaded through the upload tool. Working technique: inside the page, fetch the image from a public URL, build a File, put it in a DataTransfer, assign to input[name="profile[image]"].files, dispatch input and change events. Fiverr's CDN then serves the photo at 250x250. Avatar source: https://qwsaw4.github.io/seera/gig-img/avatar-seera.png
+- Profile picture: SOLVED. The file input is hidden and has no accessibility ref, so it cannot be uploaded through the upload tool. Working technique: inside the page, fetch the image from a public URL, build a File, put it in a DataTransfer, assign to input[name="profile[image]"].files, dispatch input and change events. Fiverr's CDN then serves the photo at 250x250. Avatar source: https://seera-deploy.vercel.app/gig-img/avatar-seera.png
 - Country shows United States, should be Egypt. /users/.../manage_profile and /settings/profile do not give an editable country field; the pencil on the onboarding review page is the likely route, or the account settings behind it. Not yet fixed.
 - Clicking Continue on the review step does not advance the page. Almost always one required field. Next: re-read the review step, list every field with its state, fill what is missing.
 - Gig copy and images are ready in business/fiverr-gig.md and gig-img/ (site.png, site-mobile.png, gym.png, gym-mobile.png, avatar-seera.png).

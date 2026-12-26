@@ -15,10 +15,10 @@ answer every reply fast. Never invent a claim about the business.
 
 Message texts, verbatim as sent:
 
-1. XSports: greeting from Abdullah at Seera, says he saw the contact page on xsportsegy, offers the gym management demo at https://qwsaw4.github.io/seera/gym/, price 2500 EGP including entering their member data, an hour of training and a month of support, asks for five minutes online.
+1. XSports: greeting from Abdullah at Seera, says he saw the contact page on xsportsegy, offers the gym management demo at https://seera-deploy.vercel.app/gym/, price 2500 EGP including entering their member data, an hour of training and a month of support, asks for five minutes online.
 2. Platinum Club: same greeting, references their gym page, different angle (following up memberships that are about to expire, a receipt for every payment, a monthly revenue report), same demo link and price, asks for five minutes on their own machine.
 3. EMMA Club: references their two branches (Roshdy and Kafr Abdo) and that their site says WhatsApp is the fastest way to reach them, same product and price, asks for five minutes.
-4. Solo Gym: references the Il Mercato / Hadaba branch, offers the one-page site at 499 EGP delivered in 24 hours with https://qwsaw4.github.io/seera/portfolio/ as the sample, and offers to build a version for the Hadaba branch to look at before paying anything.
+4. Solo Gym: references the Il Mercato / Hadaba branch, offers the one-page site at 499 EGP delivered in 24 hours with https://seera-deploy.vercel.app/portfolio/ as the sample, and offers to build a version for the Hadaba branch to look at before paying anything.
 
 ## Numbers checked and NOT messaged
 
