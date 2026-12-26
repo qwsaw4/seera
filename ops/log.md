@@ -10,3 +10,13 @@
 - 19:30 Created this repository and published the site on GitHub Pages.
 - 19:31 Market evidence collected (competitor at EGP 3,800 for 48h; market guides at EGP 5,000–15,000).
 - Pending: owner's approval for the LinkedIn channel and his payment details. No contact made yet.
+
+## 26 Dec 2026 (day 0, continued)
+- 19:31 Site live on GitHub Pages: https://qwsaw4.github.io/seera/ (200 OK), samples live under /demos/.
+- 19:32 Khamsat: his existing Hsoub account is restricted — "حسابك ممنوع من المشاركة في المجتمع وطلبات الخدمات", and adding services returns
+  "إضافة خدمات جديدة غير متاحة لحسابك". Not usable, and a replacement account would be ban evasion. Dropped.
+- 19:32 Mostaql shares the same Hsoub account, so it carries the same restriction. Dropped.
+- 19:33 LinkedIn: sign-in reached the identity step and then demanded QR verification from his phone app; he also reports the account is banned. Dropped.
+- 19:35 Landing page CTAs changed from LinkedIn to the business address abdullahm1140@tempe-mail.online.
+- 19:35 Fiverr: email signup with the business address accepted; stuck at the "create my account" validation step. To resume.
+- No money spent. No contact made with any customer yet.

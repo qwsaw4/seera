@@ -72,6 +72,17 @@ Full detail: [business/runbook.md](business/runbook.md).
 
 Updated in [ops/metrics.md](ops/metrics.md). A sale is recorded only after the money is confirmed received.
 
+## Channels tried (26 Dec)
+
+| Channel | State | What it needs |
+|---|---|---|
+| Own landing page (GitHub Pages) | **live** | nothing |
+| Khamsat | blocked | his Hsoub account is restricted from selling |
+| Mostaql | blocked | same Hsoub account |
+| LinkedIn | blocked | account banned; sign-in needs phone QR |
+| Fiverr | in progress | email signup started, account creation not finished |
+| Cold email | planned | a business mailbox that can send |
+
 ## Rules this business runs on
 
 - No fabricated customers, reviews, numbers or results. Samples are labelled as samples on the page itself.
