@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>سيرة — موقعك الشخصي الاحترافي جاهز في ٢٤ ساعة</title>
-<meta name="description" content="بنبني لك موقع شخصي احترافي في ٢٤ ساعة: صفحة واحدة، لينك شغّال، عربي وإنجليزي. تدفع بعد ما تشوف المعاينة.">
-<meta property="og:title" content="سيرة — موقعك الشخصي في ٢٤ ساعة">
-<meta property="og:description" content="صفحة شخصية احترافية، لينك شغّال، وتسليم في ٢٤ ساعة. تدفع بعد ما تشوف المعاينة.">
+<title>سيرة — برنامج إدارة الجيم: أعضاء واشتراكات وحضور ومدفوعات</title>
+<meta name="description" content="برنامج إدارة جيم عربي: أعضاء، اشتراكات، حضور، مدفوعات وإيصالات. تجربة حية شغالة، تسليم في أيام، ودعم شهر بعد التسليم.">
+<meta property="og:title" content="سيرة — برنامج إدارة الجيم">
+<meta property="og:description" content="أعضاء واشتراكات وحضور ومدفوعات في شاشة واحدة. تجربة حية، تسليم في أيام.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>س</text></svg>">
 <style>
@@ -124,197 +124,146 @@ h2{font-size:clamp(24px,3.6vw,34px);font-weight:800;margin-bottom:14px}
 footer{padding:40px 0 60px;color:var(--muted);font-size:14px;text-align:center}
 footer a{color:var(--accent);font-weight:700}
 </style>
+
+<style>
+.feat{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:760px){.feat{grid-template-columns:1fr 1fr}}
+.feat .f{border:1px solid var(--line);border-radius:16px;padding:20px;background:#fff}
+.feat .f h3{font-size:17px;margin-bottom:8px}
+.feat .f p{margin:0;color:var(--muted);font-size:15px}
+.shot{border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 18px 50px rgba(11,15,20,.10);margin:8px 0 0}
+.shot img{display:block;width:100%;height:auto}
+.cmp{width:100%;border-collapse:collapse;font-size:15px}
+.cmp th,.cmp td{text-align:right;padding:13px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.cmp th{font-size:13px;letter-spacing:.06em;color:var(--muted);font-weight:700}
+.cmp td:first-child{font-weight:700}
+.cmp .yes{color:var(--accent);font-weight:700}
+.tiers{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:760px){.tiers{grid-template-columns:repeat(3,1fr)}}
+.tiers .t{border:1px solid var(--line);border-radius:16px;padding:18px}
+.tiers .t b{display:block;font-size:22px;margin:6px 0 4px}
+.steps{display:grid;gap:14px;grid-template-columns:1fr;counter-reset:s}
+@media(min-width:760px){.steps{grid-template-columns:repeat(4,1fr)}}
+.steps .st{border:1px solid var(--line);border-radius:16px;padding:18px;position:relative}
+.steps .st:before{counter-increment:s;content:counter(s);position:absolute;top:-12px;right:16px;background:var(--accent);color:#fff;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font-weight:800;font-size:14px}
+.steps .st h3{font-size:15.5px;margin:6px 0 6px}
+.steps .st p{margin:0;font-size:14.5px;color:var(--muted)}
+</style>
 </head>
 <body>
+<header class="top"><div class="wrap">
+  <div class="logo">سي<span>رة</span></div>
+  <nav>
+    <a href="#demo">التجربة</a>
+    <a href="#features">البرنامج</a>
+    <a href="#why">ليه سيرة</a>
+    <a href="#price">السعر</a>
+    <a href="#contact">تواصل</a>
+  </nav>
+  <a class="btn btn-sm btn-accent" href="#demo">شوف التجربة</a>
+</div></header>
 
-<header class="top">
-  <div class="wrap">
-    <div class="logo">سيرة<span>.</span></div>
-    <nav>
-      <a href="#what">الخدمة</a>
-      <a href="#prices">الأسعار</a>
-      <a href="#work">أمثلة</a>
-      <a href="#tools">برامج</a>
-      <a href="#how">إزاي بيشتغل</a>
-      <a href="#faq">أسئلة</a>
-    </nav>
-    <a class="btn btn-sm" href="mailto:abdelrahman086r@gmail.com" target="_blank" rel="noopener">اطلب موقعك</a>
-  </div>
-</header>
-
-<main>
-<div class="hero"><div class="wrap">
-  <span class="pill">● أول ٥ عملاء بسعر الإطلاق</span>
-  <h1>موقعك الشخصي الاحترافي<br>جاهز في <em>٢٤ ساعة</em></h1>
-  <p class="lede">بتقدّم على تدريب أو شغل، وبتتبعت CV بس؟ الموقع الشخصي بيخلي اللي بيقرأ عنك يشوف شغلك في نص دقيقة. إحنا بنبنيه لك من الصفر، وبنسلّمه على لينك شغّال باسمك.</p>
+<section class="hero"><div class="wrap">
+  <div class="pill">برنامج إدارة جيم — نسخة تجريبية شغالة النهاردة</div>
+  <h1>جيمك على <em>شاشة واحدة</em>: أعضاء، اشتراكات، حضور، ومدفوعات</h1>
+  <p class="lede">مش عرض تقديمي. ده برنامج شغال تفتحه من المتصفح على الموبايل والكمبيوتر: تسجّل عضو، تجدد اشتراكه، تطبعله إيصال، وتشوف الحضور وأرقام الشهر — عربي بالكامل ومن غير أي تطبيق تثبته.</p>
   <div class="hero-cta">
-    <a class="btn btn-accent" href="mailto:abdelrahman086r@gmail.com" target="_blank" rel="noopener">احجز موقعك — ٤٩٩ ج</a>
-    <a class="btn btn-ghost" href="#work">شوف نماذج حقيقية</a>
+    <a class="btn btn-accent" href="gym/">افتح التجربة الحية (عربي)</a>
+    <a class="btn btn-ghost" href="gym-en/">English demo</a>
+    <a class="btn btn-ghost" href="mailto:abdelrahman086r@gmail.com?subject=%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D9%8A%D9%85">كلّمني</a>
   </div>
-  <div class="note">
-    <span>✓ <b>تدفع بعد ما تشوف المعاينة</b></span>
-    <span>✓ لينك شغّال + الكود ملكك</span>
-    <span>✓ عربي وإنجليزي</span>
-  </div>
-</div></div>
+  <div class="note"><span><b>دفعة واحدة</b> من غير اشتراك شهري</span><span><b>تسليم في أيام</b> مش شهور</span><span><b>شهر دعم</b> بعد التسليم</span></div>
+</div></section>
 
-<section id="what"><div class="wrap">
-  <div class="eyebrow">ليه موقع شخصي؟</div>
-  <h2>لأن الـ CV لوحده مش كفاية</h2>
-  <p class="sub">اللي بيوظّف بيقرأ عشرات السير الذاتية في اليوم. اللي بيفرّقك إنه يلاقي شغلك في مكان واحد، بسرعة، وبشكل يليق بيك.</p>
-  <div class="grid3">
-    <div class="pcard"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></span><h3>بتوصل أسرع</h3><p>لينك واحد في الـ CV أو رسالة اللينكدإن، بدل ما تشرح شغلك في سطور.</p></div>
-    <div class="pcard"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/></svg></span><h3>بتوضّح تخصصك</h3><p>صفحة مرتّبة بتقول إنت مين وبتعمل إيه، بدل ملف مليان حاجات مش لها علاقة.</p></div>
-    <div class="pcard"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Z"/><path d="M9 8h6M9 12h6"/></svg></span><h3>بتفضل موجود</h3><p>الشغل على جيت هاب أو درايف بيتوه. اللينك بيفضل شغّال وتقدر تبعته في أي وقت.</p></div>
+<section id="demo"><div class="wrap">
+  <div class="eyebrow">التجربة</div>
+  <h2>شوفها بعينك قبل أي كلام</h2>
+  <p class="sub">دي شاشة التحكم من النسخة التجريبية. جرّب تضيف عضو، جدّد اشتراك، سجّل حضور، واطبع إيصال — كل حاجة شغالة على بيانات تجريبية.</p>
+  <div class="shot"><img src="gig-img/gym.png" alt="شاشة التحكم في برنامج إدارة الجيم من سيرة" loading="lazy"></div>
+  <div class="hero-cta" style="margin-top:22px">
+    <a class="btn btn-accent" href="gym/">جرّبها عربي</a>
+    <a class="btn btn-ghost" href="gym-en/">Try it in English</a>
+  </div>
+</div></section>
+
+<section id="features"><div class="wrap">
+  <div class="eyebrow">البرنامج</div>
+  <h2>إيه اللي جوه</h2>
+  <p class="sub">اللي الاستقبال بيعمله كل يوم، في مكان واحد، من غير دفتر ولا شيت إكسل.</p>
+  <div class="feat">
+    <div class="f"><h3>الأعضاء والاشتراكات</h3><p>كل عضو بخطته وتاريخ بدايته وانتهائه، بحث بالاسم أو التليفون، وتنبيه باللي قرب يخلص.</p></div>
+    <div class="f"><h3>تجديد ودفع وإيصال</h3><p>تجديد بخطوتين: المبلغ وطريقة الدفع، وبعدها إيصال جاهز للطباعة.</p></div>
+    <div class="f"><h3>حضور وتسجيل دخول</h3><p>تسجيل الحضور بالاسم في ثانية، وسجل اليوم كامل قدام عينك.</p></div>
+    <div class="f"><h3>أرقام الشهر</h3><p>إيراد الشهر والحضور وأوقات الذروة وخريطة الأيام والساعات — محسوبة من بياناتك مش تقديرية.</p></div>
+    <div class="f"><h3>عربي وإنجليزي</h3><p>نسخة عربية RTL ونسخة إنجليزية LTR، والوضع الليلي في الاتنين.</p></div>
+    <div class="f"><h3>بياناتك معاك</h3><p>البيانات على جهازك، وتقدر تصدّرها نسخة احتياطية في أي وقت.</p></div>
+  </div>
+</div></section>
+
+<section id="why"><div class="wrap">
+  <div class="eyebrow">ليه سيرة</div>
+  <h2>مش أرخص برنامج — البرنامج اللي بيتظبط على جيمك</h2>
+  <p class="sub">في برامج اشتراك شهري أرخص مننا، وده طبيعي. اللي بنعمله إننا بنسلّمك نسخة متظبطة على طريقة شغلك، وبتشوفها قبل ما تدفع.</p>
+  <table class="cmp">
+    <tr><th></th><th>سيرة</th><th>برنامج اشتراك جاهز</th></tr>
+    <tr><td>طريقة الاستقبال</td><td class="yes">بتتظبط على جيمك: الخطط والأسعار والإيصال وخطوات موظف الاستقبال</td><td>خطوات ثابتة للكل</td></tr>
+    <tr><td>بياناتك القديمة</td><td class="yes">بنساعدك تدخل الأعضاء والاشتراكات الحالية</td><td>تدخلها بنفسك</td></tr>
+    <tr><td>قبل الدفع</td><td class="yes">تجربة شغالة، وتقدر تشوفها على أرقامك</td><td>تجربة محدودة أو فيديو</td></tr>
+    <tr><td>التسليم</td><td class="yes">في أيام</td><td>إعداد طويل أو تدريب مدفوع</td></tr>
+    <tr><td>الدفع</td><td class="yes">دفعة واحدة، من غير اشتراك شهري</td><td>شهري أو سنوي مستمر</td></tr>
+    <tr><td>بعد التسليم</td><td class="yes">شهر دعم</td><td>حسب الخطة</td></tr>
+  </table>
+</div></section>
+
+<section id="price"><div class="wrap">
+  <div class="eyebrow">السعر</div>
+  <h2>سعر واحد، من غير اشتراك</h2>
+  <p class="sub">بتدفع مرة واحدة. مفيش رسوم شهرية ومفيش نسبة على الاشتراكات.</p>
+  <div class="tiers">
+    <div class="t"><span class="eyebrow">مصر</span><b>٢٥٠٠ جنيه</b><span>دفعة واحدة — نسخة باسم جيمك، تسليم في أيام، وشهر دعم.</span></div>
+    <div class="t"><span class="eyebrow">بره مصر</span><b>USD 149</b><span>One-time. English build, delivered in days, one month of support.</span></div>
+    <div class="t"><span class="eyebrow">قبل ما تدفع</span><b>تجربة كاملة</b><span>افتح التجربة الحية، ولو حابب نشوفها على أرقامك الأول.</span></div>
+  </div>
+  <div class="hero-cta" style="margin-top:26px">
+    <a class="btn btn-accent" href="mailto:abdelrahman086r@gmail.com?subject=%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D9%8A%D9%85">احجز نسختك</a>
+    <a class="btn btn-ghost" href="gym/">افتح التجربة الأول</a>
   </div>
 </div></section>
 
 <section><div class="wrap">
-  <div class="eyebrow">إيه اللي بتاخده</div>
-  <h2>صفحة واحدة، كل حاجة مهمة فيها</h2>
-  <p class="sub">مفيش قوالب جاهزة بأسامي تانية. كل صفحة بتتبني بمحتواك إنت: اسمك، شغلك، مهاراتك، وطريقة التواصل معاك.</p>
-  <ul class="gets">
-    <li><span class="tick">✓</span><span><b>صفحة شخصية كاملة</b> — نبذة، شغل مختار، مهارات، وخبرة/تعليم.</span></li>
-    <li><span class="tick">✓</span><span><b>عربي وإنجليزي</b> — حسب هدفك، مع اتجاه كتابة صح للعربي (RTL).</span></li>
-    <li><span class="tick">✓</span><span><b>لينك شغّال باسمك</b> — تبعته في الـ CV واللينكدإن وفي أي تقديم.</span></li>
-    <li><span class="tick">✓</span><span><b>سريع ومتوافق مع الموبايل</b> — بيفتح في ثانية على أي تليفون.</span></li>
-    <li><span class="tick">✓</span><span><b>الكود كامل ملكك</b> — ملفات الموقع تتبعتلك، مش محبوسة عندنا.</span></li>
-    <li><span class="tick">✓</span><span><b>تعديلين مجانًا</b> — بعد التسليم، خلال ٧ أيام.</span></li>
-  </ul>
-</div></section>
-
-<section id="prices"><div class="wrap">
-  <div class="eyebrow">الأسعار</div>
-  <h2>سعر واضح، من غير مفاجآت</h2>
-  <p class="sub">الدفع بعد ما تشوف المعاينة وتوافق عليها. مفيش مقدم، ومفيش اشتراك شهري.</p>
-  <div class="prices">
-    <div class="plan">
-      <h3>السريعة</h3>
-      <div class="price">١٩٩ <small>جنيه</small></div>
-      <div class="when">تسليم خلال ١٢ ساعة</div>
-      <ul>
-        <li>سيرة ذاتية عربي أو إنجليزي (PDF)</li>
-        <li>تحسين عنوان ونبذة اللينكدإن</li>
-        <li>مراجعة إملائية وتنسيق</li>
-      </ul>
-      <a class="btn btn-ghost" href="mailto:abdelrahman086r@gmail.com" target="_blank" rel="noopener">اطلب</a>
-    </div>
-    <div class="plan hot">
-      <h3>الموقع الشخصي</h3>
-      <div class="price">٤٩٩ <small>جنيه</small></div>
-      <div class="when">تسليم خلال ٢٤ ساعة</div>
-      <ul>
-        <li>صفحة شخصية كاملة (نبذة + شغل + مهارات + تواصل)</li>
-        <li>لينك شغّال + الكود كامل</li>
-        <li>عربي أو إنجليزي</li>
-        <li>تعديلين مجانًا</li>
-      </ul>
-      <a class="btn btn-accent" href="mailto:abdelrahman086r@gmail.com" target="_blank" rel="noopener">احجز الآن</a>
-    </div>
-    <div class="plan">
-      <h3>باقة التقديم</h3>
-      <div class="price">٨٩٩ <small>جنيه</small></div>
-      <div class="when">تسليم خلال ٤٨ ساعة</div>
-      <ul>
-        <li>كل اللي في باقة الموقع</li>
-        <li>سيرة ذاتية عربي + إنجليزي</li>
-        <li>تحسين اللينكدإن بالكامل</li>
-        <li>صياغة رسالة تقديم جاهزة</li>
-      </ul>
-      <a class="btn btn-ghost" href="mailto:abdelrahman086r@gmail.com" target="_blank" rel="noopener">اطلب</a>
-    </div>
-  </div>
-</div></section>
-
-<section id="work"><div class="wrap">
-  <div class="eyebrow">أمثلة</div>
-  <h2>شوف الشكل قبل ما تدفع</h2>
-  <p class="sub">دي نماذج كاملة بنفس الطريقة اللي بنسلّم بيها. افتح أي واحدة وشوفها على تليفونك كمان.</p>
-  <div class="demos">
-    <a class="demo" href="demos/demo-dev/index.html">
-      <img src="img/demo-dev.png" alt="نموذج موقع لمطور واجهات">
-      <div class="body"><h3>مطوّر واجهات</h3><p>عربي · أزرق · تركيز على المشاريع</p></div>
-    </a>
-    <a class="demo" href="demos/demo-designer/index.html">
-      <img src="img/demo-designer.png" alt="نموذج موقع لمصممة واجهات">
-      <div class="body"><h3>مصممة واجهات</h3><p>عربي · وردي · هوية وشغل بصري</p></div>
-    </a>
-    <a class="demo" href="demos/demo-grad/index.html">
-      <img src="img/demo-grad.png" alt="Sample site for a data analyst">
-      <div class="body"><h3>Data analyst</h3><p>English · أخضر · تقديم لوظيفة</p></div>
-    </a>
-  </div>
-</div></section>
-
-
-<section id="tools"><div class="wrap">
-  <div class="eyebrow">برامج للأنشطة</div>
-  <h2>مش بس مواقع — برامج بتشغّل الشغل نفسه</h2>
-  <p class="sub">برامج جاهزة للجيمات والعيادات والمحلات. بتتظبط على بياناتك، وبتشتغل على أي جهاز من غير إنترنت، وبياناتك بتفضل عندك.</p>
-  <div class="demos">
-    <a class="demo" href="gym/index.html">
-      <div style="height:210px;background:linear-gradient(135deg,#0f766e,#0b4f4a);display:grid;place-items:center;border-bottom:1px solid var(--line)">
-        <div style="text-align:center;color:#fff"><div style="font-size:13px;opacity:.85">برنامج إدارة</div><div style="font-size:26px;font-weight:800">الجيم</div></div>
-      </div>
-      <div class="body"><h3>إدارة الجيم — ٢٥٠٠ ج</h3><p>أعضاء، اشتراكات، تجديدات، حضور، ومدفوعات · <b>جرّبه الآن</b> · <a href="gym-sell/index.html" style="color:var(--accent);font-weight:700">تفاصيل الخدمة</a></p></div>
-    </a>
-    <a class="demo" href="clinic/index.html">
-      <div style="height:210px;background:linear-gradient(135deg,#1d4ed8,#1e3a8a);display:grid;place-items:center;border-bottom:1px solid var(--line)">
-        <div style="text-align:center;color:#fff"><div style="font-size:13px;opacity:.85">برنامج إدارة</div><div style="font-size:26px;font-weight:800">العيادة</div></div>
-      </div>
-      <div class="body"><h3>إدارة العيادة — ٢٥٠٠ ج</h3><p>مواعيد، مرضى، كشف، ومدفوعات · <b>جرّبه الآن</b></p></div>
-    </a>
-    <a class="demo" href="store/index.html">
-      <div style="height:210px;background:linear-gradient(135deg,#7c2d12,#431407);display:grid;place-items:center;border-bottom:1px solid var(--line)">
-        <div style="text-align:center;color:#fff"><div style="font-size:13px;opacity:.85">برنامج</div><div style="font-size:26px;font-weight:800">مخزون وفواتير</div></div>
-      </div>
-      <div class="body"><h3>مخزون وفواتير — ٢٠٠٠ ج</h3><p>للمحلات: أصناف، مخزون، فواتير، وتنبيه قبل النفاد · <b>جرّبه الآن</b></p></div>
-    </a>
-  </div>
-  <p style="color:var(--muted);font-size:14.5px;margin-top:18px">التسليم خلال ٧٢ ساعة: البرنامج باسم نشاطك، ببياناتك، مع تدريب قصير على الاستخدام، وشهر دعم مجاني.</p>
-</div></section>
-
-<section id="how"><div class="wrap">
-  <div class="eyebrow">إزاي بيشتغل</div>
-  <h2>أربع خطوات، ومش هتسأل تاني</h2>
+  <div class="eyebrow">إزاي بنشتغل</div>
+  <h2>أربع خطوات</h2>
   <div class="steps">
-    <div class="step"><div class="n">١</div><h3>ابعت رسالة</h3><p>على الإيميل: اسمك، مجالك، واللينك بتاع شغلك (جيت هاب، درايف، أو ملف).</p></div>
-    <div class="step"><div class="n">٢</div><h3>نسألك ٥ أسئلة</h3><p>أسئلة قصيرة عن هدفك من الموقع، واللي عايز تبرزه. ٥ دقايق من وقتك.</p></div>
-    <div class="step"><div class="n">٣</div><h3>تشوف المعاينة</h3><p>خلال ٢٤ ساعة بيوصلك لينك معاينة كامل. تعدّل براحتك قبل الدفع.</p></div>
-    <div class="step"><div class="n">٤</div><h3>تدفع وتستلم</h3><p>InstaPay أو فودافون كاش. بعدها الموقع بينشر على لينك باسمك، والكود يوصلك.</p></div>
+    <div class="st"><h3>تجربة</h3><p>تفتح النسخة الحية وتشوفها بنفسك.</p></div>
+    <div class="st"><h3>كلام قصير</h3><p>نعرف خططك وأسعارك وطريقة الاستقبال عندك.</p></div>
+    <div class="st"><h3>نسختك</h3><p>نجهزها باسمك وعلى بياناتك، وتشوفها قبل الدفع.</p></div>
+    <div class="st"><h3>تسليم ودعم</h3><p>تسليم في أيام، وتدريب قصير، وشهر دعم.</p></div>
   </div>
 </div></section>
 
-<section id="faq"><div class="wrap">
-  <div class="eyebrow">أسئلة</div>
-  <h2>اللي بيتسأل أكتر</h2>
-  <div class="faq">
-    <details><summary>أنا مش عندي شغل أعرضه. ينفع؟</summary><p>ينفع. بنبني الصفحة على مشاريعك الدراسية، المشاريع الجانبية، أو الكورسات اللي خلّصتها — بشرط تكون حقيقية. مبنكتبش شغل مش بتاعك.</p></details>
-    <details><summary>هستلم إيه بالظبط؟</summary><p>لينك الموقع شغّال، وملفات الموقع كاملة (HTML/CSS) تقدر تعدّلها أو تنقلها لأي مكان بعدين.</p></details>
-    <details><summary>أدفع إمتى وإزاي؟</summary><p>بعد ما تشوف المعاينة وتوافق. الدفع InstaPay أو فودافون كاش. مفيش مقدم ولا اشتراك شهري.</p></details>
-    <details><summary>لو مش عاجبني؟</summary><p>بتقولّي التعديل، وبنعدّل. لو لسه مش عاجبك قبل الدفع، مفيش حاجة تدفعها وبنقفل الموضوع عادي.</p></details>
-    <details><summary>بتشتغلوا لمين؟</summary><p>لطلبة وخريجين جدد، وفريلانسرز، وأي حد بيقدّم على فرصة ومحتاج صفحة تعرّف بيه بشكل احترافي.</p></details>
-    <details><summary>الاسم في اللينك بيتغير؟</summary><p>اللينك بيبقى فيه اسمك. لو عندك دومين خاص بيك، بنربطه بيه بخطوات بسيطة تشرحها لك.</p></details>
+<section id="contact"><div class="wrap">
+  <div class="eyebrow">تواصل</div>
+  <h2>عايز تشوفها على جيمك؟</h2>
+  <p class="sub">ابعت رسالة فيها اسم الجيم وعدد الأعضاء التقريبي، وهنرد عليك بنفس اليوم.</p>
+  <div class="hero-cta">
+    <a class="btn btn-accent" href="mailto:abdelrahman086r@gmail.com?subject=%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D9%8A%D9%85">ابعت إيميل</a>
+    <a class="btn btn-ghost" href="gym/">افتح التجربة</a>
   </div>
 </div></section>
 
-<section style="border-top:0"><div class="wrap">
-  <div class="final">
-    <h2>جاهز تبدأ؟</h2>
-    <p>ابعتلي إيميل فيه اسمك ومجالك. هرد عليك بنفس اليوم، ولو مناسب نبدأ فورًا.</p>
-    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
-      <a class="btn" href="mailto:abdelrahman086r@gmail.com" target="_blank" rel="noopener">كلّمني على الإيميل</a>
-      <a class="btn btn-ghost" href="#prices">شوف الباقات تاني</a>
-    </div>
+<section><div class="wrap">
+  <div class="eyebrow">أعمال تانية</div>
+  <h2>مواقع شخصية للطلبة والخريجين</h2>
+  <p class="sub">لو مش صاحب جيم، سيرة بتعمل كمان مواقع شخصية جاهزة في ٢٤ ساعة بأسعار من ١٩٩ جنيه.</p>
+  <div class="tiers">
+    <div class="t"><span class="eyebrow">أساسي</span><b>١٩٩ ج</b><span>صفحة واحدة، لينك شغّال، عربي.</span></div>
+    <div class="t"><span class="eyebrow">احترافي</span><b>٤٩٩ ج</b><span>عربي وإنجليزي، تحسين للسي في واللينكدإن.</span></div>
+    <div class="t"><span class="eyebrow">كامل</span><b>٨٩٩ ج</b><span>صفحة + مراجعة سيرة ذاتية + تعديلات.</span></div>
   </div>
+  <div class="hero-cta" style="margin-top:22px"><a class="btn btn-ghost" href="portfolio/">تفاصيل المواقع الشخصية</a></div>
 </div></section>
-</main>
 
-<footer>
-  <div class="wrap">
-    سيرة — مواقع شخصية للطلبة والخريجين في مصر. · <a href="mailto:abdelrahman086r@gmail.com">إيميل</a>
-  </div>
-</footer>
-
-</body>
-</html>
+<footer><div class="wrap">
+  سيرة — برامج إدارة للجيمات والعيادات والمتاجر. · <a href="mailto:abdelrahman086r@gmail.com">abdelrahman086r@gmail.com</a>
+</div></footer>
+</body></html>

@@ -1,0 +1,17 @@
+Hi,
+
+I'm Abdelrahman from Seera. We build gym management software that is set up around how your reception actually works: your plans, your prices, your receipt, your front-desk steps.
+
+What makes it different from an off-the-shelf subscription:
+- A copy branded for __NAME__, built on your plans and prices.
+- We help bring your current members and subscriptions across, you don't type them in alone.
+- You see it working before you pay, on your own numbers if you want.
+- Delivered in days, with a month of support after.
+- One payment of USD 149. No monthly fee, no cut of your memberships.
+
+Live demo (sample data): https://qwsaw4.github.io/seera/gym-en/
+
+If it's not for you, reply "no" and I won't write again.
+
+Abdelrahman
+Seera
