@@ -1,0 +1,60 @@
+{
+  "slug": "prospect_this-mkhy",
+  "lang": "en",
+  "accent": "#0f766e",
+  "demo": true,
+  "kicker": "Preview",
+  "name": "Mohamad Khaled Yousef",
+  "role": "Frontend Engineer",
+  "tagline": "Frontend Engineer",
+  "location": "Egypt",
+  "about": [
+    "Frontend Engineer",
+    "This page was generated from your public GitHub data. Everything in it can be changed."
+  ],
+  "projects": [
+    {
+      "title": "react curve",
+      "desc": "Open source project for creating small UI component to build large scale projects",
+      "tags": [
+        "JavaScript",
+        "hacktoberfest",
+        "hacktoberfest-accepted"
+      ],
+      "link": "https://github.com/this-mkhy/react-curve",
+      "linkLabel": "GitHub"
+    },
+    {
+      "title": "Dev Connections",
+      "desc": "Open source project to connect devs",
+      "tags": [
+        "open-source"
+      ],
+      "link": "https://github.com/this-mkhy/Dev-Connections",
+      "linkLabel": "GitHub"
+    },
+    {
+      "title": "y",
+      "desc": "y app that help you create a todos using nextjs",
+      "tags": [
+        "TypeScript",
+        "hacktoberfest",
+        "hacktoberfest-accepted"
+      ],
+      "link": "https://github.com/this-mkhy/y",
+      "linkLabel": "GitHub"
+    }
+  ],
+  "skills": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "timeline": [],
+  "contact": {
+    "email": "mohamad.k.yousef@gmail.com",
+    "emailLabel": "Email",
+    "github": "https://github.com/this-mkhy"
+  },
+  "contactHeading": "Get in touch",
+  "contactNote": ""
+}

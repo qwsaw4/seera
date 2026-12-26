@@ -1,0 +1,59 @@
+{
+  "slug": "prospect_Mu-selim",
+  "lang": "en",
+  "accent": "#0f766e",
+  "demo": true,
+  "kicker": "Preview",
+  "name": "Muhammad Selim",
+  "role": "Frontend Engineer",
+  "tagline": "Frontend Engineer",
+  "location": "New Cairo, Egypt",
+  "about": [
+    "Frontend Engineer",
+    "This page was generated from your public GitHub data. Everything in it can be changed."
+  ],
+  "projects": [
+    {
+      "title": "Mu selim",
+      "desc": "Config files for my GitHub profile.",
+      "tags": [
+        "config",
+        "data-science"
+      ],
+      "link": "https://github.com/Mu-selim/Mu-selim",
+      "linkLabel": "GitHub"
+    },
+    {
+      "title": "Empolyee Management System Next",
+      "desc": "Next is a employee management system windows application which is built and released using (C#) .net framework and MS SQL server as a database",
+      "tags": [
+        "C#",
+        "csharp",
+        "desktop-application"
+      ],
+      "link": "https://github.com/Mu-selim/Empolyee-Management-System-Next",
+      "linkLabel": "GitHub"
+    },
+    {
+      "title": "storycasts",
+      "desc": "StoryCasts — a YouTube audio streaming app — using Next.js + Capacitor.",
+      "tags": [
+        "TypeScript"
+      ],
+      "link": "https://github.com/Mu-selim/storycasts",
+      "linkLabel": "GitHub"
+    }
+  ],
+  "skills": [
+    "C#",
+    "TypeScript"
+  ],
+  "timeline": [],
+  "contact": {
+    "email": "muhamadselim70@gmail.com",
+    "emailLabel": "Email",
+    "github": "https://github.com/Mu-selim"
+  },
+  "contactHeading": "Get in touch",
+  "contactNote": ""
+}

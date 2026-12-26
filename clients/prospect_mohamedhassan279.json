@@ -1,0 +1,62 @@
+{
+  "slug": "prospect_mohamedhassan279",
+  "lang": "en",
+  "accent": "#0f766e",
+  "demo": true,
+  "kicker": "Preview",
+  "name": "Mohamed Hassan",
+  "role": "Junior Software Engineer",
+  "tagline": "Junior Software Engineer",
+  "location": "Alexandria, Egypt",
+  "about": [
+    "Junior Software Engineer",
+    "This page was generated from your public GitHub data. Everything in it can be changed."
+  ],
+  "projects": [
+    {
+      "title": "Matrix Multiplication",
+      "desc": "Implement of a multi-threaded matrix multiplication program with 3 methods: a thread per matrix, a thread per row, a thread per element.",
+      "tags": [
+        "C",
+        "matrix-multiplication",
+        "operating-systems"
+      ],
+      "link": "https://github.com/mohamedhassan279/Matrix-Multiplication",
+      "linkLabel": "GitHub"
+    },
+    {
+      "title": "Dots And Boxes",
+      "desc": "Console Dots and Boxes game using C",
+      "tags": [
+        "C",
+        "c-programming-language",
+        "console-application"
+      ],
+      "link": "https://github.com/mohamedhassan279/Dots-And-Boxes",
+      "linkLabel": "GitHub"
+    },
+    {
+      "title": "Paint",
+      "desc": "Simple Paint Application Developed using angular framework and spring-boot.",
+      "tags": [
+        "TypeScript",
+        "angular",
+        "design-patterns"
+      ],
+      "link": "https://github.com/mohamedhassan279/Paint",
+      "linkLabel": "GitHub"
+    }
+  ],
+  "skills": [
+    "C",
+    "TypeScript"
+  ],
+  "timeline": [],
+  "contact": {
+    "email": "mo.hassan2792@gmail.com",
+    "emailLabel": "Email",
+    "github": "https://github.com/mohamedhassan279"
+  },
+  "contactHeading": "Get in touch",
+  "contactNote": ""
+}

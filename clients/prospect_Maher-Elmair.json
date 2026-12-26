@@ -1,0 +1,75 @@
+{
+  "slug": "prospect_Maher-Elmair",
+  "lang": "en",
+  "accent": "#0f766e",
+  "demo": true,
+  "kicker": "Preview",
+  "name": "Maher",
+  "role": "Web Developer",
+  "tagline": "Web Developer | Frontend Web Developer | Web Designer",
+  "location": "Egypt",
+  "about": [
+    "Web Developer | Frontend Web Developer | Web Designer",
+    "This page was generated from your public GitHub data. Everything in it can be changed."
+  ],
+  "projects": [
+    {
+      "title": "HabitFlow",
+      "desc": "HabitFlow — Build better habits, one day at a time. A modern and intuitive habit tracker with smart analytics, beautiful visualizations, and powerful streak tracking to help you st",
+      "tags": [
+        "TypeScript",
+        "firebase-auth",
+        "habit-tracker"
+      ],
+      "link": "https://github.com/Maher-Elmair/HabitFlow",
+      "linkLabel": "GitHub"
+    },
+    {
+      "title": "JavaScript Projects",
+      "desc": "A comprehensive collection of 25+ JavaScript projects covering animations, DOM manipulation, games, logic, localization, and UI components. Each project demonstrates practical Java",
+      "tags": [
+        "HTML",
+        "css",
+        "demos"
+      ],
+      "link": "https://github.com/Maher-Elmair/JavaScript_Projects",
+      "linkLabel": "GitHub"
+    },
+    {
+      "title": "Login multi auth",
+      "desc": "🔐 React Multi-Auth App using Firebase — A modern authentication app built with React and Firebase that supports login via Google, GitHub, Microsoft, Facebook, Twitter, Apple, and E",
+      "tags": [
+        "JavaScript",
+        "authentication",
+        "firebase"
+      ],
+      "link": "https://github.com/Maher-Elmair/Login-multi-auth",
+      "linkLabel": "GitHub"
+    },
+    {
+      "title": "Noqta Marketplace",
+      "desc": "Noqta is a smart multi-vendor e-commerce platform focused on trust, discovery, and empowering small sellers. Built with clarity, scalability, and a deep user experience at its core",
+      "tags": [
+        "TypeScript",
+        "ecommerce",
+        "i18next"
+      ],
+      "link": "https://github.com/Maher-Elmair/Noqta-Marketplace",
+      "linkLabel": "GitHub"
+    }
+  ],
+  "skills": [
+    "TypeScript",
+    "HTML",
+    "JavaScript",
+    "SCSS"
+  ],
+  "timeline": [],
+  "contact": {
+    "email": "maher.elmair.dev@gmail.com",
+    "emailLabel": "Email",
+    "github": "https://github.com/Maher-Elmair"
+  },
+  "contactHeading": "Get in touch",
+  "contactNote": ""
+}

@@ -25,3 +25,8 @@
 - 19:39 Seller onboarding opened (fiverr.com/seller_onboarding/0). The profile fields are read-only until each one is
   clicked open (display name, title, about, skills, headline, country default shows United States and must be changed
   to Egypt). Next: fill those, then create the gig.
+- 19:40 Prospect pipeline fixed and run: 10 Egyptian developer profiles with public emails, each with a personalised
+  preview site built from their public GitHub data (previews/<login>/). Not contacted yet.
+- 19:40 Direction widened: the catalogue now includes B2B tools (gym, clinic, stock/invoice), because a business
+  that already pays for software is a better cold target than a student. Next build: a single-file offline gym
+  management app as the flagship demo.

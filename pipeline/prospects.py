@@ -16,14 +16,14 @@ LOG = ROOT / "ops" / "prospects.jsonl"
 AR = re.compile(r"[\u0600-\u06FF]")
 
 QUERIES = [
-    "location:egypt+frontend+in:bio+type:user",
-    "location:egypt+junior+in:bio+type:user",
-    "location:egypt+student+in:bio+type:user",
-    "location:cairo+developer+in:bio+type:user",
-    "location:egypt+react+in:bio+type:user",
-    "location:egypt+flutter+in:bio+type:user",
-    "location:egypt+backend+in:bio+type:user",
-    "location:alexandria+developer+in:bio+type:user",
+    "location:egypt frontend in:bio type:user",
+    "location:egypt junior in:bio type:user",
+    "location:egypt student in:bio type:user",
+    "location:cairo developer in:bio type:user",
+    "location:egypt react in:bio type:user",
+    "location:egypt flutter in:bio type:user",
+    "location:egypt backend in:bio type:user",
+    "location:alexandria developer in:bio type:user",
 ]
 
 def api(path, **params):

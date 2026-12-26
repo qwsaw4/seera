@@ -1,0 +1,72 @@
+{
+  "slug": "prospect_Bondok6",
+  "lang": "en",
+  "accent": "#0f766e",
+  "demo": true,
+  "kicker": "Preview",
+  "name": "Kyrillos Hany",
+  "role": "Senior Frontend Developer @Helpjuice",
+  "tagline": "Senior Frontend Developer @Helpjuice | \r\nEx @microverseinc",
+  "location": "Portsaid, Egypt",
+  "about": [
+    "Senior Frontend Developer @Helpjuice | \r\nEx @microverseinc",
+    "This page was generated from your public GitHub data. Everything in it can be changed."
+  ],
+  "projects": [
+    {
+      "title": "countries",
+      "desc": "In this project, you can search for any country that you want to know information about. Build with RestCountry API, javaScript, CSS, HTML",
+      "tags": [
+        "JavaScript",
+        "api",
+        "css"
+      ],
+      "link": "https://github.com/Bondok6/countries",
+      "linkLabel": "GitHub"
+    },
+    {
+      "title": "math magicians",
+      "desc": "Math magicians is a website for all fans of mathematics. It is a Single Page App (SPA) that allows users to make simple calculations and read a random math-related quote. Build wit",
+      "tags": [
+        "JavaScript",
+        "css",
+        "es6"
+      ],
+      "link": "https://github.com/Bondok6/math-magicians",
+      "linkLabel": "GitHub"
+    },
+    {
+      "title": "Mapty app",
+      "desc": "In this app, you can log your running or cycling workouts with location, distance, time, pace, and steps/minute. You can also see all your workouts at a glance and on a map. Built ",
+      "tags": [
+        "JavaScript",
+        "css",
+        "html"
+      ],
+      "link": "https://github.com/Bondok6/Mapty-app",
+      "linkLabel": "GitHub"
+    },
+    {
+      "title": "kyrillos portfolio",
+      "desc": "A website that exemplifies my skills, projects, qualifications, education, training and experiences.",
+      "tags": [
+        "JavaScript",
+        "es6",
+        "esx"
+      ],
+      "link": "https://github.com/Bondok6/kyrillos-portfolio",
+      "linkLabel": "GitHub"
+    }
+  ],
+  "skills": [
+    "JavaScript"
+  ],
+  "timeline": [],
+  "contact": {
+    "email": "kyrilloshany99@gmail.com",
+    "emailLabel": "Email",
+    "github": "https://github.com/Bondok6"
+  },
+  "contactHeading": "Get in touch",
+  "contactNote": ""
+}

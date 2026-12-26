@@ -1,0 +1,49 @@
+{
+  "slug": "prospect_omima618",
+  "lang": "en",
+  "accent": "#0f766e",
+  "demo": true,
+  "kicker": "Preview",
+  "name": "Omima Khaled",
+  "role": "Frontend Developer",
+  "tagline": "Frontend Developer",
+  "location": "Alexandria, Egypt",
+  "about": [
+    "Frontend Developer",
+    "This page was generated from your public GitHub data. Everything in it can be changed."
+  ],
+  "projects": [
+    {
+      "title": "my portfolio",
+      "desc": "Frontend Developer Portfolio",
+      "tags": [
+        "TypeScript"
+      ],
+      "link": "https://github.com/omima618/my-portfolio",
+      "linkLabel": "GitHub"
+    },
+    {
+      "title": "Mapty application",
+      "desc": "Application gets the current location and show a map where the user can list his workouts on.",
+      "tags": [
+        "JavaScript",
+        "geolocation-api",
+        "javascript"
+      ],
+      "link": "https://github.com/omima618/Mapty-application",
+      "linkLabel": "GitHub"
+    }
+  ],
+  "skills": [
+    "TypeScript",
+    "JavaScript"
+  ],
+  "timeline": [],
+  "contact": {
+    "email": "omima.khaled.330@gmail.com",
+    "emailLabel": "Email",
+    "github": "https://github.com/omima618"
+  },
+  "contactHeading": "Get in touch",
+  "contactNote": ""
+}

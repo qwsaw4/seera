@@ -1,0 +1,58 @@
+{
+  "slug": "prospect_p-mohamed-elsawy",
+  "lang": "en",
+  "accent": "#0f766e",
+  "demo": true,
+  "kicker": "Preview",
+  "name": "Mohamed Elsawy",
+  "role": "Frontend Team Lead",
+  "tagline": "Frontend Team Lead",
+  "location": "Alexandria, Egypt",
+  "about": [
+    "Frontend Team Lead",
+    "This page was generated from your public GitHub data. Everything in it can be changed."
+  ],
+  "projects": [
+    {
+      "title": "careerly preview",
+      "desc": "Temporary preview build (noindex). Delete when done.",
+      "tags": [],
+      "link": "https://github.com/p-mohamed-elsawy/careerly-preview",
+      "linkLabel": "GitHub"
+    },
+    {
+      "title": "subdivisions of egypt",
+      "desc": "Egyptian governorates and cities in Arabic and English",
+      "tags": [
+        "JavaScript",
+        "egypt-cities",
+        "egypt-governorates"
+      ],
+      "link": "https://github.com/p-mohamed-elsawy/subdivisions-of-egypt",
+      "linkLabel": "GitHub"
+    },
+    {
+      "title": "Angular Push Notification",
+      "desc": "angular push notification with firebase",
+      "tags": [
+        "TypeScript",
+        "angular",
+        "firebase"
+      ],
+      "link": "https://github.com/p-mohamed-elsawy/Angular-Push-Notification",
+      "linkLabel": "GitHub"
+    }
+  ],
+  "skills": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "timeline": [],
+  "contact": {
+    "email": "dev.elsawy@gmail.com",
+    "emailLabel": "Email",
+    "github": "https://github.com/p-mohamed-elsawy"
+  },
+  "contactHeading": "Get in touch",
+  "contactNote": ""
+}

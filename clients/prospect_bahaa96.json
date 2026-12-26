@@ -1,0 +1,56 @@
+{
+  "slug": "prospect_bahaa96",
+  "lang": "en",
+  "accent": "#0f766e",
+  "demo": true,
+  "kicker": "Preview",
+  "name": "Bahaa Jr.",
+  "role": "Frontend Developer",
+  "tagline": "Frontend Developer",
+  "location": "Egypt",
+  "about": [
+    "Frontend Developer",
+    "This page was generated from your public GitHub data. Everything in it can be changed."
+  ],
+  "projects": [
+    {
+      "title": "TaxiApp",
+      "desc": "an UBER clone for practicing purposes",
+      "tags": [
+        "JavaScript"
+      ],
+      "link": "https://github.com/bahaa96/TaxiApp",
+      "linkLabel": "GitHub"
+    },
+    {
+      "title": "netlog extension",
+      "desc": "Monitor network requests and console logs without opening DevTools",
+      "tags": [
+        "JavaScript"
+      ],
+      "link": "https://github.com/bahaa96/netlog-extension",
+      "linkLabel": "GitHub"
+    },
+    {
+      "title": "tarteel.io",
+      "desc": "Tarteel 10,000",
+      "tags": [
+        "HTML"
+      ],
+      "link": "https://github.com/bahaa96/tarteel.io",
+      "linkLabel": "GitHub"
+    }
+  ],
+  "skills": [
+    "JavaScript",
+    "HTML"
+  ],
+  "timeline": [],
+  "contact": {
+    "email": "geekbahaa1@gmail.com",
+    "emailLabel": "Email",
+    "github": "https://github.com/bahaa96"
+  },
+  "contactHeading": "Get in touch",
+  "contactNote": ""
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "prospect_Mohammed-Mahmoud0",
+  "lang": "en",
+  "accent": "#0f766e",
+  "demo": true,
+  "kicker": "Preview",
+  "name": "Mohamed Mahmoud",
+  "role": "Junior Software Engineer",
+  "tagline": "Junior Software Engineer",
+  "location": "10th Of Ramadan City, Egypt",
+  "about": [
+    "Junior Software Engineer",
+    "This page was generated from your public GitHub data. Everything in it can be changed."
+  ],
+  "projects": [
+    {
+      "title": "ShopEasy Ecommerce",
+      "desc": "ShopEasy is a full-stack Ecommerce application. It supports catalog browsing, guest carts, JWT authentication, customer profiles, wishlists, checkout, order history, inventory-awar",
+      "tags": [
+        "JavaScript"
+      ],
+      "link": "https://github.com/Mohammed-Mahmoud0/ShopEasy-Ecommerce",
+      "linkLabel": "GitHub"
+    },
+    {
+      "title": "Mohammed Mahmoud0",
+      "desc": "Config files for my GitHub profile.",
+      "tags": [
+        "config",
+        "github-config"
+      ],
+      "link": "https://github.com/Mohammed-Mahmoud0/Mohammed-Mahmoud0",
+      "linkLabel": "GitHub"
+    },
+    {
+      "title": "Shop Easy Ecommerce",
+      "desc": "ShopEasy is a full-stack food ordering application. It supports catalog browsing, guest carts, JWT authentication, customer profiles, wishlists, checkout, order history, inventory-",
+      "tags": [
+        "JavaScript"
+      ],
+      "link": "https://github.com/Mohammed-Mahmoud0/Shop-Easy-Ecommerce",
+      "linkLabel": "GitHub"
+    },
+    {
+      "title": "Portfolio",
+      "desc": "My personal portfolio website featuring projects, technical skills, experience, and contact information.",
+      "tags": [
+        "JavaScript"
+      ],
+      "link": "https://github.com/Mohammed-Mahmoud0/Portfolio",
+      "linkLabel": "GitHub"
+    }
+  ],
+  "skills": [
+    "JavaScript",
+    "Dart",
+    "Python"
+  ],
+  "timeline": [],
+  "contact": {
+    "email": "mf.mohamedfawzy0@gmail.com",
+    "emailLabel": "Email",
+    "github": "https://github.com/Mohammed-Mahmoud0"
+  },
+  "contactHeading": "Get in touch",
+  "contactNote": ""
+}

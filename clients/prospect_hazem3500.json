@@ -1,0 +1,56 @@
+{
+  "slug": "prospect_hazem3500",
+  "lang": "en",
+  "accent": "#0f766e",
+  "demo": true,
+  "kicker": "Preview",
+  "name": "hazem osama ibrahim",
+  "role": "Frontend Developer",
+  "tagline": "Frontend Developer",
+  "location": "egypt cairo",
+  "about": [
+    "Frontend Developer",
+    "This page was generated from your public GitHub data. Everything in it can be changed."
+  ],
+  "projects": [
+    {
+      "title": "cairo map",
+      "desc": "An open 3D map of Cairo for the browser, built from OpenStreetMap",
+      "tags": [
+        "JavaScript",
+        "3d-map",
+        "cairo"
+      ],
+      "link": "https://github.com/hazem3500/cairo-map",
+      "linkLabel": "GitHub"
+    },
+    {
+      "title": "board macos",
+      "desc": "Board for macOS: builds and releases of the oz-home Board Mac app",
+      "tags": [
+        "Rust"
+      ],
+      "link": "https://github.com/hazem3500/board-macos",
+      "linkLabel": "GitHub"
+    },
+    {
+      "title": "board android",
+      "desc": "Signed Android builds of the oz-home Board app (releases only, for Obtainium). No source.",
+      "tags": [],
+      "link": "https://github.com/hazem3500/board-android",
+      "linkLabel": "GitHub"
+    }
+  ],
+  "skills": [
+    "JavaScript",
+    "Rust"
+  ],
+  "timeline": [],
+  "contact": {
+    "email": "hazem3500@gmail.com",
+    "emailLabel": "Email",
+    "github": "https://github.com/hazem3500"
+  },
+  "contactHeading": "Get in touch",
+  "contactNote": ""
+}
