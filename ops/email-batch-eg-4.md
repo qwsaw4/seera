@@ -2,304 +2,304 @@
 
 One offer only: one-page site or QR menu, 500 EGP, seen working on their phone before they pay, delivered in 24 hours. No sample link yet; it follows in the second message.
 
-Built from ops/prospects-email-master.csv (177 rows, all re-checked today): do-not-contact out, already-written out, the two unverified addresses out, duplicates dropped. Delta first, Gmails and supplier desks last. 168 usable in total.
+Built from ops/prospects-email-master.csv (186 rows): do-not-contact out, already-written out, the two unverified out, duplicates dropped. Delta first, Gmails and supplier desks last. 177 usable in total.
 
 Check the sent folder immediately before sending.
 
-## 1. Slice and Dice (food supplier, Zahraa El Maadi, Cairo) — variant A
+## 1. Reif Kushiyaki Cairo (restaurant, Cairo) — variant A
+
+To: cairo@reifkushiyaki.com
+
+Subject: Reif Kushiyaki Cairo — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن عندكم محل في مصر.
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+عبدالله، سيرة
+```
+
+## 2. Zia Amelia (restaurant, New Cairo) — variant B
+
+To: newcairo@ziaameliarestaurant.com
+
+Subject: Zia Amelia — موقعك على النت بكره بـ٥٠٠ جنيه
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن عندكم محل في مصر.
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+عبدالله، سيرة
+```
+
+## 3. PAO (restaurant, New Cairo) — variant C
+
+To: info@paoeg.com
+
+Subject: PAO — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن عندكم محل في مصر.
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+عبدالله، سيرة
+```
+
+## 4. Aspero Restobar (restaurant, Nile Corniche, Cairo) — variant D
+
+To: restobar@asperogroup.com
+
+Subject: Aspero Restobar — ٥٠٠ جنيه وصفحة جاهزة بكره
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن عندكم محل في مصر.
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+عبدالله، سيرة
+```
+
+## 5. Metro Markets Egypt (supermarket chain, Cairo) — variant E
+
+To: contact@metro-markets.com
+
+Subject: Metro Markets Egypt — عملت صفحة زي دي لمحلات تانية
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن عندكم محل في مصر.
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+عبدالله، سيرة
+```
+
+## 6. Grand Hypermarket (hypermarket, Maadi, Cairo) — variant A
+
+To: info@grandhyper.shop
+
+Subject: Grand Hypermarket — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن عندكم محل في مصر.
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+عبدالله، سيرة
+```
+
+## 7. Suplyd (food supply platform, Maadi, Cairo) — variant B
+
+To: info@suplyd.app
+
+Subject: Suplyd — موقعك على النت بكره بـ٥٠٠ جنيه
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن عندكم محل في مصر.
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+عبدالله، سيرة
+```
+
+## 8. Slice and Dice (food supplier, Zahraa El Maadi, Cairo) — variant C
 
 To: sales@sliceanddiceegypt.com
 
-Subject: Slice and Dice — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+Subject: Slice and Dice — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن Branches page gives shop 1, building 2/87, section 13, Zahraa El Maadi..
+شفت إن عندكم محل في مصر.
 بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 2. Nahrain Food Industries (DARIA) (food manufacturer, Maadi, Cairo) — variant B
+## 9. Nahrain Food Industries (DARIA) (food manufacturer, Maadi, Cairo) — variant D
 
 To: info@dariaeg.com
 
-Subject: Nahrain Food Industries (DARIA) — موقعك على النت بكره بـ٥٠٠ جنيه
+Subject: Nahrain Food Industries (DARIA) — ٥٠٠ جنيه وصفحة جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن Contact page gives 3 Road 79, Maadi, above Banque du Caire, plus a factory address..
+شفت إن عندكم محل في مصر.
 بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 3. Newport Egypt (food supplier, Maadi, Cairo) — variant C
+## 10. Newport Egypt (food supplier, Maadi, Cairo) — variant E
 
 To: sales@newport-egypt.com
 
-Subject: Newport Egypt — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: Newport Egypt — عملت صفحة زي دي لمحلات تانية
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن Contact page gives 2066 Barakat Street, next to Carrefour Maadi..
+شفت إن عندكم محل في مصر.
 بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 4. Sharaf Group (retail group, Cairo) — variant D
+## 11. Sharaf Group (retail group, Cairo) — variant A
 
 To: contact@sharafgroup.eg
 
-Subject: Sharaf Group — ٥٠٠ جنيه وصفحة جاهزة بكره
+Subject: Sharaf Group — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن Contact page publishes the group's contact and sales addresses..
+شفت إن عندكم محل في مصر.
 بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 5. United Company for Trading and Distribution (FMCG distributor, Manial, Cairo) — variant E
+## 12. United Company for Trading and Distribution (FMCG distributor, Manial, Cairo) — variant B
 
 To: customer.service@unitedgroup-ho.com
 
-Subject: United Company for Trading and Distribution — عملت صفحة زي دي لمحلات تانية
+Subject: United Company for Trading and Distribution — موقعك على النت بكره بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن Page gives 5 Samir Sayed Ahmed Street, Manial, Cairo, with a customer service line..
+شفت إن عندكم محل في مصر.
 بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 6. Bassem Market (supermarket chain, Cairo) — variant A
+## 13. Bassem Market (supermarket chain, Cairo) — variant C
 
 To: info@bassemmarket.com
 
-Subject: Bassem Market — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+Subject: Bassem Market — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن Homepage says the stores are open 24 hours and lists Cairo, North Coast, Ain Sokhna and Ras Sedr branches..
+شفت إن عندكم محل في مصر.
 بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 7. Negmet Heliopolis (wholesale and retail supermarket, Cairo) — variant B
+## 14. Negmet Heliopolis (wholesale and retail supermarket, Cairo) — variant D
 
 To: marketing@negmetheliopolis.com
 
-Subject: Negmet Heliopolis — موقعك على النت بكره بـ٥٠٠ جنيه
+Subject: Negmet Heliopolis — ٥٠٠ جنيه وصفحة جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن Contact page lists Sheraton, Waterway and University Square branches with addresses..
+شفت إن عندكم محل في مصر.
 بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 8. Spinneys Egypt (supermarket chain, 6 October, Giza) — variant C
+## 15. Spinneys Egypt (supermarket chain, 6 October, Giza) — variant E
 
 To: customer.service@spinneys-egypt.com
 
-Subject: Spinneys Egypt — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: Spinneys Egypt — عملت صفحة زي دي لمحلات تانية
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن Contact page gives its location on Al Markazy Axis, 6th of October..
+شفت إن عندكم محل في مصر.
 بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 9. El Ezaby Pharmacy (pharmacy chain, Cairo) — variant D
+## 16. El Ezaby Pharmacy (pharmacy chain, Cairo) — variant A
 
 To: contactus@elezabypharmacy.com
 
-Subject: El Ezaby Pharmacy — ٥٠٠ جنيه وصفحة جاهزة بكره
+Subject: El Ezaby Pharmacy — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن Site says the chain serves customers 24 hours through 515 branches with delivery..
+شفت إن عندكم محل في مصر.
 بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 10. Al Fouad Pharmacies (pharmacy chain, Cairo and Giza) — variant E
+## 17. Al Fouad Pharmacies (pharmacy chain, Cairo and Giza) — variant B
 
 To: contact@alfouadpharmacies.com
 
-Subject: Al Fouad Pharmacies — عملت صفحة زي دي لمحلات تانية
+Subject: Al Fouad Pharmacies — موقعك على النت بكره بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن Site advertises online medication delivery in Egypt with a 19705 hotline..
+شفت إن عندكم محل في مصر.
 بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 11. Bio Egypt Group (pharmaceutical company, Cairo) — variant A
+## 18. Bio Egypt Group (pharmaceutical company, Cairo) — variant C
 
 To: info@bioegyptgroup.com
 
-Subject: Bio Egypt Group — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+Subject: Bio Egypt Group — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن Contact page publishes a main, marketing and pharmacovigilance address for the company..
+شفت إن عندكم محل في مصر.
 بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 12. Agiad Hospital (psychiatric hospital, Cairo) — variant B
+## 19. Agiad Hospital (psychiatric hospital, Cairo) — variant D
 
 To: info@agiadpsych.com
 
-Subject: Agiad Hospital — موقعك على النت بكره بـ٥٠٠ جنيه
+Subject: Agiad Hospital — ٥٠٠ جنيه وصفحة جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن Contact page presents the hospital's psychiatry and addiction services..
+شفت إن عندكم محل في مصر.
 بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 13. Sushi Box (sushi restaurant and grocery, Cairo) — variant C
+## 20. Sushi Box (sushi restaurant and grocery, Cairo) — variant E
 
 To: info@sushiboxshop.com
 
-Subject: Sushi Box — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: Sushi Box — عملت صفحة زي دي لمحلات تانية
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن Homepage describes premium sushi and Asian groceries with delivery in Egypt..
-بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-عبدالله، سيرة
-```
-
-## 14. TSG Fitness (gym, Sheikh Zayed, Giza) — variant D
-
-To: info@tsgfitness.net
-
-Subject: TSG Fitness — ٥٠٠ جنيه وصفحة جاهزة بكره
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن Contact page gives TSG Fitness at Telal Al Gezirah Clubhouse, Sheikh Zayed..
-بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-عبدالله، سيرة
-```
-
-## 15. Cairo Gyms (gym, Cairo) — variant E
-
-To: info@cairogyms.com
-
-Subject: Cairo Gyms — عملت صفحة زي دي لمحلات تانية
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن Contact page publishes the gym's email and Cairo contact details..
-بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-عبدالله، سيرة
-```
-
-## 16. Move Gym and Fitness (gym, Pyramid Hills, Giza) — variant A
-
-To: info@movegymfitness.com
-
-Subject: Move Gym and Fitness — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن Branch page presents the Move Pyramid Hills club..
-بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-عبدالله، سيرة
-```
-
-## 17. Emma Spa (spa, Sheikh Zayed, Giza) — variant B
-
-To: info@emmaspaegypt.com
-
-Subject: Emma Spa — موقعك على النت بكره بـ٥٠٠ جنيه
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن Site places the spa at shop D-104, The Courtyard Mall, Sheikh Zayed..
-بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-عبدالله، سيرة
-```
-
-## 18. SOSKIN Egypt (Beauty Vision) (beauty clinic, Sheikh Zayed, Giza) — variant C
-
-To: contactus@soskineg.com
-
-Subject: SOSKIN Egypt (Beauty Vision) — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن Contact page gives 51 El Nozha Street, Sheikh Zayed..
-بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-عبدالله، سيرة
-```
-
-## 19. Grand Force (gym, Damanhour, Beheira) — variant D
-
-To: info@grandforcefit.com
-
-Subject: Grand Force — ٥٠٠ جنيه وصفحة جاهزة بكره
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن Contact page gives the gym's Damanhour address behind the social club and takes registrations by WhatsApp..
-بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-عبدالله، سيرة
-```
-
-## 20. Repro IVF Center (fertility clinic, Damanhour, Beheira) — variant E
-
-To: info@repro-ivf.com
-
-Subject: Repro IVF Center — عملت صفحة زي دي لمحلات تانية
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن Site lists Alexandria and Damanhour phone lines for the fertility centre..
+شفت إن عندكم محل في مصر.
 بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
