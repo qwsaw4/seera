@@ -76,6 +76,8 @@
     if (!code) return;
     const m = db().members.find((x) => E.norm(x.code) === E.norm(code));
     if (!m) { toast(tr('sc_notfound') + ': ' + code, true); return; }
+    const blocked = E.blockReason(m);
+    if (blocked) { window.SEERA_MODALS.blockedModal(m, blocked); return; }
     if (db().attendance.some((a) => a.memberId === m.id && a.date === iso(today()))) { toast(tr('a_already') + ' — ' + m.name, true); return; }
     const now = new Date();
     db().attendance.push({ id: E.uid('a'), memberId: m.id, date: iso(today()), time: E.hm(now.getHours(), now.getMinutes()), via: 'qr' });
