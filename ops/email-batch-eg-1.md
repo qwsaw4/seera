@@ -2,15 +2,45 @@
 
 One offer only: one-page site or QR menu, 500 EGP, seen working on their phone before they pay, delivered in 24 hours. No sample link yet; it follows in the second message.
 
-Built from ops/prospects-email-master.csv (186 rows): do-not-contact out, already-written out, the two unverified out, duplicates dropped. Delta first, Gmails and supplier desks last. 177 usable in total.
+Built from ops/prospects-email-master.csv (236 rows): do-not-contact out, already-written out, the two unverified out, duplicates dropped. Delta first. 227 usable in total.
 
-Check the sent folder immediately before sending.
+Check the sent folder immediately before sending. Log bounces, never retry on a guessed address.
 
-## 1. Rolex Dent (dental clinic, Shebin El Kom, Menoufia) — variant A
+## 1. Cairo Shipping Company (shipping and freight, Damietta and Cairo) — variant A
+
+To: info@cairoshippingco.com
+
+Subject: Cairo Shipping Company — صفحة واحدة لـمحلك بـ٥٠٠ جنيه، بكره
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن عندكم محل في مصر.
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+عبدالله، سيرة
+```
+
+## 2. GB Auto (automotive group, Cairo and Mansoura) — variant B
+
+To: info@gb-auto.com
+
+Subject: GB Auto — محلك على النت بكره بـ٥٠٠ جنيه
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن عندكم محل في مصر.
+بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+عبدالله، سيرة
+```
+
+## 3. Rolex Dent (dental clinic, Shebin El Kom, Menoufia) — variant C
 
 To: info@rolexdent.com
 
-Subject: Rolex Dent — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+Subject: Rolex Dent — صفحة عيادتك تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -21,11 +51,11 @@ Subject: Rolex Dent — صفحة واحدة لمحلك بـ٥٠٠ جنيه، ب�
 عبدالله، سيرة
 ```
 
-## 2. Dental Clinic X (dental clinic, Mahalla El Kubra, Gharbia) — variant B
+## 4. Dental Clinic X (dental clinic, Mahalla El Kubra, Gharbia) — variant D
 
 To: info@dentalclinicx.com
 
-Subject: Dental Clinic X — موقعك على النت بكره بـ٥٠٠ جنيه
+Subject: Dental Clinic X — ٥٠٠ جنيه وصفحة عيادتك جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -36,11 +66,11 @@ Subject: Dental Clinic X — موقعك على النت بكره بـ٥٠٠ جن
 عبدالله، سيرة
 ```
 
-## 3. Golden Smile Center (dental clinic, Mansoura, Dakahlia) — variant C
+## 5. Golden Smile Center (dental clinic, Mansoura, Dakahlia) — variant E
 
 To: info@goldensmilecenter.com
 
-Subject: Golden Smile Center — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: Golden Smile Center — عملت صفحة زي دي لمحلات تانية — تحب واحدة لـعيادتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -51,11 +81,11 @@ Subject: Golden Smile Center — صفحة تفتح على الموبايل بـ�
 عبدالله، سيرة
 ```
 
-## 4. El Sadany Clinics (dental clinic, Mansoura, Dakahlia) — variant D
+## 6. El Sadany Clinics (dental clinic, Mansoura, Dakahlia) — variant A
 
 To: info@elsadanyclinics.com
 
-Subject: El Sadany Clinics — ٥٠٠ جنيه وصفحة جاهزة بكره
+Subject: El Sadany Clinics — صفحة واحدة لـعيادتك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -66,11 +96,11 @@ Subject: El Sadany Clinics — ٥٠٠ جنيه وصفحة جاهزة بكره
 عبدالله، سيرة
 ```
 
-## 5. Souq Tanta (supermarket, Tanta, Gharbia) — variant E
+## 7. Souq Tanta (supermarket, Tanta, Gharbia) — variant B
 
 To: info@souqtanta.com
 
-Subject: Souq Tanta — عملت صفحة زي دي لمحلات تانية
+Subject: Souq Tanta — محلك على النت بكره بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -81,11 +111,11 @@ Subject: Souq Tanta — عملت صفحة زي دي لمحلات تانية
 عبدالله، سيرة
 ```
 
-## 6. Gannet El Fawakeh (fruit and vegetable market, Tanta, Gharbia) — variant A
+## 8. Gannet El Fawakeh (fruit and vegetable market, Tanta, Gharbia) — variant C
 
 To: info@gannetelfawakeh.com
 
-Subject: Gannet El Fawakeh — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+Subject: Gannet El Fawakeh — صفحة محلك تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -96,11 +126,11 @@ Subject: Gannet El Fawakeh — صفحة واحدة لمحلك بـ٥٠٠ جني�
 عبدالله، سيرة
 ```
 
-## 7. Family Care and Cure (medical laboratory, Gharbia) — variant B
+## 9. Family Care and Cure (medical laboratory, Gharbia) — variant D
 
 To: info@familycare-fcc.com
 
-Subject: Family Care and Cure — موقعك على النت بكره بـ٥٠٠ جنيه
+Subject: Family Care and Cure — ٥٠٠ جنيه وصفحة عيادتك جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -111,11 +141,11 @@ Subject: Family Care and Cure — موقعك على النت بكره بـ٥٠٠
 عبدالله، سيرة
 ```
 
-## 8. Mastery Gym (AH Group) (gym, Shebin El Kom, Menoufia) — variant C
+## 10. Mastery Gym (AH Group) (gym, Shebin El Kom, Menoufia) — variant E
 
 To: info.masterygym@ahgroupeg.com
 
-Subject: Mastery Gym (AH Group) — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: Mastery Gym (AH Group) — عملت صفحة زي دي لمحلات تانية — تحب واحدة لـجيمك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -126,11 +156,11 @@ Subject: Mastery Gym (AH Group) — صفحة تفتح على الموبايل ب
 عبدالله، سيرة
 ```
 
-## 9. Trefl Cafe (cafe and restaurant chain, Shebin El Kom, Menoufia) — variant D
+## 11. Trefl Cafe (cafe and restaurant chain, Shebin El Kom, Menoufia) — variant A
 
 To: info@treflcafe.com
 
-Subject: Trefl Cafe — ٥٠٠ جنيه وصفحة جاهزة بكره
+Subject: Trefl Cafe — صفحة واحدة لـمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -141,11 +171,11 @@ Subject: Trefl Cafe — ٥٠٠ جنيه وصفحة جاهزة بكره
 عبدالله، سيرة
 ```
 
-## 10. 7Day Gym (gym, Sadat City, Menoufia) — variant E
+## 12. 7Day Gym (gym, Sadat City, Menoufia) — variant B
 
 To: info@7daygym.com
 
-Subject: 7Day Gym — عملت صفحة زي دي لمحلات تانية
+Subject: 7Day Gym — جيمك على النت بكره بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -156,11 +186,11 @@ Subject: 7Day Gym — عملت صفحة زي دي لمحلات تانية
 عبدالله، سيرة
 ```
 
-## 11. El Tarshouby Pharmacies (pharmacy chain, Mansoura, Dakahlia) — variant A
+## 13. El Tarshouby Pharmacies (pharmacy chain, Mansoura, Dakahlia) — variant C
 
 To: info@eltarshouby-eg.com
 
-Subject: El Tarshouby Pharmacies — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+Subject: El Tarshouby Pharmacies — صفحة محلك تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -171,11 +201,11 @@ Subject: El Tarshouby Pharmacies — صفحة واحدة لمحلك بـ٥٠٠ �
 عبدالله، سيرة
 ```
 
-## 12. Hamza Pharmacy (pharmacy, Mansoura, Dakahlia) — variant B
+## 14. Hamza Pharmacy (pharmacy, Mansoura, Dakahlia) — variant D
 
 To: info@hamzapharmacyeg.com
 
-Subject: Hamza Pharmacy — موقعك على النت بكره بـ٥٠٠ جنيه
+Subject: Hamza Pharmacy — ٥٠٠ جنيه وصفحة محلك جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -186,11 +216,11 @@ Subject: Hamza Pharmacy — موقعك على النت بكره بـ٥٠٠ جن�
 عبدالله، سيرة
 ```
 
-## 13. One Pharmacy (pharmacy, Tanta, Gharbia) — variant C
+## 15. One Pharmacy (pharmacy, Tanta, Gharbia) — variant E
 
 To: support@one.pharmacy
 
-Subject: One Pharmacy — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: One Pharmacy — عملت صفحة زي دي لمحلات تانية — تحب واحدة لـمحلك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -201,11 +231,11 @@ Subject: One Pharmacy — صفحة تفتح على الموبايل بـ٥٠٠ �
 عبدالله، سيرة
 ```
 
-## 14. Hefny Pharma Group (pharmacy chain, Damietta and Banha) — variant D
+## 16. Hefny Pharma Group (pharmacy chain, Damietta and Banha) — variant A
 
 To: info@hefnypharmagroup.com
 
-Subject: Hefny Pharma Group — ٥٠٠ جنيه وصفحة جاهزة بكره
+Subject: Hefny Pharma Group — صفحة واحدة لـمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -216,11 +246,11 @@ Subject: Hefny Pharma Group — ٥٠٠ جنيه وصفحة جاهزة بكره
 عبدالله، سيرة
 ```
 
-## 15. PharmaOverseas (pharmacy chain, Kafr El Zayat and Shebin El Kom) — variant E
+## 17. PharmaOverseas (pharmacy chain, Kafr El Zayat and Shebin El Kom) — variant B
 
 To: info@pharmaoverseas.com
 
-Subject: PharmaOverseas — عملت صفحة زي دي لمحلات تانية
+Subject: PharmaOverseas — محلك على النت بكره بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -231,11 +261,11 @@ Subject: PharmaOverseas — عملت صفحة زي دي لمحلات تانية
 عبدالله، سيرة
 ```
 
-## 16. Gomla Market (wholesale grocery, Delta) — variant A
+## 18. Gomla Market (wholesale grocery, Delta) — variant C
 
 To: info@gomlamarket.com
 
-Subject: Gomla Market — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+Subject: Gomla Market — صفحة محلك تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -246,11 +276,11 @@ Subject: Gomla Market — صفحة واحدة لمحلك بـ٥٠٠ جنيه، �
 عبدالله، سيرة
 ```
 
-## 17. Aswaq El Santawy (grocery markets, Delta) — variant B
+## 19. Aswaq El Santawy (grocery markets, Delta) — variant D
 
 To: info@aswaqelsantawy.com
 
-Subject: Aswaq El Santawy — موقعك على النت بكره بـ٥٠٠ جنيه
+Subject: Aswaq El Santawy — ٥٠٠ جنيه وصفحة محلك جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -261,46 +291,16 @@ Subject: Aswaq El Santawy — موقعك على النت بكره بـ٥٠٠ ج�
 عبدالله، سيرة
 ```
 
-## 18. El Tantawy Mall (mall, Mansoura, Dakahlia) — variant C
+## 20. El Tantawy Mall (mall, Mansoura, Dakahlia) — variant E
 
 To: info@eltantawymall.com
 
-Subject: El Tantawy Mall — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: El Tantawy Mall — عملت صفحة زي دي لمحلات تانية — تحب واحدة لـمحلك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
 شفت إن عندكم محل في مصر.
 بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-عبدالله، سيرة
-```
-
-## 19. European Hospital and Medical Center (hospital, Shebin El Kom, Menoufia) — variant D
-
-To: info@europeanh.com
-
-Subject: European Hospital and Medical Center — ٥٠٠ جنيه وصفحة جاهزة بكره
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم عيادة في مصر.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-عبدالله، سيرة
-```
-
-## 20. Mansoura Medical Center (THG) (private hospital, Mansoura, Dakahlia) — variant E
-
-To: tayseer.hospital@thg-egypt.com
-
-Subject: Mansoura Medical Center (THG) — عملت صفحة زي دي لمحلات تانية
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم عيادة في مصر.
-بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة

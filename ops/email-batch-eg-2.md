@@ -2,15 +2,45 @@
 
 One offer only: one-page site or QR menu, 500 EGP, seen working on their phone before they pay, delivered in 24 hours. No sample link yet; it follows in the second message.
 
-Built from ops/prospects-email-master.csv (186 rows): do-not-contact out, already-written out, the two unverified out, duplicates dropped. Delta first, Gmails and supplier desks last. 177 usable in total.
+Built from ops/prospects-email-master.csv (236 rows): do-not-contact out, already-written out, the two unverified out, duplicates dropped. Delta first. 227 usable in total.
 
-Check the sent folder immediately before sending.
+Check the sent folder immediately before sending. Log bounces, never retry on a guessed address.
 
-## 1. Hyper Makka (supermarket, Tanta, Gharbia) — variant A
+## 1. European Hospital and Medical Center (hospital, Shebin El Kom, Menoufia) — variant A
+
+To: info@europeanh.com
+
+Subject: European Hospital and Medical Center — صفحة واحدة لـعيادتك بـ٥٠٠ جنيه، بكره
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن عندكم عيادة في مصر.
+بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+عبدالله، سيرة
+```
+
+## 2. Mansoura Medical Center (THG) (private hospital, Mansoura, Dakahlia) — variant B
+
+To: tayseer.hospital@thg-egypt.com
+
+Subject: Mansoura Medical Center (THG) — عيادتك على النت بكره بـ٥٠٠ جنيه
+
+```
+مساء الخير، أنا عبدالله من سيرا.
+شفت إن عندكم عيادة في مصر.
+بعمل صفحة واحدة لعيادتك: التخصص والخدمات والمواعيد ورقم الحجز وصور العيادة، تفتح على الموبايل وتبعتها للمرضى.
+السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
+لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
+عبدالله، سيرة
+```
+
+## 3. Hyper Makka (supermarket, Tanta, Gharbia) — variant C
 
 To: info@hypermakka.com
 
-Subject: Hyper Makka — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+Subject: Hyper Makka — صفحة محلك تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -21,11 +51,11 @@ Subject: Hyper Makka — صفحة واحدة لمحلك بـ٥٠٠ جنيه، ب
 عبدالله، سيرة
 ```
 
-## 2. Set El Kol (online grocery, Tanta, Gharbia) — variant B
+## 4. Set El Kol (online grocery, Tanta, Gharbia) — variant D
 
 To: support@setelkol.com
 
-Subject: Set El Kol — موقعك على النت بكره بـ٥٠٠ جنيه
+Subject: Set El Kol — ٥٠٠ جنيه وصفحة محلك جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -36,11 +66,11 @@ Subject: Set El Kol — موقعك على النت بكره بـ٥٠٠ جنيه
 عبدالله، سيرة
 ```
 
-## 3. Smart Clinic Dental (dental clinic, Zagazig, Sharqia) — variant C
+## 5. Smart Clinic Dental (dental clinic, Zagazig, Sharqia) — variant E
 
 To: info@smartclinic-dental.com
 
-Subject: Smart Clinic Dental — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: Smart Clinic Dental — عملت صفحة زي دي لمحلات تانية — تحب واحدة لـعيادتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -51,11 +81,11 @@ Subject: Smart Clinic Dental — صفحة تفتح على الموبايل بـ�
 عبدالله، سيرة
 ```
 
-## 4. Elnaggar Pharmacy (pharmacy, Zagazig, Sharqia) — variant D
+## 6. Elnaggar Pharmacy (pharmacy, Zagazig, Sharqia) — variant A
 
 To: info@elnaggarpharmacy.com
 
-Subject: Elnaggar Pharmacy — ٥٠٠ جنيه وصفحة جاهزة بكره
+Subject: Elnaggar Pharmacy — صفحة واحدة لـمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -66,11 +96,11 @@ Subject: Elnaggar Pharmacy — ٥٠٠ جنيه وصفحة جاهزة بكره
 عبدالله، سيرة
 ```
 
-## 5. Lab Clinic (Marei Lab) (medical laboratory, Zagazig, Sharqia) — variant E
+## 7. Lab Clinic (Marei Lab) (medical laboratory, Zagazig, Sharqia) — variant B
 
 To: info@labclinicegypt.com
 
-Subject: Lab Clinic (Marei Lab) — عملت صفحة زي دي لمحلات تانية
+Subject: Lab Clinic (Marei Lab) — عيادتك على النت بكره بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -81,11 +111,11 @@ Subject: Lab Clinic (Marei Lab) — عملت صفحة زي دي لمحلات ت�
 عبدالله، سيرة
 ```
 
-## 6. El Obour Specialized Hospital (hospital, Zagazig, Sharqia) — variant A
+## 8. El Obour Specialized Hospital (hospital, Zagazig, Sharqia) — variant C
 
 To: support@elobourhospital.com
 
-Subject: El Obour Specialized Hospital — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+Subject: El Obour Specialized Hospital — صفحة عيادتك تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -96,11 +126,11 @@ Subject: El Obour Specialized Hospital — صفحة واحدة لمحلك بـ٥
 عبدالله، سيرة
 ```
 
-## 7. Estilo de Vida (EDV) (gym and spa, Mansoura, Dakahlia) — variant B
+## 9. Estilo de Vida (EDV) (gym and spa, Mansoura, Dakahlia) — variant D
 
 To: info@edveg.com
 
-Subject: Estilo de Vida (EDV) — موقعك على النت بكره بـ٥٠٠ جنيه
+Subject: Estilo de Vida (EDV) — ٥٠٠ جنيه وصفحة جيمك جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -111,11 +141,11 @@ Subject: Estilo de Vida (EDV) — موقعك على النت بكره بـ٥٠٠
 عبدالله، سيرة
 ```
 
-## 8. Dr. Ahmed Nassef ENT (ENT clinic, Mansoura, Dakahlia) — variant C
+## 10. Dr. Ahmed Nassef ENT (ENT clinic, Mansoura, Dakahlia) — variant E
 
 To: info@drnassefent.com
 
-Subject: Dr. Ahmed Nassef ENT — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: Dr. Ahmed Nassef ENT — عملت صفحة زي دي لمحلات تانية — تحب واحدة لـعيادتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -126,11 +156,11 @@ Subject: Dr. Ahmed Nassef ENT — صفحة تفتح على الموبايل بـ
 عبدالله، سيرة
 ```
 
-## 9. Dr. Mohamed Taha Handawy (dental clinic, Kafr El Sheikh) — variant D
+## 11. Dr. Mohamed Taha Handawy (dental clinic, Kafr El Sheikh) — variant A
 
 To: info@drmohammadtaha.com
 
-Subject: Dr. Mohamed Taha Handawy — ٥٠٠ جنيه وصفحة جاهزة بكره
+Subject: Dr. Mohamed Taha Handawy — صفحة واحدة لـعيادتك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -141,11 +171,11 @@ Subject: Dr. Mohamed Taha Handawy — ٥٠٠ جنيه وصفحة جاهزة بك
 عبدالله، سيرة
 ```
 
-## 10. Bayt El Riyada (sports retailer, Damietta) — variant E
+## 12. Bayt El Riyada (sports retailer, Damietta) — variant B
 
 To: info@baytryada.com
 
-Subject: Bayt El Riyada — عملت صفحة زي دي لمحلات تانية
+Subject: Bayt El Riyada — محلك على النت بكره بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -156,11 +186,11 @@ Subject: Bayt El Riyada — عملت صفحة زي دي لمحلات تانية
 عبدالله، سيرة
 ```
 
-## 11. Fathalla Market (supermarket chain, Delta) — variant A
+## 13. Fathalla Market (supermarket chain, Delta) — variant C
 
 To: cs@fathallamarket.com.eg
 
-Subject: Fathalla Market — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+Subject: Fathalla Market — صفحة محلك تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -171,11 +201,11 @@ Subject: Fathalla Market — صفحة واحدة لمحلك بـ٥٠٠ جنيه�
 عبدالله، سيرة
 ```
 
-## 12. Mypharmacy (pharmacy chain, Delta and Cairo branches) — variant B
+## 14. Mypharmacy (pharmacy chain, Delta and Cairo branches) — variant D
 
 To: info@mypharmacyeg.com
 
-Subject: Mypharmacy — موقعك على النت بكره بـ٥٠٠ جنيه
+Subject: Mypharmacy — ٥٠٠ جنيه وصفحة محلك جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -186,11 +216,11 @@ Subject: Mypharmacy — موقعك على النت بكره بـ٥٠٠ جنيه
 عبدالله، سيرة
 ```
 
-## 13. Mukha Cafe (coffee shop, Mansoura, Dakahlia) — variant C
+## 15. Mukha Cafe (coffee shop, Mansoura, Dakahlia) — variant E
 
 To: info@mukhaeg.com
 
-Subject: Mukha Cafe — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: Mukha Cafe — عملت صفحة زي دي لمحلات تانية — تحب واحدة لـمحلك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -201,11 +231,11 @@ Subject: Mukha Cafe — صفحة تفتح على الموبايل بـ٥٠٠ ج�
 عبدالله، سيرة
 ```
 
-## 14. Carpiture Furniture (furniture showrooms, Zagazig, Sharqia) — variant D
+## 16. Carpiture Furniture (furniture showrooms, Zagazig, Sharqia) — variant A
 
 To: contact@carpiturefurniture.com
 
-Subject: Carpiture Furniture — ٥٠٠ جنيه وصفحة جاهزة بكره
+Subject: Carpiture Furniture — صفحة واحدة لـمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -216,11 +246,11 @@ Subject: Carpiture Furniture — ٥٠٠ جنيه وصفحة جاهزة بكره
 عبدالله، سيرة
 ```
 
-## 15. Shatta Egypt (home fabrics and curtains, Delta branches) — variant E
+## 17. Shatta Egypt (home fabrics and curtains, Delta branches) — variant B
 
 To: support@shatta.com
 
-Subject: Shatta Egypt — عملت صفحة زي دي لمحلات تانية
+Subject: Shatta Egypt — محلك على النت بكره بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -231,11 +261,11 @@ Subject: Shatta Egypt — عملت صفحة زي دي لمحلات تانية
 عبدالله، سيرة
 ```
 
-## 16. Brand House (fashion retail chain, Tanta and Mansoura) — variant A
+## 18. Brand House (fashion retail chain, Tanta and Mansoura) — variant C
 
 To: e-commerce@brandhouse-eg.com
 
-Subject: Brand House — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+Subject: Brand House — صفحة محلك تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -246,11 +276,11 @@ Subject: Brand House — صفحة واحدة لمحلك بـ٥٠٠ جنيه، ب
 عبدالله، سيرة
 ```
 
-## 17. Atom Clinics (dermatology and laser clinic, Tanta, Gharbia) — variant B
+## 19. Atom Clinics (dermatology and laser clinic, Tanta, Gharbia) — variant D
 
 To: info@atomclinics.com
 
-Subject: Atom Clinics — موقعك على النت بكره بـ٥٠٠ جنيه
+Subject: Atom Clinics — ٥٠٠ جنيه وصفحة عيادتك جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -261,41 +291,11 @@ Subject: Atom Clinics — موقعك على النت بكره بـ٥٠٠ جني�
 عبدالله، سيرة
 ```
 
-## 18. Hamza Furniture (furniture maker, Damietta) — variant C
+## 20. Hamza Furniture (furniture maker, Damietta) — variant E
 
 To: info@hamzafurniture.net
 
-Subject: Hamza Furniture — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم محل في مصر.
-بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-عبدالله، سيرة
-```
-
-## 19. Two Brothers Furniture (furniture maker, Damietta) — variant D
-
-To: contact@twobrothersfurniture.com
-
-Subject: Two Brothers Furniture — ٥٠٠ جنيه وصفحة جاهزة بكره
-
-```
-مساء الخير، أنا عبدالله من سيرا.
-شفت إن عندكم محل في مصر.
-بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
-السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
-عبدالله، سيرة
-```
-
-## 20. Damietta Shop (furniture store, New Damietta) — variant E
-
-To: support@damietta.shop
-
-Subject: Damietta Shop — عملت صفحة زي دي لمحلات تانية
+Subject: Hamza Furniture — عملت صفحة زي دي لمحلات تانية — تحب واحدة لـمحلك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
