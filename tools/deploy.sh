@@ -19,7 +19,7 @@ SITE_PARTS="index.html portfolio gym clinic store gym-en clinic-en store-en gym-
 echo "== gate"
 node "$ROOT/tools/gate-static.js"
 echo "== rendered-string gate per vertical (real rendered text, headless Chrome)"
-for v in clinic store gym; do node "$ROOT/tools/probe-vertical.mjs" "$v" ar || exit 1; done
+for v in clinic store gym; do for l in ar en; do node "$ROOT/tools/probe-vertical.mjs" "$v" "$l" || exit 1; done; done
 
 echo "== assemble $SITE"
 rm -rf "$SITE"; mkdir -p "$SITE"

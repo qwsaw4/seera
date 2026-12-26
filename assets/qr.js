@@ -43,7 +43,7 @@
     return `
       <div class="page-head"><div><h2 class="page-title">${esc(tr('sc_title'))}</h2>
         <div class="page-sub">${esc(tr('sc_sub'))}</div></div>
-        <div class="spacer"></div><span class="pill ok"><i></i>${rows.length} ${esc(tr('visits'))}</span></div>
+        <div class="spacer"></div><span class="pill ok"><i></i>${esc(E.plural('visit', rows.length))}</span></div>
       <div class="grid-2">
         <div class="card"><div class="card-head"><div><h3 class="card-title">${esc(tr('sc_cam'))}</h3><div class="card-sub">${esc(tr('sc_cam_sub'))}</div></div></div>
           <div class="card-body">

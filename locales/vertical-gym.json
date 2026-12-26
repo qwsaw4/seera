@@ -71,5 +71,19 @@
   "clinic",
   "prescription"
  ],
- "_banned_note": "زيارة is ordinary Arabic for a visit and stays in the gym; only clinic-specific words are banned here."
+ "_banned_note": "زيارة is ordinary Arabic for a visit and stays in the gym; only clinic-specific words are banned here.",
+ "banned_rendered": [
+  "روشتة",
+  "روشتات",
+  "علاج",
+  "تشخيص",
+  "ملف طبي",
+  "طبيب",
+  "دكتور",
+  "prescription",
+  "diagnosis",
+  "doctor",
+  "treatment"
+ ],
+ "_banned_rendered_note": "Words from another trade. The shared catalogue still carries the key, so these are checked on rendered screens only, never in the catalogue."
 }

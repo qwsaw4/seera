@@ -35,21 +35,30 @@
    "s_add_plan": "إضافة صنف",
    "r_new": "عملاء جدد",
    "r_attendance": "حركة البيع",
-   "s_users_hint": "المسؤول بيشوف كل حاجة. الموظف بيبيع وياخد الدفعات ويضيف أصناف بس — مش بيفتح تقارير ولا إعدادات ولا بيشوف الإيراد."
+   "s_users_hint": "المسؤول بيشوف كل حاجة. الموظف بيبيع وياخد الدفعات ويضيف أصناف بس — مش بيفتح تقارير ولا إعدادات ولا بيشوف الإيراد.",
+   "m_cash": "كاش",
+   "m_wallet": "فودافون كاش",
+   "m_instapay": "انستاباي"
   },
   "ar-iq": {
    "s_plans": "الأسعار والأصناف",
    "s_add_plan": "إضافة صنف",
    "r_new": "عملاء جدد",
    "r_attendance": "حركة البيع",
-   "s_users_hint": "المسؤول يشوف كل شي. الموظف يبيع وياخذ الدفعات ويضيف أصناف بس — ما يفتح تقارير ولا إعدادات ولا يشوف الإيراد."
+   "s_users_hint": "المسؤول يشوف كل شي. الموظف يبيع وياخذ الدفعات ويضيف أصناف بس — ما يفتح تقارير ولا إعدادات ولا يشوف الإيراد.",
+   "m_cash": "كاش",
+   "m_wallet": "فودافون كاش",
+   "m_instapay": "انستاباي"
   },
   "ar": {
    "s_plans": "الأسعار والأصناف",
    "s_add_plan": "إضافة صنف",
    "r_new": "عملاء جدد",
    "r_attendance": "حركة البيع",
-   "s_users_hint": "المسؤول يرى كل شيء. الموظف يبيع ويقبض الدفعات ويضيف أصنافًا فقط — لا يفتح التقارير ولا الإعدادات ولا يرى الإيراد."
+   "s_users_hint": "المسؤول يرى كل شيء. الموظف يبيع ويقبض الدفعات ويضيف أصنافًا فقط — لا يفتح التقارير ولا الإعدادات ولا يرى الإيراد.",
+   "m_cash": "كاش",
+   "m_wallet": "فودافون كاش",
+   "m_instapay": "انستاباي"
   },
   "fr": {
    "s_plans": "Prix et articles",
@@ -65,5 +74,18 @@
    "r_attendance": "Sales recorded",
    "s_users_hint": "The owner sees everything. Staff sell, take payments and add items only — they cannot open reports or settings and do not see revenue."
   }
- }
+ },
+ "banned_rendered": [
+  "روشتة",
+  "علاج",
+  "وصفة",
+  "تشخيص",
+  "طبيب",
+  "دكتور",
+  "clinic",
+  "doctor",
+  "prescription",
+  "diagnosis"
+ ],
+ "_banned_rendered_note": "Words from another trade. The shared catalogue still carries the key, so these are checked on rendered screens only, never in the catalogue."
 }

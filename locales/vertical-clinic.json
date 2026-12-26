@@ -262,5 +262,22 @@
     "many": "patients"
    }
   }
- }
+ },
+ "banned_rendered": [
+  "صنف",
+  "أصناف",
+  "مخزون",
+  "كاشير",
+  "باركود",
+  "مردودات",
+  "توريد",
+  "item",
+  "items",
+  "stock",
+  "cashier",
+  "barcode",
+  "supplier",
+  "inventory"
+ ],
+ "_banned_rendered_note": "Words from another trade. The shared catalogue still carries the key, so these are checked on rendered screens only, never in the catalogue."
 }

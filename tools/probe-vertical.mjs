@@ -9,7 +9,8 @@ const KIND = process.argv[2] || 'clinic';
 const lang = process.argv[3] || 'ar';
 const ROOT = '/workspace/seera-work';
 const cfgPath = path.join(ROOT, 'locales', 'vertical-' + KIND + '.json');
-const banned = JSON.parse(fs.readFileSync(cfgPath, 'utf8')).banned || [];
+const cfgAll = JSON.parse(fs.readFileSync(cfgPath, 'utf8'));
+const banned = (cfgAll.banned || []).concat(cfgAll.banned_rendered || []);
 if (!banned.length) { console.error('no banned list for ' + KIND); process.exit(1); }
 const file = path.join(ROOT, KIND + (lang === 'en' ? '-en' : ''), 'index.html');
 const port = 9600 + Math.floor(Math.random() * 300);
