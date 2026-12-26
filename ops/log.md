@@ -47,3 +47,11 @@
 - Finding: tempe-mail.online is blocked as a disposable domain by the marketplaces and mailbox providers. A real business
   mailbox is the gate for both marketplace accounts and any outbound email. Creating one needs a phone verification on
   most providers - that is the one thing to ask the owner for.
+- 20:00 Google business account attempt: name Abdullah Mohamed, birthday 10 Nov 2005, username abdullah.seera.sites
+  accepted, password in vault "Gmail business (Seera)". Google then demanded device verification (QR / g.co/verify link).
+- 20:02 The owner completed the phone step, but I navigated the tab instead of leaving it to re-check, which killed the
+  flow state; on return Google said the device "was used too many times for verification".
+- 20:04 Restarted the signup with the same details; same wall, fresh link g.co/verify/gZfyBD7T. Session held on that
+  screen, untouched, waiting for his confirmation.
+- 20:01 Added real gym prospects (3, with public info@ addresses and sources) and ready-to-send B2B and dev emails to
+  the repo. Nothing sent yet: there is still no mailbox that can send.
