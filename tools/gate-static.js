@@ -54,6 +54,21 @@ for (const page of marketing) {
 if (bad.length) fail.push('dead internal links: ' + [...new Set(bad)].join(' | '));
 else ok.push('internal links resolve: ' + marketing.join(', '));
 
+
+/* ---------- retired host: no page may point at the old GitHub Pages site ---------- */
+const scanDirs = ['index.html','portfolio','gym','clinic','store','gym-en','clinic-en','store-en','demos','gym-sell','assets'];
+const oldHost = [];
+function walk(p) {
+  let st; try { st = fs.statSync(p); } catch (e) { return; }
+  if (st.isDirectory()) { for (const f of fs.readdirSync(p)) walk(path.join(p, f)); return; }
+  if (!/\.(html|js|json|css)$/.test(p)) return;
+  if (/node_modules|vendor/.test(p)) return;
+  if (read(path.relative(root, p)).includes('qwsaw4.github.io')) oldHost.push(path.relative(root, p));
+}
+scanDirs.forEach((d) => walk(path.join(root, d)));
+if (oldHost.length) fail.push('retired host qwsaw4.github.io referenced in: ' + oldHost.join(', '));
+else ok.push('no references to the retired GitHub Pages host');
+
 ok.forEach((l) => console.log('OK  ' + l));
 fail.forEach((l) => console.log('FAIL ' + l));
 console.log(fail.length ? 'GATE FAILED' : 'GATE PASSED');
