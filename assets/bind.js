@@ -249,6 +249,7 @@
     const disc = $('#disc'); if (disc) disc.oninput = () => { S().discount = parseInt(disc.value, 10) || 0; window.SEERA.render(); };
     const imp = $('#impFile'); if (imp) imp.onchange = () => { if (imp.files[0]) M().doImport(imp.files[0]); };
     const langSel = $('#langSel'); if (langSel) langSel.onchange = () => { try { localStorage.setItem('seera:lang', langSel.value); } catch (e) {} location.reload(); };
+    const countrySel = $('#countrySel'); if (countrySel) countrySel.onchange = () => { try { localStorage.setItem('seera:country', countrySel.value); } catch (e) {} location.reload(); };
   }
 
   window.SEERA_BIND = function () { wireGlobal(); bindInputs(); };

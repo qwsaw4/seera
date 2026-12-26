@@ -643,5 +643,7 @@
  "app_title_store": "Gestion de boutique — Seera",
  "brand_sub_gym": "Gestion de salle",
  "brand_sub_clinic": "Gestion de cabinet",
- "brand_sub_store": "Gestion de boutique"
+ "brand_sub_store": "Gestion de boutique",
+ "s_country": "Pays",
+ "s_country_hint": "Le pays détermine la devise, les décimales et le début de semaine."
 }

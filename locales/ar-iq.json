@@ -643,5 +643,7 @@
  "app_title_store": "إدارة المحل — سيرة",
  "brand_sub_gym": "إدارة الجيم",
  "brand_sub_clinic": "إدارة العيادة",
- "brand_sub_store": "إدارة المحل"
+ "brand_sub_store": "إدارة المحل",
+ "s_country": "الدولة",
+ "s_country_hint": "الدولة تحدد العملة وعدد الكسور وبداية الأسبوع."
 }

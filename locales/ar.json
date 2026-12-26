@@ -643,5 +643,7 @@
  "app_title_store": "إدارة المتجر — سيرة",
  "brand_sub_gym": "إدارة النادي",
  "brand_sub_clinic": "إدارة العيادة",
- "brand_sub_store": "إدارة المتجر"
+ "brand_sub_store": "إدارة المتجر",
+ "s_country": "الدولة",
+ "s_country_hint": "الدولة تحدد العملة وعدد الكسور وبداية الأسبوع."
 }

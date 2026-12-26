@@ -880,6 +880,6 @@
     cards, cardFind, cardGenerate, cardClaim, cardVoid, cardReplace, cardStats,
     get DB() { return db; },
     revenueBetween, expensesBetween, attendOn, activeCount, expiringCount, newBetween, deltaPct,
-    CUR, APP, KIND, AUTH, curCfg
+    CUR, COUNTRY, MARKET, APP, KIND, AUTH, curCfg
   };
 })();

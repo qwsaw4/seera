@@ -646,6 +646,8 @@
   "s_restore_confirm",
   "s_plan_used",
   "s_undo",
-  "s_wrongapp"
+  "s_wrongapp",
+  "s_country",
+  "s_country_hint"
  ]
 }

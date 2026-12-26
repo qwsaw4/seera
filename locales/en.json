@@ -643,5 +643,7 @@
  "app_title_store": "Shop Manager — Seera",
  "brand_sub_gym": "Gym manager",
  "brand_sub_clinic": "Clinic manager",
- "brand_sub_store": "Shop manager"
+ "brand_sub_store": "Shop manager",
+ "s_country": "Country",
+ "s_country_hint": "The country sets the currency, decimals and week start."
 }

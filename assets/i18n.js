@@ -645,7 +645,9 @@ window.SEERA_I18N = {
   "app_title_store": "إدارة المحل — سيرة",
   "brand_sub_gym": "إدارة الجيم",
   "brand_sub_clinic": "إدارة العيادة",
-  "brand_sub_store": "إدارة المحل"
+  "brand_sub_store": "إدارة المحل",
+  "s_country": "الدولة",
+  "s_country_hint": "الدولة تحدد العملة وعدد الكسور وبداية الأسبوع."
  },
  "ar-iq": {
   "nav_dashboard": "الرئيسية",
@@ -1292,7 +1294,9 @@ window.SEERA_I18N = {
   "app_title_store": "إدارة المحل — سيرة",
   "brand_sub_gym": "إدارة الجيم",
   "brand_sub_clinic": "إدارة العيادة",
-  "brand_sub_store": "إدارة المحل"
+  "brand_sub_store": "إدارة المحل",
+  "s_country": "الدولة",
+  "s_country_hint": "الدولة تحدد العملة وعدد الكسور وبداية الأسبوع."
  },
  "ar": {
   "nav_dashboard": "لوحة التحكم",
@@ -1939,7 +1943,9 @@ window.SEERA_I18N = {
   "app_title_store": "إدارة المتجر — سيرة",
   "brand_sub_gym": "إدارة النادي",
   "brand_sub_clinic": "إدارة العيادة",
-  "brand_sub_store": "إدارة المتجر"
+  "brand_sub_store": "إدارة المتجر",
+  "s_country": "الدولة",
+  "s_country_hint": "الدولة تحدد العملة وعدد الكسور وبداية الأسبوع."
  },
  "fr": {
   "nav_dashboard": "Tableau de bord",
@@ -2586,7 +2592,9 @@ window.SEERA_I18N = {
   "app_title_store": "Gestion de boutique — Seera",
   "brand_sub_gym": "Gestion de salle",
   "brand_sub_clinic": "Gestion de cabinet",
-  "brand_sub_store": "Gestion de boutique"
+  "brand_sub_store": "Gestion de boutique",
+  "s_country": "Pays",
+  "s_country_hint": "Le pays détermine la devise, les décimales et le début de semaine."
  },
  "en": {
   "nav_dashboard": "Dashboard",
@@ -3233,7 +3241,9 @@ window.SEERA_I18N = {
   "app_title_store": "Shop Manager — Seera",
   "brand_sub_gym": "Gym manager",
   "brand_sub_clinic": "Clinic manager",
-  "brand_sub_store": "Shop manager"
+  "brand_sub_store": "Shop manager",
+  "s_country": "Country",
+  "s_country_hint": "The country sets the currency, decimals and week start."
  }
 };
 window.SEERA_COUNTRIES = {"_note":"One entry per market. Prices are set per country in prices.json; this file only says how money, dates and weeks look there.","EG":{"currency":"EGP","symbol_ar":"ج.م","symbol_fr":"EGP","decimals":2,"side":"after","weekStart":6,"vatInclusive":true,"date":"dd/mm/yyyy"},"SA":{"currency":"SAR","symbol_ar":"ر.س","symbol_fr":"SAR","decimals":2,"side":"after","weekStart":0,"vatInclusive":true,"date":"dd/mm/yyyy","hijri":true},"AE":{"currency":"AED","symbol_ar":"د.إ","symbol_fr":"AED","decimals":2,"side":"after","weekStart":1,"vatInclusive":true,"date":"dd/mm/yyyy"},"KW":{"currency":"KWD","symbol_ar":"د.ك","symbol_fr":"KWD","decimals":3,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy"},"BH":{"currency":"BHD","symbol_ar":"د.ب","symbol_fr":"BHD","decimals":3,"side":"after","weekStart":0,"vatInclusive":true,"date":"dd/mm/yyyy"},"QA":{"currency":"QAR","symbol_ar":"ر.ق","symbol_fr":"QAR","decimals":2,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy"},"OM":{"currency":"OMR","symbol_ar":"ر.ع","symbol_fr":"OMR","decimals":3,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy"},"JO":{"currency":"JOD","symbol_ar":"د.أ","symbol_fr":"JOD","decimals":3,"side":"after","weekStart":0,"vatInclusive":true,"date":"dd/mm/yyyy"},"IQ":{"currency":"IQD","symbol_ar":"د.ع","symbol_fr":"IQD","decimals":0,"side":"after","weekStart":6,"vatInclusive":false,"date":"dd/mm/yyyy","roundTo":250},"MA":{"currency":"MAD","symbol_ar":"د.م","symbol_fr":"MAD","decimals":2,"side":"after","weekStart":1,"vatInclusive":false,"date":"dd/mm/yyyy"},"DZ":{"currency":"DZD","symbol_ar":"د.ج","symbol_fr":"DZD","decimals":2,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy"},"TN":{"currency":"TND","symbol_ar":"د.ت","symbol_fr":"TND","decimals":3,"side":"after","weekStart":1,"vatInclusive":false,"date":"dd/mm/yyyy"},"LY":{"currency":"LYD","symbol_ar":"د.ل","symbol_fr":"LYD","decimals":3,"side":"after","weekStart":6,"vatInclusive":false,"date":"dd/mm/yyyy"}};

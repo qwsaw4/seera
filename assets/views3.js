@@ -235,6 +235,10 @@
           <div class="field" style="max-width:260px;margin-top:12px"><label>${esc(tr('s_lang'))}</label>
             <select id="langSel">${Object.keys(window.SEERA_I18N || {}).map((c) => `<option value="${esc(c)}" ${c === E.LANG ? 'selected' : ''}>${esc((window.SEERA_LOCALE_NAMES || {})[c] || c)}</option>`).join('')}</select>
           </div>
+          <div class="field" style="max-width:260px;margin-top:10px"><label>${esc(tr('s_country'))}</label>
+            <select id="countrySel">${Object.keys(window.SEERA_COUNTRIES || {}).filter((c) => c !== '_note').map((c) => { const m = window.SEERA_COUNTRIES[c]; return `<option value="${esc(c)}" ${c === E.COUNTRY ? 'selected' : ''}>${esc(c)} — ${esc(m.currency)}</option>`; }).join('')}</select>
+            <div class="hint">${esc(tr('s_country_hint'))}</div>
+          </div>
         </div></div>
       </div>
       ${window.SEERA.card(tr('s_currency'), tr('s_currency_hint'), `
