@@ -2,7 +2,7 @@
 
 One offer only: one-page site or QR menu, 500 EGP, seen working on their phone before they pay, delivered in 24 hours. No sample link yet; it follows in the second message.
 
-Built from ops/prospects-email-master.csv (177 rows, all re-checked today): do-not-contact out, already-written out, the two unverified addresses out, duplicates dropped. Delta first, Gmails and supplier desks last. 168 usable in total.
+Built from ops/prospects-email-master.csv (186 rows): do-not-contact out, already-written out, the two unverified out, duplicates dropped. Delta first, Gmails and supplier desks last. 177 usable in total.
 
 Check the sent folder immediately before sending.
 
@@ -201,105 +201,105 @@ Subject: Mukha Cafe — صفحة تفتح على الموبايل بـ٥٠٠ ج�
 عبدالله، سيرة
 ```
 
-## 14. F Dental Center (dental clinic, Cairo) — variant D
+## 14. Carpiture Furniture (furniture showrooms, Zagazig, Sharqia) — variant D
 
-To: info@fdentalcenter.com
+To: contact@carpiturefurniture.com
 
-Subject: F Dental Center — ٥٠٠ جنيه وصفحة جاهزة بكره
+Subject: Carpiture Furniture — ٥٠٠ جنيه وصفحة جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن About page says the clinic was founded by two Russian partners including Dr. Vadim Feoktistov..
+شفت إن Contact page says the company runs 11 showrooms across 5 governorates..
 بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 15. Cure Dental Clinics (dental clinic, Mohandessin, Giza and Maadi) — variant E
+## 15. Shatta Egypt (home fabrics and curtains, Delta branches) — variant E
 
-To: info@curedentalclinics.com
+To: support@shatta.com
 
-Subject: Cure Dental Clinics — عملت صفحة زي دي لمحلات تانية
+Subject: Shatta Egypt — عملت صفحة زي دي لمحلات تانية
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن Branches page lists Mohandessin on Gameat El Dowal, Masr El Gedida, New Maadi and Dolphin Mall in 6 October..
+شفت إن Branches page offers expert fabric consultants, free in-store measuring and custom curtain tailoring..
 بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 16. Maadi Dental Center (dental clinic, Maadi and New Cairo) — variant A
+## 16. Brand House (fashion retail chain, Tanta and Mansoura) — variant A
 
-To: info@maadidental.com
+To: e-commerce@brandhouse-eg.com
 
-Subject: Maadi Dental Center — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
+Subject: Brand House — صفحة واحدة لمحلك بـ٥٠٠ جنيه، بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن Contact page lists Maadi at 4 Road 209, Digla, and a New Cairo clinic at United Medical Center..
+شفت إن Branches page starts with its Cairo Mohandessin store at 31 Gezert El Arab, Giza..
 بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 17. Asnan Dental (Dr. Kareem Bakeer) (dental clinic, Cairo) — variant B
+## 17. Atom Clinics (dermatology and laser clinic, Tanta, Gharbia) — variant B
 
-To: info@asnan-dental.com
+To: info@atomclinics.com
 
-Subject: Asnan Dental (Dr. Kareem Bakeer) — موقعك على النت بكره بـ٥٠٠ جنيه
+Subject: Atom Clinics — موقعك على النت بكره بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن About page presents Dr. Kareem Bakeer as a consultant in aesthetic and restorative dentistry..
+شفت إن Tanta branch page gives Main Stadium Street, next to Abu Farha Hospital, opposite the child park..
 بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 18. Sorriso Dental Clinics (dental clinic, Sheikh Zayed, Giza) — variant C
+## 18. Hamza Furniture (furniture maker, Damietta) — variant C
 
-To: info@sorrisoclinics.com
+To: info@hamzafurniture.net
 
-Subject: Sorriso Dental Clinics — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
+Subject: Hamza Furniture — صفحة تفتح على الموبايل بـ٥٠٠ جنيه
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن Homepage gives its location at The Gate Plaza Mall, Sheikh Zayed City..
+شفت إن Contact page invites a reference photo for a custom quote and offers home measurement visits..
 بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 19. One Day Clinic (dental clinic, Sheikh Zayed, Giza) — variant D
+## 19. Two Brothers Furniture (furniture maker, Damietta) — variant D
 
-To: info@onedayclinic.net
+To: contact@twobrothersfurniture.com
 
-Subject: One Day Clinic — ٥٠٠ جنيه وصفحة جاهزة بكره
+Subject: Two Brothers Furniture — ٥٠٠ جنيه وصفحة جاهزة بكره
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن Site gives the clinic address as Shalz Mall, second floor, seventh district, El Sheikh Zayed..
+شفت إن Contact page presents the workshop as building furniture to the customer's own idea..
 بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
 عبدالله، سيرة
 ```
 
-## 20. First Dental Centers (dental clinic, Sheikh Zayed and Maadi) — variant E
+## 20. Damietta Shop (furniture store, New Damietta) — variant E
 
-To: info@firstdentalcenters.com
+To: support@damietta.shop
 
-Subject: First Dental Centers — عملت صفحة زي دي لمحلات تانية
+Subject: Damietta Shop — عملت صفحة زي دي لمحلات تانية
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
-شفت إن Contact page lists four branches including Karma 1 Business Complex in Sheikh Zayed and Road 21 in Maadi..
+شفت إن Contact page gives the main Damietta Furniture showroom in the New Damietta industrial zone..
 بعمل صفحة واحدة لمحلك: الأصناف أو الخدمات والأسعار والصور ورقمك، تفتح على الموبايل وتبعتها للعملاء.
 السعر ٥٠٠ جنيه، بتشوفها شغالة على موبايلك الأول وبعدين تدفع. التسليم في ٢٤ ساعة من أول صور وأسعار توصلي.
 لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني. أعملك الصفحة النهاردة؟
