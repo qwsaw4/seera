@@ -30,6 +30,12 @@
   const OLDKEY = 'seera:' + KIND + ':v1';
   const T = [LANG].concat((META.fallbacks && META.fallbacks[LANG]) || []).reverse()
     .reduce((acc, c) => Object.assign(acc, I18N[c] || {}), {});
+  /* per-vertical vocabulary: the clinic's own words replace any shared key the gym also uses */
+  try {
+    const V = (window.SEERA_VERTICAL || {})[VERT] || {};
+    const chain = [LANG].concat((META.fallbacks && META.fallbacks[LANG]) || []).reverse();
+    for (const c of chain) Object.assign(T, V[c] || {});
+  } catch (e) {}
   /* the market decides how money looks; a saved setting in the app still overrides it */
   const COUNTRIES = window.SEERA_COUNTRIES || {};
   const DEVICE_COUNTRY = (() => {

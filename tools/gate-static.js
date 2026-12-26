@@ -235,6 +235,40 @@ if (fs.existsSync(path.join(root, 'locales', 'vertical-gym.json'))) {
   else ok.push('vertical purity: no gym-only nav item (' + gymOnly.nav_ids.length + ' listed) reaches the clinic or store build');
 }
 
+/* ---------- clinic vocabulary: no gym word survives in a string the clinic actually renders ----------
+   The check resolves the same table the page resolves: base catalogue for the locale, then the
+   clinic override on top. It reads the resolved strings, not the source comments. */
+if (fs.existsSync(path.join(root, 'locales', 'vertical-clinic.json'))) {
+  const vc = JSON.parse(fs.readFileSync(path.join(root, 'locales', 'vertical-clinic.json'), 'utf8'));
+  const meta = JSON.parse(fs.readFileSync(path.join(root, 'locales', 'locales.json'), 'utf8'));
+  const codes = meta.ship.concat(meta.pending || []).filter((c) => fs.existsSync(path.join(root, 'locales', c + '.json')));
+  const banned = (vc.banned || []).filter(Boolean);
+  /* keys the gym declares as its own concepts never render in the clinic build, so they are out of scope */
+  const gymOnly = fs.existsSync(path.join(root, 'locales', 'vertical-gym.json'))
+    ? new Set(JSON.parse(fs.readFileSync(path.join(root, 'locales', 'vertical-gym.json'), 'utf8')).catalogue_keys || [])
+    : new Set();
+  const cBad = [];
+  for (const c of codes) {
+    const base = JSON.parse(fs.readFileSync(path.join(root, 'locales', c + '.json'), 'utf8'));
+    const resolved = Object.assign({}, base, (vc.overrides || {})[c] || {});
+    for (const k of Object.keys(resolved)) {
+      if (gymOnly.has(k)) continue;
+      if ((vc.gym_only_prefixes || []).some((pre) => k.indexOf(pre) === 0)) continue;
+      const v = String(resolved[k]);
+      for (const w of banned) {
+        if (v.indexOf(w) >= 0) cBad.push(c + ' ' + k + ': ' + w);
+      }
+    }
+  }
+  /* every override must name a key the base catalogue has, so a typo cannot silently do nothing */
+  for (const c of Object.keys(vc.overrides || {})) {
+    const base = fs.existsSync(path.join(root, 'locales', c + '.json')) ? JSON.parse(fs.readFileSync(path.join(root, 'locales', c + '.json'), 'utf8')) : {};
+    for (const k of Object.keys(vc.overrides[c])) if (!(k in base)) cBad.push(c + ' override names an unknown key: ' + k);
+  }
+  if (cBad.length) fail.push('clinic vocabulary: ' + [...new Set(cBad)].slice(0, 25).join(' | '));
+  else ok.push('clinic vocabulary: no gym word (' + banned.length + ' listed) in any resolved clinic string across ' + codes.length + ' locales');
+}
+
 ok.forEach((l) => console.log('OK  ' + l));
 fail.forEach((l) => console.log('FAIL ' + l));
 console.log(fail.length ? 'GATE FAILED' : 'GATE PASSED');
