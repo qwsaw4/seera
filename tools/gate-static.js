@@ -129,7 +129,9 @@ if (fs.existsSync(path.join(root, 'locales', 'prices.json')) && fs.existsSync(pa
   const prices = JSON.parse(fs.readFileSync(path.join(root, 'locales', 'prices.json'), 'utf8'));
   const countries = JSON.parse(fs.readFileSync(path.join(root, 'locales', 'countries.json'), 'utf8'));
   const markets = Object.keys(countries).filter((c) => c !== '_note');
+  if (!prices._rule) pBad = pBad || [];
   const pBad = [];
+  if (!prices._rule || String(prices._rule).length < 40) pBad.push('no pricing rule at the top of prices.json');
   for (const m of markets) {
     const p = prices[m];
     if (!p) { pBad.push(m + ' has no price entry'); continue; }
@@ -140,7 +142,8 @@ if (fs.existsSync(path.join(root, 'locales', 'prices.json')) && fs.existsSync(pa
     }
   }
   for (const k of Object.keys(prices)) {
-    if (k !== '_note' && !countries[k]) pBad.push(k + ' is priced but not a market in countries.json');
+    if (k.startsWith('_')) continue;
+    if (!countries[k]) pBad.push(k + ' is priced but not a market in countries.json');
   }
   /* no arithmetic: a price value must be a literal number, never an expression or a reference */
   const raw = fs.readFileSync(path.join(root, 'locales', 'prices.json'), 'utf8');

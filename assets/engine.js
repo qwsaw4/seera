@@ -138,7 +138,19 @@
     return new Intl.DateTimeFormat(LOC, opts).format(x);
   };
   const dt = (d) => fmtSafe(d, { day: 'numeric', month: 'short' });
-  const dtFull = (d) => fmtSafe(d, { day: 'numeric', month: 'long', year: 'numeric' });
+  /* Saudi reads both calendars: the Hijri date follows the Gregorian one there */
+  const hijri = (d) => {
+    const x = new Date(d);
+    if (isNaN(x.getTime())) return '';
+    try {
+      return new Intl.DateTimeFormat('ar-SA-u-ca-islamic-umalqura-nu-latn', { day: 'numeric', month: 'long', year: 'numeric' }).format(x);
+    } catch (e) { return ''; }
+  };
+  const dtFull = (d) => {
+    const g = fmtSafe(d, { day: 'numeric', month: 'long', year: 'numeric' });
+    const h = MARKET.hijri ? hijri(d) : '';
+    return h ? g + ' · ' + h : g;
+  };
   const wd = (d) => fmtSafe(d, { weekday: 'short' });
   const wdLong = (d) => fmtSafe(d, { weekday: 'long' });
   const mon = (d) => fmtSafe(d, { month: 'short' });
@@ -880,6 +892,6 @@
     cards, cardFind, cardGenerate, cardClaim, cardVoid, cardReplace, cardStats,
     get DB() { return db; },
     revenueBetween, expensesBetween, attendOn, activeCount, expiringCount, newBetween, deltaPct,
-    CUR, COUNTRY, MARKET, APP, KIND, AUTH, curCfg
+    CUR, COUNTRY, MARKET, APP, KIND, AUTH, curCfg, hijri
   };
 })();
