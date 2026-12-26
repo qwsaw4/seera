@@ -16,3 +16,11 @@ Definitions
 - Buying intent: 0
 - Paid orders: 0
 - Revenue: 0 EGP
+
+## 2026-12-26 20:42 EET
+- Contacted: 20 total (10 first batch old demo, 4 Egypt gyms new Arabic design, 6 UAE gyms English build)
+- Replies: 0
+- Buying intent: 0
+- Paid orders: 0
+- Revenue: 0 EGP
+- Live demos verified serving the new build: https://qwsaw4.github.io/seera/gym/ (AR) and /gym-en/ (EN)

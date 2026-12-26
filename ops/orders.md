@@ -37,3 +37,31 @@ Each email: Arabic, personalised opening, demo link https://qwsaw4.github.io/see
 | 10 | Dental Core | dentalcoreeg.com/contact-us/ | 1a2b39f8f7e828d5 |
 
 Same terms: 2,500 EGP, 3 days, one month support, opt-out line, clinic demo screenshot attached.
+
+## 2026-12-26 20:41 — gym outreach, NEW dashboard design (Arabic, 2nd batch)
+
+| # | Recipient | Business | Address source | Gmail message id |
+|---|-----------|----------|----------------|------------------|
+| 11 | info@fibersclub.com | Fiber's Club | fibersclub.com contact page | 1a2b3a8bc14100d3 |
+| 12 | info@theclub.com.eg | The Club | theclub.com.eg/contactUs | 1a2b3a8c0c8d5580 |
+| 13 | info@evegym.com | Eve Gym | evegym.com/contact/ | 1a2b3a8c7c1068ca |
+| 14 | fclubegypt@gmail.com | F Club Egypt | fclubegypt.com/contact | 1a2b3a8caad57c47 |
+
+Screenshot attached: d-light-1.png (new 1440 dashboard). No price quoted yet; no date promised.
+
+## 2026-12-26 20:42 — gym outreach, English build (UAE, 1st batch)
+
+| # | Recipient | Business | Address source | Gmail message id |
+|---|-----------|----------|----------------|------------------|
+| 15 | hello@nitrogymuae.com | Nitro Gym | nitrogymuae.com/contact-us/ | 1a2b3a907e71825d |
+| 16 | info@thegymdubai.com | The Gym Dubai | thegymdubai.com/contact/ | 1a2b3a90b766290a |
+| 17 | info@i-gym.ae | i-Gym | i-gym.ae/contact/ | 1a2b3a90f0bf983e |
+| 18 | marketing@evolvedxb.ae | Evolved XB | evolvedxb.ae/contact | 1a2b3a9121b1709b |
+| 19 | info@gravitydxb.com | Gravity DXB | gravitydxb.com/contact-us/ | 1a2b3a916ba89cfc |
+| 20 | contact@gigafitdubai.com | GigaFit Dubai | gigafit.ae | 1a2b3a91c5a7afe6 |
+
+Screenshot attached: en-1.png (English build, USD). No price quoted yet; no date promised.
+
+## Repo publish
+
+- 2026-12-26 20:42 — pushed to github.com/qwsaw4/seera main (6191a38, then 83d1d90). Live https://qwsaw4.github.io/seera/gym/ and /gym-en/ verified 200 and serving the new build.
