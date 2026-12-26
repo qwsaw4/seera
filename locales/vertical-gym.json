@@ -56,5 +56,20 @@
   "risk_kpi_high",
   "risk_table",
   "pc_title"
- ]
+ ],
+ "banned": [
+  "مريض",
+  "مرضى",
+  "عيادة",
+  "كشف",
+  "وصفة",
+  "ملف المريض",
+  "مرتجع",
+  "استرجاع",
+  "refund",
+  "patient",
+  "clinic",
+  "prescription"
+ ],
+ "_banned_note": "زيارة is ordinary Arabic for a visit and stays in the gym; only clinic-specific words are banned here."
 }

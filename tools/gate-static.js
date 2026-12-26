@@ -269,6 +269,26 @@ if (fs.existsSync(path.join(root, 'locales', 'vertical-clinic.json'))) {
   else ok.push('clinic vocabulary: no gym word (' + banned.length + ' listed) in any resolved clinic string across ' + codes.length + ' locales');
 }
 
+/* ---------- every vertical declares its own banned vocabulary ----------
+   The rendered-string check (tools/probe-vertical.mjs) is what enforces it on the actual page;
+   here we make sure no vertical can ship without a list, and that an override never names a
+   key that does not exist. */
+{
+  const vBad = [];
+  for (const kind of ['clinic', 'store', 'gym']) {
+    const p = path.join(root, 'locales', 'vertical-' + kind + '.json');
+    if (!fs.existsSync(p)) { vBad.push(kind + ' has no vocabulary file'); continue; }
+    const v = JSON.parse(fs.readFileSync(p, 'utf8'));
+    if (!Array.isArray(v.banned) || v.banned.length < 8) vBad.push(kind + ' banned list missing or too short');
+    for (const c of Object.keys(v.overrides || {})) {
+      const base = fs.existsSync(path.join(root, 'locales', c + '.json')) ? JSON.parse(fs.readFileSync(path.join(root, 'locales', c + '.json'), 'utf8')) : {};
+      for (const k of Object.keys(v.overrides[c])) if (!(k in base)) vBad.push(kind + ' ' + c + ' override names an unknown key: ' + k);
+    }
+  }
+  if (vBad.length) fail.push('vertical vocabulary files: ' + [...new Set(vBad)].slice(0, 12).join(' | '));
+  else ok.push('vertical vocabulary: clinic, store and gym each declare their own banned list and valid overrides');
+}
+
 ok.forEach((l) => console.log('OK  ' + l));
 fail.forEach((l) => console.log('FAIL ' + l));
 console.log(fail.length ? 'GATE FAILED' : 'GATE PASSED');

@@ -1,0 +1,69 @@
+{
+ "_note": "A shop sells items and takes money. Anything that describes a gym member, a clinic patient or a visit is a leak.",
+ "banned": [
+  "حضور",
+  "عضو",
+  "عضويات",
+  "أعضاء",
+  "اشتراك",
+  "اشتراكات",
+  "باقة",
+  "باقات",
+  "تجميد",
+  "مدرب",
+  "كلاس",
+  "حصة",
+  "حصص",
+  "مريض",
+  "مرضى",
+  "زيارة",
+  "زيارات",
+  "عيادة",
+  "كشف",
+  "QR",
+  "attendance",
+  "membership",
+  "member",
+  "package",
+  "trainer",
+  "patient",
+  "appointment"
+ ],
+ "overrides": {
+  "ar-eg": {
+   "s_plans": "الأسعار والأصناف",
+   "s_add_plan": "إضافة صنف",
+   "r_new": "عملاء جدد",
+   "r_attendance": "حركة البيع",
+   "s_users_hint": "المسؤول بيشوف كل حاجة. الموظف بيبيع وياخد الدفعات ويضيف أصناف بس — مش بيفتح تقارير ولا إعدادات ولا بيشوف الإيراد."
+  },
+  "ar-iq": {
+   "s_plans": "الأسعار والأصناف",
+   "s_add_plan": "إضافة صنف",
+   "r_new": "عملاء جدد",
+   "r_attendance": "حركة البيع",
+   "s_users_hint": "المسؤول يشوف كل شي. الموظف يبيع وياخذ الدفعات ويضيف أصناف بس — ما يفتح تقارير ولا إعدادات ولا يشوف الإيراد."
+  },
+  "ar": {
+   "s_plans": "الأسعار والأصناف",
+   "s_add_plan": "إضافة صنف",
+   "r_new": "عملاء جدد",
+   "r_attendance": "حركة البيع",
+   "s_users_hint": "المسؤول يرى كل شيء. الموظف يبيع ويقبض الدفعات ويضيف أصنافًا فقط — لا يفتح التقارير ولا الإعدادات ولا يرى الإيراد."
+  },
+  "fr": {
+   "s_plans": "Prix et articles",
+   "s_add_plan": "Ajouter un article",
+   "r_new": "Nouveaux clients",
+   "r_attendance": "Ventes enregistrées",
+   "s_users_hint": "Le responsable voit tout. L'employé vend, encaisse les paiements et ajoute des articles uniquement — il n'ouvre ni les rapports ni les réglages et ne voit pas le chiffre d'affaires."
+  },
+  "en": {
+   "s_plans": "Prices and items",
+   "s_add_plan": "Add an item",
+   "r_new": "New customers",
+   "r_attendance": "Sales recorded",
+   "s_users_hint": "The owner sees everything. Staff sell, take payments and add items only — they cannot open reports or settings and do not see revenue."
+  }
+ }
+}

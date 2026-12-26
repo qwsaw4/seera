@@ -194,7 +194,7 @@
         ${window.SEERA.kpi(tr('r_revenue'), money(rev), null, null, 'cash')}
         ${window.SEERA.kpi(tr('r_expenses'), money(exp), null, null, 'wallet')}
         ${window.SEERA.kpi(tr('r_net'), `<span class="num ${net < 0 ? 'neg' : ''}">${money(net)}</span>`, null, null, 'chart')}
-        ${window.SEERA.kpi(tr('r_new'), String(newM), `${E.plural('member', expired)}`, 'flat', 'users')}
+        ${window.SEERA.kpi(tr(V === 'store' ? 's_new_customers' : 'r_new'), String(newM), `${E.plural(V === 'store' ? 'customer' : 'member', expired)}`, 'flat', 'users')}
       </div>
       <div class="grid-2">
         ${window.SEERA.card(tr('r_by_method'), `${esc(mon(ms))} ${ms.getFullYear()}`, `<div class="table-wrap"><table><thead><tr><th>${esc(tr('method'))}</th><th>${esc(tr('amount'))}</th><th>${esc(tr('count'))}</th></tr></thead><tbody>
@@ -209,8 +209,8 @@
         <div class="row"><span>${esc(tr('r_revenue'))}</span><b class="num">${money(rev)}</b></div>
         <div class="row"><span>${esc(tr('r_expenses'))}</span><b class="num neg">−${money(exp)}</b></div>
         <div class="row total"><span>${esc(tr('r_net'))}</span><b class="num ${net < 0 ? 'neg' : 'pos'}">${money(net)}</b></div>
-        <div class="row"><span>${esc(tr('r_attendance'))}</span><b class="num">${visits}</b></div>
-        <div class="row"><span>${esc(tr('r_new'))}</span><b class="num">${newM}</b></div>
+        <div class="row"><span>${esc(tr(V === 'store' ? 's_sales_moves' : 'r_attendance'))}</span><b class="num">${visits}</b></div>
+        <div class="row"><span>${esc(tr(V === 'store' ? 's_new_customers' : 'r_new'))}</span><b class="num">${newM}</b></div>
       </div>`)}`;
   }
 

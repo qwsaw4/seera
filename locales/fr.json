@@ -670,5 +670,10 @@
  "x_month": "Dépenses du mois",
  "risk_no_data": "Encore en apprentissage — il faut quelques semaines d'historique pour compter quelqu'un",
  "chart_sales14": "Ventes sur 14 jours",
- "chart_sales14_sub": "Total des factures enregistrées chaque jour"
+ "chart_sales14_sub": "Total des factures enregistrées chaque jour",
+ "s_mix_by_item": "Ventes par article",
+ "s_mix_by_item_sub": "Total facturé par article",
+ "s_items_count": "article",
+ "s_new_customers": "Nouveaux clients",
+ "s_sales_moves": "Ventes enregistrées"
 }

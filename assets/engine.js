@@ -799,7 +799,7 @@
     },
     /* one-click demo session: a throwaway admin that sees the sample data, never the owner's */
     async demo() {
-      const NAME = 'زيارة تجريبية';
+      const NAME = VERT === 'clinic' ? 'زيارة تجريبية' : VERT === 'store' ? 'تجربة المتجر' : 'تجربة الجيم';
       let u = AUTH.users().find((x) => x.name === NAME);
       if (!u) u = await AUTH.addUser(NAME, 'demo-' + Math.random().toString(36).slice(2, 12), 'admin');
       sessionStorage.setItem(SESSION_KEY, JSON.stringify({ id: u.id, at: Date.now() }));

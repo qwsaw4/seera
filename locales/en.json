@@ -670,5 +670,10 @@
  "x_month": "This month's expenses",
  "risk_no_data": "Still learning — it needs a few weeks of membership history before it can count anyone",
  "chart_sales14": "Sales, last 14 days",
- "chart_sales14_sub": "Total invoices recorded each day"
+ "chart_sales14_sub": "Total invoices recorded each day",
+ "s_mix_by_item": "Sales by item",
+ "s_mix_by_item_sub": "Total invoiced per item",
+ "s_items_count": "item",
+ "s_new_customers": "New customers",
+ "s_sales_moves": "Sales recorded"
 }

@@ -375,7 +375,7 @@
         ${card(tr('chart_sales14'), tr('chart_sales14_sub'), `<div id="chartAtt"></div>`)}
       </div>
       <div class="grid-3">
-        ${card(tr('chart_mix'), 'المبيعات حسب الصنف', `<div id="chartMix"></div><div class="legend wrap" id="mixLegend"></div>`)}
+        ${card(tr('s_mix_by_item'), tr('s_mix_by_item_sub'), `<div id="chartMix"></div><div class="legend wrap" id="mixLegend"></div>`)}
         ${card(tr('chart_peak'), 'المبيعات بالساعة', `<div id="chartPeak"></div>`)}
         ${card(tr('chart_exp'), tr('chart_exp_sub'), `<div id="chartExp"></div>`)}
       </div>
@@ -429,7 +429,7 @@
     // plan / service mix
     if ($('#chartMix')) {
       const mix = d.plans.map((p) => ({ k: p.name, v: d.members.filter((m) => m.planId === p.id).length }));
-      E.donut($('#chartMix'), mix, { center: tr('members_count'), height: 200 });
+      E.donut($('#chartMix'), mix, { center: tr(V === 'store' ? 's_items_count' : 'members_count'), height: 200 });
       const lg = $('#mixLegend');
       if (lg) lg.innerHTML = mix.map((x, i) => `<span><i class="sw" style="background:${['var(--accent)', 'var(--warn)', 'var(--bad)', 'var(--ok)', 'var(--muted)'][i % 5]}"></i>${esc(x.k)} <b class="num">${x.v}</b></span>`).join('');
     }
