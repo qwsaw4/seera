@@ -4,63 +4,70 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>إدارة الجيم — سيرة</title>
-<meta name="description" content="برنامج إدارة جيم: الأعضاء والاشتراكات والحضور والمدفوعات — نسخة تجريبية من سيرة." />
+<meta name="description" content="برنامج إدارة جيم: أعضاء، اشتراكات، حضور، مدفوعات، حصص، مدربين، مصاريف وتقارير — نسخة تجريبية من سيرة." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="../assets/engine.css" />
 <style>
-  .demo-strip{background:var(--accent-soft);color:var(--accent);font-size:12px;font-weight:700;padding:8px 16px;text-align:center;border-bottom:1px solid color-mix(in srgb,var(--accent) 20%,transparent)}
-  .boot{min-height:100vh;display:grid;place-items:center;gap:18px;padding:40px}
-  .boot-card{width:min(520px,100%);background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:22px;box-shadow:var(--sh-2)}
-  .boot-row{display:flex;gap:12px;align-items:center;margin-bottom:14px}
+  
+  .demo-strip{background:var(--accent-soft);color:var(--accent);font-size:12.5px;font-weight:700;padding:9px 16px;text-align:center;border-bottom:1px solid color-mix(in srgb,var(--accent) 20%,transparent)}
+  .boot{min-height:100vh;display:grid;place-items:center;padding:40px}
+  .boot-card{width:min(560px,100%);background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:24px;box-shadow:var(--sh-2)}
+  .boot-row{display:flex;gap:12px;align-items:center;margin-bottom:16px}
 </style>
 </head>
 <body>
 <div id="app">
-  <div class="boot">
-    <div class="boot-card">
-      <div class="boot-row"><div class="sk" style="width:44px;height:44px;border-radius:14px"></div><div style="flex:1"><div class="sk" style="width:45%;margin-bottom:8px"></div><div class="sk" style="width:30%;height:10px"></div></div></div>
-      <div class="sk" style="width:100%;height:14px;margin-bottom:10px"></div>
-      <div class="sk" style="width:80%;height:14px;margin-bottom:10px"></div>
-      <div class="sk" style="width:60%;height:14px"></div>
-    </div>
-  </div>
+  <div class="boot"><div class="boot-card">
+    <div class="boot-row"><div class="sk" style="width:46px;height:46px;border-radius:14px"></div>
+      <div style="flex:1"><div class="sk" style="width:45%;margin-bottom:8px"></div><div class="sk" style="width:30%;height:10px"></div></div></div>
+    <div class="sk" style="width:100%;height:14px;margin-bottom:10px"></div>
+    <div class="sk" style="width:82%;height:14px;margin-bottom:10px"></div>
+    <div class="sk" style="width:60%;height:14px"></div>
+  </div></div>
 </div>
+<script src="../assets/i18n.js"></script>
 <script>
-window.APP = {
-  kind: 'gym',
-  defaultName: 'جيم النخبة',
-  mark: 'ن',
-  tagline: 'إدارة الأعضاء والاشتراكات',
-  user: 'أحمد المصري',
-  role: 'صاحب الجيم',
-  currency: 'ج.م',
-  labels: {
-    entity: 'عضو', entities: 'الأعضاء', plan: 'الاشتراك', plans: 'الاشتراكات',
-    renew: 'تجديد', attendance: 'الحضور', payments: 'المدفوعات',
-    checkin: 'تسجيل حضور', visitToday: 'حضور اليوم'
-  },
-  plans: [
-    { id: 'm', name: 'شهري', days: 30, price: 400 },
-    { id: 'q', name: '3 شهور', days: 90, price: 1000 },
-    { id: 'h', name: '6 شهور', days: 180, price: 1800 }
-  ],
-  seedNames: ['أحمد سيد','محمود عبد الله','كريم فتحي','مصطفى ناصر','يوسف حسن','عمر خالد','هشام رفعت','سارة أحمد','منة الله سامي','نور محمود','ريم عمرو','حسام الدين','طه إبراهيم','زياد شريف','أمير وليد','فاطمة علي','سلمى يوسف','مروان أشرف']
-};
+/* ---- app config (the only per-vertical difference) ---- */
+window.__errs = [];
+window.addEventListener('error', function (e) { window.__errs.push((e.message || '') + ' @ ' + (e.filename || '').split('/').pop() + ':' + (e.lineno || '')); document.title = 'JSERR ' + window.__errs.join(' | '); });
+(function () {
+  const now = new Date();
+  const iso = (x) => new Date(x.getTime() - x.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+  const d = (n) => { const x = new Date(now); x.setDate(x.getDate() + n); return iso(x); };
+  window.APP = { kind:'gym', lang:'ar', codePrefix:'GM', user:'أحمد المصري', defaultName:'جيم النخبة',
+    phone:'01001234567', address:'٦ شارع التحرير، المنوفية', currency:'ج.م', currencyBefore:false,
+    plans: [{id:'m',name:'شهر واحد',days:30,price:400},{id:'q',name:'3 شهور',days:90,price:1000},{id:'h',name:'6 شهور',days:180,price:1800}],
+    seed: { names: ['أحمد سيد', 'محمود عبد الله', 'كريم فتحي', 'مصطفى ناصر', 'يوسف حسن', 'عمر خالد', 'هشام رفعت', 'سارة أحمد', 'منة الله سامي', 'نور محمود', 'ريم عمرو', 'حسام الدين', 'طه إبراهيم', 'زياد شريف', 'أمير وليد', 'فاطمة علي', 'سلمى يوسف', 'مروان أشرف'], methods: ['كاش','فودافون كاش','انستاباي'], trainers: [{name:'كابتن محمود',phone:'01001112223',specialty:'كمال أجسام',rate:6000,type:'monthly'},{name:'كابتن رامي',phone:'01112223334',specialty:'كروس فيت',rate:80,type:'session'},{name:'كابتن هبة',phone:'01223334445',specialty:'زومبا',rate:70,type:'session'}], classes: [{name:'كروس فيت',day:0,hour:18,minute:0,duration:60,trainerId:'t10',capacity:14},{name:'زومبا',day:1,hour:19,minute:30,duration:45,trainerId:'t12',capacity:18},{name:'حديد',day:2,hour:17,minute:0,duration:60,trainerId:'t10',capacity:12},{name:'كارديو',day:3,hour:8,minute:0,duration:45,trainerId:'t11',capacity:16},{name:'كروس فيت',day:4,hour:18,minute:0,duration:60,trainerId:'t11',capacity:14},{name:'زومبا',day:5,hour:11,minute:0,duration:45,trainerId:'t12',capacity:18},{name:'حديد',day:6,hour:10,minute:0,duration:60,trainerId:'t10',capacity:12}], expenses: [{daysAgo:4,category:'rent',amount:6000,note:'إيجار الشهر'},{daysAgo:3,category:'salary',amount:9500,note:'مرتبات الفريق'},{daysAgo:6,category:'util',amount:1350,note:'كهربا ومياه'},{daysAgo:9,category:'tools',amount:780,note:'أدوات ومستلزمات'},{daysAgo:12,category:'marketing',amount:600,note:'إعلان ممول'},{daysAgo:33,category:'rent',amount:6000,note:'إيجار الشهر اللي فات'},{daysAgo:35,category:'salary',amount:9500,note:'مرتبات'}],
+      notes: ['إصابة قديمة في الركبة','هدف: نزول وزن','مبتدئ — برنامج تأهيل',''] } };
+})();
 </script>
 <script src="../assets/engine.js"></script>
 <script src="../assets/ui.js"></script>
 <script src="../assets/views.js"></script>
+<script src="../assets/views2.js"></script>
+<script src="../assets/views3.js"></script>
+<script src="../assets/views4.js"></script>
+<script src="../assets/bind.js"></script>
+<script src="../assets/vendor/qrcode.min.js"></script>
+<script src="../assets/qr.js"></script>
 <script>
-(function(){
-  var strip = document.createElement('div');
+(function () {
+  window.SEERA_SHELL();
+  const strip = document.createElement('div');
   strip.className = 'demo-strip';
   strip.textContent = 'نسخة تجريبية تعمل بالكامل — البيانات محفوظة في المتصفح فقط. اطلب نسخة باسم جيمك من سيرة.';
-  setTimeout(function(){
-    window.SEERA_SHELL();
-    document.querySelector('.shell').prepend(strip);
-    window.SEERA_INIT();
-  }, 350);
+  document.querySelector('.shell').prepend(strip);
+  window.SEERA_INIT();
+  if (location.search.indexOf('debug=1') >= 0) {
+    setTimeout(function () {
+      const pre = document.createElement('pre');
+      pre.id = '__err';
+      pre.style.cssText = 'position:fixed;bottom:0;left:0;right:0;background:#111;color:#f66;font-size:12px;padding:8px;z-index:9999;white-space:pre-wrap';
+      pre.textContent = 'ERRORS: ' + JSON.stringify(window.__errs);
+      document.body.appendChild(pre);
+    }, 500);
+  }
 })();
 </script>
 </body>

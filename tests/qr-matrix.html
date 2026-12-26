@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><title>qr-matrix</title></head><body>
+<pre id="out"></pre>
+<script src="../assets/vendor/qrcode.min.js"></script>
+<script>
+(function () {
+  const q = window.qrcode(0, 'M');
+  q.addData('SEERA:GM-1042');
+  q.make();
+  const n = q.getModuleCount();
+  let rows = [];
+  for (let r = 0; r < n; r++) {
+    let line = '';
+    for (let c = 0; c < n; c++) line += q.isDark(r, c) ? '1' : '0';
+    rows.push(line);
+  }
+  document.getElementById('out').textContent = n + '\n' + rows.join('\n');
+  document.title = 'matrix-' + n;
+})();
+</script></body></html>

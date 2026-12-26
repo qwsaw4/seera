@@ -1,260 +1,74 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>إدارة العيادة — نسخة تجريبية</title>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>إدارة العيادة — سيرة</title>
+<meta name="description" content="برنامج إدارة عيادة: مرضى، مواعيد، خدمات، مدفوعات، مصاريف وتقارير — نسخة تجريبية من سيرة." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../assets/engine.css" />
 <style>
-:root{--ink:#0c1116;--muted:#61707e;--line:#e3e8ee;--bg:#f5f7f9;--card:#fff;--accent:#1d4ed8;--accent-soft:#e8efff;
---warn:#b45309;--warn-soft:#fef3c7;--bad:#b91c1c;--bad-soft:#fee2e2;--ok:#15803d;--ok-soft:#dcfce7;--r:14px;
---font:"Segoe UI","Noto Sans Arabic",Tahoma,system-ui,-apple-system,sans-serif}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.7;font-size:15px}
-header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
-.hwrap{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.brand{font-weight:800;font-size:18px}.brand span{color:var(--accent)}
-.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-inline-start:auto}
-.tab{border:1px solid var(--line);background:#fff;padding:7px 13px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer;color:var(--muted)}
-.tab.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
-main{max-width:1180px;margin:0 auto;padding:18px 16px 70px}
-.grid{display:grid;gap:12px;grid-template-columns:repeat(2,1fr)}
-@media(min-width:760px){.grid{grid-template-columns:repeat(4,1fr)}}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
-.stat b{display:block;font-size:26px;line-height:1.2}.stat span{color:var(--muted);font-size:13px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin-top:14px}
-.card h2{margin:0 0 12px;font-size:16px}
-.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-input,select,button,textarea{font:inherit}
-input,select,textarea{padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:#fff;color:inherit;min-width:0}
-input:focus,select:focus{outline:2px solid var(--accent-soft);border-color:var(--accent)}
-button{background:var(--accent);color:#fff;border:1px solid var(--accent);padding:9px 15px;border-radius:10px;cursor:pointer;font-weight:700}
-button.ghost{background:#fff;color:var(--ink);border-color:var(--line);font-weight:600}
-button.sm{padding:5px 10px;font-size:13px;border-radius:8px}
-table{width:100%;border-collapse:collapse;font-size:14px}
-th,td{text-align:start;padding:10px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
-th{color:var(--muted);font-size:12.5px;font-weight:700}tr:last-child td{border-bottom:0}
-.pill{display:inline-block;font-size:12px;padding:2px 9px;border-radius:999px;font-weight:700}
-.p-ok{background:var(--ok-soft);color:var(--ok)}.p-warn{background:var(--warn-soft);color:var(--warn)}.p-bad{background:var(--bad-soft);color:var(--bad)}
-.empty{color:var(--muted);padding:18px 0;text-align:center}
-.hide{display:none}
-.dialog{position:fixed;inset:0;background:rgba(12,17,22,.45);display:none;place-items:center;padding:16px;z-index:50}
-.dialog.on{display:grid}
-.sheet{background:#fff;border-radius:16px;padding:20px;width:min(520px,100%);max-height:90vh;overflow:auto}
-.sheet h3{margin:0 0 14px;font-size:17px}
-label{display:block;font-size:13px;color:var(--muted);margin:10px 0 4px}
-label input,label select,label textarea{width:100%}
-.demo-note{background:#eef3ff;border:1px solid #cdd9ff;color:#1e3a8a;padding:9px 13px;border-radius:12px;font-size:13px;margin-bottom:14px}
-.demo-note a{color:#1e3a8a}
-.toast{position:fixed;inset-inline:0;bottom:18px;margin:auto;width:max-content;background:var(--ink);color:#fff;padding:9px 16px;border-radius:999px;font-size:14px;opacity:0;transition:.25s;pointer-events:none}
-.toast.on{opacity:1}
+  
+  .demo-strip{background:var(--accent-soft);color:var(--accent);font-size:12.5px;font-weight:700;padding:9px 16px;text-align:center;border-bottom:1px solid color-mix(in srgb,var(--accent) 20%,transparent)}
+  .boot{min-height:100vh;display:grid;place-items:center;padding:40px}
+  .boot-card{width:min(560px,100%);background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:24px;box-shadow:var(--sh-2)}
+  .boot-row{display:flex;gap:12px;align-items:center;margin-bottom:16px}
 </style>
 </head>
 <body>
-<header><div class="hwrap">
-  <div class="brand">إدارة <span>العيادة</span></div>
-  <div class="tabs">
-    <button class="tab on" data-view="dash">الرئيسية</button>
-    <button class="tab" data-view="appts">المواعيد</button>
-    <button class="tab" data-view="patients">المرضى</button>
-    <button class="tab" data-view="money">المدفوعات</button>
-    <button class="tab" data-view="settings">الإعدادات</button>
-  </div>
-</div></header>
-<main>
-  <div class="demo-note">نسخة تجريبية تعمل بالكامل على جهازك — البيانات محفوظة في المتصفح فقط. اطلب نسخة باسم عيادتك من <a href="../index.html">سيرة</a>.</div>
-
-  <section id="view-dash">
-    <div class="grid" id="stats"></div>
-    <div class="card"><h2>مواعيد النهارده</h2><div id="today"></div></div>
-    <div class="card"><h2>آخر المدفوعات</h2><div id="recent"></div></div>
-  </section>
-
-  <section id="view-appts" class="hide">
-    <div class="card">
-      <div class="row" style="margin-bottom:12px">
-        <input type="date" id="apptDate">
-        <button id="addAppt">ميعاد جديد</button>
-        <button class="ghost" id="todayBtn">النهارده</button>
-      </div>
-      <div id="apptList"></div>
-    </div>
-  </section>
-
-  <section id="view-patients" class="hide">
-    <div class="card">
-      <div class="row" style="margin-bottom:12px">
-        <input id="pSearch" placeholder="ابحث بالاسم أو التليفون" style="flex:1;min-width:200px">
-        <button id="addPatient">مريض جديد</button>
-      </div>
-      <div id="patientList"></div>
-    </div>
-  </section>
-
-  <section id="view-money" class="hide">
-    <div class="card"><h2>المدفوعات</h2><div id="payList"></div></div>
-  </section>
-
-  <section id="view-settings" class="hide">
-    <div class="card">
-      <h2>بيانات العيادة</h2>
-      <label>اسم العيادة<input id="clinicName"></label>
-      <label>التليفون<input id="clinicPhone"></label>
-      <label>سعر الكشف<input id="fee" type="number"></label>
-      <div class="row" style="margin-top:14px"><button id="saveClinic">حفظ</button></div>
-    </div>
-    <div class="card"><h2>النسخ الاحتياطي</h2>
-      <div class="row"><button class="ghost" id="exportBtn">تصدير نسخة</button><button class="ghost" id="importBtn">استيراد نسخة</button><input type="file" id="importFile" accept="application/json" style="display:none"></div>
-    </div>
-    <div class="card"><h2>إعادة تعيين البيانات التجريبية</h2><div class="row"><button class="ghost" id="resetBtn">استعادة البيانات</button></div></div>
-  </section>
-</main>
-<div class="dialog" id="dlg"><div class="sheet" id="sheet"></div></div>
-<div class="toast" id="toast"></div>
+<div id="app">
+  <div class="boot"><div class="boot-card">
+    <div class="boot-row"><div class="sk" style="width:46px;height:46px;border-radius:14px"></div>
+      <div style="flex:1"><div class="sk" style="width:45%;margin-bottom:8px"></div><div class="sk" style="width:30%;height:10px"></div></div></div>
+    <div class="sk" style="width:100%;height:14px;margin-bottom:10px"></div>
+    <div class="sk" style="width:82%;height:14px;margin-bottom:10px"></div>
+    <div class="sk" style="width:60%;height:14px"></div>
+  </div></div>
+</div>
+<script src="../assets/i18n.js"></script>
 <script>
-const KEY='seera_clinic_v1';
-const todayISO=()=>new Date().toISOString().slice(0,10);
-const addDays=(iso,n)=>{const d=new Date(iso);d.setDate(d.getDate()+n);return d.toISOString().slice(0,10)};
-const money=n=>Number(n||0).toLocaleString('ar-EG')+' ج';
-const fmt=iso=>iso?iso.split('-').reverse().join('/'):'—';
-function seed(){
-  const t=todayISO();
-  const patients=[['سارة أحمد','01001112223'],['محمد فتحي','01112223334'],['هبة سمير','01223334445'],['أحمد نبيل','01098887766'],['منى رشاد','01155556667'],['خالد عمر','01277778889']]
-    .map((n,i)=>({id:'pt'+(i+1),name:n[0],phone:n[1],notes:i===1?'حساسية من البنسلين':''}));
-  const appts=[
-    {id:'ap1',patientId:'pt1',date:t,time:'11:00',reason:'متابعة ضغط',status:'منتظر'},
-    {id:'ap2',patientId:'pt3',date:t,time:'12:30',reason:'كشف أول',status:'منتظر'},
-    {id:'ap3',patientId:'pt2',date:t,time:'10:00',reason:'ألم أسنان',status:'تم'},
-    {id:'ap4',patientId:'pt4',date:addDays(t,1),time:'17:00',reason:'تحاليل',status:'منتظر'},
-    {id:'ap5',patientId:'pt5',date:addDays(t,2),time:'09:30',reason:'متابعة',status:'منتظر'}
-  ];
-  const payments=[{id:'pay1',patientId:'pt2',date:t,amount:300,method:'كاش'},{id:'pay2',patientId:'pt6',date:addDays(t,-3),amount:300,method:'فودافون كاش'}];
-  return {clinic:{name:'عيادة النور',phone:'01000000000',fee:300},patients,appts,payments};
-}
-let db=load();
-function load(){try{const r=localStorage.getItem(KEY);if(r)return JSON.parse(r)}catch(e){}return seed()}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){toast('المتصفح مش بيسمح بالحفظ هنا')}}
-function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1800)}
-const patient=id=>db.patients.find(p=>p.id===id)||{name:'—',phone:'—'};
-function table(head,rows){return `<div style="overflow:auto"><table><thead><tr>${head.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`}
-
-function renderDash(){
-  const t=todayISO();
-  const todays=db.appts.filter(a=>a.date===t);
-  const waiting=todays.filter(a=>a.status==='منتظر').length;
-  const month=t.slice(0,7);
-  const rev=db.payments.filter(p=>p.date.startsWith(month)).reduce((s,p)=>s+Number(p.amount),0);
-  document.getElementById('stats').innerHTML=[[todays.length,'مواعيد النهارده'],[waiting,'منتظرين'],[db.patients.length,'عدد المرضى'],[money(rev),'إيراد الشهر']]
-    .map(([b,s])=>`<div class="stat"><b>${b}</b><span>${s}</span></div>`).join('');
-  document.getElementById('today').innerHTML=todays.length?table(['الوقت','المريض','السبب','الحالة',''],
-    todays.sort((a,b)=>a.time.localeCompare(b.time)).map(a=>[a.time,patient(a.patientId).name,a.reason,
-      `<span class="pill ${a.status==='تم'?'p-ok':a.status==='ملغي'?'p-bad':'p-warn'}">${a.status}</span>`,
-      a.status==='منتظر'?`<button class="sm" onclick="finishAppt('${a.id}')">تم الكشف</button>`:''])):'<div class="empty">مفيش مواعيد النهارده</div>';
-  const recent=[...db.payments].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,5);
-  document.getElementById('recent').innerHTML=recent.length?table(['التاريخ','المريض','المبلغ','الطريقة'],
-    recent.map(p=>[fmt(p.date),patient(p.patientId).name,money(p.amount),p.method||'—'])):'<div class="empty">مفيش مدفوعات</div>';
-}
-function renderAppts(){
-  const d=document.getElementById('apptDate').value||todayISO();
-  const list=db.appts.filter(a=>a.date===d).sort((a,b)=>a.time.localeCompare(b.time));
-  document.getElementById('apptList').innerHTML=list.length?table(['الوقت','المريض','التليفون','السبب','الحالة',''],
-    list.map(a=>[a.time,patient(a.patientId).name,patient(a.patientId).phone,a.reason,
-      `<span class="pill ${a.status==='تم'?'p-ok':a.status==='ملغي'?'p-bad':'p-warn'}">${a.status}</span>`,
-      a.status==='منتظر'?`<button class="sm" onclick="finishAppt('${a.id}')">تم</button> <button class="sm ghost" onclick="cancelAppt('${a.id}')">إلغاء</button>`:''])):'<div class="empty">مفيش مواعيد في اليوم ده</div>';
-}
-function renderPatients(){
-  const q=(document.getElementById('pSearch').value||'').trim();
-  const list=db.patients.filter(p=>!q||p.name.includes(q)||p.phone.includes(q));
-  document.getElementById('patientList').innerHTML=list.length?table(['الاسم','التليفون','آخر زيارة','ملاحظات',''],
-    list.map(p=>{const last=db.appts.filter(a=>a.patientId===p.id&&a.status==='تم').map(a=>a.date).sort().pop();
-      return [p.name,p.phone,fmt(last),p.notes||'—',`<button class="sm ghost" onclick="editPatient('${p.id}')">تعديل</button> <button class="sm" onclick="newApptFor('${p.id}')">ميعاد</button>`]})):'<div class="empty">مفيش نتايج</div>';
-}
-function renderMoney(){
-  const month=(document.getElementById('apptDate').value||todayISO()).slice(0,7);
-  const rows=db.payments.filter(p=>p.date.startsWith(month)).sort((a,b)=>b.date.localeCompare(a.date));
-  const total=rows.reduce((s,p)=>s+Number(p.amount),0);
-  document.getElementById('payList').innerHTML=(rows.length?table(['التاريخ','المريض','المبلغ','الطريقة'],
-    rows.map(p=>[fmt(p.date),patient(p.patientId).name,money(p.amount),p.method||'—'])):'<div class="empty">مفيش مدفوعات</div>')+`<div style="margin-top:12px;font-weight:800">الإجمالي: ${money(total)}</div>`;
-}
-function renderSettings(){
-  document.getElementById('clinicName').value=db.clinic.name;
-  document.getElementById('clinicPhone').value=db.clinic.phone;
-  document.getElementById('fee').value=db.clinic.fee;
-}
-const dlg=document.getElementById('dlg'),sheet=document.getElementById('sheet');
-function closeDlg(){dlg.classList.remove('on')}
-dlg.addEventListener('click',e=>{if(e.target===dlg)closeDlg()});
-window.closeDlg=closeDlg;
-function patientForm(p){
-  const isNew=!p; p=p||{id:'',name:'',phone:'',notes:''};
-  sheet.innerHTML=`<h3>${isNew?'مريض جديد':'تعديل بيانات'}</h3>
-    <label>الاسم<input id="f_name" value="${p.name||''}"></label>
-    <label>التليفون<input id="f_phone" value="${p.phone||''}"></label>
-    <label>ملاحظات<input id="f_notes" value="${p.notes||''}"></label>
-    <div class="row" style="margin-top:16px"><button id="f_save">حفظ</button><button class="ghost" onclick="closeDlg()">إلغاء</button></div>`;
-  dlg.classList.add('on');
-  document.getElementById('f_save').onclick=()=>{
-    const name=document.getElementById('f_name').value.trim();
-    if(!name){toast('اكتب الاسم');return}
-    const phone=document.getElementById('f_phone').value.trim(),notes=document.getElementById('f_notes').value.trim();
-    if(isNew){db.patients.push({id:'pt'+Date.now(),name,phone,notes})}else{Object.assign(patient(p.id),{name,phone,notes})}
-    save();closeDlg();renderAll();toast('تم الحفظ');
-  };
-}
-window.editPatient=id=>patientForm(db.patients.find(p=>p.id===id));
-window.newApptFor=pid=>apptForm(pid);
-function apptForm(pid){
-  const t=document.getElementById('apptDate').value||todayISO();
-  sheet.innerHTML=`<h3>ميعاد جديد</h3>
-    <label>المريض<select id="a_patient">${db.patients.map(p=>`<option value="${p.id}" ${p.id===pid?'selected':''}>${p.name} — ${p.phone}</option>`).join('')}</select></label>
-    <label>التاريخ<input id="a_date" type="date" value="${t}"></label>
-    <label>الوقت<input id="a_time" type="time" value="10:00"></label>
-    <label>السبب<input id="a_reason" placeholder="كشف / متابعة / تحاليل"></label>
-    <div class="row" style="margin-top:16px"><button id="a_save">حفظ</button><button class="ghost" onclick="closeDlg()">إلغاء</button></div>`;
-  dlg.classList.add('on');
-  document.getElementById('a_save').onclick=()=>{
-    const patientId=document.getElementById('a_patient').value;
-    const date=document.getElementById('a_date').value||todayISO();
-    const time=document.getElementById('a_time').value||'10:00';
-    const reason=document.getElementById('a_reason').value.trim()||'كشف';
-    db.appts.push({id:'ap'+Date.now(),patientId,date,time,reason,status:'منتظر'});
-    save();closeDlg();document.getElementById('apptDate').value=date;renderAll();toast('تم إضافة الميعاد');
-  };
-}
-window.finishAppt=id=>{
-  const a=db.appts.find(x=>x.id===id); if(!a) return;
-  sheet.innerHTML=`<h3>تم الكشف — ${patient(a.patientId).name}</h3>
-    <label>ملاحظات الكشف<textarea id="v_notes" rows="3"></textarea></label>
-    <label>قيمة الكشف<input id="v_fee" type="number" value="${db.clinic.fee||300}"></label>
-    <label>طريقة الدفع<select id="v_method"><option>كاش</option><option>فودافون كاش</option><option>إنستاباي</option><option>تحويل بنكي</option></select></label>
-    <div class="row" style="margin-top:16px"><button id="v_save">حفظ وتسجيل الدفع</button><button class="ghost" onclick="closeDlg()">إلغاء</button></div>`;
-  dlg.classList.add('on');
-  document.getElementById('v_save').onclick=()=>{
-    const fee=Number(document.getElementById('v_fee').value)||0;
-    const method=document.getElementById('v_method').value;
-    a.status='تم'; a.notes=document.getElementById('v_notes').value.trim();
-    if(fee>0) db.payments.push({id:'pay'+Date.now(),patientId:a.patientId,date:a.date,amount:fee,method});
-    save();closeDlg();renderAll();toast('تم تسجيل الكشف');
-  };
-};
-window.cancelAppt=id=>{const a=db.appts.find(x=>x.id===id);if(a){a.status='ملغي';save();renderAll();toast('تم الإلغاء')}};
-document.getElementById('addAppt').onclick=()=>apptForm(null);
-document.getElementById('addPatient').onclick=()=>patientForm(null);
-document.getElementById('pSearch').oninput=renderPatients;
-document.getElementById('apptDate').onchange=renderAppts;
-document.getElementById('todayBtn').onclick=()=>{document.getElementById('apptDate').value=todayISO();renderAppts()};
-document.getElementById('saveClinic').onclick=()=>{db.clinic.name=document.getElementById('clinicName').value;db.clinic.phone=document.getElementById('clinicPhone').value;db.clinic.fee=Number(document.getElementById('fee').value)||0;save();toast('تم الحفظ')};
-document.getElementById('exportBtn').onclick=()=>{const b=new Blob([JSON.stringify(db,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='clinic-backup-'+todayISO()+'.json';a.click()};
-document.getElementById('importBtn').onclick=()=>document.getElementById('importFile').click();
-document.getElementById('importFile').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{db=JSON.parse(r.result);save();renderAll();toast('تم الاستيراد')}catch(err){toast('الملف مش صالح')}};r.readAsText(f)};
-document.getElementById('resetBtn').onclick=()=>{db=seed();save();renderAll();toast('تم استرجاع البيانات')};
-document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{
-  document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x===b));
-  ['dash','appts','patients','money','settings'].forEach(v=>document.getElementById('view-'+v).classList.toggle('hide',v!==b.dataset.view));
-  ({dash:renderDash,appts:renderAppts,patients:renderPatients,money:renderMoney,settings:renderSettings})[b.dataset.view]();
-});
-function renderAll(){renderDash();renderAppts();renderPatients();renderMoney();renderSettings()}
-document.getElementById('apptDate').value=todayISO();
-renderAll();
+/* ---- app config (the only per-vertical difference) ---- */
+window.__errs = [];
+window.addEventListener('error', function (e) { window.__errs.push((e.message || '') + ' @ ' + (e.filename || '').split('/').pop() + ':' + (e.lineno || '')); document.title = 'JSERR ' + window.__errs.join(' | '); });
+(function () {
+  const now = new Date();
+  const iso = (x) => new Date(x.getTime() - x.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+  const d = (n) => { const x = new Date(now); x.setDate(x.getDate() + n); return iso(x); };
+  window.APP = { kind:'clinic', lang:'ar', codePrefix:'PT', user:'د. هالة منصور', defaultName:'عيادة د. هالة منصور',
+    phone:'01009876543', address:'٣ شارع الجيش، شبين الكوم', currency:'ج.م', currencyBefore:false,
+    plans: [{id:'c',name:'كشف',days:20,price:250},{id:'f',name:'متابعة',days:15,price:150},{id:'p',name:'جلسة علاج طبيعي',days:45,price:300}],
+    seed: { names: ['مريم عبد الرحمن', 'خالد سليم', 'هدى فؤاد', 'إسلام رشاد', 'نهى كمال', 'سامح جمال', 'دعاء ماهر', 'أيمن صابر', 'شيماء عادل', 'عمرو لطفي', 'بسمة حمدي', 'طارق منير', 'ياسمين فتحي', 'رامي عزت'], methods: ['كاش','فودافون كاش','انستاباي'], classes: [{patientId:'m1000',name:'كشف',price:250,date:d(0),hour:10,minute:0,duration:20,done:true},{patientId:'m1001',name:'متابعة',price:150,date:d(0),hour:11,minute:30,duration:15,done:true},{patientId:'m1002',name:'جلسة علاج طبيعي',price:300,date:d(0),hour:13,minute:0,duration:45,done:false},{patientId:'m1003',name:'كشف',price:250,date:d(1),hour:9,minute:30,duration:20,done:false},{patientId:'m1004',name:'متابعة',price:150,date:d(1),hour:12,minute:0,duration:15,done:false},{patientId:'m1005',name:'جلسة علاج طبيعي',price:300,date:d(2),hour:10,minute:30,duration:45,done:false},{patientId:'m1006',name:'كشف',price:250,date:d(2),hour:16,minute:0,duration:20,done:false},{patientId:'m1007',name:'متابعة',price:150,date:d(3),hour:11,minute:0,duration:15,done:false}], expenses: [{daysAgo:4,category:'rent',amount:6000,note:'إيجار الشهر'},{daysAgo:3,category:'salary',amount:9500,note:'مرتبات الفريق'},{daysAgo:6,category:'util',amount:1350,note:'كهربا ومياه'},{daysAgo:9,category:'tools',amount:780,note:'أدوات ومستلزمات'},{daysAgo:12,category:'marketing',amount:600,note:'إعلان ممول'},{daysAgo:33,category:'rent',amount:6000,note:'إيجار الشهر اللي فات'},{daysAgo:35,category:'salary',amount:9500,note:'مرتبات'}],
+      notes: ['حساسية من البنسلين','متابعة ضغط',''] } };
+})();
+</script>
+<script src="../assets/engine.js"></script>
+<script src="../assets/ui.js"></script>
+<script src="../assets/views.js"></script>
+<script src="../assets/views2.js"></script>
+<script src="../assets/views3.js"></script>
+<script src="../assets/views4.js"></script>
+<script src="../assets/bind.js"></script>
+<script src="../assets/vendor/qrcode.min.js"></script>
+<script src="../assets/qr.js"></script>
+<script>
+(function () {
+  window.SEERA_SHELL();
+  const strip = document.createElement('div');
+  strip.className = 'demo-strip';
+  strip.textContent = 'نسخة تجريبية تعمل بالكامل — البيانات محفوظة في المتصفح فقط. اطلب نسخة باسم عيادتك من سيرة.';
+  document.querySelector('.shell').prepend(strip);
+  window.SEERA_INIT();
+  if (location.search.indexOf('debug=1') >= 0) {
+    setTimeout(function () {
+      const pre = document.createElement('pre');
+      pre.id = '__err';
+      pre.style.cssText = 'position:fixed;bottom:0;left:0;right:0;background:#111;color:#f66;font-size:12px;padding:8px;z-index:9999;white-space:pre-wrap';
+      pre.textContent = 'ERRORS: ' + JSON.stringify(window.__errs);
+      document.body.appendChild(pre);
+    }, 500);
+  }
+})();
 </script>
 </body>
 </html>

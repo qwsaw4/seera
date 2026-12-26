@@ -1,0 +1,314 @@
+/* Seera views part 3: items + POS + invoices (store), reports, settings, and the event binder. */
+(function () {
+  const E = window.SeeraEngine;
+  const { $, $$, esc, money, num, dt, dtFull, wd, mon, iso, today, addDays, dayDiff, initials, I, toast, tr, WEEK } = E;
+  const V = E.VERT;
+  const db = () => E.db;
+  const S = () => window.SEERA.state;
+  const M = window.SEERA_MODALS;
+  const METHODS = ['cash', 'wallet', 'instapay', 'card'];
+  const revOf = (a, b) => (V === 'store'
+    ? (db().invoices || []).filter((i) => i.date >= iso(a) && i.date <= iso(b)).reduce((s, i) => s + i.total, 0)
+    : E.revenueBetween(a, b));
+
+  /* ================= ITEMS ================= */
+  function viewItems() {
+    const d = db(), st = S();
+    const q = (st.itemQ || '').toLowerCase();
+    let list = (d.items || []).slice();
+    if (q) list = list.filter((i) => (i.name || '').toLowerCase().includes(q) || (i.code || '').toLowerCase().includes(q));
+    return `
+      <div class="page-head"><div><h2 class="page-title">${esc(tr('i_title'))}</h2>
+        <div class="page-sub">${list.length} ${esc(tr('i_title'))} · ${window.SEERA.lowStock().length} ${esc(tr('kpi_low'))}</div></div>
+        <div class="spacer"></div><button class="btn ghost" data-exportcsv="items">${I.download}<span>${esc(tr('exportCsv'))}</span></button>
+        <button class="btn" data-item-add>${I.plus}<span>${esc(tr('i_add'))}</span></button></div>
+      <div class="card">
+        <div class="toolbar"><label class="search">${I.search}<input id="iq" value="${esc(st.itemQ)}" placeholder="${esc(tr('i_scan_hint'))}" /></label></div>
+        ${list.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('i_item'))}</th><th>${esc(tr('code'))}</th><th>${esc(tr('i_cost'))}</th><th>${esc(tr('i_price'))}</th><th>${esc(tr('i_stock'))}</th><th>${esc(tr('i_profit'))}</th><th></th></tr></thead><tbody>
+          ${list.map((i) => `<tr><td class="cell-strong">${esc(i.name)}</td><td class="num cell-muted">${esc(i.code || '')}</td>
+            <td class="num">${money(i.cost || 0)}</td><td class="num">${money(i.price)}</td>
+            <td class="num ${i.stock <= (i.low || 0) ? 'neg cell-strong' : ''}">${i.stock} ${esc(tr('i_units'))}</td>
+            <td class="num cell-muted">${money(i.price - (i.cost || 0))}</td>
+            <td><div class="row-actions"><button class="btn ghost sm mini" data-item-edit="${i.id}">${I.edit}</button>
+              <button class="btn ghost sm mini danger" data-item-del="${i.id}">${I.trash}</button></div></td></tr>`).join('')}
+          </tbody></table></div>` : window.SEERA.emptyBox(tr('noData'), tr('add_first'), 'box')}
+      </div>`;
+  }
+  function itemModal(id) {
+    const i = id ? (db().items || []).find((x) => x.id === id) : null;
+    M.openModal(`
+      ${M.mHead(i ? tr('edit') : tr('i_add'))}
+      <div class="modal-body"><form id="iform">
+        <div class="field"><label>${esc(tr('i_item'))}</label><input name="name" value="${esc(i ? i.name : '')}" /></div>
+        <div class="grid-form">
+          <div class="field"><label>${esc(tr('i_cost'))}</label><input name="cost" inputmode="numeric" value="${i ? i.cost || 0 : 0}" /></div>
+          <div class="field"><label>${esc(tr('i_price'))}</label><input name="price" inputmode="numeric" value="${i ? i.price : 0}" /></div>
+        </div>
+        <div class="grid-form">
+          <div class="field"><label>${esc(tr('i_stock'))}</label><input name="stock" inputmode="numeric" value="${i ? i.stock : 0}" /></div>
+          <div class="field"><label>${esc(tr('i_low'))}</label><input name="low" inputmode="numeric" value="${i ? i.low || 0 : 3}" /></div>
+        </div>
+        <div class="field"><label>${esc(tr('code'))}</label><input name="code" value="${esc(i ? i.code || '' : '')}" /></div>
+      </form></div>
+      ${M.mFoot(`data-doitem="${i ? i.id : ''}"`, tr('save'))}`);
+  }
+  function doItem(id) {
+    const d = db(), f = $('#iform');
+    const nn = (v) => Math.max(0, parseInt(v, 10) || 0);
+    const obj = { name: f.name.value.trim() || '—', cost: nn(f.cost.value), price: nn(f.price.value), stock: nn(f.stock.value), low: nn(f.low.value), code: f.code.value.trim() };
+    if (id) Object.assign(d.items.find((x) => x.id === id), obj);
+    else d.items.push(Object.assign({ id: 'i' + Date.now().toString().slice(-6) }, obj));
+    E.save(); M.closeModal(); toast(tr('saved')); window.SEERA.go('items');
+  }
+
+  /* ================= POS ================= */
+  function viewSell() {
+    const d = db(), st = S();
+    const cart = st.cart || [];
+    const sub = cart.reduce((s, l) => s + l.price * l.qty, 0);
+    const disc = +st.discount || 0;
+    const total = Math.max(0, sub - disc);
+    const q = (st.itemQ || '').toLowerCase();
+    const list = (d.items || []).filter((i) => !q || (i.name || '').toLowerCase().includes(q) || (i.code || '').toLowerCase().includes(q));
+    return `
+      <div class="page-head"><div><h2 class="page-title">${esc(tr('nav_sell'))}</h2>
+        <div class="page-sub">${esc(dtFull(today()))} · ${esc(tr('i_sales_today'))}: ${money((d.invoices || []).filter((i) => i.date === iso(today())).reduce((s, i) => s + i.total, 0))}</div></div></div>
+      <div class="pos">
+        <div class="card pos-items">
+          <div class="toolbar"><label class="search big">${I.search}<input id="iq" value="${esc(st.itemQ)}" placeholder="${esc(tr('i_scan_hint'))}" /></label></div>
+          <div class="pos-grid">${list.length ? list.map((i) => `<button class="pos-tile ${i.stock <= 0 ? 'out' : ''}" data-addcart="${i.id}" ${i.stock <= 0 ? 'disabled' : ''}>
+            <span class="pos-name">${esc(i.name)}</span><span class="pos-price num">${money(i.price)}</span>
+            <span class="pos-stock num">${i.stock} ${esc(tr('i_units'))}</span></button>`).join('') : window.SEERA.emptyBox(tr('noData'), '', 'box')}</div>
+        </div>
+        <div class="card pos-cart">
+          <div class="card-head"><div><h3 class="card-title">${esc(tr('i_cart'))}</h3><div class="card-sub">${cart.length} ${esc(tr('i_item'))}</div></div>
+            <div class="spacer"></div>${cart.length ? `<button class="btn ghost sm" data-clear>${I.x}<span>${esc(tr('reset'))}</span></button>` : ''}</div>
+          <div class="card-body">
+            ${cart.length ? `<div class="cart-list">${cart.map((l, idx) => `<div class="cart-row">
+              <div style="flex:1;min-width:0"><div class="cell-strong">${esc(l.name)}</div><div class="cell-muted num">${money(l.price)} × ${l.qty}</div></div>
+              <div class="qty"><button data-qty="${idx}:-1">−</button><b class="num">${l.qty}</b><button data-qty="${idx}:1">+</button></div>
+              <div class="cell-strong num">${money(l.price * l.qty)}</div></div>`).join('')}</div>`
+        : window.SEERA.emptyBox(tr('i_empty_cart'), '', 'cash')}
+          </div>
+          <div class="cart-foot">
+            <div class="row"><span>${esc(tr('total'))}</span><b class="num">${money(sub)}</b></div>
+            <div class="row"><span>${esc(tr('i_discount'))}</span><input id="disc" inputmode="numeric" value="${disc}" /></div>
+            <div class="row total"><span>${esc(tr('i_total'))}</span><b class="num">${money(total)}</b></div>
+            <button class="btn wide" data-checkout ${cart.length ? '' : 'disabled'}>${I.check}<span>${esc(tr('i_checkout'))}</span></button>
+          </div>
+        </div>
+      </div>`;
+  }
+  function checkout() {
+    const d = db(), st = S();
+    const cart = st.cart || [];
+    if (!cart.length) return;
+    const sub = cart.reduce((s, l) => s + l.price * l.qty, 0);
+    const disc = +st.discount || 0;
+    const total = Math.max(0, sub - disc);
+    M.openModal(`
+      ${M.mHead(tr('i_checkout'), `${cart.length} ${tr('i_item')} — ${money(total)}`)}
+      <div class="modal-body"><form id="coform">
+        <div class="field"><label>${esc(tr('method'))}</label><select name="method">${METHODS.map((k) => `<option value="${k}">${esc(tr('m_' + k))}</option>`).join('')}</select></div>
+        <div class="field"><label>${esc(tr('i_customer'))} (${esc(tr('optional'))})</label><input name="customer" /></div>
+        <div class="field"><label>${esc(tr('amount'))}</label><input name="paid" inputmode="numeric" value="${total}" /><div class="hint">${esc(tr('i_change'))}: <span id="chg">0</span></div></div>
+      </form></div>
+      ${M.mFoot('data-docheckout', tr('confirm'))}`);
+    const paid = $('#coform input[name=paid]');
+    const chg = $('#chg');
+    const upd = () => { chg.textContent = money(Math.max(0, (parseInt(paid.value, 10) || 0) - total)); };
+    paid.oninput = upd; upd();
+  }
+  function doCheckout() {
+    const d = db(), st = S(), f = $('#coform');
+    const cart = st.cart || [];
+    const sub = cart.reduce((s, l) => s + l.price * l.qty, 0);
+    const disc = +st.discount || 0;
+    const total = Math.max(0, sub - disc);
+    const paid = parseInt(f.paid.value, 10) || total;
+    const no = 'INV-' + String(1000 + (d.invoices || []).length + 1);
+    const inv = { id: 'v' + Date.now().toString().slice(-7), no, date: iso(today()), ts: Date.now(), items: cart.map((l) => ({ id: l.id, name: l.name, qty: l.qty, price: l.price })), sub, discount: disc, total, method: f.method.value, customer: f.customer.value.trim(), paid, change: Math.max(0, paid - total) };
+    d.invoices = d.invoices || []; d.invoices.push(inv);
+    cart.forEach((l) => { const it = d.items.find((x) => x.id === l.id); if (it) it.stock = Math.max(0, it.stock - l.qty); });
+    st.cart = []; st.discount = 0;
+    E.log('sale', no + ' ' + total); E.save(); M.closeModal();
+    toast(`${tr('saved')} — ${no} · ${money(total)}`);
+    window.SEERA.go('sell');
+    setTimeout(() => invModal(inv.id), 150);
+  }
+  function viewInvoices() {
+    const d = db();
+    const list = (d.invoices || []).slice().sort((a, b) => (b.ts || 0) - (a.ts || 0));
+    const total = list.reduce((s, i) => s + i.total, 0);
+    return `
+      <div class="page-head"><div><h2 class="page-title">${esc(tr('i_invoices'))}</h2>
+        <div class="page-sub">${list.length} ${esc(tr('i_invoice'))} · ${money(total)}</div></div>
+        <div class="spacer"></div><button class="btn ghost" data-exportcsv="invoices">${I.download}<span>${esc(tr('exportCsv'))}</span></button></div>
+      <div class="card">${list.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('i_invoice'))}</th><th>${esc(tr('date'))}</th><th>${esc(tr('i_customer'))}</th><th>${esc(tr('method'))}</th><th>${esc(tr('total'))}</th><th></th></tr></thead><tbody>
+        ${list.slice(0, 60).map((i) => `<tr><td class="num cell-strong">${esc(i.no)}</td><td class="num">${esc(dtFull(i.date))}</td>
+          <td>${esc(i.customer || '—')}</td><td><span class="pill neutral">${esc(tr('m_' + (i.method || 'cash')))}</span></td>
+          <td class="cell-strong num">${money(i.total)}</td>
+          <td><div class="row-actions"><button class="btn ghost sm mini" data-inv="${i.id}">${I.print}</button></div></td></tr>`).join('')}
+        </tbody></table></div>` : window.SEERA.emptyBox(tr('i_no_invoices'), '', 'receipt')}</div>`;
+  }
+  function invModal(id) {
+    const d = db(), i = (d.invoices || []).find((x) => x.id === id); if (!i) return;
+    M.openModal(`
+      ${M.mHead(tr('i_invoice'))}
+      <div class="modal-body"><div class="receipt" id="receipt">
+        <div class="rc-head"><div><div class="rc-biz">${esc(d.settings.name)}</div><div class="muted">${esc(d.settings.address || '')} · ${esc(d.settings.phone || '')}</div></div>
+          <div class="rc-no num">${esc(i.no)}</div></div>
+        <hr/><div class="row"><span>${esc(tr('date'))}</span><span class="num">${esc(dtFull(i.date))}</span></div>
+        ${i.customer ? `<div class="row"><span>${esc(tr('i_customer'))}</span><span>${esc(i.customer)}</span></div>` : ''}
+        <hr/>
+        <table class="rc-table"><thead><tr><th>${esc(tr('i_item'))}</th><th>${esc(tr('qty'))}</th><th>${esc(tr('amount'))}</th></tr></thead><tbody>
+          ${i.items.map((l) => `<tr><td>${esc(l.name)}</td><td class="num">${l.qty}</td><td class="num">${money(l.price * l.qty)}</td></tr>`).join('')}
+        </tbody></table>
+        <hr/>
+        <div class="row"><span>${esc(tr('total'))}</span><span class="num">${money(i.sub)}</span></div>
+        ${i.discount ? `<div class="row"><span>${esc(tr('i_discount'))}</span><span class="num">−${money(i.discount)}</span></div>` : ''}
+        <div class="row total"><span>${esc(tr('i_total'))}</span><span class="num">${money(i.total)}</span></div>
+        <div class="row"><span>${esc(tr('method'))}</span><span>${esc(tr('m_' + (i.method || 'cash')))}</span></div>
+        <div class="rc-foot muted">${esc(tr('powered'))}</div>
+      </div></div>
+      ${M.mFoot('data-printnow', tr('print'))}`);
+  }
+
+  /* ================= REPORTS ================= */
+  function viewReports() {
+    const d = db(), month = S().month || iso(today()).slice(0, 7);
+    const ms = new Date(month + '-01T00:00:00'), me = E.monthEnd(ms);
+    const rev = revOf(ms, me), exp = E.expensesBetween(ms, me), net = rev - exp;
+    const newM = d.members.filter((m) => String(m.start).slice(0, 7) === month).length;
+    const expired = d.members.filter((m) => String(m.end).slice(0, 7) === month && E.statusOf(m) === 'expired').length;
+    const visits = d.attendance.filter((a) => a.date >= iso(ms) && a.date <= iso(me)).length;
+    const methods = METHODS.map((k) => ({ k, v: V === 'store' ? (d.invoices || []).filter((i) => i.date >= iso(ms) && i.date <= iso(me) && (i.method || 'cash') === k).reduce((s, i) => s + i.total, 0) : d.payments.filter((p) => p.date >= iso(ms) && p.date <= iso(me) && (p.methodKey || 'cash') === k).reduce((s, p) => s + p.amount, 0) })).filter((x) => x.v);
+    const cats = ['rent', 'salary', 'util', 'tools', 'maint', 'marketing', 'other'].map((c) => ({ k: c, v: d.expenses.filter((x) => x.date >= iso(ms) && x.date <= iso(me) && x.category === c).reduce((s, x) => s + x.amount, 0) })).filter((x) => x.v);
+    return `
+      <div class="page-head"><div><h2 class="page-title">${esc(tr('r_title'))}</h2><div class="page-sub">${esc(tr('r_summary'))} — ${esc(month)}</div></div>
+        <div class="spacer"></div><input type="month" id="repMonth" value="${esc(month)}" />
+        <button class="btn ghost" data-exportcsv="report">${I.download}<span>${esc(tr('exportCsv'))}</span></button>
+        <button class="btn" data-printreport>${I.print}<span>${esc(tr('r_print'))}</span></button></div>
+      <div class="kpis k4">
+        ${window.SEERA.kpi(tr('r_revenue'), money(rev), null, null, 'cash')}
+        ${window.SEERA.kpi(tr('r_expenses'), money(exp), null, null, 'wallet')}
+        ${window.SEERA.kpi(tr('r_net'), `<span class="num ${net < 0 ? 'neg' : ''}">${money(net)}</span>`, null, null, 'chart')}
+        ${window.SEERA.kpi(tr('r_new'), String(newM), `${expired} ${tr('r_churn')}`, 'flat', 'users')}
+      </div>
+      <div class="grid-2">
+        ${window.SEERA.card(tr('r_by_method'), `${esc(month)}`, `<div class="table-wrap"><table><thead><tr><th>${esc(tr('method'))}</th><th>${esc(tr('amount'))}</th><th>${esc(tr('count'))}</th></tr></thead><tbody>
+          ${methods.map((x) => `<tr><td>${esc(tr('m_' + x.k))}</td><td class="cell-strong num">${money(x.v)}</td><td class="num cell-muted">${Math.round((x.v / (rev || 1)) * 100)}%</td></tr>`).join('') || `<tr><td colspan="3" class="cell-muted">${esc(tr('noData'))}</td></tr>`}
+          <tr class="sum"><td>${esc(tr('total'))}</td><td class="cell-strong num">${money(rev)}</td><td></td></tr></tbody></table></div>`)}
+        ${window.SEERA.card(tr('r_by_category'), `${esc(month)}`, `<div class="table-wrap"><table><thead><tr><th>${esc(tr('x_category'))}</th><th>${esc(tr('amount'))}</th><th>${esc(tr('count'))}</th></tr></thead><tbody>
+          ${cats.map((x) => `<tr><td>${esc(tr('x_cat_' + x.k))}</td><td class="cell-strong num">${money(x.v)}</td><td class="num cell-muted">${Math.round((x.v / (exp || 1)) * 100)}%</td></tr>`).join('') || `<tr><td colspan="3" class="cell-muted">${esc(tr('noData'))}</td></tr>`}
+          <tr class="sum"><td>${esc(tr('total'))}</td><td class="cell-strong num">${money(exp)}</td><td></td></tr></tbody></table></div>`)}
+      </div>
+      ${window.SEERA.card(tr('r_pnl'), `${esc(month)}`, `<div class="pnl">
+        <div class="row"><span>${esc(tr('r_revenue'))}</span><b class="num">${money(rev)}</b></div>
+        <div class="row"><span>${esc(tr('r_expenses'))}</span><b class="num neg">−${money(exp)}</b></div>
+        <div class="row total"><span>${esc(tr('r_net'))}</span><b class="num ${net < 0 ? 'neg' : 'pos'}">${money(net)}</b></div>
+        <div class="row"><span>${esc(tr('r_attendance'))}</span><b class="num">${visits}</b></div>
+        <div class="row"><span>${esc(tr('r_new'))}</span><b class="num">${newM}</b></div>
+      </div>`)}`;
+  }
+
+  /* ================= SETTINGS ================= */
+  function viewSettings() {
+    const d = db(), s = d.settings;
+    const roles = ['owner', 'manager', 'cashier', 'viewer'];
+    return `
+      <div class="page-head"><div><h2 class="page-title">${esc(tr('s_title'))}</h2><div class="page-sub">${esc(s.name)}</div></div></div>
+      <div class="grid-2">
+        <div class="card"><div class="card-head"><h3 class="card-title">${esc(tr('s_business'))}</h3></div><div class="card-body">
+          <form id="sform">
+            <div class="field"><label>${esc(tr('name'))}</label><input name="name" value="${esc(s.name)}" /></div>
+            <div class="grid-form">
+              <div class="field"><label>${esc(tr('phone'))}</label><input name="phone" value="${esc(s.phone || '')}" /></div>
+              <div class="field"><label>${esc(tr('address'))}</label><input name="address" value="${esc(s.address || '')}" /></div>
+            </div>
+            <button class="btn" type="button" data-savesettings>${I.check}<span>${esc(tr('save'))}</span></button>
+          </form>
+        </div></div>
+        <div class="card"><div class="card-head"><h3 class="card-title">${esc(tr('s_role'))}</h3></div><div class="card-body">
+          <div class="segmented">${roles.map((r) => `<button data-role="${r}" class="${(s.role || 'owner') === r ? 'on' : ''}">${esc(tr('s_role_' + r))}</button>`).join('')}</div>
+          <div class="hint" style="margin-top:10px">${esc(tr('s_role_hint'))}</div>
+          <div class="hr"></div>
+          <div class="cell-muted" style="font-size:12.5px">${esc(tr('s_lang'))}: <b>${E.LANG === 'en' ? 'English' : 'العربية'}</b></div>
+        </div></div>
+      </div>
+      ${window.SEERA.card(tr('s_plans'), '', `<div class="table-wrap"><table><thead><tr><th>${esc(tr('name'))}</th><th>${esc(tr('s_plan_days'))}</th><th>${esc(tr('s_plan_price'))}</th><th>${esc(tr('count'))}</th><th></th></tr></thead><tbody>
+        ${d.plans.map((p) => `<tr><td class="cell-strong">${esc(p.name)}</td><td class="num">${p.days}</td><td class="num">${money(p.price)}</td>
+          <td class="num cell-muted">${d.members.filter((m) => m.planId === p.id).length}</td>
+          <td><div class="row-actions"><button class="btn ghost sm mini" data-plan-del="${p.id}">${I.trash}</button></div></td></tr>`).join('')}
+        </tbody></table></div>
+        <div class="plan-add"><input id="np-name" placeholder="${esc(tr('name'))}" /><input id="np-days" inputmode="numeric" placeholder="${esc(tr('s_plan_days'))}" style="max-width:120px" />
+          <input id="np-price" inputmode="numeric" placeholder="${esc(tr('s_plan_price'))}" style="max-width:120px" />
+          <button class="btn sm" data-plan-add>${I.plus}<span>${esc(tr('s_add_plan'))}</span></button></div>`)}
+      ${window.SEERA.card(tr('s_data'), tr('s_backup_hint'), `<div class="row-wrap">
+        <button class="btn ghost" data-export>${I.download}<span>${esc(tr('s_backup'))}</span></button>
+        <button class="btn ghost" data-import>${I.upload}<span>${esc(tr('s_restore'))}</span></button>
+        <button class="btn ghost" data-undo-import>${I.clock}<span>${esc(tr('s_undo'))}</span></button>
+        <input type="file" id="impFile" accept="application/json" hidden />
+        <span class="cell-muted" style="font-size:12.5px">${esc(tr('s_restore_hint'))}</span>
+      </div>`)}
+      <div class="card danger-zone"><div class="card-head"><div><h3 class="card-title">${esc(tr('s_danger'))}</h3><div class="card-sub">${esc(tr('s_danger_hint'))}</div></div>
+        <div class="spacer"></div><button class="btn danger" data-reset>${I.alert}<span>${esc(tr('s_reset'))}</span></button></div></div>`;
+  }
+
+  /* ================= EXPORT / IMPORT ================= */
+  function exportCSV(kind) {
+    const d = db();
+    let rows = [];
+    if (kind === 'members') {
+      rows = [[tr('name'), tr('phone'), tr('code'), tr('e_col_plan'), tr('e_col_end'), tr('status'), tr('p_debt')]]
+        .concat(window.SEERA_VIEWS.members && [] || []);
+      rows = [[tr('name'), tr('phone'), tr('code'), tr('e_col_plan'), tr('e_col_end'), tr('status'), tr('p_debt')]];
+      (function () {
+        const list = window.SEERA.state;
+        d.members.forEach((m) => rows.push([m.name, m.phone, m.code || '', E.planOf(m).name, m.end, E.statusText(E.statusOf(m)), E.dueOf(m.id)]));
+      })();
+    } else if (kind === 'payments') {
+      rows = [[tr('date'), tr('name'), tr('notes'), tr('method'), tr('p_expected'), tr('amount')]];
+      d.payments.forEach((p) => { const m = d.members.find((x) => x.id === p.memberId); rows.push([p.date, m ? m.name : '', p.kind || '', tr('m_' + (p.methodKey || 'cash')), p.expected || p.amount, p.amount]); });
+    } else if (kind === 'expenses') {
+      rows = [[tr('date'), tr('x_category'), tr('notes'), tr('amount')]];
+      (d.expenses || []).forEach((x) => rows.push([x.date, tr('x_cat_' + x.category), x.note || '', x.amount]));
+    } else if (kind === 'items') {
+      rows = [[tr('i_item'), tr('code'), tr('i_cost'), tr('i_price'), tr('i_stock')]];
+      (d.items || []).forEach((i) => rows.push([i.name, i.code || '', i.cost || 0, i.price, i.stock]));
+    } else if (kind === 'invoices') {
+      rows = [[tr('i_invoice'), tr('date'), tr('i_customer'), tr('method'), tr('total')]];
+      (d.invoices || []).forEach((i) => rows.push([i.no, i.date, i.customer || '', tr('m_' + (i.method || 'cash')), i.total]));
+    } else if (kind === 'attendance') {
+      rows = [[tr('date'), tr('time'), tr('name'), tr('phone')]];
+      d.attendance.slice().sort((a, b) => (a.date < b.date ? 1 : -1)).forEach((a) => { const m = d.members.find((x) => x.id === a.memberId); rows.push([a.date, a.time, m ? m.name : '', m ? m.phone : '']); });
+    } else if (kind === 'report') {
+      const month = window.SEERA.state.month || iso(today()).slice(0, 7);
+      const ms = new Date(month + '-01T00:00:00'), me = E.monthEnd(ms);
+      rows = [[tr('r_title'), month], [tr('r_revenue'), revOf(ms, me)], [tr('r_expenses'), E.expensesBetween(ms, me)], [tr('r_net'), revOf(ms, me) - E.expensesBetween(ms, me)], [tr('r_new'), d.members.filter((m) => String(m.start).slice(0, 7) === month).length]];
+    }
+    E.download(`seera-${kind}-${iso(today())}.csv`, E.csv(rows), 'text/csv;charset=utf-8');
+    toast(tr('exportCsv') + ' ✓');
+  }
+  function doImport(file) {
+    const fr = new FileReader();
+    fr.onload = () => {
+      let obj = null;
+      try { obj = JSON.parse(fr.result); } catch (e) { obj = null; }
+      const okShape = obj && typeof obj === 'object' && Array.isArray(obj.members) && Array.isArray(obj.payments) && obj.settings && typeof obj.settings === 'object';
+      if (!okShape) { toast(tr('s_badfile'), true); return; }   /* nothing is written on a bad file */
+      if (!confirm(tr('s_restore_confirm'))) return;
+      /* keep the current data so a bad import can be undone */
+      try { localStorage.setItem('seera:' + E.KIND + ':pre-import', JSON.stringify(E.db)); } catch (e) {}
+      const next = Object.assign(E.seed(), obj);
+      next.meta = { version: 2, createdAt: (obj.meta && obj.meta.createdAt) || iso(today()), imported: new Date().toISOString() };
+      E.db = next; E.save(next);
+      toast(tr('s_imported'));
+      setTimeout(() => location.reload(), 700);
+    };
+    fr.readAsText(file);
+  }
+
+  Object.assign(window.SEERA_VIEWS, { items: viewItems, sell: viewSell, invoices: viewInvoices, reports: viewReports, settings: viewSettings });
+  Object.assign(window.SEERA_MODALS, { itemModal, doItem, checkout, doCheckout, invModal, exportCSV, doImport });
+})();

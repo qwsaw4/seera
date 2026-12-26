@@ -1,0 +1,189 @@
+/* Seera event binder — one delegated click handler for every data-* action, plus per-view inputs. */
+(function () {
+  const E = window.SeeraEngine;
+  const { $, $$, esc, toast, tr, iso, today, money } = E;
+  const db = () => E.db;
+  const S = () => window.SEERA.state;
+  const M = () => window.SEERA_MODALS;
+  const ACTIONS = [
+    ['data-go', (v) => window.SEERA.go(v)],
+    ['data-act', (v) => (v === 'add' ? M().memberModal(null) : v === 'sell' ? window.SEERA.go('sell') : null)],
+    ['data-edit', (v) => M().memberModal(v)],
+    ['data-renew', (v) => M().renewModal(v)],
+    ['data-freeze', (v) => M().freezeModal(v)],
+    ['data-card', (v) => M().cardModal(v)],
+    ['data-del', (v) => {
+      if (!E.can('delete')) return toast(tr('s_role_hint'), true);
+      const m = db().members.find((x) => x.id === v); if (!m) return;
+      if (!confirm(tr('confirmDelete') + ' — ' + m.name)) return;
+      db().members = db().members.filter((x) => x.id !== v);
+      db().payments = db().payments.filter((p) => p.memberId !== v);
+      db().attendance = db().attendance.filter((a) => a.memberId !== v);
+      E.log('delete', m.name); E.save(); toast(tr('deleted')); window.SEERA.go(window.SEERA.view);
+    }],
+    ['data-checkin', (v) => M().checkin(v)],
+    ['data-collect', (v) => M().payModal(v)],
+    ['data-print', (v) => M().receiptModal(v)],
+    ['data-void', (v) => {
+      const p = db().payments.find((x) => x.id === v); if (!p) return;
+      if (!confirm(tr('confirmDelete'))) return;
+      p.void = true; E.log('void', p.id); E.save(); toast(tr('deleted')); window.SEERA.go('payments');
+    }],
+    ['data-pay-add', () => M().payModal(null)],
+    ['data-paytab', (v) => { S().payTab = v; window.SEERA.render(); }],
+    ['data-pay', (v) => { S().payMethod = v; window.SEERA.render(); }],
+    ['data-filter', (v) => { S().filter = v; S().page = 1; window.SEERA.render(); }],
+    ['data-sort', (v) => { S().sort = v; window.SEERA.render(); }],
+    ['data-page', (v) => { const p = +v; if (p > 0) { S().page = p; window.SEERA.render(); } }],
+    ['data-exportcsv', (v) => M().exportCSV(v)],
+    ['data-exp-add', () => M().expModal()],
+    ['data-xdel', (v) => {
+      if (!confirm(tr('confirmDelete'))) return;
+      db().expenses = db().expenses.filter((x) => x.id !== v); E.save(); toast(tr('deleted')); window.SEERA.go('expenses');
+    }],
+    ['data-cat', (v) => { S().cat = v; window.SEERA.render(); }],
+    ['data-cls-add', () => M().clsModal()],
+    ['data-clsday', (v) => { S().clsDay = +v; window.SEERA.render(); }],
+    ['data-book', (v) => M().bookModal(v)],
+    ['data-clsdel', (v) => { db().classes = db().classes.filter((c) => c.id !== v); E.save(); toast(tr('deleted')); window.SEERA.go('classes'); }],
+    ['data-tr-add', () => M().trModal(null)],
+    ['data-tr-edit', (v) => M().trModal(v)],
+    ['data-tr-del', (v) => { db().trainers = db().trainers.filter((t) => t.id !== v); E.save(); toast(tr('deleted')); window.SEERA.go('trainers'); }],
+    ['data-ap-add', () => M().apModal()],
+    ['data-apday', (v) => { S().apptDate = v; window.SEERA.render(); }],
+    ['data-apdone', (v) => {
+      const a = db().classes.find((x) => x.id === v); if (!a) return;
+      a.done = true;
+      db().payments.push({ id: 'p' + Date.now().toString().slice(-7), memberId: a.patientId, amount: a.price || 0, expected: a.price || 0, method: 'cash', methodKey: 'cash', date: iso(today()), kind: a.name || tr('kindService') });
+      E.save(); toast(tr('saved')); window.SEERA.go('appointments');
+    }],
+    ['data-apdel', (v) => { if (!confirm(tr('confirmDelete'))) return; db().classes = db().classes.filter((c) => c.id !== v); E.save(); toast(tr('deleted')); window.SEERA.go('appointments'); }],
+    ['data-item-add', () => M().itemModal(null)],
+    ['data-item-edit', (v) => M().itemModal(v)],
+    ['data-item-del', (v) => { db().items = db().items.filter((i) => i.id !== v); E.save(); toast(tr('deleted')); window.SEERA.go('items'); }],
+    ['data-addcart', (v) => {
+      const it = db().items.find((i) => i.id === v); if (!it) return;
+      const cart = S().cart, line = cart.find((l) => l.id === v);
+      if (line) { if (line.qty < it.stock) line.qty++; } else cart.push({ id: v, name: it.name, price: it.price, qty: 1 });
+      window.SEERA.render();
+    }],
+    ['data-clear', () => { S().cart = []; S().discount = 0; window.SEERA.render(); }],
+    ['data-checkout', () => M().checkout()],
+    ['data-inv', (v) => M().invModal(v)],
+    ['data-savesettings', () => {
+      const f = $('#sform');
+      db().settings.name = f.name.value.trim() || db().settings.name;
+      db().settings.phone = f.phone.value.trim(); db().settings.address = f.address.value.trim();
+      E.save(); toast(tr('s_saved'));
+      const bn = document.querySelector('.brand-name'); if (bn) bn.textContent = db().settings.name;
+    }],
+    ['data-role', (v) => { db().settings.role = v; E.save(); toast(tr('saved')); window.SEERA.go('settings'); }],
+    ['data-plan-add', () => {
+      const n = $('#np-name'), pr = $('#np-price'), dy = $('#np-days');
+      if (!n || !n.value.trim()) return toast(tr('required'), true);
+      db().plans.push({ id: 'p' + Date.now().toString().slice(-5), name: n.value.trim(), price: parseInt(pr.value, 10) || 0, days: parseInt(dy.value, 10) || 30 });
+      E.save(); toast(tr('added')); window.SEERA.go(window.SEERA.view);
+    }],
+    ['data-plan-del', (v) => {
+      if (db().plans.length <= 1) return toast(tr('required'), true);
+      const used = db().members.filter((m) => m.planId === v).length;
+      if (used) return toast(tr('s_plan_used') + ' (' + used + ')', true);
+      if (!confirm(tr('confirmDelete'))) return;
+      db().plans = db().plans.filter((p) => p.id !== v); E.save(); toast(tr('deleted')); window.SEERA.go(window.SEERA.view);
+    }],
+    ['data-undo-import', () => {
+      const raw = localStorage.getItem('seera:' + E.KIND + ':pre-import');
+      if (!raw) return toast(tr('none'), true);
+      localStorage.setItem('seera:' + E.KIND + ':v2', raw);
+      location.reload();
+    }],
+    ['data-export', () => {
+      E.download('seera-backup-' + iso(today()) + '.json', JSON.stringify(db(), null, 2));
+      toast(tr('s_backup') + ' ✓');
+    }],
+    ['data-import', () => { const f = $('#impFile'); if (f) f.click(); }],
+    ['data-reset', () => {
+      if (!confirm(tr('s_danger_hint'))) return;
+      localStorage.removeItem('seera:' + E.KIND + ':v2');
+      location.reload();
+    }],
+    ['data-billtab', (v) => { S().billTab = v; window.SEERA.render(); }],
+    ['data-bill-run', () => {
+      const list = M().dueList(14);
+      toast(tr('b_generate') + ': ' + list.length + ' ' + tr('b_due'), !list.length);
+    }],
+    ['data-lead-add', () => M().leadModal(null)],
+    ['data-lead-edit', (v) => M().leadModal(v)],
+    ['data-lead-join', (v) => { const l = db().leads.find((x) => x.id === v); if (!l) return; l.stage = 'joined'; E.save(); M().memberModal(null); toast(tr('l_convert') + ': ' + l.name); }],
+    ['data-contract', (v) => M().contractModal(v)],
+    ['data-planchange', (v) => M().planChangeModal(v)],
+    ['data-msg', (v) => M().msgModal(v)],
+    ['data-ctprint', () => window.print()],
+    ['data-copymsg', (v) => {
+      const t = document.getElementById('mtext');
+      if (!t) return;
+      navigator.clipboard ? navigator.clipboard.writeText(t.value).then(() => toast(tr('msg_copy') + ' ✓')) : (t.select(), document.execCommand('copy'), toast(tr('msg_copy') + ' ✓'));
+      const m = db().members.find((x) => x.id === v);
+      if (m) { db().messages = db().messages || []; db().messages.push({ ts: new Date().toISOString(), memberId: v, text: t.value }); E.save(); }
+    }],
+    ['data-printnow', () => window.print()],
+    ['data-cardprint', () => window.print()],
+    ['data-printreport', () => window.print()]
+  ];
+
+  let wired = false;
+  function wireGlobal() {
+    if (wired) return; wired = true;
+    document.addEventListener('click', (e) => {
+      if (e.target.closest('[data-close]') || e.target.id === 'overlay') { M().closeModal(); return; }
+      for (const [attr, fn] of ACTIONS) {
+        const t = e.target.closest('[' + attr + ']');
+        if (t && fn) { e.preventDefault(); fn(t.getAttribute(attr), t); return; }
+      }
+      const sub = (attr, fn) => { const t = e.target.closest('[' + attr + ']'); if (t) { e.preventDefault(); fn(t.getAttribute(attr)); return true; } return false; };
+      if (sub('data-save', (v) => M().saveMember(v || null))) return;
+      if (sub('data-dorenew', (v) => M().doRenew(v))) return;
+      if (sub('data-dofreeze', (v) => M().doFreeze(v))) return;
+      if (sub('data-dopay', (v) => M().doPay(v || null))) return;
+      if (sub('data-dotr', (v) => M().doTr(v || null))) return;
+      if (sub('data-doitem', (v) => M().doItem(v || null))) return;
+      if (sub('data-dobook', (v) => M().doBook(v))) return;
+      if (sub('data-doexp', () => M().doExp())) return;
+      if (sub('data-docls', () => M().doCls())) return;
+      if (sub('data-doap', () => M().doAp())) return;
+      if (sub('data-docheckout', () => M().doCheckout())) return;
+      if (sub('data-dolead', (v) => M().doLead(v || null))) return;
+      if (sub('data-dosign', (v) => M().doSign(v))) return;
+      if (sub('data-dopc', (v) => M().doPlanChange(v))) return;
+      if (sub('data-roster', (v) => M().rosterModal(v))) return;
+      if (sub('data-promote', (v) => M().doPromote(v))) return;
+      const q = e.target.closest('[data-qty]');
+      if (q) {
+        const [idx, d] = q.getAttribute('data-qty').split(':').map(Number);
+        const line = S().cart[idx]; if (!line) return;
+        const it = db().items.find((i) => i.id === line.id);
+        line.qty += d;
+        if (it && line.qty > it.stock) line.qty = it.stock;
+        if (line.qty <= 0) S().cart.splice(idx, 1);
+        window.SEERA.render();
+      }
+    });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') M().closeModal(); });
+  }
+
+  function bindInputs() {
+    const keepFocus = (el, fn) => {
+      if (!el) return;
+      el.oninput = () => { const pos = el.selectionStart; fn(el.value); window.SEERA.render(); const n = $('#' + el.id); if (n) { n.focus(); n.setSelectionRange(pos, pos); } };
+    };
+    keepFocus($('#mq'), (v) => { S().q = v; S().page = 1; });
+    keepFocus($('#ciq'), (v) => { S().ciQ = v; });
+    keepFocus($('#iq'), (v) => { S().itemQ = v; });
+    const pm = $('#payMonth'); if (pm) pm.onchange = () => { S().payMonth = pm.value; window.SEERA.render(); };
+    const rm = $('#repMonth'); if (rm) rm.onchange = () => { S().month = rm.value; window.SEERA.render(); };
+    const disc = $('#disc'); if (disc) disc.oninput = () => { S().discount = parseInt(disc.value, 10) || 0; window.SEERA.render(); };
+    const imp = $('#impFile'); if (imp) imp.onchange = () => { if (imp.files[0]) M().doImport(imp.files[0]); };
+  }
+
+  window.SEERA_BIND = function () { wireGlobal(); bindInputs(); };
+})();

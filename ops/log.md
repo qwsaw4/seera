@@ -71,3 +71,21 @@ The onboarding "Review your new profile" screen would not let Continue through. 
 - Still missing: profile picture. The camera opens the OS file chooser and the hidden input[type=file] (accept image/png,image/jpeg) is not exposed to the accessibility tree, so upload-file has no ref to target. Avatar image ready at gig-img/avatar-seera.png (teal "S" monogram, 512x512).
 - Country still shows United States; no way to change it on this screen.
 - Account email is still abdullahm1140@tempe-mail.online; the move to abdelrahman086r@gmail.com waits on onboarding finishing.
+
+## 26 Dec 2026 (build team)
+- Rebuilt the app engine as v2/v3: shared engine.css + engine.js + ui.js + views1-4 + bind.js + qr.js,
+  one codebase for gym / clinic / store and for Arabic + English (assets/i18n.js holds both dictionaries).
+- New in the product: partial payments and debts with aging buckets, freeze with automatic end-date shift,
+  plan change with pro-rated credit and standing discounts, family/group codes, contracts with a drawn
+  signature and a printable agreement, leads pipeline (new → contacted → trial → joined → lost),
+  class waitlists with promotion, trainer pay (monthly or per session), expenses by category,
+  reports with P&L and CSV export, four staff roles, validated backup import with undo, member ID cards.
+- QR check-in: every member gets a QR on their card (vendored MIT qrcode-generator, works offline),
+  a scanner view using the camera + BarcodeDetector, and a typed-code fallback. Verified the generated
+  symbol decodes back to the member code with OpenCV's QR decoder.
+- Cairo + Inter fonts are now bundled locally, so the app renders identically with no network.
+- Fixed from the test team's list: bad-file import no longer writes anything (plus an undo), destructive
+  actions confirm, new members no longer record money that was not taken, negative quantities rejected,
+  plan deletion blocked while members use it, local-date parsing so day counts never drift,
+  hamza-insensitive search, month labels instead of raw 2026-12, renewal shows the new end date and balance.
+- Delivery kit added: what a buyer gets, customisation checklist, setup guide, training sheet, handover messages.

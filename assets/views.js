@@ -1,356 +1,462 @@
+/* Seera views: members, attendance, payments, classes, trainers, appointments, items, POS,
+   invoices, expenses, reports, settings. One file, vertical-aware. */
 (function () {
   const E = window.SeeraEngine;
-  const { $, $$, esc, money, dt, dtFull, iso, today, addDays, dayDiff, initials, I, toast, planOf, statusOf, STATUS, L, APP } = E;
-  const db = E.db;
+  const { $, $$, esc, money, num, dt, dtFull, wd, wdLong, mon, iso, today, addDays, dayDiff, initials, I, toast, tr, WEEK } = E;
+  const V = E.VERT;
+  const db = () => E.db;
   const S = () => window.SEERA.state;
-  const T = () => window.SEERA.T;
-  const emptyBox = (t, s) => window.SEERA.emptyBox(t, s);
+  const ENT = () => (V === 'clinic' ? tr('nav_patients') : V === 'store' ? tr('nav_customers') : tr('nav_members'));
+  const METHODS = ['cash', 'wallet', 'instapay', 'card'];
 
-  /* ---------- modal ---------- */
-  function openModal(html) {
+  /* ---------- modal plumbing ---------- */
+  function openModal(html, wide) {
     const ov = $('#overlay'), mo = $('#modal');
+    mo.className = 'modal' + (wide ? ' wide' : '');
     mo.innerHTML = html;
     ov.classList.add('open');
-    const first = mo.querySelector('input,select,textarea');
-    if (first) setTimeout(() => first.focus(), 60);
+    const first = mo.querySelector('input:not([type=hidden]),select,textarea');
+    if (first) setTimeout(() => first.focus(), 70);
   }
-  function closeModal() { $('#overlay').classList.remove('open'); }
-  $('#overlay') && null;
+  const closeModal = () => $('#overlay').classList.remove('open');
+  const mHead = (title, sub) => `<div class="modal-head"><div><h3>${esc(title)}</h3>${sub ? `<div class="card-sub">${esc(sub)}</div>` : ''}</div><button class="x-btn" data-close>${I.x}</button></div>`;
+  const mFoot = (primary, label, extra) => `<div class="modal-foot">${extra || ''}<button class="btn" ${primary}>${I.check}<span>${esc(label)}</span></button><button class="btn ghost" data-close>${esc(tr('cancel'))}</button></div>`;
 
-  /* ---------- members ---------- */
+  function readPhoto(file, cb) {
+    const fr = new FileReader();
+    fr.onload = () => {
+      const img = new Image();
+      img.onload = () => {
+        const c = document.createElement('canvas'), s = 200 / Math.max(img.width, img.height);
+        c.width = Math.round(img.width * s); c.height = Math.round(img.height * s);
+        c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+        cb(c.toDataURL('image/jpeg', 0.82));
+      };
+      img.src = fr.result;
+    };
+    fr.readAsDataURL(file);
+  }
+
+  /* ================= MEMBERS / PATIENTS ================= */
   function filtered() {
-    const st = S();
-    let rows = db.members.slice();
-    if (st.q.trim()) {
-      const q = st.q.trim().toLowerCase();
-      rows = rows.filter((m) => (m.name || '').toLowerCase().includes(q) || (m.phone || '').includes(q));
-    }
-    if (st.filter === 'active') rows = rows.filter((m) => ['active', 'expiring'].includes(statusOf(m)));
-    else if (st.filter === 'expiring') rows = rows.filter((m) => statusOf(m) === 'expiring');
-    else if (st.filter === 'expired') rows = rows.filter((m) => statusOf(m) === 'expired');
-    if (st.sort === 'name') rows.sort((a, b) => a.name.localeCompare(b.name, 'ar'));
+    const st = S(), d = db();
+    let rows = d.members.slice();
+    const q = E.norm(st.q);
+    if (q) rows = rows.filter((m) => E.norm(m.name).includes(q) || String(m.phone || '').includes(q) || E.norm(m.code).includes(q));
+    if (st.filter === 'active') rows = rows.filter((m) => ['active', 'expiring'].includes(E.statusOf(m)));
+    else if (st.filter === 'expiring') rows = rows.filter((m) => E.statusOf(m) === 'expiring');
+    else if (st.filter === 'expired') rows = rows.filter((m) => E.statusOf(m) === 'expired');
+    else if (st.filter === 'stopped') rows = rows.filter((m) => E.statusOf(m) === 'stopped');
+    else if (st.filter === 'debt') rows = rows.filter((m) => E.dueOf(m.id) > 0);
+    if (st.sort === 'name') rows.sort((a, b) => String(a.name).localeCompare(String(b.name)));
+    else if (st.sort === 'balance') rows.sort((a, b) => E.dueOf(b.id) - E.dueOf(a.id));
     else rows.sort((a, b) => {
-      const sa = statusOf(a) === 'expired' ? 1 : 0, sb = statusOf(b) === 'expired' ? 1 : 0;
-      if (sa !== sb) return sa - sb;
-      return sa ? (new Date(b.end) - new Date(a.end)) : (new Date(a.end) - new Date(b.end));
+      const ea = E.statusOf(a) === 'expired' ? 1 : 0, eb = E.statusOf(b) === 'expired' ? 1 : 0;
+      if (ea !== eb) return ea - eb;
+      return ea ? new Date(b.end) - new Date(a.end) : new Date(a.end) - new Date(b.end);
     });
     return rows;
   }
 
   function viewMembers() {
-    const st = S(), T2 = T();
-    const rows = filtered();
+    const st = S(), rows = filtered();
     const pages = Math.max(1, Math.ceil(rows.length / st.per));
     st.page = Math.min(st.page, pages);
     const slice = rows.slice((st.page - 1) * st.per, st.page * st.per);
+    const filters = [['all', tr('all')], ['active', tr('status_active')], ['expiring', tr('status_expiring')], ['expired', tr('status_expired')], ['stopped', tr('status_stopped')], ['debt', tr('p_debt')]];
     return `
       <div class="page-head">
-        <div><h2 class="page-title">${T2.entities}</h2><div class="page-sub">${rows.length} ${T2.entity} · ${db.members.filter((m) => statusOf(m) === 'expiring').length} قرب ينتهي</div></div>
+        <div><h2 class="page-title">${esc(ENT())}</h2>
+          <div class="page-sub">${rows.length} ${esc(ENT())} · ${E.expiringCount()} ${esc(tr('status_expiring'))} · ${E.debtors().length} ${esc(tr('p_debtors'))}</div></div>
         <div class="spacer"></div>
-        <button class="btn" data-act="add">${I.plus}<span>إضافة ${T2.entity}</span></button>
+        <button class="btn ghost" data-exportcsv="members">${I.download}<span>${esc(tr('exportCsv'))}</span></button>
+        <button class="btn" data-act="add">${I.plus}<span>${esc(tr('e_new'))} ${esc(ENT())}</span></button>
       </div>
       <div class="card">
         <div class="toolbar">
-          <label class="search">${I.search}<input id="mq" value="${esc(st.q)}" placeholder="ابحث بالاسم أو التليفون" /></label>
-          <div class="segmented" id="mfilter">
-            ${[['all', 'الكل'], ['active', 'نشط'], ['expiring', 'قرب ينتهي'], ['expired', 'منتهي']].map(([k, v]) => `<button data-filter="${k}" class="${st.filter === k ? 'on' : ''}">${v}</button>`).join('')}
-          </div>
+          <label class="search">${I.search}<input id="mq" value="${esc(st.q)}" placeholder="${esc(tr('e_search_ph'))}" /></label>
+          <div class="segmented" id="mfilter">${filters.map(([k, v]) => `<button data-filter="${k}" class="${st.filter === k ? 'on' : ''}">${esc(v)}</button>`).join('')}</div>
           <div class="spacer"></div>
-          <button class="btn ghost sm" data-sort="${st.sort === 'end' ? 'name' : 'end'}">${I.clock}<span>ترتيب: ${st.sort === 'end' ? 'الأقرب انتهاء' : 'الاسم'}</span></button>
+          <button class="btn ghost sm" data-sort="${st.sort === 'end' ? 'name' : st.sort === 'name' ? 'balance' : 'end'}">${I.filter}<span>${esc(tr('sortBy'))}: ${esc(st.sort === 'end' ? tr('e_col_end') : st.sort === 'name' ? tr('name') : tr('p_debt'))}</span></button>
         </div>
         ${slice.length ? `<div class="table-wrap"><table>
-          <thead><tr><th>${T2.entity}</th><th>${T2.plan}</th><th>ينتهي</th><th>الحالة</th><th>ملاحظات</th><th></th></tr></thead>
+          <thead><tr><th>${esc(tr('name'))}</th><th>${esc(tr('code'))}</th><th>${esc(tr('e_col_plan'))}</th><th>${esc(tr('e_col_end'))}</th><th>${esc(tr('status'))}</th><th>${esc(tr('p_debt'))}</th><th></th></tr></thead>
           <tbody>${slice.map((m) => {
-            const s = statusOf(m), left = dayDiff(today(), new Date(m.end));
+            const s = E.statusOf(m), left = dayDiff(today(), new Date(m.end)), due = E.dueOf(m.id);
             return `<tr>
-              <td><div class="person"><div class="avatar">${esc(initials(m.name))}</div>
-                <div><div class="cell-strong">${esc(m.name)}</div><div class="cell-muted num">${esc(m.phone)}</div></div></div></td>
-              <td><div class="cell-strong">${esc(planOf(m).name)}</div><div class="cell-muted num">${money(planOf(m).price)}</div></td>
-              <td class="num">${esc(dt(m.end))}<div class="cell-muted">${left < 0 ? 'متأخر ' + Math.abs(left) + ' يوم' : 'باقي ' + left + ' يوم'}</div></td>
-              <td><span class="pill ${STATUS[s].cls}"><i></i>${STATUS[s].text}</span></td>
-              <td class="cell-muted">${esc(m.notes || '—')}</td>
+              <td>${window.SEERA.person(m.name, m.phone, m.photo)}</td>
+              <td class="num cell-muted">${esc(m.code || '')}</td>
+              <td><div class="cell-strong">${esc(E.planOf(m).name)}</div><div class="cell-muted num">${money(E.planOf(m).price)}</div></td>
+              <td class="num">${esc(dt(m.end))}<div class="cell-muted">${left < 0 ? `${Math.abs(left)} ${esc(tr('late_days'))}` : `${left} ${esc(tr('left_days'))}`}</div></td>
+              <td>${window.SEERA.pill(s)}</td>
+              <td class="num ${due ? 'neg cell-strong' : 'cell-muted'}">${due ? money(due) : '—'}</td>
               <td><div class="row-actions">
-                <button class="btn sm mini" data-renew="${m.id}">${T2.renew}</button>
-                <button class="btn ghost sm mini" data-edit="${m.id}" aria-label="تعديل">${I.edit}</button>
+                <button class="btn sm mini" data-renew="${m.id}">${esc(tr('e_renew'))}</button>
+                <button class="btn ghost sm mini" data-card="${m.id}" title="${esc(tr('e_card'))}">${I.card}</button>
+                <button class="btn ghost sm mini" data-freeze="${m.id}" title="${esc(tr('e_freeze'))}">${I.pause}</button>
+                <button class="btn ghost sm mini" data-contract="${m.id}" title="${esc(tr('ct_title'))}">${I.lock}</button>
+                <button class="btn ghost sm mini" data-planchange="${m.id}" title="${esc(tr('pc_title'))}">${I.up}</button>
+                <button class="btn ghost sm mini" data-msg="${m.id}" title="${esc(tr('msg_title'))}">${I.bell}</button>
+                <button class="btn ghost sm mini" data-edit="${m.id}" title="${esc(tr('edit'))}">${I.edit}</button>
+                <button class="btn ghost sm mini danger" data-del="${m.id}" title="${esc(tr('delete'))}">${I.trash}</button>
               </div></td></tr>`;
           }).join('')}</tbody></table></div>
-          <div class="pager"><span>عرض ${(st.page - 1) * st.per + 1}–${Math.min(rows.length, st.page * st.per)} من ${rows.length}</span><div class="spacer"></div>
-            <button class="btn ghost sm" data-page="${st.page - 1}" ${st.page === 1 ? 'disabled style="opacity:.45"' : ''}>السابق</button>
-            <span>${st.page} / ${pages}</span>
-            <button class="btn ghost sm" data-page="${st.page + 1}" ${st.page === pages ? 'disabled style="opacity:.45"' : ''}>التالي</button>
+          <div class="pager"><span>${(st.page - 1) * st.per + 1}–${Math.min(rows.length, st.page * st.per)} ${esc(tr('of'))} ${rows.length}</span><div class="spacer"></div>
+            <button class="btn ghost sm" data-page="${st.page - 1}" ${st.page === 1 ? 'disabled' : ''}>${esc(tr('prev'))}</button>
+            <span class="num">${st.page} / ${pages}</span>
+            <button class="btn ghost sm" data-page="${st.page + 1}" ${st.page === pages ? 'disabled' : ''}>${esc(tr('next'))}</button>
           </div>`
-        : emptyBox('مفيش نتائج', 'جرّب تغيّر البحث أو الفلتر، أو أضف ' + T2.entity + ' جديد.')}
+        : window.SEERA.emptyBox(tr('e_no_results'), tr('e_no_results_sub'), 'users')}
       </div>`;
   }
 
-  /* ---------- member form ---------- */
   function memberModal(id) {
-    const m = id ? db.members.find((x) => x.id === id) : null;
-    const T2 = T();
+    const d = db(), m = id ? d.members.find((x) => x.id === id) : null;
     openModal(`
-      <div class="modal-head"><h3>${m ? 'تعديل بيانات ' + T2.entity : 'إضافة ' + T2.entity + ' جديد'}</h3><button class="x-btn" data-close>${I.x}</button></div>
-      <div class="modal-body">
-        <form id="mform" novalidate>
-          <div class="field" id="f-name"><label>الاسم بالكامل</label><input name="name" value="${esc(m ? m.name : '')}" placeholder="مثال: أحمد سيد" /><div class="err">اكتب الاسم (٣ حروف على الأقل)</div></div>
-          <div class="grid-form">
-            <div class="field" id="f-phone"><label>رقم التليفون</label><input name="phone" inputmode="numeric" value="${esc(m ? m.phone : '')}" placeholder="01xxxxxxxxx" /><div class="err">رقم مصري من ١١ رقم يبدأ بـ 01</div></div>
-            <div class="field"><label>${T2.plan}</label><select name="planId">${db.plans.map((p) => `<option value="${p.id}" ${m && m.planId === p.id ? 'selected' : ''}>${esc(p.name)} — ${money(p.price)}</option>`).join('')}</select></div>
+      ${mHead(m ? `${tr('e_edit')} — ${m.name}` : `${tr('e_new')} ${ENT()}`)}
+      <div class="modal-body"><form id="mform" novalidate>
+        <div class="grid-form">
+          <div class="field" id="f-name"><label>${esc(tr('f_name'))}</label><input name="name" value="${esc(m ? m.name : '')}" /><div class="err">${esc(tr('valid_name'))}</div></div>
+          <div class="field" id="f-phone"><label>${esc(tr('f_phone'))}</label><input name="phone" inputmode="numeric" value="${esc(m ? m.phone : '')}" placeholder="01xxxxxxxxx" /><div class="err">${esc(tr('valid_phone'))}</div></div>
+        </div>
+        <div class="grid-form">
+          <div class="field"><label>${esc(tr('f_plan'))}</label><select name="planId">${d.plans.map((p) => `<option value="${p.id}" ${m && m.planId === p.id ? 'selected' : ''}>${esc(p.name)} — ${money(p.price)}</option>`).join('')}</select></div>
+          <div class="field"><label>${esc(tr('f_start'))}</label><input type="date" name="start" value="${esc(m ? m.start : iso(today()))}" /></div>
+        </div>
+        ${m ? '' : `<div class="grid-form">
+          <div class="field"><label>${esc(tr('pay_amount'))}</label><input name="paid" inputmode="numeric" value="0" /><div class="hint">${esc(tr('pay_first_hint'))}</div></div>
+          <div class="field"><label>${esc(tr('method'))}</label><select name="method">${METHODS.map((k) => `<option value="${k}">${esc(tr('m_' + k))}</option>`).join('')}</select></div>
+        </div>`}
+        <div class="grid-form">
+          <div class="field"><label>${esc(tr('f_code'))}</label><input name="code" value="${esc(m ? m.code || '' : '')}" /></div>
+          <div class="field"><label>${esc(tr('f_photo'))}</label>
+            <div class="photo-row"><div class="avatar lg" id="phPrev">${m && m.photo ? `<img src="${m.photo}" alt="">` : esc(initials(m ? m.name : '?'))}</div>
+            <input type="file" name="photo" accept="image/*" /><input type="hidden" name="photoData" value="${esc(m && m.photo ? m.photo : '')}" /></div>
           </div>
-          <div class="grid-form">
-            <div class="field"><label>تاريخ البداية</label><input type="date" name="start" value="${esc(m ? m.start : iso(today()))}" /></div>
-            <div class="field"><label>ملاحظات (اختياري)</label><input name="notes" value="${esc(m ? m.notes || '' : '')}" placeholder="إصابة، هدف، أي حاجة" /></div>
-          </div>
-        </form>
-      </div>
-      <div class="modal-foot"><button class="btn" data-save="${m ? m.id : ''}">${I.check}<span>${m ? 'حفظ التعديلات' : 'إضافة'}</span></button><button class="btn ghost" data-close>إلغاء</button></div>`);
+        </div>
+        <div class="field"><label>${esc(tr('f_notes'))}</label><input name="notes" value="${esc(m ? m.notes || '' : '')}" /></div>
+      </form></div>
+      ${mFoot(`data-save="${m ? m.id : ''}"`, m ? tr('save') : tr('add'))}`);
+    const pf = $('#mform input[name=photo]');
+    if (pf) pf.onchange = () => { const f = pf.files[0]; if (!f) return; readPhoto(f, (url) => { $('#mform input[name=photoData]').value = url; $('#phPrev').innerHTML = `<img src="${url}" alt="">`; }); };
   }
 
   function saveMember(id) {
-    const f = $('#mform');
-    const name = f.name.value.trim(), phone = f.phone.value.trim(), planId = f.planId.value, start = f.start.value || iso(today());
-    const okName = name.length >= 3, okPhone = /^01\d{9}$/.test(phone);
+    const d = db(), f = $('#mform');
+    const name = f.name.value.trim(), phone = f.phone.value.trim();
+    const okName = name.length >= 3, okPhone = /^01\d{9}$/.test(phone) || /^\+?\d{9,15}$/.test(phone);
     $('#f-name').classList.toggle('invalid', !okName);
     $('#f-phone').classList.toggle('invalid', !okPhone);
-    if (!okName || !okPhone) { toast('راجع البيانات المطلوبة', true); return; }
-    const plan = db.plans.find((p) => p.id === planId) || db.plans[0];
+    if (!okName || !okPhone) { toast(tr('required') + ': ' + (!okName ? tr('f_name') : tr('f_phone')), true); return; }
+    const plan = d.plans.find((p) => p.id === f.planId.value) || d.plans[0];
+    const start = f.start.value || iso(today());
     const end = iso(addDays(new Date(start), plan.days));
+    const code = f.code.value.trim() || ((E.APP.codePrefix || 'GM') + '-' + (1040 + d.members.length));
+    const photo = f.photoData.value || '';
     if (id) {
-      const m = db.members.find((x) => x.id === id);
-      Object.assign(m, { name, phone, planId, start, end, notes: f.notes.value.trim() });
-      toast('تم حفظ التعديلات');
+      const m = d.members.find((x) => x.id === id);
+      Object.assign(m, { name, phone, planId: plan.id, start, end, notes: f.notes.value.trim(), code, photo });
+      E.log('edit', name); toast(tr('e_saved'));
     } else {
-      const nid = 'm' + Date.now().toString().slice(-6);
-      db.members.push({ id: nid, name, phone, planId, start, end, notes: f.notes.value.trim(), active: true });
-      db.payments.push({ id: 'p' + Date.now().toString().slice(-6), memberId: nid, amount: plan.price, method: 'كاش', date: iso(today()), kind: 'اشتراك ' + plan.name });
-      toast('تمت إضافة ' + name + ' وتسجيل أول دفعة');
+      const nid = 'm' + Date.now().toString().slice(-7);
+      const paid = parseInt(String(f.paid.value).replace(/[^\d]/g, ''), 10) || 0;
+      d.members.push({ id: nid, name, phone, planId: plan.id, start, end, notes: f.notes.value.trim(), code, photo, active: true, frozen: [] });
+      if (paid > 0) d.payments.push({ id: 'p' + Date.now().toString().slice(-7), memberId: nid, amount: Math.min(paid, E.priceFor({ planId: plan.id })), expected: E.priceFor({ planId: plan.id }), method: f.method.value, methodKey: f.method.value, date: iso(today()), kind: tr('kindSub') + ' ' + plan.name });
+      else d.payments.push({ id: 'p' + Date.now().toString().slice(-7), memberId: nid, amount: 0, expected: E.priceFor({ planId: plan.id }), method: f.method.value, methodKey: f.method.value, date: iso(today()), kind: tr('kindSub') + ' ' + plan.name });
+      E.log('add', name); toast(tr('e_added'));
     }
-    E.save(); closeModal(); window.SEERA.render(); window.SEERA.go(window.SEERA.view);
+    E.save(); closeModal(); window.SEERA.go(window.SEERA.view);
   }
 
-  /* ---------- renew ---------- */
   function renewModal(id) {
-    const m = db.members.find((x) => x.id === id); if (!m) return;
-    const T2 = T();
+    const d = db(), m = d.members.find((x) => x.id === id); if (!m) return;
+    const plan = E.planOf(m);
     openModal(`
-      <div class="modal-head"><h3>${T2.renew} — ${esc(m.name)}</h3><button class="x-btn" data-close>${I.x}</button></div>
+      ${mHead(`${tr('renew_title')} — ${m.name}`)}
       <div class="modal-body">
-        <div class="card" style="box-shadow:none;margin-bottom:16px"><div class="card-body" style="display:flex;gap:14px;align-items:center">
-          <div class="avatar" style="width:44px;height:44px;font-size:15px">${esc(initials(m.name))}</div>
-          <div><div class="cell-strong">${esc(m.name)}</div><div class="cell-muted num">${esc(m.phone)}</div></div>
-          <div class="spacer"></div>
-          <div style="text-align:end"><div class="cell-muted">ينتهي حالياً</div><div class="cell-strong num">${esc(dtFull(m.end))}</div></div>
-        </div></div>
+        <div class="mini-card">${window.SEERA.person(m.name, m.phone, m.photo)}
+          <div class="spacer"></div><div style="text-align:end"><div class="cell-muted">${esc(tr('e_col_end'))}</div><div class="cell-strong num">${esc(dtFull(m.end))}</div></div></div>
         <form id="rform">
-          <div class="field"><label>${T2.plan}</label><select name="planId">${db.plans.map((p) => `<option value="${p.id}" ${m.planId === p.id ? 'selected' : ''}>${esc(p.name)} — ${money(p.price)}</option>`).join('')}</select></div>
-          <div class="field"><label>المبلغ المدفوع</label><input name="amount" inputmode="numeric" value="${planOf(m).price}" /><div class="hint">هيتسجل في سجل المدفوعات باسم ${esc(m.name)}</div></div>
-          <div class="field"><label>طريقة الدفع</label>
-            <div class="radio-row">${['كاش', 'فودافون كاش', 'انستاباي'].map((x, i) => `<label><input type="radio" name="method" value="${x}" ${i === 0 ? 'checked' : ''}/> ${x}</label>`).join('')}</div>
+          <div class="field"><label>${esc(tr('f_plan'))}</label><select name="planId">${d.plans.map((p) => `<option value="${p.id}" ${m.planId === p.id ? 'selected' : ''}>${esc(p.name)} — ${money(p.price)}</option>`).join('')}</select></div>
+          <div class="grid-form">
+            <div class="field"><label>${esc(tr('pay_expected'))}</label><input name="expected" inputmode="numeric" value="${plan.price}" /></div>
+            <div class="field"><label>${esc(tr('pay_amount'))}</label><input name="amount" inputmode="numeric" value="${plan.price}" /><div class="hint">${esc(tr('pay_partial_hint'))}</div></div>
           </div>
+          <div class="field"><label>${esc(tr('method'))}</label><div class="radio-row">${METHODS.map((k, i) => `<label><input type="radio" name="method" value="${k}" ${i === 0 ? 'checked' : ''}/> ${esc(tr('m_' + k))}</label>`).join('')}</div></div>
+          <div class="preview" id="rpreview"></div>
         </form>
       </div>
-      <div class="modal-foot"><button class="btn" data-dorenew="${m.id}">${I.check}<span>تأكيد ${T2.renew}</span></button><button class="btn ghost" data-close>إلغاء</button></div>`);
+      ${mFoot(`data-dorenew="${m.id}"`, tr('e_renew'))}`);
+    const f = $('#rform'), pv = $('#rpreview');
+    const upd = () => {
+      const plan2 = d.plans.find((p) => p.id === f.planId.value) || plan;
+      const exp2 = parseInt(String(f.expected.value).replace(/[^\d]/g, ''), 10) || 0;
+      const amt2 = parseInt(String(f.amount.value).replace(/[^\d]/g, ''), 10) || 0;
+      const base2 = new Date(m.end) > today() ? new Date(m.end) : today();
+      pv.innerHTML = `<div class="row"><span>${esc(tr('b_new_end'))}</span><b class="num">${esc(dtFull(addDays(base2, plan2.days)))}</b></div>
+        <div class="row"><span>${esc(tr('p_remaining'))}</span><b class="num ${exp2 - amt2 > 0 ? 'neg' : 'pos'}">${money(Math.max(0, exp2 - amt2))}</b></div>`;
+    };
+    ['planId', 'expected', 'amount'].forEach((k) => { if (f[k]) f[k].addEventListener('input', upd); if (f[k]) f[k].addEventListener('change', upd); });
+    upd();
   }
 
   function doRenew(id) {
-    const m = db.members.find((x) => x.id === id); if (!m) return;
+    const d = db(), m = d.members.find((x) => x.id === id); if (!m) return;
     const f = $('#rform');
-    const plan = db.plans.find((p) => p.id === f.planId.value) || planOf(m);
-    const amount = parseInt(String(f.amount.value).replace(/[^\d]/g, ''), 10) || plan.price;
-    const method = (f.querySelector('input[name=method]:checked') || {}).value || 'كاش';
+    const plan = d.plans.find((p) => p.id === f.planId.value) || E.planOf(m);
+    const expected = parseInt(String(f.expected.value).replace(/[^\d]/g, ''), 10) || plan.price;
+    const amount = parseInt(String(f.amount.value).replace(/[^\d]/g, ''), 10);
+    const method = (f.querySelector('input[name=method]:checked') || {}).value || 'cash';
     const base = new Date(m.end) > today() ? new Date(m.end) : today();
     m.end = iso(addDays(base, plan.days)); m.planId = plan.id; m.active = true;
-    db.payments.push({ id: 'p' + Date.now().toString().slice(-6), memberId: m.id, amount, method, date: iso(today()), kind: 'تجديد ' + plan.name });
-    E.save(); closeModal();
-    toast('تم التجديد لحد ' + dtFull(m.end) + ' وتسجيل ' + money(amount));
+    d.payments.push({ id: 'p' + Date.now().toString().slice(-7), memberId: m.id, amount: isNaN(amount) ? expected : amount, expected, method, methodKey: method, date: iso(today()), kind: tr('kindRenew') + ' ' + plan.name });
+    E.log('renew', m.name); E.save(); closeModal();
+    toast(`${tr('renew_done')} ${dtFull(m.end)}`);
     window.SEERA.go(window.SEERA.view);
   }
 
-  /* ---------- attendance ---------- */
+  function freezeModal(id) {
+    const d = db(), m = d.members.find((x) => x.id === id); if (!m) return;
+    openModal(`
+      ${mHead(`${tr('freeze_title')} — ${m.name}`, tr('freeze_hint'))}
+      <div class="modal-body"><form id="zform">
+        <div class="field"><label>${esc(tr('freeze_days'))}</label><input name="days" inputmode="numeric" value="14" /></div>
+        <div class="field"><label>${esc(tr('notes'))}</label><input name="note" placeholder="${esc(tr('optional'))}" /></div>
+      </form></div>
+      ${mFoot(`data-dofreeze="${m.id}"`, tr('e_freeze'))}`);
+  }
+  function doFreeze(id) {
+    const d = db(), m = d.members.find((x) => x.id === id); if (!m) return;
+    const f = $('#zform'), days = Math.max(1, parseInt(f.days.value, 10) || 0);
+    const base = new Date(m.end) > today() ? new Date(m.end) : today();
+    m.end = iso(addDays(base, days));
+    (m.frozen = m.frozen || []).push({ from: iso(today()), days, note: f.note.value.trim() });
+    E.log('freeze', m.name + ' +' + days); E.save(); closeModal();
+    toast(`${tr('freeze_done')} ${days} ${tr('day')}`); window.SEERA.go(window.SEERA.view);
+  }
+
+  function cardModal(id) {
+    const d = db(), m = d.members.find((x) => x.id === id); if (!m) return;
+    openModal(`
+      ${mHead(tr('card_title'), tr('card_sub'))}
+      <div class="modal-body">
+        <div class="idcard" id="idcard">
+          <div class="idc-top"><div class="idc-logo">${esc((d.settings.name || 'S').trim()[0])}</div>
+            <div><div class="idc-biz">${esc(d.settings.name)}</div><div class="idc-sub">${esc(d.settings.phone || '')}</div></div></div>
+          <div class="idc-mid">
+            <div class="idc-photo">${m.photo ? `<img src="${m.photo}" alt="">` : esc(initials(m.name))}</div>
+            <div class="idc-info"><div class="idc-name">${esc(m.name)}</div>
+              <div class="idc-line">${esc(tr('code'))}: <b class="num">${esc(m.code || '')}</b></div>
+              <div class="idc-line">${esc(tr('e_col_plan'))}: <b>${esc(E.planOf(m).name)}</b></div>
+              <div class="idc-line">${esc(tr('e_col_end'))}: <b class="num">${esc(dtFull(m.end))}</b></div></div>
+          </div>
+          <div class="idc-foot"><span class="num">${esc(d.settings.address || '')}</span><span class="idc-code num">${esc(m.code || '')}</span></div>
+          <div class="idc-qr"><img alt="QR" src="${window.SeeraQR ? window.SeeraQR.dataURL(window.SeeraQR.payload(m), 5) : ''}" /><div class="idc-qr-cap">${esc(tr('sc_qr_cap'))}</div></div>
+        </div>
+      </div>
+      ${mFoot(`data-cardprint`, tr('print'))}`);
+  }
+
+  /* ================= ATTENDANCE ================= */
   function viewAttendance() {
-    const T2 = T();
-    const todayRows = db.attendance.filter((a) => a.date === iso(today())).sort((a, b) => (a.time < b.time ? 1 : -1));
-    const q = S().ciQ.trim().toLowerCase();
-    const matches = q ? db.members.filter((m) => m.name.toLowerCase().includes(q) || m.phone.includes(q)).slice(0, 5) : [];
+    const d = db(), st = S();
+    const rows = d.attendance.filter((a) => a.date === iso(today())).sort((a, b) => (a.time < b.time ? 1 : -1));
+    const q = E.norm(st.ciQ);
+    const matches = q ? d.members.filter((m) => E.norm(m.name).includes(q) || String(m.phone || '').includes(q) || E.norm(m.code).includes(q)).slice(0, 6) : [];
+    const last14 = iso(addDays(today(), -14));
+    const seen = new Set(d.attendance.filter((a) => a.date >= last14).map((a) => a.memberId));
+    const missed = d.members.filter((m) => ['active', 'expiring'].includes(E.statusOf(m)) && !seen.has(m.id));
     return `
-      <div class="page-head"><div><h2 class="page-title">${T2.attendance}</h2><div class="page-sub">${todayRows.length} ${T2.entity} سجلوا ${T2.visitToday}</div></div></div>
-      <div class="grid-2" style="grid-template-columns:1fr 1fr">
-        <div class="card"><div class="card-head"><div><h3 class="card-title">${T2.checkin}</h3><div class="card-sub">اكتب اسم ${T2.entity} أو رقمه</div></div></div>
+      <div class="page-head"><div><h2 class="page-title">${esc(tr('a_title'))}</h2>
+        <div class="page-sub">${rows.length} ${esc(tr('visits'))} ${esc(tr('today'))} · ${E.activeCount()} ${esc(tr('kpi_active'))}</div></div>
+        <div class="spacer"></div><button class="btn ghost" data-exportcsv="attendance">${I.download}<span>${esc(tr('exportCsv'))}</span></button></div>
+      <div class="grid-2">
+        <div class="card"><div class="card-head"><div><h3 class="card-title">${esc(tr('a_checkin'))}</h3><div class="card-sub">${esc(tr('a_checkin_sub'))}</div></div></div>
           <div class="card-body">
-            <div class="checkin"><label class="search">${I.search}<input id="ciq" value="${esc(S().ciQ)}" placeholder="اسم ${T2.entity}..." /></label></div>
+            <label class="search big">${I.search}<input id="ciq" value="${esc(st.ciQ)}" placeholder="${esc(tr('e_search_ph'))}" /></label>
             <div style="margin-top:14px">${matches.length ? matches.map((m) => {
-              const done = db.attendance.some((a) => a.memberId === m.id && a.date === iso(today()));
-              return `<div class="today-row"><div class="avatar">${esc(initials(m.name))}</div>
-                <div style="flex:1"><div class="cell-strong">${esc(m.name)}</div><div class="cell-muted num">${esc(m.phone)} · ${esc(planOf(m).name)}</div></div>
-                ${done ? `<span class="pill ok"><i></i>سجل النهاردة</span>` : `<button class="btn sm" data-checkin="${m.id}">${I.check}<span>تسجيل</span></button>`}</div>`;
-            }).join('') : `<div class="cell-muted" style="padding:8px 2px">${q ? 'مفيش نتائج مطابقة' : 'ابدأ الكتابة عشان تظهر الأسماء'}</div>`}</div>
+              const done = d.attendance.some((a) => a.memberId === m.id && a.date === iso(today()));
+              return `<div class="today-row">${window.SEERA.person(m.name, `${m.code || ''} · ${m.phone}`, m.photo)}
+                <div class="spacer"></div>${done ? `<span class="pill ok"><i></i>${esc(tr('a_registered'))}</span>` : `<button class="btn sm" data-checkin="${m.id}">${I.check}<span>${esc(tr('a_checkin'))}</span></button>`}</div>`;
+            }).join('') : `<div class="cell-muted" style="padding:10px 2px">${esc(q ? tr('a_no_match') : tr('a_search_hint'))}</div>`}</div>
           </div></div>
-        <div class="card"><div class="card-head"><div><h3 class="card-title">${T2.visitToday}</h3><div class="card-sub">${esc(dtFull(today()))}</div></div><div class="spacer"></div><span class="pill ok"><i></i>${todayRows.length}</span></div>
-          <div class="card-body" style="padding:6px 20px 16px;max-height:420px;overflow:auto">
-            ${todayRows.length ? todayRows.map((a) => { const m = db.members.find((x) => x.id === a.memberId); return `
-              <div class="today-row"><div class="avatar">${esc(initials(m ? m.name : '؟'))}</div>
-                <div style="flex:1"><div class="cell-strong">${esc(m ? m.name : 'محذوف')}</div><div class="cell-muted">${esc(planOf(m || {}).name || '')}</div></div>
-                <div class="cell-muted num">${esc(a.time)}</div></div>`; }).join('')
-            : emptyBox('محدش سجل حضور لسه', 'أول ما حد يدخل، سجّله من الشمال وهيظهر هنا.')}
-          </div></div>
-      </div>`;
+        <div class="card"><div class="card-head"><div><h3 class="card-title">${esc(tr('a_today'))}</h3><div class="card-sub">${esc(dtFull(today()))}</div></div>
+          <div class="spacer"></div><span class="pill ok"><i></i>${rows.length}</span></div>
+          <div class="card-body list-scroll">${rows.length ? rows.map((a) => {
+            const m = d.members.find((x) => x.id === a.memberId);
+            return `<div class="today-row">${window.SEERA.person(m ? m.name : '—', m ? E.planOf(m).name : '', m && m.photo)}
+              <div class="spacer"></div><div class="cell-muted num">${esc(a.time)}</div></div>`;
+          }).join('') : window.SEERA.emptyBox(tr('a_none_today'), tr('a_none_today_sub'), 'check')}</div></div>
+      </div>
+      ${window.SEERA.card(tr('a_missed'), tr('a_missed_sub'), missed.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('name'))}</th><th>${esc(tr('phone'))}</th><th>${esc(tr('e_col_end'))}</th><th>${esc(tr('status'))}</th><th></th></tr></thead><tbody>
+        ${missed.slice(0, 12).map((m) => `<tr><td>${window.SEERA.person(m.name, m.code, m.photo)}</td><td class="num cell-muted">${esc(m.phone)}</td>
+          <td class="num">${esc(dt(m.end))}</td><td>${window.SEERA.pill(E.statusOf(m))}</td>
+          <td><div class="row-actions"><button class="btn sm mini" data-checkin="${m.id}">${esc(tr('a_checkin'))}</button></div></td></tr>`).join('')}
+        </tbody></table></div>` : window.SEERA.emptyBox(tr('all_good'), '', 'check'))}`;
   }
 
   function checkin(id) {
-    if (db.attendance.some((a) => a.memberId === id && a.date === iso(today()))) { toast('مسجل بالفعل النهاردة', true); return; }
+    const d = db();
+    if (d.attendance.some((a) => a.memberId === id && a.date === iso(today()))) { toast(tr('a_already'), true); return; }
     const now = new Date();
-    db.attendance.push({ id: E.uid(), memberId: id, date: iso(today()), time: String(now.getHours()).padStart(2, '0') + ':' + String(now.getMinutes()).padStart(2, '0') });
-    const m = db.members.find((x) => x.id === id);
-    E.save(); toast('تم تسجيل حضور ' + (m ? m.name : ''));
+    d.attendance.push({ id: E.uid('a'), memberId: id, date: iso(today()), time: E.hm(now.getHours(), now.getMinutes()) });
+    const m = d.members.find((x) => x.id === id);
+    E.log('checkin', m ? m.name : id); E.save(); toast(tr('a_checkin_done') + (m ? ' — ' + m.name : ''));
     S().ciQ = ''; window.SEERA.go('attendance');
   }
 
-  /* ---------- payments ---------- */
+  /* ================= PAYMENTS ================= */
   function viewPayments() {
-    const T2 = T();
-    const st = S();
-    let rows = db.payments.slice().sort((a, b) => new Date(b.date) - new Date(a.date));
-    if (st.payMethod !== 'all') rows = rows.filter((p) => p.method === st.payMethod);
+    const d = db(), st = S();
+    const tab = st.payTab || 'all';
+    let rows = d.payments.filter((p) => !p.void).slice().sort((a, b) => new Date(b.date) - new Date(a.date));
+    if (st.payMethod !== 'all') rows = rows.filter((p) => (p.methodKey || 'cash') === st.payMethod);
+    if (st.payMonth !== 'all') rows = rows.filter((p) => String(p.date).slice(0, 7) === st.payMonth);
     const total = rows.reduce((s, p) => s + p.amount, 0);
-    const thisMonth = rows.filter((p) => new Date(p.date) >= E.monthStart(today())).reduce((s, p) => s + p.amount, 0);
+    const monthRev = E.revenueBetween(E.monthStart(today()), E.monthEnd(today()));
+    const debtors = E.debtors();
+    const months = Array.from(new Set(d.payments.map((p) => String(p.date).slice(0, 7)))).sort().reverse();
     return `
-      <div class="page-head"><div><h2 class="page-title">${T2.payments}</h2><div class="page-sub">${rows.length} عملية · إجمالي ${money(total)}</div></div>
-        <div class="spacer"></div><div class="segmented">${['all', 'كاش', 'فودافون كاش', 'انستاباي'].map((m) => `<button data-pay="${m}" class="${st.payMethod === m ? 'on' : ''}">${m === 'all' ? 'الكل' : m}</button>`).join('')}</div></div>
-      <div class="kpis" style="grid-template-columns:repeat(3,1fr)">
-        <div class="kpi"><div class="kpi-top"><span class="kpi-label">إيراد الشهر</span><span class="kpi-ico">${I.cash}</span></div><div class="kpi-val num">${money(thisMonth)}</div></div>
-        <div class="kpi"><div class="kpi-top"><span class="kpi-label">إجمالي المسجل</span><span class="kpi-ico">${I.dash}</span></div><div class="kpi-val num">${money(total)}</div></div>
-        <div class="kpi"><div class="kpi-top"><span class="kpi-label">عدد العمليات</span><span class="kpi-ico">${I.clock}</span></div><div class="kpi-val num">${rows.length}</div></div>
+      <div class="page-head"><div><h2 class="page-title">${esc(tr('p_title'))}</h2>
+        <div class="page-sub">${rows.length} ${esc(tr('p_ops'))} · ${esc(tr('total'))} ${money(total)}</div></div>
+        <div class="spacer"></div>
+        <button class="btn ghost" data-exportcsv="payments">${I.download}<span>${esc(tr('exportCsv'))}</span></button>
+        <button class="btn" data-pay-add>${I.plus}<span>${esc(tr('p_add'))}</span></button></div>
+      <div class="kpis k3">
+        ${window.SEERA.kpi(tr('p_this_month'), money(monthRev), null, null, 'cash')}
+        ${window.SEERA.kpi(tr('p_debt_total'), `<span class="num neg">${money(E.debtTotal())}</span>`, `${debtors.length} ${tr('p_debtors')}`, 'flat', 'wallet')}
+        ${window.SEERA.kpi(tr('p_paid_total'), money(d.payments.filter((p) => !p.void).reduce((s, p) => s + p.amount, 0)), `${d.payments.length} ${tr('p_ops')}`, 'flat', 'receipt')}
       </div>
       <div class="card">
-        ${rows.length ? `<div class="table-wrap"><table><thead><tr><th>التاريخ</th><th>${T2.entity}</th><th>النوع</th><th>الطريقة</th><th>المبلغ</th><th></th></tr></thead>
-        <tbody>${rows.slice(0, 40).map((p) => { const m = db.members.find((x) => x.id === p.memberId); return `<tr>
-          <td class="num">${esc(dtFull(p.date))}</td>
-          <td><div class="person"><div class="avatar">${esc(initials(m ? m.name : '؟'))}</div><div class="cell-strong">${esc(m ? m.name : 'محذوف')}</div></div></td>
-          <td class="cell-muted">${esc(p.kind || 'دفعة')}</td>
-          <td><span class="pill neutral">${esc(p.method)}</span></td>
-          <td class="cell-strong num">${money(p.amount)}</td>
-          <td><div class="row-actions"><button class="btn ghost sm mini" data-print="${p.id}" aria-label="إيصال">${I.print}</button></div></td></tr>`; }).join('')}</tbody></table></div>`
-        : emptyBox('مفيش مدفوعات', 'كل دفعة تتسجل هنا تلقائياً.')}
+        <div class="toolbar">
+          <div class="segmented">${[['all', tr('p_title')], ['debt', tr('p_debt')]].map(([k, v]) => `<button data-paytab="${k}" class="${tab === k ? 'on' : ''}">${esc(v)}</button>`).join('')}</div>
+          <div class="segmented">${['all'].concat(METHODS).map((k) => `<button data-pay="${k}" class="${st.payMethod === k ? 'on' : ''}">${esc(k === 'all' ? tr('all') : tr('m_' + k))}</button>`).join('')}</div>
+          <div class="spacer"></div>
+          <select id="payMonth">${['all'].concat(months).map((m) => `<option value="${m}" ${st.payMonth === m ? 'selected' : ''}>${esc(m === 'all' ? tr('all') : E.mon(new Date(m + '-01T00:00:00')) + ' ' + m.slice(0, 4))}</option>`).join('')}</select>
+        </div>
+        ${tab === 'debt' ? (debtors.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('name'))}</th><th>${esc(tr('phone'))}</th><th>${esc(tr('p_expected'))}</th><th>${esc(tr('p_paid'))}</th><th>${esc(tr('p_remaining'))}</th><th></th></tr></thead><tbody>
+          ${debtors.map(({ m, due }) => `<tr><td>${window.SEERA.person(m.name, m.code, m.photo)}</td><td class="num cell-muted">${esc(m.phone)}</td>
+            <td class="num">${money(d.payments.filter((p) => p.memberId === m.id).reduce((s, p) => s + (p.expected || 0), 0))}</td>
+            <td class="num">${money(E.paidOf(m.id))}</td><td class="cell-strong num neg">${money(due)}</td>
+            <td><div class="row-actions"><button class="btn sm mini" data-collect="${m.id}">${esc(tr('p_collect'))}</button></div></td></tr>`).join('')}
+          </tbody></table></div>` : window.SEERA.emptyBox(tr('all_good'), tr('tbl_debts_sub'), 'cash'))
+        : (rows.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('date'))}</th><th>${esc(tr('name'))}</th><th>${esc(tr('notes'))}</th><th>${esc(tr('method'))}</th><th>${esc(tr('p_expected'))}</th><th>${esc(tr('amount'))}</th><th></th></tr></thead><tbody>
+          ${rows.slice(0, 60).map((p) => { const m = d.members.find((x) => x.id === p.memberId); const rest = Math.max(0, (p.expected || 0) - p.amount); return `<tr>
+            <td class="num">${esc(dtFull(p.date))}</td>
+            <td>${m ? window.SEERA.person(m.name, m.code, m.photo) : '—'}</td>
+            <td class="cell-muted">${esc(p.kind || '')}</td>
+            <td><span class="pill neutral">${esc(tr('m_' + (p.methodKey || 'cash')))}</span></td>
+            <td class="num cell-muted">${money(p.expected || p.amount)}</td>
+            <td class="cell-strong num">${money(p.amount)}${rest ? `<div class="cell-muted neg">${esc(tr('p_remaining'))} ${money(rest)}</div>` : ''}</td>
+            <td><div class="row-actions"><button class="btn ghost sm mini" data-print="${p.id}" title="${esc(tr('print'))}">${I.print}</button>
+              <button class="btn ghost sm mini danger" data-void="${p.id}" title="${esc(tr('p_void'))}">${I.x}</button></div></td></tr>`; }).join('')}
+          </tbody></table></div>` : window.SEERA.emptyBox(tr('p_none'), tr('p_none_sub'), 'cash'))}
       </div>`;
   }
 
-  function printModal(pid) {
-    const p = db.payments.find((x) => x.id === pid); if (!p) return;
-    const m = db.members.find((x) => x.id === p.memberId);
+  function payModal(memberId) {
+    const d = db();
+    const m = memberId ? d.members.find((x) => x.id === memberId) : null;
     openModal(`
-      <div class="modal-head"><h3>إيصال دفع</h3><button class="x-btn" data-close>${I.x}</button></div>
-      <div class="modal-body">
-        <div class="receipt">
-          <h4>${esc(db.settings.name)}</h4>
-          <div class="muted">${esc(db.settings.address || '')} · ${esc(db.settings.phone || '')}</div>
-          <hr/>
-          <div class="row"><span>التاريخ</span><span class="num">${esc(dtFull(p.date))}</span></div>
-          <div class="row"><span>${esc(T().entity)}</span><span>${esc(m ? m.name : '—')}</span></div>
-          <div class="row"><span>البيان</span><span>${esc(p.kind || 'دفعة')}</span></div>
-          <div class="row"><span>طريقة الدفع</span><span>${esc(p.method)}</span></div>
-          <hr/>
-          <div class="row total"><span>الإجمالي</span><span class="num">${money(p.amount)}</span></div>
-          <div class="barcode"></div>
-          <div class="muted" style="margin-top:8px">إيصال رقم ${esc(p.id)}</div>
+      ${mHead(m ? `${tr('p_collect')} — ${m.name}` : tr('p_add'))}
+      <div class="modal-body"><form id="pform">
+        ${m ? `<div class="mini-card">${window.SEERA.person(m.name, m.phone, m.photo)}<div class="spacer"></div>
+          <div style="text-align:end"><div class="cell-muted">${esc(tr('p_remaining'))}</div><div class="cell-strong num neg">${money(E.dueOf(m.id))}</div></div></div>`
+      : `<div class="field"><label>${esc(tr('name'))}</label><select name="memberId">${d.members.map((x) => `<option value="${x.id}">${esc(x.name)} — ${esc(x.code || '')}</option>`).join('')}</select></div>`}
+        <div class="grid-form">
+          <div class="field"><label>${esc(tr('pay_amount'))}</label><input name="amount" inputmode="numeric" value="${m ? E.dueOf(m.id) : ''}" /></div>
+          <div class="field"><label>${esc(tr('method'))}</label><select name="method">${METHODS.map((k) => `<option value="${k}">${esc(tr('m_' + k))}</option>`).join('')}</select></div>
         </div>
-      </div>
-      <div class="modal-foot"><button class="btn" onclick="window.print()">${I.print}<span>طباعة</span></button><button class="btn ghost" data-close>إغلاق</button></div>`);
+        <div class="field"><label>${esc(tr('notes'))}</label><input name="note" placeholder="${esc(tr('optional'))}" /></div>
+      </form></div>
+      ${mFoot(`data-dopay="${m ? m.id : ''}"`, tr('save'))}`);
+  }
+  function doPay(memberId) {
+    const d = db(), f = $('#pform');
+    const mid = memberId || f.memberId.value;
+    const amount = parseInt(String(f.amount.value).replace(/[^\d]/g, ''), 10) || 0;
+    if (!amount) { toast(tr('amount') + ' ' + tr('required'), true); return; }
+    const method = f.method.value;
+    d.payments.push({ id: 'p' + Date.now().toString().slice(-7), memberId: mid, amount, expected: amount, method, methodKey: method, date: iso(today()), kind: f.note.value.trim() || tr('kindPayment') });
+    E.log('pay', amount + ' ' + method); E.save(); closeModal();
+    toast(tr('saved') + ' — ' + money(amount)); window.SEERA.go(window.SEERA.view);
   }
 
-  /* ---------- settings ---------- */
-  function viewSettings() {
-    const s = db.settings;
+  function receiptModal(pid) {
+    const d = db(), p = d.payments.find((x) => x.id === pid); if (!p) return;
+    const m = d.members.find((x) => x.id === p.memberId);
+    openModal(`
+      ${mHead(tr('p_receipt'))}
+      <div class="modal-body"><div class="receipt" id="receipt">
+        <div class="rc-head"><div><div class="rc-biz">${esc(d.settings.name)}</div><div class="muted">${esc(d.settings.address || '')} · ${esc(d.settings.phone || '')}</div></div>
+          <div class="rc-no num">${esc(tr('p_no'))} ${esc(p.id)}</div></div>
+        <hr/>
+        <div class="row"><span>${esc(tr('date'))}</span><span class="num">${esc(dtFull(p.date))}</span></div>
+        <div class="row"><span>${esc(ENT())}</span><span>${esc(m ? m.name : '—')}</span></div>
+        <div class="row"><span>${esc(tr('notes'))}</span><span>${esc(p.kind || '')}</span></div>
+        <div class="row"><span>${esc(tr('method'))}</span><span>${esc(tr('m_' + (p.methodKey || 'cash')))}</span></div>
+        <hr/>
+        <div class="row total"><span>${esc(tr('amount'))}</span><span class="num">${money(p.amount)}</span></div>
+        ${(p.expected || 0) > p.amount ? `<div class="row"><span>${esc(tr('p_remaining'))}</span><span class="num">${money(p.expected - p.amount)}</span></div>` : ''}
+        <div class="rc-foot muted">${esc(tr('powered'))}</div>
+      </div></div>
+      ${mFoot(`data-printnow`, tr('print'))}`);
+  }
+
+  /* ================= EXPENSES ================= */
+  const CATS = ['rent', 'salary', 'util', 'tools', 'maint', 'marketing', 'other'];
+  function viewExpenses() {
+    const d = db(), st = S();
+    let rows = (d.expenses || []).slice().sort((a, b) => new Date(b.date) - new Date(a.date));
+    if (st.cat !== 'all') rows = rows.filter((x) => x.category === st.cat);
+    const ms = E.monthStart(today()), me = E.monthEnd(today());
+    const monthTotal = E.expensesBetween(ms, me);
+    const byCat = CATS.map((c) => ({ k: c, v: rows.filter((x) => x.category === c).reduce((s, x) => s + x.amount, 0) })).filter((x) => x.v);
     return `
-      <div class="page-head"><div><h2 class="page-title">الإعدادات</h2><div class="page-sub">بيانات ${esc(s.name)}</div></div></div>
-      <div class="grid-2" style="grid-template-columns:1fr 1fr">
-        <div class="card"><div class="card-head"><h3 class="card-title">بيانات المكان</h3></div><div class="card-body">
-          <form id="sform">
-            <div class="field"><label>الاسم</label><input name="name" value="${esc(s.name)}" /></div>
-            <div class="grid-form">
-              <div class="field"><label>التليفون</label><input name="phone" value="${esc(s.phone || '')}" /></div>
-              <div class="field"><label>العنوان</label><input name="address" value="${esc(s.address || '')}" /></div>
-            </div>
-            <button class="btn" type="button" data-savesettings>${I.check}<span>حفظ</span></button>
-          </form>
-        </div></div>
-        <div class="card"><div class="card-head"><h3 class="card-title">${T().plans} والأسعار</h3></div><div class="card-body">
-          ${db.plans.map((p) => `<div class="today-row"><div style="flex:1"><div class="cell-strong">${esc(p.name)}</div><div class="cell-muted">${p.days} يوم</div></div><div class="cell-strong num">${money(p.price)}</div></div>`).join('')}
-          <div class="cell-muted" style="margin-top:12px;font-size:12px">الأسعار دي بتتغير من كود الإعداد لما نسلّم النسخة باسمكم.</div>
-        </div></div>
+      <div class="page-head"><div><h2 class="page-title">${esc(tr('x_title'))}</h2>
+        <div class="page-sub">${esc(tr('x_total'))}: ${money(monthTotal)} · ${rows.length} ${esc(tr('p_ops'))}</div></div>
+        <div class="spacer"></div>
+        <button class="btn ghost" data-exportcsv="expenses">${I.download}<span>${esc(tr('exportCsv'))}</span></button>
+        <button class="btn" data-exp-add>${I.plus}<span>${esc(tr('x_add'))}</span></button></div>
+      <div class="kpis k3">
+        ${window.SEERA.kpi(tr('x_total'), money(monthTotal), null, null, 'wallet')}
+        ${window.SEERA.kpi(tr('r_revenue'), money(E.revenueBetween(ms, me)), null, null, 'cash')}
+        ${window.SEERA.kpi(tr('r_net'), `<span class="num ${E.revenueBetween(ms, me) - monthTotal < 0 ? 'neg' : ''}">${money(E.revenueBetween(ms, me) - monthTotal)}</span>`, null, null, 'chart')}
       </div>
-      <div class="card" style="margin-top:16px"><div class="card-head"><h3 class="card-title">البيانات</h3></div><div class="card-body" style="display:flex;gap:10px;flex-wrap:wrap">
-        <button class="btn ghost" data-export>${I.print}<span>تصدير نسخة احتياطية</span></button>
-        <button class="btn danger" data-reset>${I.alert}<span>إرجاع بيانات العرض</span></button>
-        <div class="cell-muted" style="font-size:12px;align-self:center">البيانات محفوظة على جهازكم بس، مش على سيرفر.</div>
-      </div></div>`;
+      <div class="card">
+        <div class="toolbar"><div class="segmented">${['all'].concat(CATS).map((c) => `<button data-cat="${c}" class="${st.cat === c ? 'on' : ''}">${esc(c === 'all' ? tr('all') : tr('x_cat_' + c))}</button>`).join('')}</div></div>
+        ${rows.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('date'))}</th><th>${esc(tr('x_category'))}</th><th>${esc(tr('notes'))}</th><th>${esc(tr('method'))}</th><th>${esc(tr('amount'))}</th><th></th></tr></thead><tbody>
+          ${rows.slice(0, 80).map((x) => `<tr><td class="num">${esc(dtFull(x.date))}</td><td><span class="pill neutral">${esc(tr('x_cat_' + x.category))}</span></td>
+            <td class="cell-muted">${esc(x.note || '')}</td><td class="cell-muted">${esc(tr('m_' + (x.method || 'cash')))}</td>
+            <td class="cell-strong num">${money(x.amount)}</td>
+            <td><div class="row-actions"><button class="btn ghost sm mini danger" data-xdel="${x.id}">${I.trash}</button></div></td></tr>`).join('')}
+          </tbody></table></div>` : window.SEERA.emptyBox(tr('x_none'), '', 'wallet')}
+      </div>`;
+  }
+  function expModal() {
+    openModal(`
+      ${mHead(tr('x_add'))}
+      <div class="modal-body"><form id="xform">
+        <div class="grid-form">
+          <div class="field"><label>${esc(tr('x_category'))}</label><select name="category">${CATS.map((c) => `<option value="${c}">${esc(tr('x_cat_' + c))}</option>`).join('')}</select></div>
+          <div class="field"><label>${esc(tr('amount'))}</label><input name="amount" inputmode="numeric" /></div>
+        </div>
+        <div class="grid-form">
+          <div class="field"><label>${esc(tr('date'))}</label><input type="date" name="date" value="${iso(today())}" /></div>
+          <div class="field"><label>${esc(tr('method'))}</label><select name="method">${METHODS.map((k) => `<option value="${k}">${esc(tr('m_' + k))}</option>`).join('')}</select></div>
+        </div>
+        <div class="field"><label>${esc(tr('notes'))}</label><input name="note" placeholder="${esc(tr('optional'))}" /></div>
+      </form></div>
+      ${mFoot('data-doexp', tr('save'))}`);
+  }
+  function doExp() {
+    const d = db(), f = $('#xform');
+    const amount = parseInt(String(f.amount.value).replace(/[^\d]/g, ''), 10) || 0;
+    if (!amount) { toast(tr('amount') + ' ' + tr('required'), true); return; }
+    d.expenses.push({ id: 'e' + Date.now().toString().slice(-7), date: f.date.value || iso(today()), category: f.category.value, amount, method: f.method.value, note: f.note.value.trim() });
+    E.log('expense', amount); E.save(); closeModal(); toast(tr('saved')); window.SEERA.go('expenses');
   }
 
-  /* ---------- wiring ---------- */
-  function bind(view) {
-    document.querySelectorAll('[data-go]').forEach((el) => el.onclick = () => window.SEERA.go(el.dataset.go));
-    document.querySelectorAll('[data-act="add"]').forEach((el) => el.onclick = () => memberModal(null));
-    document.querySelectorAll('[data-act="goto-attendance"]').forEach((el) => el.onclick = () => window.SEERA.go('attendance'));
-    document.querySelectorAll('[data-edit]').forEach((el) => el.onclick = () => memberModal(el.dataset.edit));
-    document.querySelectorAll('[data-renew]').forEach((el) => el.onclick = () => renewModal(el.dataset.renew));
-    document.querySelectorAll('[data-print]').forEach((el) => el.onclick = () => printModal(el.dataset.print));
-    document.querySelectorAll('[data-checkin]').forEach((el) => el.onclick = () => checkin(el.dataset.checkin));
-    document.querySelectorAll('[data-filter]').forEach((el) => el.onclick = () => { S().filter = el.dataset.filter; S().page = 1; window.SEERA.render(); });
-    document.querySelectorAll('[data-sort]').forEach((el) => el.onclick = () => { S().sort = el.dataset.sort; window.SEERA.render(); });
-    document.querySelectorAll('[data-page]').forEach((el) => el.onclick = () => { const p = +el.dataset.page; if (p > 0) { S().page = p; window.SEERA.render(); } });
-    document.querySelectorAll('[data-pay]').forEach((el) => el.onclick = () => { S().payMethod = el.dataset.pay; window.SEERA.render(); });
-    const mq = $('#mq');
-    if (mq) mq.oninput = () => { S().q = mq.value; S().page = 1; const pos = mq.selectionStart; window.SEERA.render(); const n = $('#mq'); if (n) { n.focus(); n.setSelectionRange(pos, pos); } };
-    const ciq = $('#ciq');
-    if (ciq) ciq.oninput = () => { S().ciQ = ciq.value; const pos = ciq.selectionStart; window.SEERA.render(); const n = $('#ciq'); if (n) { n.focus(); n.setSelectionRange(pos, pos); } };
-    const gs = $('#globalSearch');
-    if (gs) gs.onkeydown = (e) => { if (e.key === 'Enter') { S().q = gs.value; window.SEERA.go('members'); } };
-    const sv = document.querySelector('[data-save]');
-    if (sv) sv.onclick = () => saveMember(sv.dataset.save || null);
-    const dr = document.querySelector('[data-dorenew]');
-    if (dr) dr.onclick = () => doRenew(dr.dataset.dorenew);
-    const ss = document.querySelector('[data-savesettings]');
-    if (ss) ss.onclick = () => {
-      const f = $('#sform'); db.settings.name = f.name.value.trim() || db.settings.name;
-      db.settings.phone = f.phone.value.trim(); db.settings.address = f.address.value.trim();
-      E.save(); toast('تم حفظ بيانات المكان'); window.SEERA.go('settings');
-      const bn = document.querySelector('.brand-name'); if (bn) bn.textContent = db.settings.name;
-    };
-    const ex = document.querySelector('[data-export]');
-    if (ex) ex.onclick = () => {
-      const blob = new Blob([JSON.stringify(db, null, 2)], { type: 'application/json' });
-      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'seera-backup-' + iso(today()) + '.json'; a.click();
-      toast('تم تنزيل النسخة الاحتياطية');
-    };
-    const rs = document.querySelector('[data-reset]');
-    if (rs) rs.onclick = () => { localStorage.removeItem('seera:' + E.KIND + ':v1'); location.reload(); };
-  }
-
-  window.SEERA_VIEWS = { members: viewMembers, attendance: viewAttendance, payments: viewPayments, settings: viewSettings };
-  window.SEERA_BIND = bind;
-
-  /* ---------- global chrome ---------- */
-  document.addEventListener('click', (e) => {
-    if (e.target.closest('[data-close]')) closeModal();
-    if (e.target.id === 'overlay') closeModal();
-  });
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
-
-  window.SEERA_INIT = function () {
-    var qs = new URLSearchParams(location.search);
-    if (qs.get('theme') === 'dark' || qs.get('theme') === 'light') db.settings.theme = qs.get('theme');
-    const theme = db.settings.theme || 'light';
-    document.documentElement.setAttribute('data-theme', theme);
-    const tb = $('#themeBtn');
-    if (tb) { tb.innerHTML = theme === 'dark' ? I.sun : I.moon; tb.onclick = () => {
-      const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      document.documentElement.setAttribute('data-theme', next); db.settings.theme = next; E.save();
-      tb.innerHTML = next === 'dark' ? I.sun : I.moon;
-    }; }
-    const nt = $('#navToggle');
-    if (nt) nt.onclick = () => document.body.classList.toggle('nav-open');
-    const bb = $('#bellBtn');
-    if (bb) bb.onclick = () => { const n = db.members.filter((m) => statusOf(m) === 'expiring').length; toast(n ? n + ' ' + T().entity + ' قرب اشتراكهم يخلص' : 'مفيش تنبيهات جديدة', !n); };
-    var h = (location.hash || '').slice(1);
-    window.SEERA.go(['dashboard', 'members', 'attendance', 'payments', 'settings'].indexOf(h) >= 0 ? h : 'dashboard');
-    window.addEventListener('resize', () => { if (window.SEERA.view === 'dashboard') window.SEERA.drawCharts(); });
-  };
+  window.SEERA_VIEWS = { members: viewMembers, attendance: viewAttendance, payments: viewPayments, expenses: viewExpenses };
+  window.SEERA_MODALS = { memberModal, renewModal, freezeModal, cardModal, payModal, receiptModal, expModal, closeModal, openModal, readPhoto };
 })();
