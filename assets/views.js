@@ -360,7 +360,7 @@
             const m = d.members.find((x) => x.id === a.memberId);
             return `<div class="today-row">${window.SEERA.person(m ? m.name : '—', m ? E.planOf(m).name : '', m && m.photo)}
               <div class="spacer"></div><div class="cell-muted num">${esc(a.time)}${a.out ? ' → ' + esc(a.out) : ''}</div>
-              ${a.out ? '' : `<button class="btn ghost sm mini" data-checkout="${a.memberId}">${esc(tr('co_btn'))}</button>`}</div>`;
+              ${a.out ? '' : `<button class="btn ghost sm mini" data-checkout-member="${a.memberId}">${esc(tr('co_btn'))}</button>`}</div>`;
           }).join('') : window.SEERA.emptyBox(tr('a_none_today'), tr('a_none_today_sub'), 'check')}</div></div>
       </div>
       ${window.SEERA.card(tr('a_missed'), tr('a_missed_sub'), missed.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('name'))}</th><th>${esc(tr('phone'))}</th><th>${esc(tr('e_col_end'))}</th><th>${esc(tr('status'))}</th><th></th></tr></thead><tbody>

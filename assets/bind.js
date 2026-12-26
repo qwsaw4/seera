@@ -60,7 +60,7 @@
       E.shiftClose(sh, Number(String(c.value).replace(/[^0-9.]/g, '')) || 0, n ? n.value : '', E.AUTH.current() || {});
       toast(tr('sh_closed')); window.SEERA.go('shift');
     }],
-    ['data-checkout', (v) => {
+    ['data-checkout-member', (v) => {
       if (E.checkOut(v)) { toast(tr('co_done')); window.SEERA.go('attendance'); }
       else toast(tr('co_none'), true);
     }],
