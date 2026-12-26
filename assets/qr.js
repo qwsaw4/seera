@@ -52,12 +52,15 @@
             <div class="row-wrap" style="margin-top:12px">
               <button class="btn" id="camStart">${I.check}<span>${esc(tr('sc_start'))}</span></button>
               <button class="btn ghost" id="camStop">${I.x}<span>${esc(tr('sc_stop'))}</span></button>
+              <button class="btn ghost" id="camTest">${I.alert}<span>${esc(tr('sc_selftest'))}</span></button>
             </div>
+            <div class="cam-status" id="camStatus">${esc(tr('sc_status_idle'))}</div>
             <div class="hr"></div>
             <div class="field"><label>${esc(tr('sc_manual'))}</label>
               <div class="row-wrap"><input id="scanCode" placeholder="GM-1042" style="max-width:220px" />
               <button class="btn ghost" id="scanGo">${I.search}<span>${esc(tr('sc_find'))}</span></button></div>
-              <div class="hint">${esc(tr('sc_manual_hint'))}</div></div>
+              <div class="hint">${esc(tr('sc_manual_hint'))}</div>
+              <div class="hint" style="font-weight:700">${esc(tr('sc_always'))}</div></div>
           </div></div>
         <div class="card"><div class="card-head"><div><h3 class="card-title">${esc(tr('a_today'))}</h3><div class="card-sub">${esc(dtFull(today()))}</div></div></div>
           <div class="card-body list-scroll">${rows.length ? rows.map((a) => {
@@ -88,6 +91,23 @@
     if (stop) stop.onclick = () => { stopCam(); const idle = $('#scanIdle'); if (idle) idle.hidden = false; };
     if (go) go.onclick = () => checkinByCode(inp ? inp.value : '');
     if (inp) inp.onkeydown = (e) => { if (e.key === 'Enter') checkinByCode(inp.value); };
+    const status = $('#camStatus');
+    const say = (msg, ok) => { if (status) { status.textContent = msg; status.className = 'cam-status ' + (ok ? 'ok' : 'bad'); } };
+    const test = $('#camTest');
+    if (test) test.onclick = async () => {
+      say(tr('sc_testing'), true);
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) { say(tr('sc_nocam'), false); return; }
+      try {
+        const s2 = await navigator.mediaDevices.getUserMedia({ video: true });
+        v.srcObject = s2; stream = s2; await v.play().catch(() => {});
+        setTimeout(() => {
+          const ok = v.videoWidth > 0;
+          say(ok ? tr('sc_cam_ok') : tr('sc_nocam'), ok);
+          if (idle) idle.hidden = ok;
+          if (!ok) { stopCam(); }
+        }, 1500);
+      } catch (e) { say(tr('sc_nocam'), false); }
+    };
     if (!start) return;
     start.onclick = async () => {
       const idle = $('#scanIdle');

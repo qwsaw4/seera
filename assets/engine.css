@@ -481,3 +481,7 @@ textarea{width:100%;padding:10px 12px;border:1px solid var(--border);border-radi
 .datefield .df-btn{width:38px;height:38px;display:grid;place-items:center;border:1px solid var(--border);background:var(--surface-2);border-radius:10px;cursor:pointer;color:var(--text-2);padding:0}
 .datefield .df-btn svg{width:18px;height:18px}
 .datefield .df-native{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px}
+
+.cam-status{margin-top:10px;font-size:12.5px;font-weight:700;color:var(--muted)}
+.cam-status.ok{color:var(--ok)}
+.cam-status.bad{color:var(--bad)}
