@@ -65,7 +65,7 @@ window.addEventListener('error', function (e) { window.__errs.push((e.message ||
   window.SEERA_BOOT();
   const strip = document.createElement('div');
   strip.className = 'demo-strip';
-  strip.textContent = __STRIP__;
+  strip.innerHTML = __STRIP__;
   const sh = document.querySelector('.shell');
   if (sh) sh.prepend(strip);
   if (location.search.indexOf('debug=1') >= 0) {
@@ -140,41 +140,41 @@ EN_ITEMS = ("[{name:'Rice 1kg',cost:2.2,price:3.5,stock:48,low:10,code:'A-101'},
 
 CFG = {
  'gym': dict(title='إدارة الجيم — سيرة', desc='برنامج إدارة جيم: أعضاء، اشتراكات، حضور، مدفوعات، حصص، مدربين، مصاريف وتقارير — نسخة تجريبية من سيرة.',
-   strip="'نسخة تجريبية تعمل بالكامل — البيانات محفوظة في المتصفح فقط. اطلب نسخة باسم جيمك من سيرة.'",
+   strip="'نسخة تجريبية ببيانات وهمية — برنامج إدارة الجيم <b>٢٥٠٠ ج.م</b> مرة واحدة، باسم جيمك وعلى بياناتك. <a href=\"https://wa.me/201030162567?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D9%88%D9%81%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A7%D9%84%D8%AC%D9%8A%D9%85\" target=\"_blank\" rel=\"noopener\" style=\"text-decoration:underline\">اطلبه على الواتس</a>'",
    body="""kind:'gym', lang:'ar', codePrefix:'GM', user:'أحمد المصري', defaultName:'جيم النخبة',
     phone:'01001234567', address:'٦ شارع التحرير، المنوفية', currency:'ج.م', currencyBefore:false,
     plans: %s,
     seed: { names: %s, methods: ['كاش','فودافون كاش','انستاباي'], trainers: %s, classes: %s, expenses: %s,
       notes: ['إصابة قديمة في الركبة','هدف: نزول وزن','مبتدئ — برنامج تأهيل',''] }""" % (GYM_PLANS_AR, AR_NAMES, AR_TRAINERS, GYM_CLASSES, AR_EXP)),
  'gym-en': dict(title='Gym Manager — Seera', desc='Gym management software: members, plans, attendance, payments, classes, trainers, expenses and reports. Live demo by Seera.',
-   strip="'Live demo — everything runs in your browser, nothing leaves this device. Get your own copy from Seera.'",
+   strip="'Live demo with sample data — the full program is <b>2,500 EGP</b> once, set up with your own data. <a href=\"https://wa.me/201030162567\" target=\"_blank\" rel=\"noopener\" style=\"text-decoration:underline\">Message us on WhatsApp</a>'",
    body="""kind:'gym-en', lang:'en', locale:'en-US', currency:'EGP', currencyBefore:true, codePrefix:'GM',
     user:'Omar Khaled', defaultName:'Elite Fitness Club', phone:'+20 100 123 4567', address:'12 Tahrir St, Menoufia',
     plans: %s,
     seed: { names: %s, methods: ['Cash','Card','InstaPay'], trainers: %s, classes: %s, expenses: %s,
       notes: ['Old knee injury','Goal: lose weight','Beginner - rehab plan',''] }""" % (GYM_PLANS_EN, EN_NAMES, EN_TRAINERS, GYM_CLASSES_EN, EN_EXP)),
  'clinic': dict(title='إدارة العيادة — سيرة', desc='برنامج إدارة عيادة: مرضى، مواعيد، خدمات، مدفوعات، مصاريف وتقارير — نسخة تجريبية من سيرة.',
-   strip="'نسخة تجريبية تعمل بالكامل — البيانات محفوظة في المتصفح فقط. اطلب نسخة باسم عيادتك من سيرة.'",
+   strip="'نسخة تجريبية ببيانات وهمية — برنامج إدارة العيادة <b>٢٥٠٠ ج.م</b> مرة واحدة، باسم عيادتك وعلى بياناتك. <a href=\"https://wa.me/201030162567?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D9%88%D9%81%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9\" target=\"_blank\" rel=\"noopener\" style=\"text-decoration:underline\">اطلبه على الواتس</a>'",
    body="""kind:'clinic', lang:'ar', codePrefix:'PT', user:'د. هالة منصور', defaultName:'عيادة د. هالة منصور',
     phone:'01009876543', address:'٣ شارع الجيش، شبين الكوم', currency:'ج.م', currencyBefore:false,
     plans: %s,
     seed: { names: %s, methods: ['كاش','فودافون كاش','انستاباي'], classes: %s, expenses: %s,
       notes: ['حساسية من البنسلين','متابعة ضغط',''] }""" % (CLINIC_PLANS_AR, AR_PATIENTS, clinic_appts(True), AR_EXP)),
  'clinic-en': dict(title='Clinic Manager — Seera', desc='Clinic management software: patients, appointments, services, payments, expenses and reports. Live demo by Seera.',
-   strip="'Live demo — everything runs in your browser, nothing leaves this device. Get your own copy from Seera.'",
+   strip="'Live demo with sample data — the full program is <b>2,500 EGP</b> once, set up with your own data. <a href=\"https://wa.me/201030162567\" target=\"_blank\" rel=\"noopener\" style=\"text-decoration:underline\">Message us on WhatsApp</a>'",
    body="""kind:'clinic-en', lang:'en', locale:'en-US', currency:'EGP', currencyBefore:true, codePrefix:'PT',
     user:'Dr. Hala Mansour', defaultName:'Mansour Clinic', phone:'+20 100 987 6543', address:'3 El Geish St, Shebin',
     plans: %s,
     seed: { names: %s, methods: ['Cash','Card','InstaPay'], classes: %s, expenses: %s,
       notes: ['Penicillin allergy','Blood pressure follow-up',''] }""" % (CLINIC_PLANS_EN, EN_PATIENTS, clinic_appts(False), EN_EXP)),
  'store': dict(title='إدارة المحل — سيرة', desc='برنامج إدارة محل: أصناف، مخزون، بيع سريع، فواتير، مصاريف وتقارير — نسخة تجريبية من سيرة.',
-   strip="'نسخة تجريبية تعمل بالكامل — البيانات محفوظة في المتصفح فقط. اطلب نسخة باسم محلك من سيرة.'",
+   strip="'نسخة تجريبية ببيانات وهمية — برنامج إدارة المحل <b>٢٥٠٠ ج.م</b> مرة واحدة، باسم محلك وعلى بياناتك. <a href=\"https://wa.me/201030162567?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D9%88%D9%81%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A7%D9%84%D9%85%D8%AD%D9%84\" target=\"_blank\" rel=\"noopener\" style=\"text-decoration:underline\">اطلبه على الواتس</a>'",
    body="""kind:'store', lang:'ar', codePrefix:'SKU', user:'الحاج سيد', defaultName:'سوبر ماركت النور',
     phone:'01005556667', address:'١٢ شارع الجمهورية، أشمون', currency:'ج.م', currencyBefore:false,
     plans: [{id:'x',name:'بيع',days:30,price:0}],
     seed: { names: %s, methods: ['كاش','فودافون كاش','انستاباي'], items: %s, expenses: %s }""" % (AR_NAMES, AR_ITEMS, AR_EXP)),
  'store-en': dict(title='Shop Manager — Seera', desc='Shop management software: items, stock, point of sale, invoices, expenses and reports. Live demo by Seera.',
-   strip="'Live demo — everything runs in your browser, nothing leaves this device. Get your own copy from Seera.'",
+   strip="'Live demo with sample data — the full program is <b>2,500 EGP</b> once, set up with your own data. <a href=\"https://wa.me/201030162567\" target=\"_blank\" rel=\"noopener\" style=\"text-decoration:underline\">Message us on WhatsApp</a>'",
    body="""kind:'store-en', lang:'en', locale:'en-US', currency:'EGP', currencyBefore:true, codePrefix:'SKU',
     user:'Sam Reed', defaultName:'Corner Market', phone:'+1 415 555 0134', address:'88 Market St',
     plans: [{id:'x',name:'Sale',days:30,price:0}],

@@ -112,7 +112,7 @@ window.SEERA_I18N = {
     ap_slot: 'الميعاد', ap_none: 'مفيش مواعيد في اليوم ده', ap_done: 'تم', ap_cancel: 'إلغاء',
     ap_today: 'مواعيد النهارده', ap_duration: 'المدة (دقيقة)',
     /* misc */
-    demo_strip: 'نسخة تجريبية تعمل بالكامل — البيانات محفوظة في المتصفح فقط. اطلب نسخة باسم نشاطك من سيرة.',
+    demo_strip: 'نسخة تجريبية ببيانات وهمية — البرنامج <b>٢٥٠٠ ج.م</b> مرة واحدة، باسم نشاطك وعلى بياناتك. <a href="https://wa.me/201030162567" target="_blank" rel="noopener">اطلبه على الواتس</a>',
     powered: 'مدعوم بـ سيرة', add_first: 'أضف أول واحد',
     total_rows: 'إجمالي', view_label: 'عرض', confirm: 'تأكيد', qty: 'الكمية', min: 'د',
     s_currency: 'العملة', s_currency_hint: 'الشكل اللي بتظهر بيه الفلوس في كل الشاشات والفواتير والتقارير.', s_cur_symbol: 'الرمز', s_cur_side: 'مكان الرمز', s_cur_before: 'قبل الرقم', s_cur_after: 'بعد الرقم', s_cur_dec: 'الكسور', s_cur_preview: 'الشكل',
@@ -363,7 +363,7 @@ window.SEERA_I18N = {
     ap_title: 'Appointments', ap_book: 'Book appointment', ap_patient: 'Patient', ap_service: 'Service',
     ap_slot: 'Slot', ap_none: 'No appointments on this day', ap_done: 'Done', ap_cancel: 'Cancel',
     ap_today: "Today's appointments", ap_duration: 'Duration (min)',
-    demo_strip: 'Live demo — everything runs in your browser, nothing leaves this device. Get your own copy from Seera.',
+    demo_strip: 'Live demo with sample data — the full program is 2,500 EGP once, set up with your own data. <a href="https://wa.me/201030162567" target="_blank" rel="noopener">Message us on WhatsApp</a>.',
     powered: 'Built by Seera', add_first: 'Add the first one',
     total_rows: 'Total', view_label: 'Show', confirm: 'Confirm', qty: 'Qty', min: 'min',
     s_currency: 'Currency', s_currency_hint: 'How money appears on every screen, receipt, report and export.', s_cur_symbol: 'Symbol', s_cur_side: 'Symbol position', s_cur_before: 'Before the amount', s_cur_after: 'After the amount', s_cur_dec: 'Decimals', s_cur_preview: 'Preview',
