@@ -1,0 +1,122 @@
+{
+ "slug": "elmahalawy",
+ "name": "المحلاوي ستورز هايبر ماركت",
+ "trade": "هايبر ماركت — فرع المنصورة",
+ "tagline": "بقالة وألبان وأجبان وطازج ومشروبات ومنظفات — اطلب على واتساب",
+ "phone": "01020104525",
+ "whatsapp": "201020104525",
+ "address": "المنصورة، الدقهلية",
+ "hours": "",
+ "currency": "ج.م",
+ "color": "#b91c1c",
+ "sample": true,
+ "cover": "",
+ "photos": [],
+ "sections": [
+  {
+   "title": "ألبان وأجبان وبيض",
+   "note": "أسعار الفرع كما هي على موقعه، بدون تقريب",
+   "items": [
+    {
+     "name": "لبنيتا جبن مثلثات طبيعى سنجل ٨ ق ١٥جم",
+     "unit": "قطعة",
+     "price": 54.99,
+     "img": "01-labanita-triangles.jpg",
+     "badge": null
+    },
+    {
+     "name": "رومانو لبن بودرة نباتى ٣٠٠جم",
+     "unit": "قطعة",
+     "price": 94.99,
+     "img": "02-romano-milk-powder.jpg",
+     "badge": null
+    },
+    {
+     "name": "جرين لاند جبن اسطمبولى ٤٥٠جم بلاستيك",
+     "unit": "قطعة",
+     "price": 79.99,
+     "img": null,
+     "badge": null
+    },
+    {
+     "name": "دانو لبن مجفف ١٥٠٠جم",
+     "unit": "قطعة",
+     "price": 1064.99,
+     "img": "03-dano-milk.jpg",
+     "badge": null
+    },
+    {
+     "name": "جبن اسطنبولى جديد وزن",
+     "unit": "كيلوجرام",
+     "price": 139.99,
+     "img": null,
+     "badge": null
+    },
+    {
+     "name": "دومتى فيتا بلس صفراء ١٢٥جم",
+     "unit": "قطعة",
+     "price": 14.99,
+     "img": "04-domty-feta.jpg",
+     "badge": null
+    },
+    {
+     "name": "جهينة زبادي يوناني بالتمر ١٨٠ جم",
+     "unit": "قطعة",
+     "price": 47.99,
+     "img": "05-juhayna-greek-yogurt.jpg",
+     "badge": null
+    },
+    {
+     "name": "الايطالية موزاريلا ازرق ١كجم",
+     "unit": "قطعة",
+     "price": 159.99,
+     "img": "06-italiana-mozzarella.jpg",
+     "badge": null
+    },
+    {
+     "name": "بريزيدن جبنة بيضاء لايت تتراباك ٥٠٠جم",
+     "unit": "قطعة",
+     "price": 114.99,
+     "img": "07-president-white-cheese.jpg",
+     "badge": null
+    },
+    {
+     "name": "دومتى بلس جبن رومى ١كجم",
+     "unit": "قطعة",
+     "price": 104.99,
+     "img": null,
+     "badge": null
+    },
+    {
+     "name": "كايجو جبنة كيرى بسطرمة ١كجم",
+     "unit": "قطعة",
+     "price": 95.99,
+     "img": null,
+     "badge": "-11%"
+    },
+    {
+     "name": "ليزالب جبن شيدر احمر طبيعى وزن",
+     "unit": "كيلوجرام",
+     "price": 374.99,
+     "img": null,
+     "badge": null
+    },
+    {
+     "name": "سالوتى جبن جوده قليله الدسم وزن",
+     "unit": "كيلوجرام",
+     "price": 449.99,
+     "img": null,
+     "badge": null
+    },
+    {
+     "name": "افانتي جبن طبيعي بالزيتون تابس ٤٥٠جم",
+     "unit": "قطعة",
+     "price": 134.99,
+     "img": null,
+     "badge": null
+    }
+   ]
+  }
+ ],
+ "source": "https://elmahalawystores.com/product-category/dairy-cheese-eggs/ — كتالوج الموقع، ٢٧ ديسمبر ٢٠٢٦"
+}

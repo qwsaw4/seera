@@ -28,6 +28,9 @@ main{max-width:680px;margin:0 auto;padding:18px}
 .it-note{display:block;font-size:12px;color:#6b7b8c;font-weight:400}
 .it-price{font-weight:700;font-size:16px;font-variant-numeric:tabular-nums;white-space:nowrap}
 .it-price .cur{font-size:12px;font-weight:600;margin-inline-start:3px;color:#4b5f72}
+li.with-thumb{align-items:center}
+.thumb{width:44px;height:44px;object-fit:contain;border:1px solid #eef1f4;border-radius:4px;background:#fff;flex:0 0 auto}
+.tag{display:inline-block;font-size:11px;font-weight:700;color:#fff;background:var(--accent);border-radius:3px;padding:0 5px;margin-inline-start:6px;vertical-align:middle}
 .feats{list-style:none;margin:0;padding:0;border:1px solid #e2e5ea;border-radius:6px;background:#fff}
 .feats li{padding:10px 12px;border-bottom:1px solid #eef1f4;font-weight:600;font-size:15px}
 .feats li:last-child{border-bottom:0}

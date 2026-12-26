@@ -38,8 +38,9 @@ function page(shop) {
             <div class="vars">${it.variants.map((v) => `<span class="var"><span class="var-l">${esc(v.label)}</span><b>${money(v.price)}</b><span class="cur">${cur}</span></span>`).join('')}</div>
           </li>`;
           }
-          return `<li>
-          <div class="it-main"><span class="it-name">${esc(it.name)}</span>${it.note ? `<span class="it-note">${esc(it.note)}</span>` : ''}</div>
+          return `<li${it.img ? ' class="with-thumb"' : ''}>
+          ${it.img ? `<img class="thumb" src="${esc(it.img)}" alt="${esc(it.name)}" loading="lazy" />` : ''}
+          <div class="it-main"><span class="it-name">${esc(it.name)}${it.badge ? ` <span class="tag">${esc(it.badge)}</span>` : ''}</span>${(it.note || it.unit) ? `<span class="it-note">${esc(it.note || '')}${it.note && it.unit ? ' · ' : ''}${it.unit ? esc(it.unit) : ''}</span>` : ''}</div>
           <div class="it-price">${it.price == null ? '<span class="ask">اسأل</span>' : `${money(it.price)}<span class="cur">${cur}</span>`}</div>
         </li>`;
         }).join('')}
@@ -129,6 +130,9 @@ main{max-width:680px;margin:0 auto;padding:18px}
 .it-note{display:block;font-size:12px;color:#6b7b8c;font-weight:400}
 .it-price{font-weight:700;font-size:16px;font-variant-numeric:tabular-nums;white-space:nowrap}
 .it-price .cur{font-size:12px;font-weight:600;margin-inline-start:3px;color:#4b5f72}
+li.with-thumb{align-items:center}
+.thumb{width:44px;height:44px;object-fit:contain;border:1px solid #eef1f4;border-radius:4px;background:#fff;flex:0 0 auto}
+.tag{display:inline-block;font-size:11px;font-weight:700;color:#fff;background:var(--accent);border-radius:3px;padding:0 5px;margin-inline-start:6px;vertical-align:middle}
 .feats{list-style:none;margin:0;padding:0;border:1px solid #e2e5ea;border-radius:6px;background:#fff}
 .feats li{padding:10px 12px;border-bottom:1px solid #eef1f4;font-weight:600;font-size:15px}
 .feats li:last-child{border-bottom:0}
@@ -165,7 +169,8 @@ function build(slug) {
     fs.copyFileSync(path.join(ROOT, 'assets', 'fonts', f), path.join(fontDir, f));
   }
   if (cfg.sample !== false) fs.copyFileSync(path.join(ROOT, 'assets', 'vendor', 'qrcode.min.js'), path.join(outDir, 'qrcode.min.js'));
-  for (const p of cfg.photos || []) {
+  const itemImgs = (cfg.sections || []).flatMap((sec) => (sec.items || []).map((i) => i.img).filter(Boolean));
+  for (const p of [...(cfg.photos || []), ...itemImgs, ...(cfg.cover ? [cfg.cover] : [])]) {
     const src = path.join(dir, p);
     if (fs.existsSync(src)) fs.copyFileSync(src, path.join(outDir, p));
     else console.log('  missing photo: ' + p);
