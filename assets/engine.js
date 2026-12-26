@@ -6,7 +6,8 @@
   const KIND = APP.kind || 'gym';
   const VERT = KIND.replace(/-en$/, '');
   /* language: an explicit choice wins, then the build, then the device country, then the default */
-  const STORED_LANG = (() => { try { return localStorage.getItem('seera:lang'); } catch (e) { return null; } })();
+  /* the choice is per app: picking Arabic in the gym must not turn the English build Arabic */
+  const STORED_LANG = (() => { try { return localStorage.getItem('seera:lang:' + KIND) || null; } catch (e) { return null; } })();
   const DEVICE_LANG = (() => {
     const n = String((navigator.language || '') + ' ' + ((navigator.languages || []).join(' '))).toLowerCase();
     if (/(^|[^a-z])ar-iq/.test(n)) return 'ar-iq';
