@@ -56,3 +56,41 @@ Status values: sent / bounced / replied / queued. Address source is the business
 | complaints@4kgym.com | 4K Gym | EG | gym | complaints address only, do not use for sales |
 
 Counts: 39 attempts, 38 reached, 1 bounced. Gyms 33, clinics 7 (all clinics on the old demo).
+
+## Queued and verified, with the batch each belongs to
+
+Every address below was read from the business's own site today. None of them has been emailed. Deduped against all 49 attempts above.
+
+### Batch A - Sunday 09:00-11:00 EET (10 sends, several minutes apart)
+
+| Address | Business | Country | Type | Lang | Source page |
+|---|---|---|---|---|---|
+| info@strongboxqatar.com | Strong Box Qatar | QA | gym | EN | strongboxqatar.com/membership/ |
+| hello@circuit.plus | Circuit Plus | KW | gym | EN | circuit.plus/pages/contact |
+| spartanfitnesssharjah@gmail.com | Spartan Fitness Sharjah | AE | gym | EN | spartans.ae/contact/ |
+| contact@bournefitness.co.uk | Bourne Fitness | UK | gym | EN | bournefitness.co.uk |
+| hoxton@upliftgym.co.uk | Uplift Gym Hoxton | UK | gym | EN | upliftgym.co.uk |
+| info@londonfieldsfitness.com | London Fields Fitness | UK | gym | EN | londonfieldsfitness.com |
+| info@gymonlondon.com | Gym on London | UK | gym | EN | gymonlondon.com |
+| info@championsgym.ie | Champions Gym Dublin | IE | gym | EN | championsgym.ie/contact/ |
+| fitness@iveaghfitness.ie | Iveagh Fitness | IE | gym | EN | iveaghfitness.ie |
+| hello@fitnessempire.co.ke | Fitness Empire | KE | gym | EN | fitnessempire.co.ke/contacts/ |
+
+### Batch B - Sunday 13:00-15:00 EET (6 sends so far, more to be added)
+
+| Address | Business | Country | Type | Lang | Source page |
+|---|---|---|---|---|---|
+| info@wexclusive.co.ke | We Exclusive | KE | gym | EN | wgym.co.ke/contact |
+| info@zarnashgym.com | Zarnash Gym | KE | gym | EN | zarnashgym.com/contact-us/ |
+| info@smileclinic.sa | Smile Clinic | SA | clinic | EN | smileclinic.sa/en/contact - HOLD until the new clinic build ships |
+| info@horizondent.com | Horizon Dent | SA | clinic | EN | horizondent.com/en/contact/ - HOLD, same reason |
+| info@cairogyms.com | Cairo Gyms | EG | directory | AR | cairogyms.com/contact-us/ - directory, low priority |
+| complaints@4kgym.com | 4K Gym | EG | gym | AR | 4kgym.com/ar/contact - complaints address only, do not use for sales |
+
+### Not usable
+- olympic-gym.com, fitnesshub.bh, forcafitnessbh.com, apexfitness.om - bounced, see orders.md.
+- strike-gym.com, fitworldegypt.com, movegymfitness.com, elitegym.site - no email published or only a form.
+- cairogyms.com is a directory, not a gym.
+
+### Follow-up
+- ops/followup.md holds the 48-hour follow-up in Arabic and English. One follow-up per business, never more; skipped for anyone who replied, declined or bounced.
