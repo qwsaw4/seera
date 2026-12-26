@@ -30,6 +30,7 @@
         { id: 'expenses', label: 'nav_expenses', icon: 'wallet' }] },
       { group: 'nav_group_setup', items: [
         { id: 'leads', label: 'nav_leads', icon: 'tag' },
+        { id: 'risk', label: 'nav_risk', icon: 'alert' },
         { id: 'reports', label: 'nav_reports', icon: 'chart' },
         { id: 'settings', label: 'nav_settings', icon: 'settings' }] }
     ],
@@ -44,6 +45,7 @@
         { id: 'payments', label: 'nav_payments', icon: 'cash' },
         { id: 'expenses', label: 'nav_expenses', icon: 'wallet' }] },
       { group: 'nav_group_setup', items: [
+        { id: 'risk', label: 'nav_risk', icon: 'alert' },
         { id: 'reports', label: 'nav_reports', icon: 'chart' },
         { id: 'settings', label: 'nav_settings', icon: 'settings' }] }
     ],
@@ -90,10 +92,13 @@
           ${creating ? `<div class="field"><label>${esc(tr('auth_pass2'))}</label><input name="pass2" type="password" autocomplete="new-password" required /></div>` : ''}
           <div class="auth-err" id="authErr"></div>
           <button class="btn wide" type="submit">${I.check}<span>${esc(creating ? tr('auth_create') : tr('auth_login'))}</span></button>
-          ${creating ? '' : `<div class="auth-foot">${esc(tr('auth_footer'))}</div>`}
+          <button class="btn ghost wide demo-btn" type="button" id="demoEnter">${I.card}<span>${esc(tr('auth_demo'))}</span></button>
+          <div class="auth-foot">${esc(tr('auth_demo_note'))}</div>
         </form>
       </div>`;
     const f = $('#authForm'), err = $('#authErr');
+    const dbtn = $('#demoEnter');
+    if (dbtn) dbtn.onclick = async () => { dbtn.disabled = true; await E.AUTH.demo(); boot(); };
     f.onsubmit = async (e) => {
       e.preventDefault();
       err.textContent = '';
@@ -116,7 +121,11 @@
   function shell() {
     const s = db().settings;
     document.body.innerHTML = `
-      <div class="shell">
+      ${E.AUTH.isDemo() ? `<div class="demo-banner" id="demoBanner">
+        <b>${esc(tr('demo_badge'))}</b><span>${esc(tr('demo_banner'))}</span>
+        <button class="btn ghost sm" id="demoExit">${esc(tr('demo_exit'))}</button>
+      </div>` : ''}
+      <div class="shell${E.AUTH.isDemo() ? ' has-demo' : ''}">
         <aside class="sidebar" id="sidebar">
           <div class="brand">
             <div class="brand-mark"><img src="../assets/logo.svg" alt="سيرة" width="34" height="34" /></div>
@@ -249,6 +258,11 @@
         ${E.AUTH.seesMoney() ? kpi(tr('kpi_rev'), money0(rev), `${E.pct(E.deltaPct(rev, prevRev))} ${tr('vs_prev')}`, E.deltaPct(rev, prevRev) >= 0 ? 'up' : 'down', 'cash') : ''}
         ${E.AUTH.seesMoney() ? kpi(tr('b_overdue'), money0(E.overdueTotal()), `${tr('unpaid_rest')}: ${money(E.unpaidUpcoming())}`, 'flat', 'wallet') : ''}
         ${kpi(tr('kpi_visits'), `<span class="num">${visits}</span>`, `${E.pct(E.deltaPct(visits, yVisits))} ${tr('vs_yest')}`, E.deltaPct(visits, yVisits) >= 0 ? 'up' : 'down', 'check')}
+        <div class="kpi" data-go="risk" style="cursor:pointer" role="link" tabindex="0" title="${esc(tr('risk_kpi_card_hint'))}">
+          <div class="kpi-top"><span class="kpi-label">${esc(tr('risk_kpi_card'))}</span><span class="kpi-ico">${I.alert}</span></div>
+          <div class="kpi-val num">${E.riskCount(60)}</div>
+          <span class="delta flat">${esc(tr('risk_kpi_card_hint'))}</span>
+        </div>
       </div>
       <div class="grid-2"${E.AUTH.seesMoney() ? '' : ' style="grid-template-columns:1fr"'}>
         ${E.AUTH.seesMoney() ? card(tr('chart_rev'), tr('chart_rev_sub'), `<div id="chartRev"></div>`, `<div class="legend"><span><i class="sw acc"></i>${esc(tr('legend_rev'))}</span></div>`) : ''}
@@ -441,6 +455,8 @@
     if (!cur) { loginScreen(E.AUTH.hasAdmin() ? 'login' : 'create'); return; }
     shell();
     document.querySelectorAll('#signOut').forEach((b) => b.onclick = () => { E.AUTH.logout(); location.reload(); });
+    const dx = document.querySelector('#demoExit');
+    if (dx) dx.onclick = () => { const st = db().settings; st.demo = false; E.save(); E.AUTH.logout(); location.reload(); };
     init();
   }
 

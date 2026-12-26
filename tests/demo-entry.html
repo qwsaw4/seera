@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>demo entry</title>
+<link rel="stylesheet" href="../assets/engine.css"></head><body><div id="app"></div>
+<script src="../assets/i18n.js"></script>
+<script>
+try { for (const k of Object.keys(localStorage)) if (k.indexOf('seera:') === 0) localStorage.removeItem(k); sessionStorage.clear(); } catch (e) {}
+window.APP = { kind:'gym', lang:'ar', codePrefix:'GM', user:'', defaultName:'جيم النخبة', currency:'ج.م',
+  plans:[{id:'m',name:'شهر واحد',months:1,price:400}], seed:{ names:['أحمد سيد','كريم فتحي','محمد علي'], methods:['كاش'] } };
+</script>
+<script src="../assets/engine.js"></script>
+<script src="../assets/ui.js"></script>
+<script src="../assets/views.js"></script>
+<script src="../assets/views2.js"></script>
+<script src="../assets/views3.js"></script>
+<script src="../assets/views4.js"></script>
+<script src="../assets/views5.js"></script>
+<script src="../assets/bind.js"></script>
+<script>
+(async function () {
+  const log = [];
+  window.SEERA_BOOT();
+  await new Promise((r) => setTimeout(r, 200));
+  log.push('loginShown=' + !!document.querySelector('#authForm'));
+  log.push('demoBtn=' + !!document.querySelector('#demoEnter'));
+  log.push('realLoginStill=' + !!document.querySelector('#authForm button[type=submit]'));
+  document.querySelector('#demoEnter').click();
+  await new Promise((r) => setTimeout(r, 400));
+  log.push('inApp=' + !!document.querySelector('.shell'));
+  log.push('banner=' + !!document.querySelector('#demoBanner'));
+  log.push('navCount=' + document.querySelectorAll('.nav-item').length);
+  log.push('isDemo=' + window.SeeraEngine.AUTH.isDemo());
+  const pre = document.createElement('pre'); pre.id = 'res';
+  pre.textContent = 'RESULT ' + log.join(' | ');
+  document.body.appendChild(pre);
+})();
+</script></body></html>

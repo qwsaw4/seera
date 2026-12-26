@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>risk</title>
+<link rel="stylesheet" href="../assets/engine.css"></head><body><div id="app"></div>
+<script src="../assets/i18n.js"></script>
+<script>
+try { for (const k of Object.keys(localStorage)) if (k.indexOf('seera:') === 0) localStorage.removeItem(k); sessionStorage.clear(); } catch (e) {}
+window.APP = { kind:'gym', lang:'ar', codePrefix:'GM', user:'', defaultName:'جيم النخبة', currency:'ج.م',
+  plans:[{id:'m',name:'شهر واحد',months:1,price:400},{id:'q',name:'3 شهور',months:3,price:1000}],
+  seed:{ names:['أحمد سيد','كريم فتحي','محمود عبد الله','سارة أحمد','محمد علي','حسن يوسف','نور خالد'], methods:['كاش','فودافون كاش'] } };
+</script>
+<script src="../assets/engine.js"></script>
+<script src="../assets/ui.js"></script>
+<script src="../assets/views.js"></script>
+<script src="../assets/views2.js"></script>
+<script src="../assets/views3.js"></script>
+<script src="../assets/views4.js"></script>
+<script src="../assets/views5.js"></script>
+<script src="../assets/bind.js"></script>
+<script>
+(async function () {
+  const E = window.SeeraEngine;
+  const log = [];
+  window.SEERA_BOOT();
+  await new Promise((r) => setTimeout(r, 100));
+  document.querySelector('#demoEnter').click();
+  await new Promise((r) => setTimeout(r, 300));
+  const list = E.riskList();
+  log.push('scored=' + list.length);
+  log.push('top=' + (list[0] ? list[0].score : 'none'));
+  const w = E.riskModel().w;
+  log.push('weights=' + E.RISK_FACTOR_KEYS.map((k) => Math.round(w[k] * 100)).join('/'));
+  window.SEERA.go('risk');
+  await new Promise((r) => setTimeout(r, 250));
+  log.push('rows=' + document.querySelectorAll('#content tbody tr').length);
+  log.push('hasWhy=' + /غايب من|فاضل للاشتراك|الاشتراك خلص|عليه متأخرات|حضوره نزل/.test(document.querySelector('#content').innerText));
+  log.push('actions=' + document.querySelectorAll('[data-msg],[data-renew]').length);
+  log.push('honesty=' + (document.querySelector('#content').innerText.indexOf('الموديل لسه بيتعلم') !== -1));
+  const fresh = E.riskOf({ id:'new1', name:'جديد', start: E.iso(E.today()), end: E.iso(E.today()), planId:'m' });
+  log.push('thinMemberScore=' + String(fresh.score) + ' thin=' + fresh.thin);
+  const pre = document.createElement('pre'); pre.id = 'res';
+  pre.textContent = 'RESULT ' + log.join(' | ');
+  document.body.appendChild(pre);
+})();
+</script></body></html>

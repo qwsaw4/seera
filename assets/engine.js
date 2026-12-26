@@ -98,6 +98,8 @@
     cash: sv('<rect x="2.5" y="6" width="19" height="12" rx="3"/><circle cx="12" cy="12" r="2.6"/><path d="M6 10v4M18 10v4"/>'),
     settings: sv('<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 1 1-4 0v-.1A1.7 1.7 0 0 0 7 19.4a1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.7 1.7 0 0 0 3 14.1H3a2 2 0 1 1 0-4h.1A1.7 1.7 0 0 0 4.6 7a1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.7 1.7 0 0 0 9 2.6h.1A2 2 0 1 1 13 2.6V3a1.7 1.7 0 0 0 1.2 1.6 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1A1.7 1.7 0 0 0 21 9v.1a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1.9z"/>'),
     search: sv('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/>'),
+    msg: sv('<path d="M21 11.5a8 8 0 0 1-8 8H8.5L4 23v-4.6A8 8 0 0 1 5 3.6 8 8 0 0 1 13 3.5a8 8 0 0 1 8 8z"/>'),
+    phone: sv('<path d="M6.6 3.2h3l1.5 3.9-2 1.4a12.2 12.2 0 0 0 5.4 5.4l1.4-2 3.9 1.5v3A2.4 2.4 0 0 1 17.4 19C10.4 18.5 5.5 13.6 5 6.6a2.4 2.4 0 0 1 1.6-3.4z"/>'),
     logout: sv('<path d="M15 12H4"/><path d="m8 8-4 4 4 4"/><path d="M14 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4"/>'),
     plus: sv('<path d="M12 5v14M5 12h14"/>'),
     sun: sv('<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>'),
@@ -168,6 +170,9 @@
       const base = dow === 5 ? 6 : dow === 6 ? 9 : 13;
       for (let k = 0; k < base; k++) {
         const mi = (d * 7 + k * 5) % Math.max(1, members.length);
+        /* a few members go quiet in the last few weeks, so the risk screen has something real to show */
+        const drifting = mi % 5 === 2 && mi !== 3;
+        if (drifting && d < 24) continue;
         const h = hoursPool[(d + k) % hoursPool.length];
         attendance.push({ id: uid('a'), memberId: 'm' + (1000 + mi), date: iso(date), time: hm(h, (k * 13) % 60) });
       }
@@ -316,6 +321,94 @@
   const newBetween = (from, to) => db.members.filter((m) => { const d = pd(m.start); return d >= from && d <= to; }).length;
   const deltaPct = (now, prev) => (prev ? Math.round(((now - prev) / prev) * 100) : (now ? 100 : 0));
 
+  /* ---------- on-device churn model ----------
+     A small weighted score over data the shop already has. No network, no keys.
+     Weights start from a hand-set prior and move slowly toward what the shop's own
+     lapsed members actually looked like, so the model is explainable at every step. */
+  const RISK_PRIOR = { visit: 0.32, trend: 0.22, end: 0.18, pay: 0.16, plan: 0.12 };
+  const RISK_FACTOR_KEYS = ['visit', 'trend', 'end', 'pay', 'plan'];
+  function riskModel() {
+    const c = (db.settings && db.settings.churn) || {};
+    const w = Object.assign({}, RISK_PRIOR, c.w || {});
+    const sum = RISK_FACTOR_KEYS.reduce((a, k) => a + (Number(w[k]) || 0), 0) || 1;
+    RISK_FACTOR_KEYS.forEach((k) => { w[k] = (Number(w[k]) || 0) / sum; });
+    return { w, samples: c.samples || 0, lapses: c.lapses || 0, lastRun: c.lastRun || '' };
+  }
+  function memberSignals(m, t) {
+    const att = db.attendance.filter((a) => a.memberId === m.id);
+    const last = att.slice().sort((a, b) => (a.date < b.date ? 1 : -1))[0];
+    const daysIdle = last ? dayDiff(pd(last.date), t) : dayDiff(pd(m.start), t);
+    const in28 = att.filter((a) => dayDiff(pd(a.date), t) <= 28).length;
+    const prev28 = att.filter((a) => { const k = dayDiff(pd(a.date), t); return k > 28 && k <= 56; }).length;
+    const endIn = dayDiff(t, pd(m.end));                 /* negative once the plan has ended */
+    const due = dueOf(m.id);
+    const freezes = (m.frozen || []).length + (m.planChanges || []).length;
+    return { att: att.length, last, daysIdle, in28, prev28, endIn, due, freezes };
+  }
+  function riskOf(m, t) {
+    const s = memberSignals(m, t || today());
+    const thin = s.att < 3 && dayDiff(pd(m.start), t || today()) < 21;
+    const f = {
+      visit: clamp(s.daysIdle / 30, 0, 1),
+      trend: s.prev28 >= 2 ? clamp((s.prev28 - s.in28) / Math.max(s.prev28, 3), 0, 1) : (s.in28 === 0 && s.att >= 2 ? 0.6 : 0),
+      end: s.endIn <= 0 ? 1 : s.endIn <= 7 ? 0.8 : s.endIn <= 14 ? 0.5 : s.endIn <= 30 ? 0.25 : 0.05,
+      pay: s.due > 0 ? clamp(0.5 + s.due / Math.max(1, priceFor(m)), 0, 1) : 0,
+      plan: s.freezes > 0 ? clamp(0.35 + 0.25 * s.freezes, 0, 1) : 0
+    };
+    const { w } = riskModel();
+    const score = Math.round(100 * RISK_FACTOR_KEYS.reduce((a, k) => a + w[k] * f[k], 0));
+    const ranked = RISK_FACTOR_KEYS.map((k) => ({ k, v: w[k] * f[k] })).sort((a, b) => b.v - a.v);
+    return { score: thin ? null : score, thin, factors: f, signals: s, top: ranked.filter((r) => r.v > 0).slice(0, 2).map((r) => r.k), weights: w };
+  }
+  function riskList() {
+    const t = today();
+    return db.members.map((m) => Object.assign({ m }, riskOf(m, t)))
+      .filter((r) => !r.thin && ['active', 'expiring'].includes(statusOf(r.m)))
+      .sort((a, b) => b.score - a.score);
+  }
+  /* Learning step: a member whose plan ended more than 30 days ago and who has not
+     been seen for 30 days is a recorded lapse. Nudge the weights toward the signals
+     that were high for those members. Runs at most once a day, bounded to +-0.05. */
+  function learnChurn() {
+    const t = today();
+    const st = db.settings = db.settings || {};
+    const c = st.churn = Object.assign({ w: {}, samples: 0, lapses: 0, lastRun: '' }, st.churn || {});
+    if (c.lastRun === iso(t)) return c;
+    const lapsed = [];
+    db.members.forEach((m) => {
+      const s = memberSignals(m, t);
+      const endedLongAgo = s.endIn <= -30;
+      if (!endedLongAgo) return;
+      const quiet = s.daysIdle >= 30;
+      if (!quiet) return;
+      const f = {
+        visit: clamp(s.daysIdle / 30, 0, 1),
+        trend: s.prev28 >= 2 ? clamp((s.prev28 - s.in28) / Math.max(s.prev28, 3), 0, 1) : 0,
+        end: 1,
+        pay: s.due > 0 ? 1 : 0,
+        plan: s.freezes > 0 ? 1 : 0
+      };
+      lapsed.push(f);
+    });
+    if (lapsed.length) {
+      const w = Object.assign({}, RISK_PRIOR, c.w || {});
+      RISK_FACTOR_KEYS.forEach((k) => {
+        const mean = lapsed.reduce((a, f) => a + f[k], 0) / lapsed.length;
+        w[k] = clamp(w[k] + (mean - 0.5) * 0.02, 0.05, 0.5);
+      });
+      const sum = RISK_FACTOR_KEYS.reduce((a, k) => a + w[k], 0);
+      RISK_FACTOR_KEYS.forEach((k) => { w[k] = Math.round((w[k] / sum) * 1000) / 1000; });
+      c.w = w; c.lapses = lapsed.length; c.samples = (c.samples || 0) + lapsed.length;
+    }
+    c.lastRun = iso(t);
+    save();
+    return c;
+  }
+  function riskCount(min) {
+    const lim = min == null ? 60 : min;
+    return riskList().filter((r) => r.score >= lim).length;
+  }
+
   /* ---------- download / files ---------- */
   function download(name, text, mime) {
     const blob = new Blob([text], { type: mime || 'application/json;charset=utf-8' });
@@ -367,8 +460,19 @@
       const hash = await AUTH.digest(pw, u.salt);
       if (hash !== u.hash) return { ok: false, why: 'badpw' };
       sessionStorage.setItem(SESSION_KEY, JSON.stringify({ id: u.id, at: Date.now() }));
+      if (db.settings && db.settings.demo) { db.settings.demo = false; save(); }
       return { ok: true, user: { id: u.id, name: u.name, role: u.role } };
     },
+    /* one-click demo session: a throwaway admin that sees the sample data, never the owner's */
+    async demo() {
+      const NAME = 'زيارة تجريبية';
+      let u = AUTH.users().find((x) => x.name === NAME);
+      if (!u) u = await AUTH.addUser(NAME, 'demo-' + Math.random().toString(36).slice(2, 12), 'admin');
+      sessionStorage.setItem(SESSION_KEY, JSON.stringify({ id: u.id, at: Date.now() }));
+      db.settings.demo = true; save();
+      return u;
+    },
+    isDemo() { try { return !!(db.settings && db.settings.demo); } catch (e) { return false; } },
     logout() { sessionStorage.removeItem(SESSION_KEY); },
     /* what a session is allowed to open at all */
     ALLOW: {
@@ -549,6 +653,7 @@
     bars, line, heatmap, donut, download, csv, niceMax,
     get db() { return db; }, set db(v) { db = v; }, save: (s) => save(s), seed, migrate, log, can, ROLE,
     planOf, statusOf, STATUS, statusText, paidOf, dueOf, debtors, debtTotal, overdueTotal, unpaidUpcoming, priceFor, agingOf, atRisk,
+    riskOf, riskList, riskCount, riskModel, learnChurn, RISK_FACTOR_KEYS,
     revenueBetween, expensesBetween, attendOn, activeCount, expiringCount, newBetween, deltaPct,
     CUR, APP, KIND, AUTH, curCfg
   };
