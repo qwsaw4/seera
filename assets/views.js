@@ -58,6 +58,7 @@
     return rows;
   }
 
+  const pastDue = (m) => E.dueOf(m.id) > 0 && E.dayDiff(E.pd(m.end), E.today()) > 0;
   function viewMembers() {
     const st = S(), rows = filtered();
     const pages = Math.max(1, Math.ceil(rows.length / st.per));
@@ -89,7 +90,7 @@
               <td><div class="cell-strong">${esc(E.planOf(m).name)}</div><div class="cell-muted num">${money(E.planOf(m).price)}</div></td>
               <td class="num">${esc(dt(m.end))}<div class="cell-muted">${left < 0 ? `${Math.abs(left)} ${esc(tr('late_days'))}` : `${left} ${esc(tr('left_days'))}`}</div></td>
               <td>${window.SEERA.pill(s)}</td>
-              <td class="num ${due ? 'neg cell-strong' : 'cell-muted'}">${due ? money(due) : '—'}</td>
+              <td class="num ${due ? (pastDue(m) ? 'neg cell-strong' : 'cell-strong') : 'cell-muted'}">${due ? money(due) + (pastDue(m) ? '' : ` <span class="cell-muted" style="font-weight:600">${esc(tr('unpaid_rest'))}</span>`) : '—'}</td>
               <td><div class="row-actions">
                 <button class="btn sm mini" data-renew="${m.id}">${esc(tr('e_renew'))}</button>
                 <button class="btn ghost sm mini" data-card="${m.id}" title="${esc(tr('e_card'))}">${I.card}</button>
@@ -139,6 +140,7 @@
         <div class="field"><label>${esc(tr('f_notes'))}</label><input name="notes" value="${esc(m ? m.notes || '' : '')}" /></div>
       </form></div>
       ${mFoot(`data-save="${m ? m.id : ''}"`, m ? tr('save') : tr('add'))}`);
+    const f = $('#mform');
     const pv2 = $('#mpreview');
     const updPrev = () => {
       const pl = d.plans.find((x) => x.id === f.planId.value) || d.plans[0];

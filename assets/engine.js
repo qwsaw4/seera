@@ -30,8 +30,13 @@
   };
   /* a plan is either month-based (calendar) or day-based */
   const planEnd = (start, plan) => (plan && plan.months ? addMonths(new Date(start), plan.months) : addDays(new Date(start), (plan && plan.days) || 30));
+  const planDays = (plan) => (plan && plan.months ? plan.months * 30 : (plan && plan.days) || 30);
   const dayDiff = (a, b) => Math.round((new Date(b) - new Date(a)) / 86400000);
-  const iso = (d) => { const x = new Date(d); return new Date(x.getTime() - x.getTimezoneOffset() * 60000).toISOString().slice(0, 10); };
+  const iso = (d) => {
+    const x = new Date(d);
+    if (isNaN(x.getTime())) return '';   /* never throw on a bad date: an empty value beats a dead app */
+    return new Date(x.getTime() - x.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+  };
   /* parse 'YYYY-MM-DD' as a LOCAL date so day counts never drift by a timezone */
   const pd = (v) => { if (v instanceof Date) return new Date(v.getFullYear(), v.getMonth(), v.getDate());
     const m = String(v || '').match(/^(\d{4})-(\d{2})-(\d{2})/); return m ? new Date(+m[1], +m[2] - 1, +m[3]) : new Date(v); };
@@ -51,11 +56,16 @@
   const num = (n) => nf.format(Math.round(n || 0));
   const money = (n) => { const v = nf.format(Math.round(n || 0)); return CURPRE ? CUR + v : v + ' ' + CUR; };
   const pct = (n) => (n > 0 ? '+' : '') + Math.round(n) + '%';
-  const dt = (d) => new Intl.DateTimeFormat(LOC, { day: 'numeric', month: 'short' }).format(new Date(d));
-  const dtFull = (d) => new Intl.DateTimeFormat(LOC, { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(d));
-  const wd = (d) => new Intl.DateTimeFormat(LOC, { weekday: 'short' }).format(new Date(d));
-  const wdLong = (d) => new Intl.DateTimeFormat(LOC, { weekday: 'long' }).format(new Date(d));
-  const mon = (d) => new Intl.DateTimeFormat(LOC, { month: 'short' }).format(new Date(d));
+  const fmtSafe = (d, opts) => {
+    const x = new Date(d);
+    if (isNaN(x.getTime())) return '—';
+    return new Intl.DateTimeFormat(LOC, opts).format(x);
+  };
+  const dt = (d) => fmtSafe(d, { day: 'numeric', month: 'short' });
+  const dtFull = (d) => fmtSafe(d, { day: 'numeric', month: 'long', year: 'numeric' });
+  const wd = (d) => fmtSafe(d, { weekday: 'short' });
+  const wdLong = (d) => fmtSafe(d, { weekday: 'long' });
+  const mon = (d) => fmtSafe(d, { month: 'short' });
   const hm = (h, m) => String(h).padStart(2, '0') + ':' + String(m || 0).padStart(2, '0');
   const WEEK = LANG === 'en' ? ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'] : ['الإثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت', 'الأحد'];
 
@@ -126,7 +136,7 @@
       });
       if (i % 4 === 0) payments.push({
         id: 'p' + (3000 + i), memberId: id, amount: plan.price, expected: plan.price,
-        method: S.methods[(i + 1) % 3], date: iso(addDays(started, -plan.days)), kind: tr('kindRenew') + ' ' + plan.name
+        method: S.methods[(i + 1) % 3], date: iso(addDays(started, -planDays(plan))), kind: tr('kindRenew') + ' ' + plan.name
       });
     });
     // attendance: realistic hours, busier 17-21
@@ -194,15 +204,30 @@
   }
 
   let db = null;
+  function emptyDb() {
+    return { meta: { version: 2, kind: KIND, createdAt: iso(new Date()) },
+      settings: { name: APP.defaultName || 'Seera', phone: '', address: '', theme: 'light', role: 'owner', accent: '' },
+      plans: (APP.plans || [{ id: 'm', name: 'شهر واحد', months: 1, price: 0 }]).map((x) => Object.assign({}, x)),
+      members: [], payments: [], attendance: [], expenses: [], trainers: [], classes: [],
+      staff: [{ id: 's1', name: APP.user || '', role: 'owner', phone: '' }], items: [], invoices: [], leads: [], messages: [], audit: [] };
+  }
+  function safeSeed() {
+    try { return seed(); }
+    catch (e) { console.warn('seed failed, starting empty', e); return emptyDb(); }
+  }
   function load() {
     try { const raw = localStorage.getItem(KEY); if (raw) return JSON.parse(raw); } catch (e) {}
     try {
       const old = localStorage.getItem(OLDKEY);
       if (old) { const m = migrate(JSON.parse(old)); save(m); return m; }
     } catch (e) {}
-    const s = seed(); save(s); return s;
+    const s = safeSeed(); save(s); return s;
   }
-  function save(s) { try { localStorage.setItem(KEY, JSON.stringify(s || db)); } catch (e) { console.warn('save failed', e); } }
+  function save(s) {
+    const target = s || db;
+    if (target) { target.meta = target.meta || {}; target.meta.version = 2; target.meta.kind = KIND; }
+    try { localStorage.setItem(KEY, JSON.stringify(target)); } catch (e) { console.warn('save failed', e); }
+  }
 
   /* ---------- audit ---------- */
   function log(action, detail) {
@@ -439,7 +464,8 @@
   db = load();
 
   window.SeeraEngine = {
-    $, $$, uid, today, addDays, addMonths, planEnd, dayDiff, iso, monthStart, monthEnd, num, money, pct, dt, dtFull, wd, wdLong, mon, hm, WEEK,
+    emptyDb, safeSeed,
+    $, $$, uid, today, addDays, addMonths, planEnd, planDays, dayDiff, iso, monthStart, monthEnd, num, money, pct, dt, dtFull, wd, wdLong, mon, hm, WEEK,
     esc, initials, clamp, I, toast, tr, T, LANG, VERT, pd, norm,
     bars, line, heatmap, donut, download, csv, niceMax,
     get db() { return db; }, set db(v) { db = v; }, save: (s) => save(s), seed, migrate, log, can, ROLE,

@@ -19,7 +19,7 @@
     const d = db(), st = S(), tab = st.billTab || 'due';
     const due = dueList(14);
     const overdue = d.members.map((m) => ({ m, due: E.dueOf(m.id), age: E.agingOf(m) })).filter((x) => x.due > 0)
-      .sort((a, b) => b.due - a.due);
+      .sort((a, b) => (b.age && b.age !== 'current' ? 1 : 0) - (a.age && a.age !== 'current' ? 1 : 0) || b.due - a.due);
     const failed = d.payments.filter((p) => p.failed);
     const ms = E.monthStart(today()), me = E.monthEnd(today());
     const collected = E.revenueBetween(ms, me);
@@ -35,7 +35,8 @@
         <button class="btn" data-bill-run>${I.cash}<span>${esc(tr('b_generate'))}</span></button></div>
       <div class="kpis k4">
         ${window.SEERA.kpi(tr('b_due'), `<span class="num">${due.filter((x) => x.left <= 7).length}</span>`, money(expected), 'flat', 'clock')}
-        ${window.SEERA.kpi(tr('b_overdue'), `<span class="num neg">${money(E.debtTotal())}</span>`, `${overdue.length} ${tr('p_debtors')}`, 'flat', 'alert')}
+        ${window.SEERA.kpi(tr('b_overdue'), `<span class="num neg">${money(E.overdueTotal())}</span>`, `${overdue.filter((x) => x.age && x.age !== 'current').length} ${tr('p_debtors')}`, 'flat', 'alert')}
+        ${window.SEERA.kpi(tr('unpaid_rest'), `<span class="num">${money(E.unpaidUpcoming())}</span>`, `${overdue.length - overdue.filter((x) => x.age && x.age !== 'current').length} ${tr('p_debtors')}`, 'flat', 'wallet')}
         ${window.SEERA.kpi(tr('b_failed'), `<span class="num">${failed.length}</span>`, `${money(failed.reduce((s, p) => s + p.amount, 0))}`, 'flat', 'wallet')}
         ${window.SEERA.kpi(tr('b_collected'), money(collected), tr('kpi_rev'), 'up', 'cash')}
       </div>
