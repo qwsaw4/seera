@@ -33,6 +33,27 @@ const missing = [...new Set(navIds)].filter((id) => {
 if (missing.length) fail.push('nav items with no view: ' + missing.join(', '));
 ok.push('nav ids checked: ' + new Set(navIds).size);
 
+
+/* ---------- link check: every internal href must resolve on the built site ---------- */
+const marketing = ['index.html','portfolio/index.html'];
+const bad = [];
+for (const page of marketing) {
+  if (!fs.existsSync(path.join(root, page))) continue;
+  const html = read(page);
+  const dir = path.posix.dirname(page) === '.' ? '' : path.posix.dirname(page);
+  for (const m of html.matchAll(/href="([^"]+)"/g)) {
+    const h = m[1];
+    if (/^(https?:|mailto:|tel:|#|data:|javascript:)/.test(h)) continue;
+    const rel = h.startsWith('/') ? h.slice(1) : path.posix.join(dir, h);
+    const target = rel.replace(/[?#].*$/, '');
+    const asFile = path.join(root, target);
+    const asDir = path.join(root, target, 'index.html');
+    if (!fs.existsSync(asFile) && !fs.existsSync(asDir)) bad.push(page + ' -> ' + h);
+  }
+}
+if (bad.length) fail.push('dead internal links: ' + [...new Set(bad)].join(' | '));
+else ok.push('internal links resolve: ' + marketing.join(', '));
+
 ok.forEach((l) => console.log('OK  ' + l));
 fail.forEach((l) => console.log('FAIL ' + l));
 console.log(fail.length ? 'GATE FAILED' : 'GATE PASSED');
