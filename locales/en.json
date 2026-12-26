@@ -651,5 +651,6 @@
  "s_vat_rate": "Rate %",
  "s_vat_hint": "Shown on the receipt and invoice. The app does not calculate VAT - it states what is recorded.",
  "vat_incl": "VAT {rate}% included",
- "vat_excl": "VAT excluded"
+ "vat_excl": "VAT excluded",
+ "date_ph": "dd/mm/yyyy"
 }

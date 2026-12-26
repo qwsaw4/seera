@@ -653,7 +653,8 @@ window.SEERA_I18N = {
   "s_vat_rate": "النسبة %",
   "s_vat_hint": "تظهر على الإيصال والفاتورة. البرنامج مبيحسبش ضريبة لوحده — بيقول للعميل إيه اللي متسجل.",
   "vat_incl": "شامل ضريبة القيمة المضافة {rate}%",
-  "vat_excl": "غير شامل الضريبة"
+  "vat_excl": "غير شامل الضريبة",
+  "date_ph": "يوم/شهر/سنة"
  },
  "ar-iq": {
   "nav_dashboard": "الرئيسية",
@@ -1308,7 +1309,8 @@ window.SEERA_I18N = {
   "s_vat_rate": "النسبة %",
   "s_vat_hint": "تظهر على الوصل والفاتورة. البرنامج ما يحسب ضريبة لحاله — يقول للعميل شنو المسجل.",
   "vat_incl": "شامل ضريبة القيمة المضافة {rate}%",
-  "vat_excl": "غير شامل الضريبة"
+  "vat_excl": "غير شامل الضريبة",
+  "date_ph": "يوم/شهر/سنة"
  },
  "ar": {
   "nav_dashboard": "لوحة التحكم",
@@ -1963,7 +1965,8 @@ window.SEERA_I18N = {
   "s_vat_rate": "النسبة %",
   "s_vat_hint": "تظهر على الإيصال والفاتورة. البرنامج لا يحسب الضريبة من تلقاء نفسه — يوضح ما هو مسجل فقط.",
   "vat_incl": "شامل ضريبة القيمة المضافة {rate}%",
-  "vat_excl": "غير شامل الضريبة"
+  "vat_excl": "غير شامل الضريبة",
+  "date_ph": "يوم/شهر/سنة"
  },
  "fr": {
   "nav_dashboard": "Tableau de bord",
@@ -2618,7 +2621,8 @@ window.SEERA_I18N = {
   "s_vat_rate": "Taux %",
   "s_vat_hint": "Affiché sur le reçu et la facture. L'application ne calcule pas la TVA : elle indique ce qui est enregistré.",
   "vat_incl": "TVA {rate}% incluse",
-  "vat_excl": "Hors TVA"
+  "vat_excl": "Hors TVA",
+  "date_ph": "jj/mm/aaaa"
  },
  "en": {
   "nav_dashboard": "Dashboard",
@@ -3273,7 +3277,8 @@ window.SEERA_I18N = {
   "s_vat_rate": "Rate %",
   "s_vat_hint": "Shown on the receipt and invoice. The app does not calculate VAT - it states what is recorded.",
   "vat_incl": "VAT {rate}% included",
-  "vat_excl": "VAT excluded"
+  "vat_excl": "VAT excluded",
+  "date_ph": "dd/mm/yyyy"
  }
 };
 window.SEERA_COUNTRIES = {"_note":"One entry per market. Prices are set per country in prices.json; this file only says how money, dates and weeks look there.","EG":{"currency":"EGP","symbol_ar":"ج.م","symbol_fr":"EGP","decimals":0,"side":"after","weekStart":6,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"مصر","name_en":"Egypt","name_fr":"Égypte","vatRate":14},"SA":{"currency":"SAR","symbol_ar":"ر.س","symbol_fr":"SAR","decimals":0,"side":"after","weekStart":0,"vatInclusive":true,"date":"dd/mm/yyyy","hijri":true,"name_ar":"السعودية","name_en":"Saudi Arabia","name_fr":"Arabie saoudite","vatRate":15},"AE":{"currency":"AED","symbol_ar":"د.إ","symbol_fr":"AED","decimals":0,"side":"after","weekStart":1,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"الإمارات","name_en":"UAE","name_fr":"Émirats arabes unis","vatRate":5},"KW":{"currency":"KWD","symbol_ar":"د.ك","symbol_fr":"KWD","decimals":3,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"الكويت","name_en":"Kuwait","name_fr":"Koweït","vatRate":0},"BH":{"currency":"BHD","symbol_ar":"د.ب","symbol_fr":"BHD","decimals":3,"side":"after","weekStart":0,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"البحرين","name_en":"Bahrain","name_fr":"Bahreïn","vatRate":10},"QA":{"currency":"QAR","symbol_ar":"ر.ق","symbol_fr":"QAR","decimals":0,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"قطر","name_en":"Qatar","name_fr":"Qatar","vatRate":0},"OM":{"currency":"OMR","symbol_ar":"ر.ع","symbol_fr":"OMR","decimals":3,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"عُمان","name_en":"Oman","name_fr":"Oman","vatRate":5},"JO":{"currency":"JOD","symbol_ar":"د.أ","symbol_fr":"JOD","decimals":3,"side":"after","weekStart":0,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"الأردن","name_en":"Jordan","name_fr":"Jordanie","vatRate":16},"IQ":{"currency":"IQD","symbol_ar":"د.ع","symbol_fr":"IQD","decimals":0,"side":"after","weekStart":6,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"العراق","name_en":"Iraq","name_fr":"Irak","vatRate":0},"MA":{"currency":"MAD","symbol_ar":"د.م","symbol_fr":"MAD","decimals":0,"side":"after","weekStart":1,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"المغرب","name_en":"Morocco","name_fr":"Maroc","vatRate":20},"DZ":{"currency":"DZD","symbol_ar":"د.ج","symbol_fr":"DZD","decimals":0,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"الجزائر","name_en":"Algeria","name_fr":"Algérie","vatRate":19},"TN":{"currency":"TND","symbol_ar":"د.ت","symbol_fr":"TND","decimals":3,"side":"after","weekStart":1,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"تونس","name_en":"Tunisia","name_fr":"Tunisie","vatRate":19},"LY":{"currency":"LYD","symbol_ar":"د.ل","symbol_fr":"LYD","decimals":3,"side":"after","weekStart":6,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"ليبيا","name_en":"Libya","name_fr":"Libye","vatRate":0}};

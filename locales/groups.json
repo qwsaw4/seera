@@ -589,7 +589,8 @@
   "brand_sub_clinic",
   "brand_sub_store",
   "vat_incl",
-  "vat_excl"
+  "vat_excl",
+  "date_ph"
  ],
  "internal-admin": [
   "exportCsv",

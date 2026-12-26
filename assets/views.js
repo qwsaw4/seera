@@ -41,7 +41,7 @@
   function dateField(name, value, attrs) {
     const v = value || iso(today());
     return `<div class="datefield" data-df="${name}">
-      <input type="text" class="df-text" inputmode="numeric" placeholder="يوم/شهر/سنة" value="${esc(dmy(v))}" autocomplete="off" ${attrs || ''} />
+      <input type="text" class="df-text" inputmode="numeric" placeholder="${esc(tr('date_ph'))}" value="${esc(dmy(v))}" autocomplete="off" ${attrs || ''} />
       <button type="button" class="df-btn" aria-label="${esc(tr('date'))}">${I.cal}</button>
       <input type="date" name="${name}" class="df-native" value="${esc(v)}" tabindex="-1" aria-hidden="true" />
     </div>`;
