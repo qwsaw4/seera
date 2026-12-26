@@ -2,11 +2,12 @@
    Usage: node tools/shot-local.mjs <file-url> <out.png> [js-expression] */
 import { spawn } from 'node:child_process';
 import fs from 'node:fs';
-const [url, out, expr] = process.argv.slice(2);
+const [url, out, expr, size] = process.argv.slice(2);
+const [W, H] = (size || '1440x900').split('x');
 const port = 9222 + Math.floor(Math.random() * 400);
 const prof = '/tmp/cprof-' + port;
 const chrome = spawn('google-chrome', ['--headless=new', '--remote-debugging-port=' + port,
-  '--user-data-dir=' + prof, '--window-size=1440,900', '--hide-scrollbars', '--allow-file-access-from-files',
+  '--user-data-dir=' + prof, '--window-size=' + W + ',' + H, '--hide-scrollbars', '--allow-file-access-from-files',
   '--no-first-run', '--disable-gpu', url], { stdio: 'ignore' });
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 async function targets() {
