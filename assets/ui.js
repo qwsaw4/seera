@@ -69,10 +69,48 @@
     viewer: ['dashboard', 'members', 'attendance', 'reports']
   };
   const allowed = (id) => {
+    if (!E.AUTH.canOpen(id)) return false;          /* staff session: only their own screens */
     const r = (db() && db().settings.role) || 'owner';
     const list = ALLOW[r];
     return !list || list.indexOf(id) >= 0;
   };
+
+  /* ---------- sign-in ---------- */
+  function loginScreen(mode) {
+    const creating = mode === 'create';
+    document.body.innerHTML = `
+      <div class="auth-wrap">
+        <form class="auth-card" id="authForm" autocomplete="on">
+          <div class="auth-brand"><img src="../assets/logo.svg" width="44" height="44" alt="سيرة" />
+            <div><div class="auth-title">سيرة</div><div class="auth-sub">${esc(db().settings.name)}</div></div></div>
+          <h2>${esc(creating ? tr('auth_create_title') : tr('auth_title'))}</h2>
+          <p class="auth-note">${esc(creating ? tr('auth_create_note') : tr('auth_note'))}</p>
+          <div class="field"><label>${esc(tr('auth_user'))}</label><input name="user" autocomplete="username" required /></div>
+          <div class="field"><label>${esc(tr('auth_pass'))}</label><input name="pass" type="password" autocomplete="${creating ? 'new-password' : 'current-password'}" required /></div>
+          ${creating ? `<div class="field"><label>${esc(tr('auth_pass2'))}</label><input name="pass2" type="password" autocomplete="new-password" required /></div>` : ''}
+          <div class="auth-err" id="authErr"></div>
+          <button class="btn wide" type="submit">${I.check}<span>${esc(creating ? tr('auth_create') : tr('auth_login'))}</span></button>
+          ${creating ? '' : `<div class="auth-foot">${esc(tr('auth_footer'))}</div>`}
+        </form>
+      </div>`;
+    const f = $('#authForm'), err = $('#authErr');
+    f.onsubmit = async (e) => {
+      e.preventDefault();
+      err.textContent = '';
+      const name = f.user.value.trim(), pw = f.pass.value;
+      if (name.length < 2 || pw.length < 4) { err.textContent = tr('auth_short'); return; }
+      if (creating) {
+        if (pw !== f.pass2.value) { err.textContent = tr('auth_mismatch'); return; }
+        await E.AUTH.addUser(name, pw, 'admin');
+        await E.AUTH.login(name, pw);
+        boot();
+        return;
+      }
+      const r = await E.AUTH.login(name, pw);
+      if (!r.ok) { err.textContent = r.why === 'nouser' ? tr('auth_nouser') : tr('auth_badpw'); return; }
+      boot();
+    };
+  }
 
   /* ---------- shell ---------- */
   function shell() {
@@ -87,11 +125,12 @@
           <nav class="nav" id="nav"></nav>
           <div class="sidebar-foot">
             <div class="user-chip">
-              <div class="avatar">${esc(initials(E.APP.user || 'م'))}</div>
-              <div style="min-width:0">
-                <div style="font-weight:700;font-size:13px">${esc(E.APP.user || '')}</div>
-                <div style="font-size:11.5px;color:var(--muted)">${esc(tr('s_role_' + (s.role || 'owner')))}</div>
+              <div class="avatar">${esc(initials((E.AUTH.current() || {}).name || 'م'))}</div>
+              <div style="min-width:0;flex:1">
+                <div style="font-weight:700;font-size:13px">${esc((E.AUTH.current() || {}).name || '')}</div>
+                <div style="font-size:11.5px;color:var(--muted)">${esc(tr('auth_role_' + (((E.AUTH.current() || {}).role) || 'admin')))}</div>
               </div>
+              <button class="icon-btn" id="signOut" title="${esc(tr('auth_logout'))}" aria-label="${esc(tr('auth_logout'))}">${I.logout}</button>
             </div>
           </div>
         </aside>
@@ -132,6 +171,7 @@
 
   function go(v) {
     if (!flatNav().some((r) => r.id === v) || !allowed(v)) v = 'dashboard';
+    if (!E.AUTH.canOpen(v)) v = 'dashboard';   /* the session scope wins over the role lock */
     view = v; state.page = 1;
     document.body.classList.remove('nav-open');
     if (location.hash.slice(1) !== v) history.replaceState(null, '', '#' + v);
@@ -206,12 +246,12 @@
       <div class="kpis">
         ${kpi(tr('kpi_active'), `<span class="num">${E.activeCount()}</span> <small>/ ${d.members.length}</small>`, E.newBetween(ms, me) ? `${E.newBetween(ms, me)} ${tr('new_month')}` : tr('no_new'), 'up', 'users')}
         ${kpi(tr('kpi_expiring'), `<span class="num">${E.expiringCount()}</span>`, E.expiringCount() ? tr('need_follow') : tr('all_good'), 'flat', 'alert')}
-        ${kpi(tr('kpi_rev'), money0(rev), `${E.pct(E.deltaPct(rev, prevRev))} ${tr('vs_prev')}`, E.deltaPct(rev, prevRev) >= 0 ? 'up' : 'down', 'cash')}
-        ${kpi(tr('b_overdue'), money0(E.overdueTotal()), `${tr('unpaid_rest')}: ${money(E.unpaidUpcoming())}`, 'flat', 'wallet')}
+        ${E.AUTH.seesMoney() ? kpi(tr('kpi_rev'), money0(rev), `${E.pct(E.deltaPct(rev, prevRev))} ${tr('vs_prev')}`, E.deltaPct(rev, prevRev) >= 0 ? 'up' : 'down', 'cash') : ''}
+        ${E.AUTH.seesMoney() ? kpi(tr('b_overdue'), money0(E.overdueTotal()), `${tr('unpaid_rest')}: ${money(E.unpaidUpcoming())}`, 'flat', 'wallet') : ''}
         ${kpi(tr('kpi_visits'), `<span class="num">${visits}</span>`, `${E.pct(E.deltaPct(visits, yVisits))} ${tr('vs_yest')}`, E.deltaPct(visits, yVisits) >= 0 ? 'up' : 'down', 'check')}
       </div>
       <div class="grid-2">
-        ${card(tr('chart_rev'), tr('chart_rev_sub'), `<div id="chartRev"></div>`, `<div class="legend"><span><i class="sw acc"></i>${esc(tr('legend_rev'))}</span></div>`)}
+        ${E.AUTH.seesMoney() ? card(tr('chart_rev'), tr('chart_rev_sub'), `<div id="chartRev"></div>`, `<div class="legend"><span><i class="sw acc"></i>${esc(tr('legend_rev'))}</span></div>`) : ''}
         ${card(tr('chart_att'), tr('chart_att_sub'), `<div id="chartAtt"></div>`)}
       </div>
       ${card(tr('chart_heat'), tr('chart_heat_sub'), `<div id="chartHeat" class="heat-wrap"></div>`,
@@ -219,7 +259,7 @@
       <div class="grid-3">
         ${card(tr('chart_mix'), tr('chart_mix_sub'), `<div id="chartMix"></div><div class="legend wrap" id="mixLegend"></div>`)}
         ${card(tr('chart_peak'), tr('chart_peak_sub'), `<div id="chartPeak"></div>`)}
-        ${card(tr('chart_ret'), tr('chart_ret_sub'), `<div id="chartRet"></div>`)}
+        ${E.AUTH.seesMoney() ? card(tr('chart_ret'), tr('chart_ret_sub'), `<div id="chartRet"></div>`) : ''}
       </div>
       <div class="grid-2">
         ${card(tr('tbl_expiring'), tr('tbl_expiring_sub'),
@@ -240,7 +280,7 @@
             </tbody></table></div>` : emptyBox(tr('all_good'), tr('tbl_debts_sub'), 'cash'),
           `<button class="btn ghost sm" data-go="payments">${esc(tr('log'))}</button>`)}
       </div>
-      ${card(tr('tbl_recent'), tr('tbl_recent_sub'), recent.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('date'))}</th><th>${esc(tr('nav_members'))}</th><th>${esc(tr('kindPayment'))}</th><th>${esc(tr('method'))}</th><th>${esc(tr('amount'))}</th><th></th></tr></thead><tbody>
+      ${E.AUTH.seesMoney() ? card(tr('tbl_recent'), tr('tbl_recent_sub'), recent.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('date'))}</th><th>${esc(tr('nav_members'))}</th><th>${esc(tr('kindPayment'))}</th><th>${esc(tr('method'))}</th><th>${esc(tr('amount'))}</th><th></th></tr></thead><tbody>
         ${recent.map((p) => { const m = d.members.find((x) => x.id === p.memberId); return `<tr>
           <td class="num">${esc(dtFull(p.date))}</td>
           <td>${m ? person(m.name, '', m.photo) : '—'}</td>
@@ -248,7 +288,7 @@
           <td><span class="pill neutral">${esc(tr('m_' + (p.methodKey || 'cash')) || p.method)}</span></td>
           <td class="cell-strong num">${money(p.amount)}</td>
           <td><div class="row-actions"><button class="btn ghost sm mini" data-print="${p.id}" aria-label="print">${I.print}</button></div></td></tr>`; }).join('')}
-        </tbody></table></div>` : emptyBox(tr('p_none'), tr('p_none_sub')), `<button class="btn ghost sm" data-go="payments">${esc(tr('log'))}</button>`)}`;
+        </tbody></table></div>` : emptyBox(tr('p_none'), tr('p_none_sub')), `<button class="btn ghost sm" data-go="payments">${esc(tr('log'))}</button>`) : ''}`;
   }
 
   function clinicDash(rev, exp, net, ms, me) {
@@ -280,9 +320,9 @@
             <td>${p ? person(p.name, p.phone, p.photo) : '—'}</td><td>${esc(a.name || '')}</td>
             <td>${a.done ? `<span class="pill ok"><i></i>${esc(tr('status_done'))}</span>` : `<span class="pill warn"><i></i>${esc(tr('status_pending'))}</span>`}</td></tr>`; }).join('')}
           </tbody></table></div>` : emptyBox(tr('ap_none'), '', 'cal'), `<button class="btn ghost sm" data-go="appointments">${esc(tr('viewAll'))}</button>`)}
-        ${card(tr('tbl_recent'), tr('tbl_recent_sub'), recent.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('date'))}</th><th>${esc(tr('ap_patient'))}</th><th>${esc(tr('amount'))}</th></tr></thead><tbody>
+        ${E.AUTH.seesMoney() ? card(tr('tbl_recent'), tr('tbl_recent_sub'), recent.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('date'))}</th><th>${esc(tr('ap_patient'))}</th><th>${esc(tr('amount'))}</th></tr></thead><tbody>
           ${recent.map((p) => { const m = d.members.find((x) => x.id === p.memberId); return `<tr><td class="num">${esc(dt(p.date))}</td><td>${esc(m ? m.name : '—')}</td><td class="cell-strong num">${money(p.amount)}</td></tr>`; }).join('')}
-          </tbody></table></div>` : emptyBox(tr('p_none'), tr('p_none_sub')))}
+          </tbody></table></div>` : emptyBox(tr('p_none'), tr('p_none_sub'))) : ''}
       </div>`;
   }
 
@@ -396,6 +436,14 @@
   }
 
   /* ---------- boot ---------- */
+  function boot() {
+    const cur = E.AUTH.current();
+    if (!cur) { loginScreen(E.AUTH.hasAdmin() ? 'login' : 'create'); return; }
+    shell();
+    document.querySelectorAll('#signOut').forEach((b) => b.onclick = () => { E.AUTH.logout(); location.reload(); });
+    init();
+  }
+
   function init() {
     const qs = new URLSearchParams(location.search);
     const s = db().settings;
@@ -436,5 +484,7 @@
 
   window.SEERA_SHELL = shell;
   window.SEERA_INIT = init;
+  window.SEERA_BOOT = boot;
+  window.SEERA_LOGIN = loginScreen;
   window.SEERA = { go, render, state, kpi, card, emptyBox, pill, person, lowStock, items, invoices, drawCharts, get view() { return view; }, ENT };
 })();

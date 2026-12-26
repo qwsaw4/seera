@@ -215,7 +215,6 @@
   /* ================= SETTINGS ================= */
   function viewSettings() {
     const d = db(), s = d.settings;
-    const roles = ['owner', 'manager', 'cashier', 'viewer'];
     return `
       <div class="page-head"><div><h2 class="page-title">${esc(tr('s_title'))}</h2><div class="page-sub">${esc(s.name)}</div></div></div>
       <div class="grid-2">
@@ -230,7 +229,7 @@
           </form>
         </div></div>
         <div class="card"><div class="card-head"><h3 class="card-title">${esc(tr('s_role'))}</h3></div><div class="card-body">
-          <div class="segmented">${roles.map((r) => `<button data-role="${r}" class="${(s.role || 'owner') === r ? 'on' : ''}">${esc(tr('s_role_' + r))}</button>`).join('')}</div>
+          <div class="cell-muted" style="font-size:13px">${esc((E.AUTH.current() || {}).name || '')} · <b>${esc(tr('auth_role_' + (((E.AUTH.current() || {}).role) || 'admin')))}</b></div>
           <div class="hint" style="margin-top:10px">${esc(tr('s_role_hint'))}</div>
           <div class="hr"></div>
           <div class="cell-muted" style="font-size:12.5px">${esc(tr('s_lang'))}: <b>${E.LANG === 'en' ? 'English' : 'العربية'}</b></div>
@@ -244,6 +243,14 @@
         <div class="plan-add"><input id="np-name" placeholder="${esc(tr('name'))}" /><input id="np-days" inputmode="numeric" placeholder="${esc(tr('s_plan_days'))}" style="max-width:120px" />
           <input id="np-price" inputmode="numeric" placeholder="${esc(tr('s_plan_price'))}" style="max-width:120px" />
           <button class="btn sm" data-plan-add>${I.plus}<span>${esc(tr('s_add_plan'))}</span></button></div>`)}
+      ${window.SEERA.card(tr('s_users'), tr('s_users_hint'), `<div class="table-wrap"><table><thead><tr><th>${esc(tr('name'))}</th><th>${esc(tr('role'))}</th><th>${esc(tr('date'))}</th><th></th></tr></thead><tbody>
+        ${(d.users || []).map((u) => `<tr><td class="cell-strong">${esc(u.name)}</td>
+          <td><span class="pill ${u.role === 'admin' ? 'ok' : 'neutral'}"><i></i>${esc(tr('auth_role_' + u.role))}</span></td>
+          <td class="num cell-muted">${esc(u.created || '')}</td>
+          <td><div class="row-actions">${u.id === (E.AUTH.current() || {}).id ? '' : `<button class="btn ghost sm mini danger" data-user-del="${u.id}">${I.trash}</button>`}</div></td></tr>`).join('')}
+        </tbody></table></div>
+        <div class="plan-add"><input id="nu-name" placeholder="${esc(tr('auth_user'))}" /><input id="nu-pass" type="password" placeholder="${esc(tr('auth_pass'))}" />
+          <button class="btn sm" data-user-add>${I.plus}<span>${esc(tr('s_add_user'))}</span></button></div>`)}
       ${window.SEERA.card(tr('s_data'), tr('s_backup_hint'), `<div class="row-wrap">
         <button class="btn ghost" data-export>${I.download}<span>${esc(tr('s_backup'))}</span></button>
         <button class="btn ghost" data-import>${I.upload}<span>${esc(tr('s_restore'))}</span></button>

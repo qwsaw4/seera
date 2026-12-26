@@ -58,12 +58,12 @@ window.addEventListener('error', function (e) { window.__errs.push((e.message ||
 <script src="../assets/qr.js?v=__VER__"></script>
 <script>
 (function () {
-  window.SEERA_SHELL();
+  window.SEERA_BOOT();
   const strip = document.createElement('div');
   strip.className = 'demo-strip';
   strip.textContent = __STRIP__;
-  document.querySelector('.shell').prepend(strip);
-  window.SEERA_INIT();
+  const sh = document.querySelector('.shell');
+  if (sh) sh.prepend(strip);
   if (location.search.indexOf('debug=1') >= 0) {
     setTimeout(function () {
       const pre = document.createElement('pre');

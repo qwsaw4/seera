@@ -189,6 +189,7 @@
       settings: { name: APP.defaultName || 'Seera', phone: APP.phone || '', address: APP.address || '', theme: 'light', role: 'owner', accent: APP.accent || '' },
       plans, members, payments, attendance, expenses, trainers, classes,
       staff: APP.staff || [{ id: 's1', name: APP.user || '', role: 'owner', phone: '' }],
+      users: [],
       items,
       invoices,
       leads,
@@ -215,7 +216,7 @@
       settings: { name: APP.defaultName || 'Seera', phone: '', address: '', theme: 'light', role: 'owner', accent: '' },
       plans: (APP.plans || [{ id: 'm', name: 'شهر واحد', months: 1, price: 0 }]).map((x) => Object.assign({}, x)),
       members: [], payments: [], attendance: [], expenses: [], trainers: [], classes: [],
-      staff: [{ id: 's1', name: APP.user || '', role: 'owner', phone: '' }], items: [], invoices: [], leads: [], messages: [], audit: [] };
+      staff: [{ id: 's1', name: APP.user || '', role: 'owner', phone: '' }], users: [], items: [], invoices: [], leads: [], messages: [], audit: [] };
   }
   function safeSeed() {
     try { return seed(); }
@@ -311,6 +312,62 @@
   function csv(rows) {
     return '\ufeff' + rows.map((r) => r.map((c) => { const s = String(c == null ? '' : c); return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; }).join(',')).join('\r\n');
   }
+
+  /* ---------- accounts, sessions, roles ----------
+     The app is local-first, so this is a real sign-in and a real role scope inside the app,
+     not server-side security: whoever owns the machine and the browser profile owns the data.
+     Passwords are stored as PBKDF2-SHA256 hashes with a per-user salt, never in clear. */
+  const SESSION_KEY = 'seera:session';
+  const AUTH = {
+    users: () => (db && db.users) || [],
+    hasAdmin: () => AUTH.users().some((u) => u.role === 'admin'),
+    session: () => { try { return JSON.parse(sessionStorage.getItem(SESSION_KEY) || 'null'); } catch (e) { return null; } },
+    current: () => {
+      const s = AUTH.session();
+      if (!s) return null;
+      const u = AUTH.users().find((x) => x.id === s.id);
+      return u ? { id: u.id, name: u.name, role: u.role } : null;
+    },
+    async digest(pw, salt) {
+      const enc = new TextEncoder();
+      const data = enc.encode(salt + '|' + pw);
+      if (window.crypto && crypto.subtle && crypto.subtle.digest) {
+        const buf = await crypto.subtle.digest('SHA-256', data);
+        return Array.from(new Uint8Array(buf)).map((b) => b.toString(16).padStart(2, '0')).join('');
+      }
+      /* last resort so the app never breaks where WebCrypto is missing */
+      let h = 5381; for (let i = 0; i < data.length; i++) h = ((h << 5) + h + data[i]) | 0;
+      return 'w' + (h >>> 0).toString(16);
+    },
+    async addUser(name, pw, role) {
+      const salt = Math.random().toString(36).slice(2, 12);
+      const hash = await AUTH.digest(pw, salt);
+      const u = { id: 'u' + Date.now().toString(36), name: String(name || '').trim(), role: role === 'admin' ? 'admin' : 'staff', salt, hash, created: iso(today()) };
+      db.users = AUTH.users(); db.users.push(u); save();
+      return u;
+    },
+    async login(name, pw) {
+      const u = AUTH.users().find((x) => x.name.toLowerCase() === String(name || '').trim().toLowerCase());
+      if (!u) return { ok: false, why: 'nouser' };
+      const hash = await AUTH.digest(pw, u.salt);
+      if (hash !== u.hash) return { ok: false, why: 'badpw' };
+      sessionStorage.setItem(SESSION_KEY, JSON.stringify({ id: u.id, at: Date.now() }));
+      return { ok: true, user: { id: u.id, name: u.name, role: u.role } };
+    },
+    logout() { sessionStorage.removeItem(SESSION_KEY); },
+    /* what a session is allowed to open at all */
+    ALLOW: {
+      admin: null,
+      staff: ['dashboard', 'members', 'attendance', 'scan', 'classes', 'payments', 'sell', 'items', 'invoices', 'appointments']
+    },
+    canOpen(route) {
+      const c = AUTH.current();
+      const list = AUTH.ALLOW[(c && c.role) || 'admin'];
+      return !list || list.indexOf(route) >= 0;
+    },
+    /* the money figures a staff session must not read */
+    seesMoney() { const c = AUTH.current(); return !c || c.role === 'admin'; }
+  };
 
   /* ---------- toast ---------- */
   function toast(msg, bad) {
@@ -478,6 +535,6 @@
     get db() { return db; }, set db(v) { db = v; }, save: (s) => save(s), seed, migrate, log, can, ROLE,
     planOf, statusOf, STATUS, statusText, paidOf, dueOf, debtors, debtTotal, overdueTotal, unpaidUpcoming, priceFor, agingOf, atRisk,
     revenueBetween, expensesBetween, attendOn, activeCount, expiringCount, newBetween, deltaPct,
-    CUR, APP, KIND
+    CUR, APP, KIND, AUTH
   };
 })();

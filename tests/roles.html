@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>roles</title>
+<link rel="stylesheet" href="../assets/engine.css"></head><body><div id="app"></div>
+<script src="../assets/i18n.js"></script>
+<script>
+try { for (const k of Object.keys(localStorage)) if (k.indexOf('seera:') === 0) localStorage.removeItem(k); sessionStorage.clear(); } catch (e) {}
+window.APP = { kind:'gym', lang:'ar', codePrefix:'GM', user:'', defaultName:'جيم النخبة', currency:'ج.م',
+  plans:[{id:'m',name:'شهر واحد',months:1,price:400},{id:'q',name:'3 شهور',months:3,price:1000}],
+  seed:{ names:['أحمد سيد','كريم فتحي','محمود عبد الله','سارة أحمد'], methods:['كاش','فودافون كاش'] } };
+</script>
+<script src="../assets/engine.js"></script>
+<script src="../assets/ui.js"></script>
+<script src="../assets/views.js"></script>
+<script src="../assets/views2.js"></script>
+<script src="../assets/views3.js"></script>
+<script src="../assets/views4.js"></script>
+<script src="../assets/bind.js"></script>
+<script src="../assets/vendor/qrcode.min.js"></script>
+<script src="../assets/vendor/jsQR.js"></script>
+<script src="../assets/qr.js"></script>
+<script>
+(async function () {
+  const E = window.SeeraEngine;
+  const as = new URLSearchParams(location.search).get('as') || 'admin';
+  const log = [];
+  await E.AUTH.addUser('عبدالله', 'admin1234', 'admin');
+  await E.AUTH.addUser('كريم', 'staff1234', 'staff');
+  const who = E.AUTH.users().find((u) => u.role === (as === 'admin' ? 'admin' : 'staff'));
+  sessionStorage.setItem('seera:session', JSON.stringify({ id: who.id, at: Date.now() }));
+  window.SEERA_BOOT();
+  const nav = Array.from(document.querySelectorAll('.nav-item span')).map((x) => x.textContent.trim());
+  log.push('role=' + as + ' user=' + who.name);
+  log.push('nav=' + nav.join(','));
+  log.push('reports=' + E.AUTH.canOpen('reports') + ' settings=' + E.AUTH.canOpen('settings') + ' scan=' + E.AUTH.canOpen('scan'));
+  log.push('seesMoney=' + E.AUTH.seesMoney());
+  const pre = document.createElement('pre'); pre.id = 'res';
+  pre.textContent = 'RESULT ' + log.join(' | ');
+  document.body.appendChild(pre);
+})();
+</script></body></html>

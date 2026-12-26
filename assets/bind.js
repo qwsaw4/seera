@@ -97,6 +97,20 @@
       localStorage.setItem('seera:' + E.KIND + ':v2', raw);
       location.reload();
     }],
+    ['data-user-add', async () => {
+      const n = $('#nu-name'), pw = $('#nu-pass');
+      if (!n || !pw) return;
+      if (n.value.trim().length < 2 || pw.value.length < 4) return toast(tr('auth_short'), true);
+      if (E.AUTH.users().some((u) => u.name.toLowerCase() === n.value.trim().toLowerCase())) return toast(tr('auth_nouser'), true);
+      await E.AUTH.addUser(n.value, pw.value, 'staff');
+      E.log('user-add', n.value); E.save(); toast(tr('saved')); window.SEERA.go('settings');
+    }],
+    ['data-user-del', (v) => {
+      const u = E.AUTH.users().find((x) => x.id === v); if (!u) return;
+      if (u.role === 'admin') return toast(tr('required'), true);
+      if (!confirm(tr('confirmDelete'))) return;
+      E.db.users = E.AUTH.users().filter((x) => x.id !== v); E.save(); toast(tr('deleted')); window.SEERA.go('settings');
+    }],
     ['data-export', () => {
       E.download('seera-backup-' + iso(today()) + '.json', JSON.stringify(db(), null, 2));
       toast(tr('s_backup') + ' ✓');
