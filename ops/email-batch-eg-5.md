@@ -73,7 +73,7 @@ Subject: Sharaf Group — ٥٠٠ جنيه وصفحة محلك جاهزة بكر�
 
 To: customer.service@unitedgroup-ho.com
 
-Subject: United Company for Trading and Distribution — عملت صفحة زي دي لـشركات تانية — تحب واحدة لشركتك؟
+Subject: United Company for Trading and Distribution — عملت صفحة زي دي لشركات تانية — تحب واحدة لشركتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -153,7 +153,7 @@ Subject: El Ezaby Pharmacy — ٥٠٠ جنيه وصفحة محلك جاهزة ب
 
 To: contact@alfouadpharmacies.com
 
-Subject: Al Fouad Pharmacies — عملت صفحة زي دي لـمحلات تانية — تحب واحدة لمحلك؟
+Subject: Al Fouad Pharmacies — عملت صفحة زي دي لمحلات تانية — تحب واحدة لمحلك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -232,7 +232,7 @@ Subject: TSG Fitness — ٥٠٠ جنيه وصفحة جيمك جاهزة بكره
 
 To: info@cairogyms.com
 
-Subject: Cairo Gyms — عملت صفحة زي دي لـجيمات تانية — تحب واحدة لجيمك؟
+Subject: Cairo Gyms — عملت صفحة زي دي لجيمات تانية — تحب واحدة لجيمك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -312,7 +312,7 @@ Subject: Paper Press — ٥٠٠ جنيه وصفحة شركتك جاهزة بكر
 
 To: info@shorouk.com
 
-Subject: Shorouk Press — عملت صفحة زي دي لـشركات تانية — تحب واحدة لشركتك؟
+Subject: Shorouk Press — عملت صفحة زي دي لشركات تانية — تحب واحدة لشركتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.

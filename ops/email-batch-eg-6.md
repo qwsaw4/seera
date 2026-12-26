@@ -76,7 +76,7 @@ Subject: Roto House — ٥٠٠ جنيه وصفحة شركتك جاهزة بكر�
 
 To: info@zamzam.eg
 
-Subject: Zamzam Printing — عملت صفحة زي دي لـشركات تانية — تحب واحدة لشركتك؟
+Subject: Zamzam Printing — عملت صفحة زي دي لشركات تانية — تحب واحدة لشركتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -156,7 +156,7 @@ Subject: Nacita Auto Care — ٥٠٠ جنيه وصفحة شركتك جاهزة �
 
 To: info@go-mina.com
 
-Subject: Go Mina — عملت صفحة زي دي لـشركات تانية — تحب واحدة لشركتك؟
+Subject: Go Mina — عملت صفحة زي دي لشركات تانية — تحب واحدة لشركتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -236,7 +236,7 @@ Subject: Antwerpen Fine Jewellery — ٥٠٠ جنيه وصفحة شركتك جا
 
 To: info@almalekajewellery.com
 
-Subject: Almaleka Jewellery — عملت صفحة زي دي لـشركات تانية — تحب واحدة لشركتك؟
+Subject: Almaleka Jewellery — عملت صفحة زي دي لشركات تانية — تحب واحدة لشركتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -315,7 +315,7 @@ Subject: Tabarak — ٥٠٠ جنيه وصفحة محلك جاهزة بكره
 
 To: info@cairofs.com
 
-Subject: Cairo FS — عملت صفحة زي دي لـشركات تانية — تحب واحدة لشركتك؟
+Subject: Cairo FS — عملت صفحة زي دي لشركات تانية — تحب واحدة لشركتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.

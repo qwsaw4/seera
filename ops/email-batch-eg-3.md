@@ -76,7 +76,7 @@ Subject: Kafr El Zayat Pesticides — ٥٠٠ جنيه وصفحة شركتك جا
 
 To: efic@efic-eg.com
 
-Subject: Egyptian Financial and Industrial Company — عملت صفحة زي دي لـشركات تانية — تحب واحدة لشركتك؟
+Subject: Egyptian Financial and Industrial Company — عملت صفحة زي دي لشركات تانية — تحب واحدة لشركتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -156,7 +156,7 @@ Subject: Pharmix — ٥٠٠ جنيه وصفحة شركتك جاهزة بكره
 
 To: info@ntpjewellery.com
 
-Subject: NTP Jewellery (New Turquoise Palace) — عملت صفحة زي دي لـشركات تانية — تحب واحدة لشركتك؟
+Subject: NTP Jewellery (New Turquoise Palace) — عملت صفحة زي دي لشركات تانية — تحب واحدة لشركتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -236,7 +236,7 @@ Subject: F Dental Center — ٥٠٠ جنيه وصفحة عيادتك جاهزة 
 
 To: info@curedentalclinics.com
 
-Subject: Cure Dental Clinics — عملت صفحة زي دي لـعيادات تانية — تحب واحدة لعيادتك؟
+Subject: Cure Dental Clinics — عملت صفحة زي دي لعيادات تانية — تحب واحدة لعيادتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -316,7 +316,7 @@ Subject: One Day Clinic — ٥٠٠ جنيه وصفحة عيادتك جاهزة �
 
 To: info@firstdentalcenters.com
 
-Subject: First Dental Centers — عملت صفحة زي دي لـعيادات تانية — تحب واحدة لعيادتك؟
+Subject: First Dental Centers — عملت صفحة زي دي لعيادات تانية — تحب واحدة لعيادتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.

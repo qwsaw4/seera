@@ -76,7 +76,7 @@ Subject: Flow Dental — ٥٠٠ جنيه وصفحة عيادتك جاهزة بك
 
 To: info@ultradentalcentre.com
 
-Subject: Ultra Dental Care — عملت صفحة زي دي لـعيادات تانية — تحب واحدة لعيادتك؟
+Subject: Ultra Dental Care — عملت صفحة زي دي لعيادات تانية — تحب واحدة لعيادتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -153,7 +153,7 @@ Subject: PIER88 — ٥٠٠ جنيه وصفحة محلك جاهزة بكره
 
 To: info@gogiegy.com
 
-Subject: Gogi Restaurant — عملت صفحة زي دي لـمحلات تانية — تحب واحدة لمحلك؟
+Subject: Gogi Restaurant — عملت صفحة زي دي لمحلات تانية — تحب واحدة لمحلك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -228,7 +228,7 @@ Subject: Reif Kushiyaki Cairo — ٥٠٠ جنيه وصفحة محلك جاهزة
 
 To: newcairo@ziaameliarestaurant.com
 
-Subject: Zia Amelia — عملت صفحة زي دي لـمحلات تانية — تحب واحدة لمحلك؟
+Subject: Zia Amelia — عملت صفحة زي دي لمحلات تانية — تحب واحدة لمحلك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -305,7 +305,7 @@ Subject: Grand Hypermarket — ٥٠٠ جنيه وصفحة محلك جاهزة ب
 
 To: info@suplyd.app
 
-Subject: Suplyd — عملت صفحة زي دي لـمحلات تانية — تحب واحدة لمحلك؟
+Subject: Suplyd — عملت صفحة زي دي لمحلات تانية — تحب واحدة لمحلك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
