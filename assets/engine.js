@@ -42,7 +42,9 @@
     const m = String(navigator.language || '').toUpperCase().split('-')[1];
     return m && COUNTRIES[m] ? m : 'EG';
   })();
-  const COUNTRY = (() => { try { return localStorage.getItem('seera:country') || DEVICE_COUNTRY; } catch (e) { return DEVICE_COUNTRY; } })();
+  /* the build's own market comes before the network country: a clinic in Shebin El Kom is Egypt
+     even when the browser exits somewhere else; a country the user picked still wins over both */
+  const COUNTRY = (() => { try { return localStorage.getItem('seera:country') || APP.country || DEVICE_COUNTRY; } catch (e) { return APP.country || DEVICE_COUNTRY; } })();
   const MARKET = COUNTRIES[COUNTRY] || COUNTRIES.EG || {};
   /* the market wins over the build default; a symbol the user typed in settings still wins over both */
   const CUR = (/^ar/.test(LANG) ? MARKET.symbol_ar : (MARKET.symbol_fr || MARKET.currency)) || APP.currency || 'EGP';
