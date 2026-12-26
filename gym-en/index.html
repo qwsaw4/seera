@@ -7,7 +7,7 @@
 <meta name="description" content="Gym management software: members, plans, attendance, payments, classes, trainers, expenses and reports. Live demo by Seera." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="../assets/engine.css" />
+<link rel="stylesheet" href="../assets/engine.css?v=8535b43" />
 <style>
   body{font-family:'Inter','Segoe UI',system-ui,sans-serif;letter-spacing:-.01em}
   .demo-strip{background:var(--accent-soft);color:var(--accent);font-size:12.5px;font-weight:700;padding:9px 16px;text-align:center;border-bottom:1px solid color-mix(in srgb,var(--accent) 20%,transparent)}
@@ -26,7 +26,7 @@
     <div class="sk" style="width:60%;height:14px"></div>
   </div></div>
 </div>
-<script src="../assets/i18n.js"></script>
+<script src="../assets/i18n.js?v=8535b43"></script>
 <script>
 /* ---- app config (the only per-vertical difference) ---- */
 window.__errs = [];
@@ -37,20 +37,20 @@ window.addEventListener('error', function (e) { window.__errs.push((e.message ||
   const d = (n) => { const x = new Date(now); x.setDate(x.getDate() + n); return iso(x); };
   window.APP = { kind:'gym-en', lang:'en', locale:'en-US', currency:'$', currencyBefore:true, codePrefix:'GM',
     user:'Omar Khaled', defaultName:'Elite Fitness Club', phone:'+20 100 123 4567', address:'12 Tahrir St, Menoufia',
-    plans: [{id:'m',name:'Monthly',days:30,price:35},{id:'q',name:'3 months',days:90,price:90},{id:'h',name:'6 months',days:180,price:165}],
+    plans: [{id:'m',name:'Monthly',months:1,price:35},{id:'q',name:'3 months',months:3,price:90},{id:'h',name:'6 months',months:6,price:165}],
     seed: { names: ['Ahmed Sayed', 'Mahmoud Abdullah', 'Karim Fathy', 'Mostafa Nasser', 'Youssef Hassan', 'Omar Khaled', 'Hesham Refaat', 'Sara Ahmed', 'Mennah Samy', 'Nour Mahmoud', 'Reem Amr', 'Hossam Eldin', 'Taha Ibrahim', 'Ziad Sherif', 'Amir Walid', 'Fatma Ali', 'Salma Youssef', 'Marwan Ashraf'], methods: ['Cash','Card','InstaPay'], trainers: [{name:'Coach Mahmoud',phone:'01001112223',specialty:'Strength',rate:400,type:'monthly'},{name:'Coach Rami',phone:'01112223334',specialty:'CrossFit',rate:25,type:'session'},{name:'Coach Heba',phone:'01223334445',specialty:'Zumba',rate:22,type:'session'}], classes: [{name:'CrossFit',day:0,hour:18,minute:0,duration:60,trainerId:'t10',capacity:14},{name:'Zumba',day:1,hour:19,minute:30,duration:45,trainerId:'t12',capacity:18},{name:'Strength',day:2,hour:17,minute:0,duration:60,trainerId:'t10',capacity:12},{name:'Cardio',day:3,hour:8,minute:0,duration:45,trainerId:'t11',capacity:16},{name:'CrossFit',day:4,hour:18,minute:0,duration:60,trainerId:'t11',capacity:14},{name:'Zumba',day:5,hour:11,minute:0,duration:45,trainerId:'t12',capacity:18},{name:'Strength',day:6,hour:10,minute:0,duration:60,trainerId:'t10',capacity:12}], expenses: [{daysAgo:4,category:'rent',amount:900,note:'Rent'},{daysAgo:3,category:'salary',amount:1400,note:'Team salaries'},{daysAgo:6,category:'util',amount:180,note:'Utilities'},{daysAgo:9,category:'tools',amount:120,note:'Supplies'},{daysAgo:12,category:'marketing',amount:90,note:'Paid ads'},{daysAgo:33,category:'rent',amount:900,note:'Rent'},{daysAgo:35,category:'salary',amount:1400,note:'Salaries'}],
       notes: ['Old knee injury','Goal: lose weight','Beginner - rehab plan',''] } };
 })();
 </script>
-<script src="../assets/engine.js"></script>
-<script src="../assets/ui.js"></script>
-<script src="../assets/views.js"></script>
-<script src="../assets/views2.js"></script>
-<script src="../assets/views3.js"></script>
-<script src="../assets/views4.js"></script>
-<script src="../assets/bind.js"></script>
-<script src="../assets/vendor/qrcode.min.js"></script>
-<script src="../assets/qr.js"></script>
+<script src="../assets/engine.js?v=8535b43"></script>
+<script src="../assets/ui.js?v=8535b43"></script>
+<script src="../assets/views.js?v=8535b43"></script>
+<script src="../assets/views2.js?v=8535b43"></script>
+<script src="../assets/views3.js?v=8535b43"></script>
+<script src="../assets/views4.js?v=8535b43"></script>
+<script src="../assets/bind.js?v=8535b43"></script>
+<script src="../assets/vendor/qrcode.min.js?v=8535b43"></script>
+<script src="../assets/qr.js?v=8535b43"></script>
 <script>
 (function () {
   window.SEERA_SHELL();

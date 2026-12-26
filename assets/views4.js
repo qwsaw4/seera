@@ -193,7 +193,7 @@
     const plan = d.plans.find((p) => p.id === f.planId.value) || E.planOf(m);
     const start = f.start.value || iso(today());
     const credit = parseInt(String(f.credit.value).replace(/[^\d-]/g, ''), 10) || 0;
-    m.planId = plan.id; m.start = start; m.end = iso(addDays(new Date(start), plan.days)); m.active = true;
+    m.planId = plan.id; m.start = start; m.end = iso(E.planEnd(start, plan)); m.active = true;
     m.discount = f.dtype.value && parseInt(f.dvalue.value, 10) ? { type: f.dtype.value, value: parseInt(f.dvalue.value, 10) } : null;
     m.group = f.group.value.trim() || null;
     if (credit) d.payments.push({ id: 'p' + Date.now().toString().slice(-7), memberId: m.id, amount: 0, expected: 0, credit, method: 'cash', methodKey: 'cash', date: iso(today()), kind: tr('pc_credit') });

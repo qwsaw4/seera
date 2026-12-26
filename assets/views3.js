@@ -297,11 +297,14 @@
       try { obj = JSON.parse(fr.result); } catch (e) { obj = null; }
       const okShape = obj && typeof obj === 'object' && Array.isArray(obj.members) && Array.isArray(obj.payments) && obj.settings && typeof obj.settings === 'object';
       if (!okShape) { toast(tr('s_badfile'), true); return; }   /* nothing is written on a bad file */
+      /* A backup is stamped with the app it came from; refuse a cross-app restore. */
+      const fromKind = obj.meta && obj.meta.kind;
+      if (fromKind && fromKind !== E.KIND) { toast(tr('s_wrongapp') + ': ' + fromKind + ' -> ' + E.KIND, true); return; }
       if (!confirm(tr('s_restore_confirm'))) return;
       /* keep the current data so a bad import can be undone */
       try { localStorage.setItem('seera:' + E.KIND + ':pre-import', JSON.stringify(E.db)); } catch (e) {}
       const next = Object.assign(E.seed(), obj);
-      next.meta = { version: 2, createdAt: (obj.meta && obj.meta.createdAt) || iso(today()), imported: new Date().toISOString() };
+      next.meta = { version: 2, kind: E.KIND, createdAt: (obj.meta && obj.meta.createdAt) || iso(today()), imported: new Date().toISOString() };
       E.db = next; E.save(next);
       toast(tr('s_imported'));
       setTimeout(() => location.reload(), 700);

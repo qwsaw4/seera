@@ -105,6 +105,7 @@
     ['data-reset', () => {
       if (!confirm(tr('s_danger_hint'))) return;
       localStorage.removeItem('seera:' + E.KIND + ':v2');
+      localStorage.removeItem('seera:' + E.KIND + ':pre-import');
       location.reload();
     }],
     ['data-billtab', (v) => { S().billTab = v; window.SEERA.render(); }],

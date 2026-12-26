@@ -20,6 +20,16 @@
   const uid = (p) => (p || 'x') + Math.random().toString(36).slice(2, 8);
   const today = () => new Date(new Date().toDateString());
   const addDays = (d, n) => { const x = new Date(d); x.setDate(x.getDate() + n); return x; };
+  /* calendar months, clamping the day to the target month (31 Jan + 1 month = 28/29 Feb) */
+  const addMonths = (d, n) => {
+    const x = new Date(d); const day = x.getDate();
+    x.setDate(1); x.setMonth(x.getMonth() + n);
+    const last = new Date(x.getFullYear(), x.getMonth() + 1, 0).getDate();
+    x.setDate(Math.min(day, last));
+    return x;
+  };
+  /* a plan is either month-based (calendar) or day-based */
+  const planEnd = (start, plan) => (plan && plan.months ? addMonths(new Date(start), plan.months) : addDays(new Date(start), (plan && plan.days) || 30));
   const dayDiff = (a, b) => Math.round((new Date(b) - new Date(a)) / 86400000);
   const iso = (d) => { const x = new Date(d); return new Date(x.getTime() - x.getTimezoneOffset() * 60000).toISOString().slice(0, 10); };
   /* parse 'YYYY-MM-DD' as a LOCAL date so day counts never drift by a timezone */
@@ -98,7 +108,7 @@
     names.forEach((name, i) => {
       const plan = plans[i % plans.length] || { id: 'x', name: '—', days: 30, price: 0 };
       const started = addDays(t, -((i * 7 + 6) % 120));
-      const end = addDays(started, plan.days);
+      const end = planEnd(started, plan);
       const id = 'm' + (1000 + i);
       const paidFull = i % 5 !== 0;
       members.push({
@@ -159,7 +169,7 @@
       id: 'l' + (70 + i), stage: 'new', source: 'walk-in', note: '', followUp: iso(addDays(t, 1 + (i % 5))), created: iso(addDays(t, -(i * 2 + 1)))
     }, l)));
     return {
-      meta: { version: 2, createdAt: iso(t) },
+      meta: { version: 2, kind: KIND, createdAt: iso(t) },
       settings: { name: APP.defaultName || 'Seera', phone: APP.phone || '', address: APP.address || '', theme: 'light', role: 'owner', accent: APP.accent || '' },
       plans, members, payments, attendance, expenses, trainers, classes,
       staff: APP.staff || [{ id: 's1', name: APP.user || '', role: 'owner', phone: '' }],
@@ -215,6 +225,7 @@
   const planOf = (m) => db.plans.find((p) => p.id === (m && m.planId)) || db.plans[0] || { name: '—', days: 30, price: 0 };
   const statusOf = (m) => {
     if (m.active === false) return 'stopped';
+    if (m.freeze && m.freeze.until && dayDiff(today(), pd(m.freeze.until)) >= 0) return 'stopped';
     const d = dayDiff(today(), pd(m.end));
     if (d < 0) return 'expired';
     if (d <= 7) return 'expiring';
@@ -226,6 +237,12 @@
   const dueOf = (mid) => db.payments.filter((p) => p.memberId === mid && !p.void).reduce((s, p) => s + Math.max(0, (p.expected || 0) - p.amount), 0);
   const debtors = () => db.members.map((m) => ({ m, due: dueOf(m.id) })).filter((x) => x.due > 0).sort((a, b) => b.due - a.due);
   const debtTotal = () => db.payments.filter((p) => !p.void).reduce((s, p) => s + Math.max(0, (p.expected || 0) - p.amount), 0);
+  /* split money owed into past-due (the membership already ended) and still-inside-the-period */
+  const overdueTotal = () => db.members.reduce((sum, m) => {
+    const due = dueOf(m.id);
+    return sum + (due > 0 && dayDiff(pd(m.end), today()) > 0 ? due : 0);
+  }, 0);
+  const unpaidUpcoming = () => Math.max(0, debtTotal() - overdueTotal());
   const sumIn = (arr, from, to) => arr.filter((x) => { const d = pd(x.date); return d >= from && d <= to; }).reduce((s, x) => s + (x.amount || 0), 0);
   const revenueBetween = (from, to) => sumIn(db.payments.filter((p) => !p.void), from, to);
   const expensesBetween = (from, to) => sumIn(db.expenses || [], from, to);
@@ -422,11 +439,11 @@
   db = load();
 
   window.SeeraEngine = {
-    $, $$, uid, today, addDays, dayDiff, iso, monthStart, monthEnd, num, money, pct, dt, dtFull, wd, wdLong, mon, hm, WEEK,
+    $, $$, uid, today, addDays, addMonths, planEnd, dayDiff, iso, monthStart, monthEnd, num, money, pct, dt, dtFull, wd, wdLong, mon, hm, WEEK,
     esc, initials, clamp, I, toast, tr, T, LANG, VERT, pd, norm,
     bars, line, heatmap, donut, download, csv, niceMax,
     get db() { return db; }, set db(v) { db = v; }, save: (s) => save(s), seed, migrate, log, can, ROLE,
-    planOf, statusOf, STATUS, statusText, paidOf, dueOf, debtors, debtTotal, priceFor, agingOf, atRisk,
+    planOf, statusOf, STATUS, statusText, paidOf, dueOf, debtors, debtTotal, overdueTotal, unpaidUpcoming, priceFor, agingOf, atRisk,
     revenueBetween, expensesBetween, attendOn, activeCount, expiringCount, newBetween, deltaPct,
     CUR, APP, KIND
   };

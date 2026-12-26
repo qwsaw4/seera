@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>screens-test</title>
+<link rel="stylesheet" href="../assets/engine.css"></head><body>
+<div id="app"></div>
+<script src="../assets/i18n.js"></script>
+<script>
+try { for (const k of Object.keys(localStorage)) if (k.indexOf('seera:') === 0) localStorage.removeItem(k); } catch (e) {}
+const app = new URLSearchParams(location.search).get('app') || 'gym';
+const CFG = {
+  gym: { kind:'gym', lang:'ar', codePrefix:'GM', user:'T', defaultName:'جيم', currency:'ج.م',
+    plans:[{id:'m',name:'شهر',days:30,price:400}], seed:{ names:['أحمد سيد','كريم فتحي'], methods:['كاش'],
+      trainers:[{name:'كابتن أ',phone:'0100',specialty:'حديد',rate:5000,type:'monthly'}],
+      classes:[{name:'كروس',day:0,hour:18,minute:0,duration:60,trainerId:'t10',capacity:1}],
+      leads:[{name:'سامي',phone:'01000000000',stage:'new',source:'walkin'}] } },
+  store: { kind:'store', lang:'ar', codePrefix:'SKU', user:'T', defaultName:'محل', currency:'ج.م',
+    plans:[{id:'x',name:'بيع',days:30,price:0}],
+    seed:{ names:['أ'], methods:['كاش'], items:[{name:'أرز',cost:10,price:15,stock:5,low:2,code:'A1'}] } },
+  clinic: { kind:'clinic', lang:'ar', codePrefix:'PT', user:'T', defaultName:'عيادة', currency:'ج.م',
+    plans:[{id:'c',name:'كشف',days:20,price:250}],
+    seed:{ names:['مريم','خالد'], methods:['كاش'], classes:[{patientId:'m1000',name:'كشف',price:250,date:new Date().toISOString().slice(0,10),hour:10,minute:0,duration:20,done:false}] } }
+}[app];
+window.APP = CFG;
+</script>
+<script src="../assets/engine.js"></script>
+<script src="../assets/ui.js"></script>
+<script src="../assets/views.js"></script>
+<script src="../assets/views2.js"></script>
+<script src="../assets/views3.js"></script>
+<script src="../assets/views4.js"></script>
+<script src="../assets/bind.js"></script>
+<script src="../assets/vendor/qrcode.min.js"></script>
+<script src="../assets/qr.js"></script>
+<script>
+(function () {
+  const log = [];
+  const E = window.SeeraEngine;
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  const modalHas = () => { const m = document.getElementById('modal'); return !!(m && m.innerHTML.trim().length > 40); };
+  async function run() {
+    try {
+      window.SEERA_SHELL();
+      window.SEERA_INIT();
+      const checks = {
+        gym: [['members','[data-act="add"]'],['members','[data-renew]'],['members','[data-freeze]'],['members','[data-card]'],
+              ['members','[data-contract]'],['members','[data-planchange]'],['members','[data-msg]'],['classes','[data-cls-add]'],
+              ['classes','[data-book]'],['classes','[data-roster]'],['trainers','[data-tr-add]'],['leads','[data-lead-add]'],
+              ['payments','[data-print]'],['dashboard','[data-collect]']],
+        store: [['items','[data-item-add]'],['sell','[data-addcart]'],['sell','[data-checkout]'],['invoices','[data-inv]']],
+        clinic: [['appointments','[data-ap-add]'],['members','[data-act="add"]'],['payments','[data-print]']]
+      }[app];
+      for (const [route, sel] of checks) {
+        window.SEERA.go(route);
+        await wait(30);
+        const el = document.querySelector(sel);
+        if (!el) { log.push(sel + '=missing'); continue; }
+        el.click();
+        await wait(60);
+        log.push(sel + '=' + (modalHas() ? 'open' : 'EMPTY'));
+        window.SEERA_MODALS.closeModal();
+        await wait(20);
+      }
+      // store: complete a sale end to end
+      if (app === 'store') {
+        window.SEERA.go('sell');
+        document.querySelector('[data-addcart]').click();
+        await wait(40);
+        document.querySelector('[data-checkout]').click();
+        await wait(60);
+        const before = E.db.invoices.length;
+        const btn = document.querySelector('[data-docheckout]');
+        if (btn) { btn.click(); await wait(80); }
+        log.push('sale:' + before + '->' + E.db.invoices.length);
+        const it = E.db.items[0];
+        log.push('stock:' + it.stock);
+      }
+      // clinic: mark an appointment done
+      if (app === 'clinic') {
+        window.SEERA.go('appointments');
+        await wait(40);
+        const d = document.querySelector('[data-apdone]');
+        const payBefore = E.db.payments.length;
+        if (d) { d.click(); await wait(60); }
+        log.push('apptDone:' + payBefore + '->' + E.db.payments.length);
+      }
+      // hash routing on load
+      log.push('hashRoute:' + (function () { try { location.hash = '#payments'; window.SEERA.go('payments'); return window.SEERA.view; } catch (e) { return 'ERR'; } })());
+    } catch (e) { log.push('EX:' + e.message); }
+    const pre = document.createElement('pre'); pre.id = 'res';
+    pre.textContent = 'RESULT[' + app + '] ' + log.join(' | ');
+    document.body.appendChild(pre);
+  }
+  run();
+})();
+</script></body></html>

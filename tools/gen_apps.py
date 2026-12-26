@@ -4,7 +4,7 @@
 Every page loads the same engine; only window.APP changes: language, currency,
 plans, seed data. Run from the repo root:  python3 tools/gen_apps.py
 """
-import pathlib
+import pathlib, subprocess
 
 HEAD = """<!doctype html>
 <html lang="__LANG__" dir="__DIR__">
@@ -15,7 +15,7 @@ HEAD = """<!doctype html>
 <meta name="description" content="__DESC__" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="../assets/engine.css" />
+<link rel="stylesheet" href="../assets/engine.css?v=__VER__" />
 <style>
   __FONTCSS__
   .demo-strip{background:var(--accent-soft);color:var(--accent);font-size:12.5px;font-weight:700;padding:9px 16px;text-align:center;border-bottom:1px solid color-mix(in srgb,var(--accent) 20%,transparent)}
@@ -34,7 +34,7 @@ HEAD = """<!doctype html>
     <div class="sk" style="width:60%;height:14px"></div>
   </div></div>
 </div>
-<script src="../assets/i18n.js"></script>
+<script src="../assets/i18n.js?v=__VER__"></script>
 <script>
 /* ---- app config (the only per-vertical difference) ---- */
 window.__errs = [];
@@ -46,15 +46,15 @@ window.addEventListener('error', function (e) { window.__errs.push((e.message ||
   window.APP = { __CONFIG__ };
 })();
 </script>
-<script src="../assets/engine.js"></script>
-<script src="../assets/ui.js"></script>
-<script src="../assets/views.js"></script>
-<script src="../assets/views2.js"></script>
-<script src="../assets/views3.js"></script>
-<script src="../assets/views4.js"></script>
-<script src="../assets/bind.js"></script>
-<script src="../assets/vendor/qrcode.min.js"></script>
-<script src="../assets/qr.js"></script>
+<script src="../assets/engine.js?v=__VER__"></script>
+<script src="../assets/ui.js?v=__VER__"></script>
+<script src="../assets/views.js?v=__VER__"></script>
+<script src="../assets/views2.js?v=__VER__"></script>
+<script src="../assets/views3.js?v=__VER__"></script>
+<script src="../assets/views4.js?v=__VER__"></script>
+<script src="../assets/bind.js?v=__VER__"></script>
+<script src="../assets/vendor/qrcode.min.js?v=__VER__"></script>
+<script src="../assets/qr.js?v=__VER__"></script>
 <script>
 (function () {
   window.SEERA_SHELL();
@@ -83,8 +83,8 @@ EN_NAMES = ['Ahmed Sayed','Mahmoud Abdullah','Karim Fathy','Mostafa Nasser','You
 AR_PATIENTS = ['مريم عبد الرحمن','خالد سليم','هدى فؤاد','إسلام رشاد','نهى كمال','سامح جمال','دعاء ماهر','أيمن صابر','شيماء عادل','عمرو لطفي','بسمة حمدي','طارق منير','ياسمين فتحي','رامي عزت']
 EN_PATIENTS = ['Mariam Abdelrahman','Khaled Selim','Hoda Fouad','Islam Rashad','Noha Kamal','Sameh Gamal','Duaa Maher','Ayman Saber','Shaimaa Adel','Amr Lotfy','Basmah Hamdy','Tarek Mounir','Yasmin Fathy','Ramy Ezzat']
 
-GYM_PLANS_AR = "[{id:'m',name:'شهر واحد',days:30,price:400},{id:'q',name:'3 شهور',days:90,price:1000},{id:'h',name:'6 شهور',days:180,price:1800}]"
-GYM_PLANS_EN = "[{id:'m',name:'Monthly',days:30,price:35},{id:'q',name:'3 months',days:90,price:90},{id:'h',name:'6 months',days:180,price:165}]"
+GYM_PLANS_AR = "[{id:'m',name:'شهر واحد',months:1,price:400},{id:'q',name:'3 شهور',months:3,price:1000},{id:'h',name:'6 شهور',months:6,price:1800}]"
+GYM_PLANS_EN = "[{id:'m',name:'Monthly',months:1,price:35},{id:'q',name:'3 months',months:3,price:90},{id:'h',name:'6 months',months:6,price:165}]"
 CLINIC_PLANS_AR = "[{id:'c',name:'كشف',days:20,price:250},{id:'f',name:'متابعة',days:15,price:150},{id:'p',name:'جلسة علاج طبيعي',days:45,price:300}]"
 CLINIC_PLANS_EN = "[{id:'c',name:'Consultation',days:20,price:30},{id:'f',name:'Follow-up',days:15,price:18},{id:'p',name:'Physio session',days:45,price:35}]"
 
@@ -176,6 +176,9 @@ CFG = {
     seed: { names: %s, methods: ['Cash','Card','InstaPay'], items: %s, expenses: %s }""" % (EN_NAMES, EN_ITEMS, EN_EXP)),
 }
 
+VER = subprocess.run(['git', '-C', str(pathlib.Path(__file__).resolve().parent.parent), 'rev-parse', '--short', 'HEAD'], capture_output=True, text=True).stdout.strip() or 'dev'
+
+
 def main():
     root = pathlib.Path(__file__).resolve().parent.parent
     for kind, c in CFG.items():
@@ -186,6 +189,7 @@ def main():
                     .replace('__DESC__', c['desc'])
                     .replace('__FONTCSS__', "body{font-family:'Inter','Segoe UI',system-ui,sans-serif;letter-spacing:-.01em}" if en else '')
                     .replace('__CONFIG__', c['body'])
+                    .replace('__VER__', VER)
                     .replace('__STRIP__', c['strip']))
         out = root / kind / 'index.html'
         out.parent.mkdir(parents=True, exist_ok=True)

@@ -121,7 +121,7 @@
         </div>
         <div class="grid-form">
           <div class="field"><label>${esc(tr('f_plan'))}</label><select name="planId">${d.plans.map((p) => `<option value="${p.id}" ${m && m.planId === p.id ? 'selected' : ''}>${esc(p.name)} — ${money(p.price)}</option>`).join('')}</select></div>
-          <div class="field"><label>${esc(tr('f_start'))}</label><input type="date" name="start" value="${esc(m ? m.start : iso(today()))}" /></div>
+          <div class="field"><label>${esc(tr('f_start'))}</label><input type="date" name="start" value="${esc(m ? m.start : iso(today()))}" /><div class="hint" id="startHint">${esc(dtFull(m ? m.start : today()))}</div></div>
         </div>
         ${m ? '' : `<div class="grid-form">
           <div class="field"><label>${esc(tr('pay_amount'))}</label><input name="paid" inputmode="numeric" value="0" /><div class="hint">${esc(tr('pay_first_hint'))}</div></div>
@@ -131,14 +131,32 @@
           <div class="field"><label>${esc(tr('f_code'))}</label><input name="code" value="${esc(m ? m.code || '' : '')}" /></div>
           <div class="field"><label>${esc(tr('f_photo'))}</label>
             <div class="photo-row"><div class="avatar lg" id="phPrev">${m && m.photo ? `<img src="${m.photo}" alt="">` : esc(initials(m ? m.name : '?'))}</div>
-            <input type="file" name="photo" accept="image/*" /><input type="hidden" name="photoData" value="${esc(m && m.photo ? m.photo : '')}" /></div>
+            <label class="file-btn">${esc(tr('upload'))}<input type="file" name="photo" accept="image/*" /></label>
+            <span class="file-name" id="phName"></span><input type="hidden" name="photoData" value="${esc(m && m.photo ? m.photo : '')}" /></div>
           </div>
         </div>
+        <div class="preview" id="mpreview"></div>
         <div class="field"><label>${esc(tr('f_notes'))}</label><input name="notes" value="${esc(m ? m.notes || '' : '')}" /></div>
       </form></div>
       ${mFoot(`data-save="${m ? m.id : ''}"`, m ? tr('save') : tr('add'))}`);
+    const pv2 = $('#mpreview');
+    const updPrev = () => {
+      const pl = d.plans.find((x) => x.id === f.planId.value) || d.plans[0];
+      const st = f.start.value || iso(today());
+      if (pv2) pv2.innerHTML = `<div class="row"><span>${esc(tr('b_new_end'))}</span><b class="num">${esc(dtFull(E.planEnd(st, pl)))}</b></div>
+        <div class="row"><span>${esc(tr('pay_expected'))}</span><b class="num">${money(pl.price)}</b></div>`;
+    };
+    if (f.planId) f.planId.onchange = updPrev;
+    if (f.start) f.start.onchange = updPrev;
+    updPrev();
+    const sd = $('#mform input[name=start]'), sh = $('#startHint');
+    if (sd && sh) sd.onchange = () => { sh.textContent = sd.value ? dtFull(sd.value) : ''; };
     const pf = $('#mform input[name=photo]');
-    if (pf) pf.onchange = () => { const f = pf.files[0]; if (!f) return; readPhoto(f, (url) => { $('#mform input[name=photoData]').value = url; $('#phPrev').innerHTML = `<img src="${url}" alt="">`; }); };
+    if (pf) pf.onchange = () => {
+      const f = pf.files[0]; if (!f) return;
+      const nm = $('#phName'); if (nm) nm.textContent = f.name;
+      readPhoto(f, (url) => { $('#mform input[name=photoData]').value = url; $('#phPrev').innerHTML = `<img src="${url}" alt="">`; });
+    };
   }
 
   function saveMember(id) {
@@ -150,7 +168,7 @@
     if (!okName || !okPhone) { toast(tr('required') + ': ' + (!okName ? tr('f_name') : tr('f_phone')), true); return; }
     const plan = d.plans.find((p) => p.id === f.planId.value) || d.plans[0];
     const start = f.start.value || iso(today());
-    const end = iso(addDays(new Date(start), plan.days));
+    const end = iso(E.planEnd(start, plan));
     const code = f.code.value.trim() || ((E.APP.codePrefix || 'GM') + '-' + (1040 + d.members.length));
     const photo = f.photoData.value || '';
     if (id) {
@@ -208,7 +226,7 @@
     const amount = parseInt(String(f.amount.value).replace(/[^\d]/g, ''), 10);
     const method = (f.querySelector('input[name=method]:checked') || {}).value || 'cash';
     const base = new Date(m.end) > today() ? new Date(m.end) : today();
-    m.end = iso(addDays(base, plan.days)); m.planId = plan.id; m.active = true;
+    m.end = iso(E.planEnd(base, plan)); m.planId = plan.id; m.active = true;
     d.payments.push({ id: 'p' + Date.now().toString().slice(-7), memberId: m.id, amount: isNaN(amount) ? expected : amount, expected, method, methodKey: method, date: iso(today()), kind: tr('kindRenew') + ' ' + plan.name });
     E.log('renew', m.name); E.save(); closeModal();
     toast(`${tr('renew_done')} ${dtFull(m.end)}`);
@@ -230,6 +248,7 @@
     const f = $('#zform'), days = Math.max(1, parseInt(f.days.value, 10) || 0);
     const base = new Date(m.end) > today() ? new Date(m.end) : today();
     m.end = iso(addDays(base, days));
+    m.freeze = { from: iso(today()), until: iso(addDays(today(), days)), days };
     (m.frozen = m.frozen || []).push({ from: iso(today()), days, note: f.note.value.trim() });
     E.log('freeze', m.name + ' +' + days); E.save(); closeModal();
     toast(`${tr('freeze_done')} ${days} ${tr('day')}`); window.SEERA.go(window.SEERA.view);
@@ -459,5 +478,5 @@
 
   window.SEERA_VIEWS = { members: viewMembers, attendance: viewAttendance, payments: viewPayments, expenses: viewExpenses };
   window.SEERA_MODALS = { memberModal, saveMember, renewModal, doRenew, freezeModal, doFreeze, cardModal,
-    payModal, doPay, receiptModal, expModal, doExp, checkin, closeModal, openModal, readPhoto };
+    payModal, doPay, receiptModal, expModal, doExp, checkin, closeModal, openModal, readPhoto, mHead, mFoot };
 })();

@@ -61,6 +61,18 @@
     ]
   }[V] || [];
   const flatNav = () => NAV.flatMap((g) => g.items);
+  /* roles: the lock is real, not decoration (it is a device-level lock, not security) */
+  const ALLOW = {
+    owner: null,
+    manager: null,
+    cashier: ['dashboard', 'members', 'attendance', 'scan', 'classes', 'appointments', 'payments', 'sell', 'items', 'invoices'],
+    viewer: ['dashboard', 'members', 'attendance', 'reports']
+  };
+  const allowed = (id) => {
+    const r = (db() && db().settings.role) || 'owner';
+    const list = ALLOW[r];
+    return !list || list.indexOf(id) >= 0;
+  };
 
   /* ---------- shell ---------- */
   function shell() {
@@ -104,9 +116,9 @@
 
   function paintNav() {
     $('#nav').innerHTML = NAV.map((g) => (g.group ? `<div class="nav-label">${esc(tr(g.group))}</div>` : '') +
-      g.items.map((r) => `<div class="nav-item ${view === r.id ? 'active' : ''}" data-go="${r.id}">${I[r.icon]}<span>${esc(tr(r.label))}</span>${badgeFor(r.id)}</div>`).join('')).join('');
-    $('#mbar').innerHTML = flatNav().slice(0, 5).map((r) =>
-      `<button data-go="${r.id}" class="${view === r.id ? 'on' : ''}">${I[r.icon]}<span>${esc(tr(r.label))}</span></button>`).join('');
+      g.items.filter((r) => allowed(r.id)).map((r) => `<a class="nav-item ${view === r.id ? 'active' : ''}" href="#${r.id}" data-go="${r.id}" role="link" aria-current="${view === r.id ? 'page' : 'false'}">${I[r.icon]}<span>${esc(tr(r.label))}</span>${badgeFor(r.id)}</a>`).join('')).join('');
+    $('#mbar').innerHTML = flatNav().filter((r) => allowed(r.id)).slice(0, 5).map((r) =>
+      `<a href="#${r.id}" data-go="${r.id}" class="${view === r.id ? 'on' : ''}">${I[r.icon]}<span>${esc(tr(r.label))}</span></a>`).join('');
   }
   function badgeFor(id) {
     if (id === 'members' && E.expiringCount()) return `<span class="nav-badge">${E.expiringCount()}</span>`;
@@ -116,7 +128,7 @@
   }
 
   function go(v) {
-    if (!flatNav().some((r) => r.id === v)) v = 'dashboard';
+    if (!flatNav().some((r) => r.id === v) || !allowed(v)) v = 'dashboard';
     view = v; state.page = 1;
     document.body.classList.remove('nav-open');
     if (location.hash.slice(1) !== v) history.replaceState(null, '', '#' + v);
@@ -190,7 +202,7 @@
         ${kpi(tr('kpi_active'), `<span class="num">${E.activeCount()}</span> <small>/ ${d.members.length}</small>`, E.newBetween(ms, me) ? `${E.newBetween(ms, me)} ${tr('new_month')}` : tr('no_new'), 'up', 'users')}
         ${kpi(tr('kpi_expiring'), `<span class="num">${E.expiringCount()}</span>`, E.expiringCount() ? tr('need_follow') : tr('all_good'), 'flat', 'alert')}
         ${kpi(tr('kpi_rev'), money0(rev), `${E.pct(E.deltaPct(rev, prevRev))} ${tr('vs_prev')}`, E.deltaPct(rev, prevRev) >= 0 ? 'up' : 'down', 'cash')}
-        ${kpi(tr('kpi_debt'), money0(E.debtTotal()), `${E.debtors().length} ${tr('p_debtors')}`, 'flat', 'wallet')}
+        ${kpi(tr('b_overdue'), money0(E.overdueTotal()), `${tr('unpaid_rest')}: ${money(E.unpaidUpcoming())}`, 'flat', 'wallet')}
         ${kpi(tr('kpi_visits'), `<span class="num">${visits}</span>`, `${E.pct(E.deltaPct(visits, yVisits))} ${tr('vs_yest')}`, E.deltaPct(visits, yVisits) >= 0 ? 'up' : 'down', 'check')}
       </div>
       <div class="grid-2">
@@ -243,7 +255,7 @@
         ${kpi(tr('kpi_patients'), `<span class="num">${E.activeCount()}</span> <small>/ ${d.members.length}</small>`, `${E.newBetween(ms, me)} ${tr('new_month')}`, 'up', 'users')}
         ${kpi(tr('kpi_appts'), `<span class="num">${appts.length}</span>`, `${appts.filter((a) => a.done).length} ${tr('status_done')}`, 'flat', 'cal')}
         ${kpi(tr('kpi_rev'), money0(rev), `${E.pct(E.deltaPct(rev, E.revenueBetween(E.monthStart(addDays(ms, -1)), addDays(ms, -1))))} ${tr('vs_prev')}`, 'up', 'cash')}
-        ${kpi(tr('kpi_debt'), money0(E.debtTotal()), `${E.debtors().length} ${tr('p_debtors')}`, 'flat', 'wallet')}
+        ${kpi(tr('b_overdue'), money0(E.overdueTotal()), `${tr('unpaid_rest')}: ${money(E.unpaidUpcoming())}`, 'flat', 'wallet')}
         ${kpi(tr('kpi_net'), money0(net), `${tr('kpi_expenses')}: ${money(exp)}`, net >= 0 ? 'up' : 'down', 'chart')}
       </div>
       <div class="grid-2">
@@ -405,6 +417,10 @@
     const h = (location.hash || '').slice(1);
     go(flatNav().some((r) => r.id === h) ? h : 'dashboard');
     let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (view === 'dashboard') drawCharts(); }, 180); });
+    window.addEventListener('hashchange', () => {
+      const h = (location.hash || '').slice(1);
+      if (h && h !== view) go(h);
+    });
   }
 
   window.SEERA_SHELL = shell;
