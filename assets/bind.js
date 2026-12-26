@@ -77,7 +77,14 @@
       E.save(); toast(tr('s_saved'));
       const bn = document.querySelector('.brand-name'); if (bn) bn.textContent = db().settings.name;
     }],
-    ['data-role', (v) => { db().settings.role = v; E.save(); toast(tr('saved')); window.SEERA.go('settings'); }],
+    ['data-cur-side', (v) => { const st = db().settings; st.cur = Object.assign({}, st.cur, { before: v === 'before' }); E.save(); toast(tr('saved')); window.SEERA.go('settings'); }],
+    ['data-cur-dec', (v) => { const st = db().settings; st.cur = Object.assign({}, st.cur, { dec: Number(v) || 0 }); E.save(); toast(tr('saved')); window.SEERA.go('settings'); }],
+    ['data-savecur', () => {
+      const st = db().settings, el = $('#cur-sym');
+      const sym = (el && el.value.trim()) || E.CUR;
+      st.cur = Object.assign({}, st.cur, { symbol: sym });
+      E.save(); toast(tr('s_saved')); window.SEERA.go('settings');
+    }],
     ['data-plan-add', () => {
       const n = $('#np-name'), pr = $('#np-price'), dy = $('#np-days');
       if (!n || !n.value.trim()) return toast(tr('required'), true);

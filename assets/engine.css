@@ -575,3 +575,7 @@ tbody tr:hover td{background:color-mix(in srgb,var(--accent) 4%,transparent)}
 .auth-foot{margin-top:14px;font-size:11.5px;color:var(--muted);text-align:center}
 .user-chip{display:flex;align-items:center;gap:8px}
 .user-chip .icon-btn{width:30px;height:30px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);color:#fff}
+
+/* currency card: segmented controls sit next to their label, not stretched */
+.field .segmented{width:auto;max-width:100%;align-self:flex-start}
+.field .segmented button{white-space:nowrap;min-width:64px}

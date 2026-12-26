@@ -60,7 +60,21 @@
   const clamp = (n, a, b) => Math.max(a, Math.min(b, n));
   const nf = new Intl.NumberFormat('en-US');
   const num = (n) => nf.format(Math.round(n || 0));
-  const money = (n) => { const v = nf.format(Math.round(n || 0)); return CURPRE ? CUR + v : v + ' ' + CUR; };
+  /* currency is a shop setting, not a constant: symbol, side and decimals all come from settings.cur */
+  function curCfg() {
+    let c = {};
+    try { c = ((typeof db !== 'undefined' && db && db.settings) || {}).cur || {}; } catch (e) { c = {}; }
+    return {
+      symbol: (c.symbol != null && c.symbol !== '') ? c.symbol : CUR,
+      before: (c.before != null) ? c.before === true : CURPRE,
+      dec: (c.dec != null) ? Math.max(0, Math.min(2, Number(c.dec) || 0)) : 0
+    };
+  }
+  const money = (n) => {
+    const c = curCfg(), v0 = Number(n || 0);
+    const v = v0.toLocaleString('en-US', { minimumFractionDigits: c.dec, maximumFractionDigits: c.dec });
+    return c.before ? c.symbol + v : v + ' ' + c.symbol;
+  };
   const pct = (n) => (n > 0 ? '+' : '') + Math.round(n) + '%';
   const fmtSafe = (d, opts) => {
     const x = new Date(d);
@@ -536,6 +550,6 @@
     get db() { return db; }, set db(v) { db = v; }, save: (s) => save(s), seed, migrate, log, can, ROLE,
     planOf, statusOf, STATUS, statusText, paidOf, dueOf, debtors, debtTotal, overdueTotal, unpaidUpcoming, priceFor, agingOf, atRisk,
     revenueBetween, expensesBetween, attendOn, activeCount, expiringCount, newBetween, deltaPct,
-    CUR, APP, KIND, AUTH
+    CUR, APP, KIND, AUTH, curCfg
   };
 })();

@@ -235,6 +235,20 @@
           <div class="cell-muted" style="font-size:12.5px">${esc(tr('s_lang'))}: <b>${E.LANG === 'en' ? 'English' : 'العربية'}</b></div>
         </div></div>
       </div>
+      ${window.SEERA.card(tr('s_currency'), tr('s_currency_hint'), `
+        <div class="grid-form" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+          <div class="field"><label>${esc(tr('s_cur_symbol'))}</label><input id="cur-sym" value="${esc((s.cur && s.cur.symbol) || E.CUR)}" style="max-width:160px" /></div>
+          <div class="field"><label>${esc(tr('s_cur_side'))}</label><div class="segmented" id="cur-side">
+            <button type="button" data-cur-side="after" class="${((s.cur && s.cur.before) ? false : true) ? 'on' : ''}">${esc(tr('s_cur_after'))}</button>
+            <button type="button" data-cur-side="before" class="${(s.cur && s.cur.before) ? 'on' : ''}">${esc(tr('s_cur_before'))}</button>
+          </div></div>
+          <div class="field"><label>${esc(tr('s_cur_dec'))}</label><div class="segmented" id="cur-dec">
+            <button type="button" data-cur-dec="0" class="${((s.cur && Number(s.cur.dec)) ? false : true) ? 'on' : ''}">0</button>
+            <button type="button" data-cur-dec="2" class="${(s.cur && Number(s.cur.dec)) ? 'on' : ''}">0.00</button>
+          </div></div>
+        </div>
+        <div class="hint" style="margin:6px 0 12px">${esc(tr('s_cur_preview'))}: <b class="num" id="curPrev">${esc(money(1640))}</b></div>
+        <button class="btn" type="button" data-savecur>${I.check}<span>${esc(tr('save'))}</span></button>`)}
       ${window.SEERA.card(tr('s_plans'), '', `<div class="table-wrap"><table><thead><tr><th>${esc(tr('name'))}</th><th>${esc(tr('s_plan_days'))}</th><th>${esc(tr('s_plan_price'))}</th><th>${esc(tr('count'))}</th><th></th></tr></thead><tbody>
         ${d.plans.map((p) => `<tr><td class="cell-strong">${esc(p.name)}</td><td class="num">${esc(E.planLabel(p))}</td><td class="num">${money(p.price)}</td>
           <td class="num cell-muted">${d.members.filter((m) => m.planId === p.id).length}</td>

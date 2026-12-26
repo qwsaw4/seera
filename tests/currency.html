@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>currency</title>
+<link rel="stylesheet" href="../assets/engine.css"></head><body><div id="app"></div>
+<script src="../assets/i18n.js"></script>
+<script>
+try { for (const k of Object.keys(localStorage)) if (k.indexOf('seera:') === 0) localStorage.removeItem(k); sessionStorage.clear(); } catch (e) {}
+window.APP = { kind:'gym', lang:'ar', codePrefix:'GM', user:'', defaultName:'جيم النخبة', currency:'ج.م',
+  plans:[{id:'m',name:'شهر واحد',months:1,price:400}],
+  seed:{ names:['أحمد سيد','كريم فتحي'], methods:['كاش'] } };
+</script>
+<script src="../assets/engine.js"></script>
+<script src="../assets/ui.js"></script>
+<script src="../assets/views.js"></script>
+<script src="../assets/views2.js"></script>
+<script src="../assets/views3.js"></script>
+<script src="../assets/views4.js"></script>
+<script src="../assets/bind.js"></script>
+<script>
+(async function () {
+  const E = window.SeeraEngine;
+  const log = [];
+  await E.AUTH.addUser('عبدالله', 'admin1234', 'admin');
+  const who = E.AUTH.users()[0];
+  sessionStorage.setItem('seera:session', JSON.stringify({ id: who.id, at: Date.now() }));
+  window.SEERA_BOOT();
+  log.push('default=' + E.money(1640));
+  window.SEERA.go('settings');
+  log.push('card=' + !!document.querySelector('#cur-sym') + ' side=' + !!document.querySelector('[data-cur-side]') + ' dec=' + !!document.querySelector('[data-cur-dec]') + ' save=' + !!document.querySelector('[data-savecur]'));
+  document.querySelector('#cur-sym').value = 'ر.س';
+  document.querySelector('[data-savecur]').click();
+  await new Promise((r) => setTimeout(r, 150));
+  log.push('afterSave=' + E.money(1640));
+  window.SEERA.go('payments');
+  await new Promise((r) => setTimeout(r, 150));
+  log.push('paymentsShowsSym=' + (document.body.innerText.indexOf('ر.س') !== -1));
+  window.SEERA.go('settings');
+  document.querySelector('[data-cur-dec="2"]').click();
+  await new Promise((r) => setTimeout(r, 150));
+  log.push('decimals=' + E.money(1640));
+  window.SEERA.go('settings');
+  document.querySelector('[data-cur-side="before"]').click();
+  await new Promise((r) => setTimeout(r, 150));
+  log.push('before=' + E.money(1640));
+  const pre = document.createElement('pre'); pre.id = 'res';
+  pre.textContent = 'RESULT ' + log.join(' | ');
+  document.body.appendChild(pre);
+})();
+</script></body></html>
