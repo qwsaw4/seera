@@ -70,7 +70,7 @@ Subject: Set El Kol — ٥٠٠ جنيه وصفحة شركتك جاهزة بكر�
 
 To: info@smartclinic-dental.com
 
-Subject: Smart Clinic Dental — عملت صفحة زي دي لمحلات تانية — تحب واحدة لعيادتك؟
+Subject: Smart Clinic Dental — عملت صفحة زي دي لعيادات تانية — تحب واحدة لعيادتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -145,7 +145,7 @@ Subject: Estilo de Vida (EDV) — ٥٠٠ جنيه وصفحة جيمك جاهزة
 
 To: info@drnassefent.com
 
-Subject: Dr. Ahmed Nassef ENT — عملت صفحة زي دي لمحلات تانية — تحب واحدة لعيادتك؟
+Subject: Dr. Ahmed Nassef ENT — عملت صفحة زي دي لعيادات تانية — تحب واحدة لعيادتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.

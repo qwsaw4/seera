@@ -70,7 +70,7 @@ Subject: Dental Clinic X — ٥٠٠ جنيه وصفحة عيادتك جاهزة 
 
 To: info@goldensmilecenter.com
 
-Subject: Golden Smile Center — عملت صفحة زي دي لمحلات تانية — تحب واحدة لعيادتك؟
+Subject: Golden Smile Center — عملت صفحة زي دي لعيادات تانية — تحب واحدة لعيادتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -145,7 +145,7 @@ Subject: Family Care and Cure — ٥٠٠ جنيه وصفحة عيادتك جاه
 
 To: info.masterygym@ahgroupeg.com
 
-Subject: Mastery Gym (AH Group) — عملت صفحة زي دي لمحلات تانية — تحب واحدة لجيمك؟
+Subject: Mastery Gym (AH Group) — عملت صفحة زي دي لجيمات تانية — تحب واحدة لجيمك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
@@ -295,7 +295,7 @@ Subject: Aswaq El Santawy — ٥٠٠ جنيه وصفحة محلك جاهزة ب�
 
 To: info@eltantawymall.com
 
-Subject: El Tantawy Mall — عملت صفحة زي دي لمحلات تانية — تحب واحدة لشركتك؟
+Subject: El Tantawy Mall — عملت صفحة زي دي لشركات تانية — تحب واحدة لشركتك؟
 
 ```
 مساء الخير، أنا عبدالله من سيرا.
