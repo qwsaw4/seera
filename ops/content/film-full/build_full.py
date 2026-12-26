@@ -8,10 +8,10 @@ print('beats', [round(x,2) for x in d], 'sum', round(sum(d),2))
 GAP=0.4; HEAD=0.8; TAIL=1.5
 # (source, start) video segments for beats 1-6, stills for 7-9
 seg_src = {
- 1:('video',5.0), 2:('video',14.2), 3:('video',23.4), 4:('video',30.2),
- 5:('video',37.5), 6:('video',42.7), 7:('video',47.9), 8:('video',53.2),
- 9:('video',60.6), 10:('video',66.9), 11:('video',73.4), 12:('video',84.0), 13:('still',None)}
-RAW=f'{D}/film_raw.webm'; STILL=f'{D}/last.png'
+ 1:('video',5.0), 2:('video',14.3), 3:('video',23.5), 4:('video',30.3),
+ 5:('video',37.6), 6:('video',44.0), 7:('video',49.4), 8:('video',54.7),
+ 9:('video',62.1), 10:('video',68.4), 11:('video',74.9), 12:('video',5.0), 13:('still',None)}
+RAW=f'{D}/film_raw.webm'; STILL=f'{D}/dash.png'
 vdurs=[]
 SEGS=[1,2,3,4,5,6,7,8,9,10,11,12,13]
 for i in SEGS:
@@ -29,7 +29,7 @@ for i in SEGS:
     if kind=='video':
         cmd=['ffmpeg','-y','-ss',str(st),'-t',str(round(Dd,2)),'-i',RAW]
     elif kind=='still2':
-        cmd=['ffmpeg','-y','-loop','1','-t',str(round(Dd,2)),'-i',f'{D}/last.png']
+        cmd=['ffmpeg','-y','-loop','1','-t',str(round(Dd,2)),'-i',f'{D}/dash.png']
     else:
         cmd=['ffmpeg','-y','-loop','1','-t',str(round(Dd,2)),'-i',STILL]
     cmd+=['-vf',vf,'-an','-t',str(round(Dd,2)),'-r','30','-c:v','libx264','-crf','20','-preset','veryfast',out]
