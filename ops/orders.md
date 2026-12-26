@@ -84,3 +84,20 @@ Each carried: live demo link (AR: /gym/ , EN: /gym-en/), matching screenshot, pr
 
 ### Bounces (undeliverable, do not reuse)
 - info@olympicgym.com — 550 No such person at this address (message 1a2b3ab6d140af2b). No alternative address on olympic-gym.com; dropped.
+
+## 2026-12-26 20:45 — gym outreach, batch 4 (Gulf, EN + 1 EG)
+
+| # | Recipient | Business | Gmail message id |
+|---|-----------|----------|------------------|
+| 30 | info@sologymsharm.com | Solo Gym Sharm (EG, AR) | 1a2b3abf7a600202 |
+| 31 | info@powerhousegym-kw.com | Powerhouse Gym Kuwait | 1a2b3ac11c2c1560 |
+| 32 | info@reformkw.com | Reform Fit Kuwait | 1a2b3ac29eccb692 |
+| 33 | admin@healygym.com | Healy Gym | 1a2b3ac4142de952 |
+| 34 | info@athlefit.com | Athlefit | 1a2b3ac58b0a20b6 |
+| 35 | info@fullforcefitness.qa | Full Force Fitness | 1a2b3ac70738480e |
+| 36 | info@studio11fitness.com | Studio 11 | 1a2b3ac89318387d |
+| 37 | info@titans.qa | Titans Gym | 1a2b3aca193e4cc1 |
+| 38 | fitness@pulsoqatar.com | Pulso Qatar | 1a2b3acb8088872c |
+| 39 | info@athletesgym.qa | Athletes Gym | 1a2b3acd0ac90062 |
+
+Live pipeline list now kept in ops/prospects.md (every address, country, type, status, source).
