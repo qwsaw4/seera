@@ -133,3 +133,28 @@ Result of the first run over the queued addresses (17 pass, 1 fail):
 | info@zarnashgym.com | PASS |
 | spartanfitnesssharjah@gmail.com | PASS |
 | ssc@smashmgmt.com | PASS |
+
+### Batch C - verified 2026-12-26 late evening, MX gate passed, not sent
+
+| Address | Business | Country | Type | Lang | Source page |
+|---|---|---|---|---|---|
+| info@liftgym.sa | Lift Gym | SA | gym | EN | liftgym.sa |
+| info@reeba.sa | Reeba | SA | gym | EN | reeba.sa/contact-us |
+| info@maxpumpgym.com | Max Pump Gym | JO | gym | EN | maxpumpgym.com/contact |
+| info@itraingym.ae | iTrain Gym | AE | gym | EN | itraingym.ae/contact |
+| contact@gravityfitness.ma | Gravity Fitness | MA | gym | EN | gravityfitness.ma/contact |
+| contact@fit20.ma | fit20 Morocco | MA | gym | EN | fit20maroc.ma/contact |
+| info@smartgyms.co.ke | Smart Gyms | KE | gym | EN | smartgyms.co.ke/contact |
+| info@igym.co.ke | iGym Kenya | KE | gym | EN | igym.co.ke/contact |
+| info@onyxfitness.ke | Onyx Fitness | KE | gym | EN | onyxfitness.ke |
+| info@themeccagym.com | The Mecca Gym | KE | gym | EN | themecca-gym.com/contact |
+| join@nurufitness.co.ke | Nuru Fitness | KE | gym | EN | nurufitness.co.ke/contact |
+
+### Gate: WARN, do not send (domain resolves but publishes no MX record)
+- info@eaglefitness.ae
+- info@nextwellness.club
+
+### Checked and rejected this round
+- unitedgymeg.com, spaceclubegypt.com, movegymfitness.com - no email published.
+- maxfitnesscenter.com (JO) - only the hotel's address (toledohotel.jo), not the gym's.
+- olympic-gym.com, fitnesshub.bh, forcafitnessbh.com, apexfitness.om, wexclusive.co.ke - bounced or dead, see above.

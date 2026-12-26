@@ -49,3 +49,7 @@ Definitions
 - Sends still on hold. No email sent since 20:46.
 - Process change: MX/resolution gate script added (ops/check-mx.py), 18 queued addresses checked, 1 failed and was dropped (info@wexclusive.co.ke).
 - Bounces so far 3 of 49 attempts (6%). Target: zero, by gating every address and never retrying a bounced one.
+
+## 2026-12-26 20:52 EET (second entry)
+- Queue now: Batch A 10, Batch B 8, Batch C 11. All MX-gated. Two addresses held as WARN (no MX), four dead domains dropped today.
+- Sends still on hold per instruction. Replies 0, buying intent 0, paid orders 0, revenue 0 EGP.
