@@ -24,7 +24,7 @@ function page(shop) {
   const url = BASE + shop.slug + '/';
   const wa = shop.whatsapp ? 'https://wa.me/' + String(shop.whatsapp).replace(/\D/g, '') : '';
   const tel = shop.phone ? 'tel:' + String(shop.phone).replace(/\s/g, '') : '';
-  const maps = shop.maps || (shop.address ? 'https://maps.google.com/?q=' + encodeURIComponent(shop.address) : '');
+  const maps = shop.maps === '' ? '' : (shop.maps || (shop.address ? 'https://maps.google.com/?q=' + encodeURIComponent(shop.address) : ''));
   const sections = (shop.sections || []).map((sec) => `
     <section class="sec">
       <h2>${esc(sec.title)}</h2>
@@ -62,7 +62,7 @@ function page(shop) {
 <style>:root{--accent:${esc(accent)}}</style>
 </head>
 <body>
-${sample ? `<div class="sample-bar">عرض تجريبي من سيرة — الصفحة دي معروضة على صاحب ${esc(shop.name)}، مش موقعهم الرسمي</div>` : ''}
+${sample ? `<div class="sample-bar">${shop.demo ? `صفحة مثال من سيرة — الاسم والأسعار هنا أمثلة، والصور والأسعار بتتبدّل بتاعتك` : `عرض تجريبي من سيرة — الصفحة دي معروضة على صاحب ${esc(shop.name)}، مش موقعهم الرسمي`}</div>` : ''}
 <header class="hero${shop.cover ? ' with-photo' : ''}"${shop.cover ? ` style="background-image:linear-gradient(180deg,rgba(6,12,18,.45),rgba(6,12,18,.88)),url('${esc(shop.cover)}')"` : ''}>
   <div class="hero-in">
     <div class="badge">${esc(shop.trade || '')}</div>
@@ -142,7 +142,7 @@ li.with-thumb{align-items:center}
 .strip img{width:100%;height:96px;object-fit:cover;border-radius:6px;border:1px solid #e2e5ea}
 .contact p{margin:0 0 4px;font-size:14px}
 .muted{color:#6b7b8c;font-size:13px}
-@media(max-width:719px){body{padding-bottom:96px}footer{padding-bottom:110px}.actions{display:none}.dock{position:fixed;inset-inline:0;bottom:0;display:flex;gap:8px;padding:10px 14px;background:#fff;border-top:1px solid #e2e5ea;z-index:9}.dock .act{flex:1;padding:13px 8px}.dock .act.primary{flex:2}}
+@media(max-width:719px){body{padding-bottom:110px}footer{padding-bottom:150px}.actions{display:none}.dock{position:fixed;inset-inline:0;bottom:0;display:flex;gap:8px;padding:10px 14px;background:#fff;border-top:1px solid #e2e5ea;z-index:9}.dock .act{flex:1;padding:13px 8px}.dock .act.primary{flex:2}}
 .vars{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
 .var{display:inline-flex;align-items:baseline;gap:3px;border:1px solid #e2e5ea;border-radius:4px;padding:2px 8px;font-size:13px;background:#fbfcfe}
 .var-l{color:#4b5f72;font-size:12px}
