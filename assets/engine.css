@@ -590,3 +590,9 @@ body:has(.demo-banner) .shell{padding-top:34px}
 body:has(.demo-banner) .sidebar{top:34px;height:calc(100vh - 34px)}
 .alert{padding:11px 13px;border-radius:11px;font-size:13px;line-height:1.7}
 .alert.bad{background:#fdecec;color:#b3261e;border:1px solid #f3c9c9}
+
+/* modal preview lines: label on one side, value on the other, never glued together */
+.preview{background:var(--surface-2);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:4px 0 12px}
+.preview .row{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:13px;padding:3px 0}
+.preview .row span{color:var(--muted)}
+.preview .row b{font-weight:800}
