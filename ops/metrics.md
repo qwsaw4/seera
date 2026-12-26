@@ -53,3 +53,8 @@ Definitions
 ## 2026-12-26 20:52 EET (second entry)
 - Queue now: Batch A 10, Batch B 8, Batch C 11. All MX-gated. Two addresses held as WARN (no MX), four dead domains dropped today.
 - Sends still on hold per instruction. Replies 0, buying intent 0, paid orders 0, revenue 0 EGP.
+
+## 2026-12-26 20:53 EET (corrected counts)
+- Attempts: 49. Reached: 41. Bounced: 8 (16%).
+- Replies: 0. Buying intent: 0. Paid orders: 0. Revenue: 0 EGP.
+- Correction: my 20:47 entry said 3 bounces. That was wrong; I had read only the first three notifications. All eight are listed in ops/orders.md with their bounce message ids.

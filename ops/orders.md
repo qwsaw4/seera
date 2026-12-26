@@ -123,3 +123,20 @@ Last sending batch of the night, per instruction: weekend timing and deliverabil
 - info@fitnesshubh.com — 554 5.7.1 relay access denied, remote server misconfigured (1a2b3ad47e8fc491).
 - info@forcafitnessbh.com — 550 5.1.1 no such user (1a2b3ad7486ebfd5).
 - info@apexfitness.om — NXDOMAIN, domain apexfitness.om does not resolve MX (1a2b3ada4294560b).
+
+## 2026-12-26 20:53 — corrected bounce record (all bounces read from the inbox, not guessed)
+
+| Address | Business | Failure | Bounce message id |
+|---|---|---|---|
+| info@olympicgym.com | Olympic Gym | 550 no such person | 1a2b3ab6d140af2b |
+| info@fitnesshubh.com | Fitness Hub Bahrain | 554 relay access denied (their server misconfigured) | 1a2b3ad47e8fc491 |
+| info@forcafitnessbh.com | Forca Fitness | 550 no such user | 1a2b3ad7486ebfd5 |
+| info@apexfitness.om | Apex Fitness Oman | NXDOMAIN, domain does not exist | 1a2b3ada4294560b |
+| info@fullforcefitness.qa | Full Force Fitness | address not found | 1a2b3ac764f76c8f |
+| sales@wavegym-eg.com | Wave Gym | domain wavegym-eg.com does not resolve | 1a2b3adefa6c6f49 |
+| hi@strikergymsa.com | Striker Gym | mailbox full, permanent failure | 1a2b3ab5ab87d47f |
+| contact@gigafitdubai.com | GigaFit Dubai | forwards to olimatou.c@gigafitdubai.com, mailbox full | 1a2b3a93ae2a1765 |
+
+Totals: 49 attempts, 41 reached, 8 bounced (16%). None of these will be contacted again.
+
+What the MX gate catches and what it cannot: it would have stopped the two dead domains (apexfitness.om, wavegym-eg.com). It cannot catch a live domain with a dead or full mailbox, which is the other six. The gate is necessary but not sufficient; the rest of the defence is fewer sends per day, spaced, one message per business, and stopping a domain after its first bounce.
