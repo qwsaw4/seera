@@ -47,3 +47,14 @@ Sites with no usable number found: fclubegypt.com (page not found), fibersclub.c
 - No replies received at the time of writing.
 - Catalog in the WhatsApp business profile is still empty; prices must be typed and read back correctly before saving.
 - Business name still shows "subhawk".
+
+## Replies (26 Dec)
+
+### Solo Gym +201001300922 — 21:50 EET
+Incoming, verbatim: "مساء الخير" (21:49) then "انا شغال مع شركه اوريدى" (21:50).
+Reads as a wrong or shared number: the profile is a personal photo with no business name, and the second line says the person works at Ooredoo.
+Our answer, sent 21:52, verbatim: "مساء النور. أنا كنت براسل Solo Gym فرع إل مولكاتو في الهضبة بخصوص صفحة موقع للجيم. لو الرقم مش بتاع الجيم أعتذر عن الإزعاج ومش هبعت تاني. ولو حضرتك من الجيم، أقدر أوريك الصفحة على اللابتوب في ٥ دقايق وأنت معايا."
+Status: waiting on one clarifying answer. No follow-up after that either way.
+
+### XSports, Platinum Club, EMMA Club
+No replies as of 21:52. Chat list previews still show our own messages.
