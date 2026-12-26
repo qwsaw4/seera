@@ -458,5 +458,6 @@
   }
 
   window.SEERA_VIEWS = { members: viewMembers, attendance: viewAttendance, payments: viewPayments, expenses: viewExpenses };
-  window.SEERA_MODALS = { memberModal, renewModal, freezeModal, cardModal, payModal, receiptModal, expModal, closeModal, openModal, readPhoto };
+  window.SEERA_MODALS = { memberModal, saveMember, renewModal, doRenew, freezeModal, doFreeze, cardModal,
+    payModal, doPay, receiptModal, expModal, doExp, checkin, closeModal, openModal, readPhoto };
 })();

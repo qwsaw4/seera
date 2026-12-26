@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>add-member-test</title>
+<link rel="stylesheet" href="../assets/engine.css">
+</head><body>
+<div id="app"></div>
+<script src="../assets/i18n.js"></script>
+<script>
+try { localStorage.removeItem('seera:gym:v2'); } catch (e) {}
+window.APP = { kind:'gym', lang:'ar', codePrefix:'GM', user:'Tester', defaultName:'جيم الاختبار',
+  currency:'ج.م', plans:[{id:'m',name:'شهر واحد',days:30,price:400}],
+  seed:{ names:['أحمد سيد','محمود عبد الله'], methods:['كاش'] } };
+</script>
+<script src="../assets/engine.js"></script>
+<script src="../assets/ui.js"></script>
+<script src="../assets/views.js"></script>
+<script src="../assets/views2.js"></script>
+<script src="../assets/views3.js"></script>
+<script src="../assets/views4.js"></script>
+<script src="../assets/bind.js"></script>
+<script>
+(function () {
+  const log = [];
+  try {
+  window.SEERA_SHELL();
+  window.SEERA_INIT();
+  window.SEERA.go('members');
+  const before = window.SeeraEngine.db.members.length;
+  const payBefore = window.SeeraEngine.db.payments.length;
+  // open the add-member dialog exactly like the button does
+  document.querySelector('[data-act="add"]').click();
+  const f = document.getElementById('mform');
+  log.push('dialog:' + !!f);
+  f.name.value = 'كريم الاختبار';
+  f.phone.value = '01012345678';
+  f.start.value = new Date().toISOString().slice(0, 10);
+  f.paid.value = '0';
+  document.querySelector('[data-save]').click();
+  const after = window.SeeraEngine.db.members.length;
+  const payAfter = window.SeeraEngine.db.payments.length;
+  const saved = JSON.parse(localStorage.getItem('seera:gym:v2') || '{}');
+  log.push('members:' + before + '->' + after);
+  log.push('payments:' + payBefore + '->' + payAfter);
+  log.push('persisted:' + ((saved.members || []).length));
+  log.push('row:' + !!Array.from(document.querySelectorAll('td')).find((td) => td.textContent.indexOf('كريم الاختبار') >= 0));
+  } catch (e) { log.push('EX:' + e.message); }
+  const pre = document.createElement('pre'); pre.id = 'res'; pre.textContent = 'RESULT ' + log.join(' | '); document.body.appendChild(pre);
+})();
+</script>
+</body></html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>actions-test</title>
+<link rel="stylesheet" href="../assets/engine.css"></head><body>
+<div id="app"></div>
+<script src="../assets/i18n.js"></script>
+<script>
+try { localStorage.removeItem('seera:gym:v2'); } catch (e) {}
+window.APP = { kind:'gym', lang:'ar', codePrefix:'GM', user:'Tester', defaultName:'جيم الاختبار',
+  currency:'ج.م', plans:[{id:'m',name:'شهر واحد',days:30,price:400},{id:'q',name:'3 شهور',days:90,price:1000}],
+  seed:{ names:['أحمد سيد','محمود عبد الله','كريم فتحي'], methods:['كاش'] } };
+</script>
+<script src="../assets/engine.js"></script>
+<script src="../assets/ui.js"></script>
+<script src="../assets/views.js"></script>
+<script src="../assets/views2.js"></script>
+<script src="../assets/views3.js"></script>
+<script src="../assets/views4.js"></script>
+<script src="../assets/bind.js"></script>
+<script src="../assets/vendor/qrcode.min.js"></script>
+<script src="../assets/qr.js"></script>
+<script>
+(function () {
+  const log = [];
+  const E = window.SeeraEngine;
+  try {
+    window.SEERA_SHELL();
+    window.SEERA_INIT();
+
+    // 1) check-in through the real button
+    window.SEERA.go('attendance');
+    const todayIso = E.iso(new Date());
+    const target = E.db.members[0];
+    E.db.attendance = E.db.attendance.filter((a) => !(a.memberId === target.id && a.date === todayIso)); E.save();
+    const fresh = target;
+    log.push('freeMember:' + (fresh ? fresh.name : 'none'));
+    const q = document.getElementById('ciq');
+    q.value = fresh ? fresh.name : 'كريم';
+    q.dispatchEvent(new Event('input', { bubbles: true }));
+    const btn = document.querySelector('[data-checkin]');
+    log.push('checkinBtn:' + !!btn);
+    const before = E.db.attendance.length;
+    if (btn) btn.click();
+    log.push('attendance:' + before + '->' + E.db.attendance.length);
+
+    // 2) collect a debt through the real button
+    window.SEERA.go('dashboard');
+    const coll = document.querySelector('[data-collect]');
+    log.push('collectBtn:' + !!coll);
+    const payBefore = E.db.payments.length;
+    if (coll) {
+      coll.click();
+      const f = document.getElementById('pform');
+      if (f) { f.amount.value = '100'; document.querySelector('[data-dopay]').click(); }
+      log.push('payments:' + payBefore + '->' + E.db.payments.length);
+    }
+
+    // 3) renew through the real button
+    window.SEERA.go('members');
+    const ren = document.querySelector('[data-renew]');
+    log.push('renewBtn:' + !!ren);
+    if (ren) {
+      const id = ren.getAttribute('data-renew');
+      const m = E.db.members.find((x) => x.id === id);
+      const endBefore = m.end;
+      ren.click();
+      const rf = document.getElementById('rform');
+      if (rf) { rf.amount.value = '400'; document.querySelector('[data-dorenew]').click(); }
+      const m2 = E.db.members.find((x) => x.id === id);
+      log.push('end:' + endBefore + '->' + m2.end);
+    }
+
+    // 4) freeze through the real button
+    window.SEERA.go('members');
+    const fz = document.querySelector('[data-freeze]');
+    if (fz) {
+      const id = fz.getAttribute('data-freeze');
+      const m = E.db.members.find((x) => x.id === id);
+      const endBefore = m.end;
+      fz.click();
+      const zf = document.getElementById('zform');
+      if (zf) { zf.days.value = '10'; document.querySelector('[data-dofreeze]').click(); }
+      const m2 = E.db.members.find((x) => x.id === id);
+      log.push('freeze:' + endBefore + '->' + m2.end);
+    } else log.push('freezeBtn:false');
+  } catch (e) { log.push('EX:' + e.message); }
+  const pre = document.createElement('pre'); pre.id = 'res';
+  pre.textContent = 'RESULT ' + log.join(' | ');
+  document.body.appendChild(pre);
+})();
+</script></body></html>
