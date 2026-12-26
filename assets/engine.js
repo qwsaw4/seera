@@ -84,6 +84,7 @@
     cash: sv('<rect x="2.5" y="6" width="19" height="12" rx="3"/><circle cx="12" cy="12" r="2.6"/><path d="M6 10v4M18 10v4"/>'),
     settings: sv('<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 1 1-4 0v-.1A1.7 1.7 0 0 0 7 19.4a1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.7 1.7 0 0 0 3 14.1H3a2 2 0 1 1 0-4h.1A1.7 1.7 0 0 0 4.6 7a1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.7 1.7 0 0 0 9 2.6h.1A2 2 0 1 1 13 2.6V3a1.7 1.7 0 0 0 1.2 1.6 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1A1.7 1.7 0 0 0 21 9v.1a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1.9z"/>'),
     search: sv('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/>'),
+    logout: sv('<path d="M15 12H4"/><path d="m8 8-4 4 4 4"/><path d="M14 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4"/>'),
     plus: sv('<path d="M12 5v14M5 12h14"/>'),
     sun: sv('<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>'),
     moon: sv('<path d="M21 13.2A8.4 8.4 0 1 1 10.8 3a6.8 6.8 0 0 0 10.2 10.2z"/>'),
@@ -397,18 +398,18 @@
     opts = opts || {};
     if (!el) return;
     const W = Math.max(320, el.clientWidth || 640), H = opts.height || 260;
-    const pad = { t: 22, r: 12, b: 34, l: opts.padLeft || 52 };
+    const pad = { t: 22, r: 14, b: 34, l: opts.padLeft || 58 };
     const iw = W - pad.l - pad.r, ih = H - pad.t - pad.b;
     const groups = series[0].data.length;
     const max = niceMax(Math.max(1, ...series.map((s) => Math.max(...s.data.map((d) => d.v)))));
     const gw = iw / groups;
     const bw = Math.max(4, (gw * 0.62) / series.length);
     const fmt = opts.fmt || ((v) => num(v));
-    let svg = '<svg class="chart" viewBox="0 0 ' + W + ' ' + H + '" preserveAspectRatio="none" role="img">';
+    let svg = '<svg class="chart" viewBox="0 0 ' + W + ' ' + H + '" width="100%" height="100%" preserveAspectRatio="none" role="img">';
     for (let g = 0; g <= 4; g++) {
       const y = pad.t + (ih / 4) * g, val = max - (max / 4) * g;
       svg += '<line class="grid" x1="' + pad.l + '" x2="' + (W - pad.r) + '" y1="' + y + '" y2="' + y + '"/>';
-      svg += '<text class="ax" x="' + (RTL() ? W - pad.r + 6 : pad.l - 10) + '" y="' + (y + 4) + '" text-anchor="' + (RTL() ? 'start' : 'end') + '">' + shortNum(val) + '</text>';
+      svg += '<text class="ax" x="' + (pad.l - 10) + '" y="' + (y + 4) + '" text-anchor="end">' + shortNum(val) + '</text>';
     }
     series.forEach((s, si) => {
       s.data.forEach((d, i) => {
@@ -437,11 +438,11 @@
     const step = data.length > 1 ? iw / (data.length - 1) : iw;
     const pts = data.map((d, i) => [pad.l + step * i, pad.t + ih - (d.v / max) * ih]);
     const path = pts.map((p, i) => (i ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' ');
-    let svg = '<svg class="chart" viewBox="0 0 ' + W + ' ' + H + '" preserveAspectRatio="none" role="img">';
+    let svg = '<svg class="chart" viewBox="0 0 ' + W + ' ' + H + '" width="100%" height="100%" preserveAspectRatio="none" role="img">';
     for (let g = 0; g <= 4; g++) {
       const y = pad.t + (ih / 4) * g, val = max - (max / 4) * g;
       svg += '<line class="grid" x1="' + pad.l + '" x2="' + (W - pad.r) + '" y1="' + y + '" y2="' + y + '"/>';
-      svg += '<text class="ax" x="' + (RTL() ? W - pad.r + 6 : pad.l - 10) + '" y="' + (y + 4) + '" text-anchor="' + (RTL() ? 'start' : 'end') + '">' + shortNum(val) + '</text>';
+      svg += '<text class="ax" x="' + (pad.l - 10) + '" y="' + (y + 4) + '" text-anchor="end">' + shortNum(val) + '</text>';
     }
     svg += '<path class="area" d="' + path + ' L' + pts[pts.length - 1][0].toFixed(1) + ' ' + (pad.t + ih) + ' L' + pts[0][0].toFixed(1) + ' ' + (pad.t + ih) + ' Z"/>';
     svg += '<path class="line" d="' + path + '"/>';

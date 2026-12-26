@@ -222,7 +222,7 @@
     const visits = E.attendOn(t), yVisits = E.attendOn(addDays(t, -1));
     const head = `
       <div class="page-head">
-        <div><h2 class="page-title">${esc(tr('d_welcome'))}، ${esc((E.APP.user || '').split(' ')[0])}</h2>
+        <div><h2 class="page-title">${esc(tr('d_welcome'))}، ${esc((((E.AUTH.current() || {}).name) || '').split(' ')[0])}</h2>
           <div class="page-sub">${esc(dtFull(t))} · ${esc(tr('d_sub'))} ${esc(d.settings.name)}</div></div>
         <div class="spacer"></div>
         ${V === 'gym' ? `<button class="btn" data-go="scan">${I.card}<span>${esc(tr('sc_scan'))}</span></button>
@@ -250,7 +250,7 @@
         ${E.AUTH.seesMoney() ? kpi(tr('b_overdue'), money0(E.overdueTotal()), `${tr('unpaid_rest')}: ${money(E.unpaidUpcoming())}`, 'flat', 'wallet') : ''}
         ${kpi(tr('kpi_visits'), `<span class="num">${visits}</span>`, `${E.pct(E.deltaPct(visits, yVisits))} ${tr('vs_yest')}`, E.deltaPct(visits, yVisits) >= 0 ? 'up' : 'down', 'check')}
       </div>
-      <div class="grid-2">
+      <div class="grid-2"${E.AUTH.seesMoney() ? '' : ' style="grid-template-columns:1fr"'}>
         ${E.AUTH.seesMoney() ? card(tr('chart_rev'), tr('chart_rev_sub'), `<div id="chartRev"></div>`, `<div class="legend"><span><i class="sw acc"></i>${esc(tr('legend_rev'))}</span></div>`) : ''}
         ${card(tr('chart_att'), tr('chart_att_sub'), `<div id="chartAtt"></div>`)}
       </div>
