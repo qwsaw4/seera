@@ -259,6 +259,9 @@
 
   /* ---------- dashboard ---------- */
   function viewDash() {
+    /* a staff session gets the desk and nothing else: the owner's figures are not even computed
+       for them, so no revenue number exists in their page to be found */
+    if (!E.AUTH.seesMoney()) return staffDash();
     const d = db(), t = today();
     const ms = E.monthStart(t), me = E.monthEnd(t);
     const rev = revOf(ms, me), prevMs = E.monthStart(addDays(ms, -1)), prevRev = revOf(prevMs, addDays(ms, -1));
@@ -278,9 +281,6 @@
         <button class="btn" data-act="sell">${I.cash}<span>${esc(tr('nav_sell'))}</span></button>`}
       </div>`;
 
-    /* a staff session gets a desk, not the owner's dashboard with the numbers cut out: who is
-       coming, who is here, and what the person in front of them owes */
-    if (!E.AUTH.seesMoney()) return staffDash();
     if (V === 'store') return head + storeDash(rev, exp, net, ms, me);
     if (V === 'clinic') return head + clinicDash(rev, exp, net, ms, me);
 
