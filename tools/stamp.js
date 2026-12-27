@@ -24,12 +24,15 @@ function walk(dir) {
     if (e.name === 'node_modules' || e.name === '.git' || e.name === '_site') continue;
     const p = path.join(dir, e.name);
     if (e.isDirectory()) { walk(p); continue; }
-    if (!e.name.endsWith('.html')) continue;
+    if (!e.name.endsWith('.html') && e.name !== 'sw.js') continue;
     const t = fs.readFileSync(p, 'utf8');
-    const n = (t.match(/\?v=[0-9a-f]{6,}/g) || []).length;
-    if (!n) continue;
-    const out = t.replace(/\?v=[0-9a-f]{6,}/g, '?v=' + stamp);
-    if (out !== t) { fs.writeFileSync(p, out); pages++; tokens += n; }
+    /* the worker's cache name carries the stamp too, so an old cache can never outlive a build */
+    const out = e.name === 'sw.js'
+      ? t.replace(/seera-(gym|clinic|store)-[0-9A-Za-z_]{4,}/g, (m, k) => 'seera-' + k + '-' + stamp)
+      : t.replace(/\?v=[0-9a-f]{6,}/g, '?v=' + stamp);
+    if (out === t) continue;
+    const n = e.name === 'sw.js' ? 1 : (t.match(/\?v=[0-9a-f]{6,}/g) || []).length;
+    fs.writeFileSync(p, out); pages++; tokens += n;
   }
 }
 walk(root);

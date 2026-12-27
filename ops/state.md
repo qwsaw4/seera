@@ -89,3 +89,43 @@ What the control actually is: a div.meta-single-select containing span > div.c3f
 State reached in that pass, none of it persisted because the wizard does not save a draft until the step validates: title "build a one page portfolio website in 24 hours" with "Just perfect!" underneath; category PROGRAMMING & TECH > WEBSITE DEVELOPMENT > CUSTOM WEBSITES (hidden inputs gig[category_id]=10, gig[sub_category_id]=514, gig[service_type_id]=2617).
 
 Hypothesis worth testing next time: the session reports fiverrmeta:is_known_crawler true, and a control that refuses to render its menu is what a bot check looks like. Next attempt should use a fresh config with no automation history on the site. If it still refuses, the fallback is a Fiverr support ticket rather than more attempts from the same browser.
+
+## 27 Dec 2026, 06:40 - deploy freeze, and what is live
+
+Vercel free tier refused further deploys at 06:34 ("more than 100, api-deployments-free-per-day").
+So: no deploys until it resets. Nothing customer-facing is missing.
+
+Live build: stamp 628d23bdb7 (commit c9475cd). Everything below that commit is live and checked:
+the cashier boundary, the phone drawer (store included - the store had no shift nav entry at all,
+so go('shift') fell back to the dashboard), the members card on a phone with labelled values, the
+expiring card shot, the currency symbol actually reaching every amount, the one-token rule, and the
+cashier demo login (login screen button + ?staff=1, real staff-role user, staff allowlist).
+
+Committed but NOT live, waiting for quota: the members "ends today" stutter fix, the raw-key scan
+(tools/keyscan.mjs), the deploy's asset-reachability check, and the service worker rewrite below.
+
+## Service worker (written and proven locally, not deployed)
+Old worker was cache-first with ignoreSearch, so the ?v= stamp was ignored and a returning visitor
+kept the old build. New worker, same for the three trades (gym|clinic|store)/sw.js:
+- navigation: network-first, cache only as the offline fallback, so a warm lead gets the live build;
+- every other request: matched on the exact URL, which carries the stamp, so new code is a miss;
+- cache name carries the stamp (seera-<trade>-<stamp>, rewritten by tools/stamp.js), and activate
+  deletes every other seera-<trade>-* cache;
+- registration uses updateViaCache: 'none'.
+
+Proof, local folder build served with python http.server, one persistent Chrome profile:
+before - cache seera-gym-44cc943018, dictionary d_welcome = "أهلاً";
+then i18n.js edited and re-stamped (a deploy) - plain reload, nothing cleared;
+after - dictionary = "أهلاً — النسخة الجديدة", engine.css?v=b1a4c41936, and the only cache left is
+seera-gym-b1a4c41936. No blank screen: the page rendered throughout.
+
+## Checks that do not need Vercel
+- node tools/keyscan.mjs            -> walks gym/clinic/store demos, every nav screen, fails on a raw key
+- KEYS_BASE=http://127.0.0.1:PORT node tools/keyscan.mjs  -> same against a built folder
+- tools/deploy.sh now also fetches engine.css, i18n.js, engine.js, ui.js on the new stamp and fails
+  if any is not 200 (the store once rendered raw keys only because a page pointed at a stamp the
+  edge did not have yet)
+
+## Process from 28 Dec
+One deploy per verified batch, not one per commit. The stamp discipline (one token for every asset,
+cache name keyed to it) is what makes a batch checkable in one look.

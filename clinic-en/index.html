@@ -51,7 +51,7 @@ window.addEventListener('error', function (e) { window.__errs.push((e.message ||
 <script src="../assets/licence.js?v=44cc943018"></script>
 <script src="../assets/engine.js?v=44cc943018"></script>
 <script>
-  if ('serviceWorker' in navigator) { window.addEventListener('load', () => { navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(() => {}); }); }
+  if ('serviceWorker' in navigator) { window.addEventListener('load', () => { navigator.serviceWorker.register('./sw.js', { scope: './', updateViaCache: 'none' }).catch(() => {}); }); }
 </script>
 <script src="../assets/ui.js?v=44cc943018"></script>
 <script src="../assets/views.js?v=44cc943018"></script>
