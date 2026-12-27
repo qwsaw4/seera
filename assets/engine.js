@@ -475,6 +475,9 @@
           }
           const sub = lines.reduce((a, l) => a + l.price * l.qty, 0);
           const hour = d2 === 0 ? 9 + (k % 10) : 9 + (k % 12);
+          /* nothing seeded is dated in the future: a ticket stamped 18:03 at ten in the morning sat
+             in a shift that had just opened and told the owner his drawer held money he never took */
+          if (d2 === 0 && (hour > now.getHours() || (hour === now.getHours() && (k * 7 % 60) > now.getMinutes()))) continue;
           invoices.push({ id: 'v' + (9000 + invoices.length), no: 'INV-' + (1000 + invoices.length), date: iso(date), ts: date.getTime() + hour * 3600000 + (k * 7 % 60) * 60000, items: lines, sub, discount: 0, total: sub, method: S.methods[(d2 + k) % 3] || 'cash', methodKey: (S.methodKeys && S.methodKeys[(d2 + k) % 3]) || undefined, customer: '', paid: sub, change: 0 });
         }
       }
