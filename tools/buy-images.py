@@ -84,9 +84,29 @@ def main():
     imgdir = os.path.join(root, 'buy', 'img')
     orphans = []
     if os.path.isdir(imgdir):
+        everywhere = set()
+        for dirpath, dirnames, filenames in os.walk(root):
+            dirnames[:] = [d for d in dirnames if d not in ('.git', 'node_modules', '_site')]
+            for fn2 in filenames:
+                if not fn2.endswith(('.html', '.css', '.md', '.json')):
+                    continue
+                fp = os.path.join(dirpath, fn2)
+                try:
+                    body = open(fp, encoding='utf-8', errors='ignore').read()
+                except Exception:
+                    continue
+                for ref in re.findall(r'(?:src|href)="([^"]+)"|url\(([^)]+)\)', body):
+                    raw = (ref[0] or ref[1] or '').strip().strip('\'"')
+                    if not raw or raw.startswith(('http', 'data:', '#', 'mailto:')):
+                        continue
+                    base = os.path.dirname(fp)
+                    for cand in (os.path.join(base, raw.lstrip('/')), os.path.join(root, raw.lstrip('/'))):
+                        if os.path.exists(cand):
+                            everywhere.add(os.path.normpath(cand))
+                            break
         for fn in sorted(os.listdir(imgdir)):
             p = os.path.normpath(os.path.join(imgdir, fn))
-            if os.path.isfile(p) and p not in used:
+            if os.path.isfile(p) and p not in everywhere:
                 orphans.append(fn)
     if orphans:
         print('\norphans in buy/img - a 200 from one of these proves nothing:')
