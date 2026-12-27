@@ -22,12 +22,14 @@ body{background:var(--paper);color:var(--ink);
 .hd p{margin:1px 0 0;font-size:10.5px;color:var(--muted);letter-spacing:.3px;white-space:nowrap}
 .open{margin-inline-start:auto;flex:0 1 auto;min-width:0;font-size:11.5px;font-weight:700;color:var(--accent);
   border:1px solid var(--accent);border-radius:999px;padding:6px 10px;line-height:1.25;text-align:center}
-.tabs{position:sticky;top:calc(63px + env(safe-area-inset-top));z-index:19;display:flex;gap:8px;padding:10px 12px;
-  background:var(--paper);border-bottom:1px solid var(--rule);overflow-x:auto;scrollbar-width:none;
-  -webkit-mask-image:linear-gradient(to left,#000 calc(100% - 26px),transparent 100%);
+.tabs{position:sticky;top:calc(63px + env(safe-area-inset-top));z-index:19;display:flex;gap:7px;padding:10px 12px;
+  background:var(--paper);border-bottom:1px solid var(--rule);overflow-x:auto;scrollbar-width:none}
+/* the fade only appears when the four tabs really do not fit; on a normal phone they fit and
+   a fade would eat the last label's edge for no reason */
+.tabs.scrolls{-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 26px),transparent 100%);
   mask-image:linear-gradient(to left,#000 calc(100% - 26px),transparent 100%)}
 .tabs::-webkit-scrollbar{display:none}
-.tabs a{flex:none;text-decoration:none;color:var(--ink);background:var(--chip);border-radius:999px;padding:11px 16px;
+.tabs a{flex:none;text-decoration:none;color:var(--ink);background:var(--chip);border-radius:999px;padding:11px 12px;
   font-size:15px;font-weight:700;min-height:44px;display:flex;align-items:center}
 .tabs a:active,.tabs a:focus,.tabs a.on{background:var(--ink);color:var(--paper)}
 main{padding:0 14px calc(30px + env(safe-area-inset-bottom));max-width:560px;margin:0 auto}
@@ -150,6 +152,7 @@ footer .seera{display:block;margin-top:9px;font-size:11.5px;color:#8a8378}
     var want=secs[secs.length-1].getBoundingClientRect().top+window.scrollY-edge()-56;
     var have=root.scrollHeight-window.innerHeight, need=Math.ceil(want-have);
     if(need>0)root.style.setProperty('--tail',need+'px');
+    bar.classList.toggle('scrolls',bar.scrollWidth>bar.clientWidth+1);
   }
   addEventListener('scroll',function(){if(!tick){tick=requestAnimationFrame(function(){tick=0;calc()})}},{passive:true});
   addEventListener('resize',function(){fit();calc()});
