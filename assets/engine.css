@@ -642,3 +642,25 @@ html[data-kind="clinic"] .kpi{border-color:var(--border);box-shadow:none}
   .kpi-val{font-size:19px;white-space:nowrap}
   .kpi-val small{font-size:11px}
 }
+
+/* ---------- phone width: no table ever scrolls sideways ----------
+   the amount column was running off the screen, so the numbers looked broken. Small tables
+   shrink to fit; the expense list becomes one card per row with its labels. */
+@media (max-width:600px){
+  .table-wrap{overflow:visible}
+  .table-wrap table{min-width:0;width:100%}
+  .table-wrap thead th{padding:8px 5px;font-size:11px}
+  .table-wrap tbody td{padding:9px 5px;font-size:12.5px}
+  .table-wrap.stack thead{display:none}
+  .table-wrap.stack tbody tr{display:grid;grid-template-columns:1fr auto;gap:1px 10px;padding:10px 2px;border-bottom:1px solid var(--border)}
+  .table-wrap.stack tbody td{border:0;padding:0;font-size:12.5px}
+  .table-wrap.stack tbody td:nth-child(2){order:1}
+  .table-wrap.stack tbody td:nth-child(5){order:2;text-align:end;font-size:15px}
+  .table-wrap.stack tbody td:nth-child(3){order:3;grid-column:1 / -1}
+  .table-wrap.stack tbody td:nth-child(1){order:4}
+  .table-wrap.stack tbody td:nth-child(4){order:5;text-align:end}
+  .table-wrap.stack tbody td:nth-child(6){order:6;grid-column:1 / -1;text-align:end}
+  .table-wrap.stack tbody td[data-l]::before{content:attr(data-l) " · ";color:var(--muted);font-size:11px;font-weight:700}
+  .table-wrap.stack tbody td:nth-child(3):empty,.table-wrap.stack tbody td:nth-child(3)[data-l]::before{content:attr(data-l) " · "}
+  .table-wrap.stack tbody td:nth-child(3):empty{display:none}
+}

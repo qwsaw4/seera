@@ -183,7 +183,14 @@
     const newM = d.members.filter((m) => String(m.start).slice(0, 7) === month).length;
     const expired = d.members.filter((m) => String(m.end).slice(0, 7) === month && E.statusOf(m) === 'expired').length;
     const visits = d.attendance.filter((a) => a.date >= iso(ms) && a.date <= iso(me)).length;
-    const methods = METHODS.map((k) => ({ k, v: V === 'store' ? (d.invoices || []).filter((i) => i.date >= iso(ms) && i.date <= iso(me) && (i.method || 'cash') === k).reduce((s, i) => s + i.total, 0) : d.payments.filter((p) => p.date >= iso(ms) && p.date <= iso(me) && (p.methodKey || 'cash') === k).reduce((s, p) => s + p.amount, 0) })).filter((x) => x.v);
+    /* a sale can carry the method as a key (cash) or as the shop's own words (كاش); both must land in the same row */
+    const keyOfInv = (i) => {
+      const m = i.method, mk = i.methodKey;
+      if (m && METHODS.indexOf(m) >= 0) return m;
+      if (m) { const hit = METHODS.find((k) => tr('m_' + k) === m); if (hit) return hit; }
+      return mk || 'cash';
+    };
+    const methods = METHODS.map((k) => ({ k, v: V === 'store' ? (d.invoices || []).filter((i) => i.date >= iso(ms) && i.date <= iso(me) && keyOfInv(i) === k).reduce((s, i) => s + i.total, 0) : d.payments.filter((p) => p.date >= iso(ms) && p.date <= iso(me) && (p.methodKey || 'cash') === k).reduce((s, p) => s + p.amount, 0) })).filter((x) => x.v);
     const cats = ['rent', 'salary', 'util', 'tools', 'maint', 'marketing', 'other'].map((c) => ({ k: c, v: d.expenses.filter((x) => x.date >= iso(ms) && x.date <= iso(me) && x.category === c).reduce((s, x) => s + x.amount, 0) })).filter((x) => x.v);
     return `
       <div class="page-head"><div><h2 class="page-title">${esc(tr('r_title'))}</h2><div class="page-sub">${esc(tr('r_summary'))} — ${esc(mon(ms))} ${ms.getFullYear()}</div></div>
