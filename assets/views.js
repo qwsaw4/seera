@@ -435,8 +435,6 @@
         <div class="toolbar">
           <div class="segmented">${[['all', tr('p_title')], ['debt', tr('p_debt')]].map(([k, v]) => `<button data-paytab="${k}" class="${tab === k ? 'on' : ''}">${esc(v)}</button>`).join('')}</div>
           <div class="segmented">${['all'].concat(METHODS).map((k) => `<button data-pay="${k}" class="${st.payMethod === k ? 'on' : ''}">${esc(k === 'all' ? tr('all') : tr('m_' + k))}</button>`).join('')}</div>
-          <div class="spacer"></div>
-          <select id="payMonth">${['all'].concat(months).map((m) => `<option value="${m}" ${st.payMonth === m ? 'selected' : ''}>${esc(m === 'all' ? tr('all') : E.mon(new Date(m + '-01T00:00:00')) + ' ' + m.slice(0, 4))}</option>`).join('')}</select>
         </div>
         ${tab === 'debt' ? (debtors.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('name'))}</th><th>${esc(tr('phone'))}</th><th>${esc(tr('p_expected'))}</th><th>${esc(tr('p_paid'))}</th><th>${esc(tr('p_remaining'))}</th><th></th></tr></thead><tbody>
           ${debtors.map(({ m, due }) => `<tr><td>${window.SEERA.person(m.name, m.code, m.photo)}</td><td class="num cell-muted">${esc(m.phone)}</td>
@@ -444,7 +442,7 @@
             <td class="num">${money(E.paidOf(m.id))}</td><td class="cell-strong num neg">${money(due)}</td>
             <td><div class="row-actions"><button class="btn sm mini" data-collect="${m.id}">${esc(tr('p_collect'))}</button></div></td></tr>`).join('')}
           </tbody></table></div>` : window.SEERA.emptyBox(tr('all_good'), tr('tbl_debts_sub'), 'cash'))
-        : (rows.length ? `<div class="table-wrap fit"><table><thead><tr><th>${esc(tr('date'))}</th><th>${esc(tr('name'))}</th><th>${esc(tr('notes'))}</th><th>${esc(tr('method'))}</th><th>${esc(tr('p_expected'))}</th><th>${esc(tr('amount'))}</th><th></th></tr></thead><tbody>
+        : (rows.length ? `<div class="table-wrap fit paystack"><table><thead><tr><th>${esc(tr('date'))}</th><th>${esc(tr('name'))}</th><th>${esc(tr('notes'))}</th><th>${esc(tr('method'))}</th><th>${esc(tr('p_expected'))}</th><th>${esc(tr('amount'))}</th><th></th></tr></thead><tbody>
           ${rows.slice(0, 60).map((p) => { const m = d.members.find((x) => x.id === p.memberId); const rest = Math.max(0, (p.expected || 0) - p.amount); return `<tr>
             <td class="num">${esc(dtFull(p.date))}</td>
             <td>${m ? window.SEERA.person(m.name, m.code, m.photo) : '—'}</td>
