@@ -724,11 +724,11 @@ html[data-kind="clinic"] .kpi{border-color:var(--border);box-shadow:none}
   /* appointments: a card per visit on a phone - six columns in 360 cut the patient and the action */
   .table-wrap.apstack{overflow:visible}
   .table-wrap.apstack thead{display:none}
-  .table-wrap.apstack tbody tr{display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;padding:12px 2px;border-bottom:1px solid var(--border);align-items:center}
+  .table-wrap.apstack tbody tr{display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;padding:12px 2px;border-bottom:1px solid var(--border);align-items:start}
   .table-wrap.apstack tbody td{border:0;padding:0;min-width:0}
   .table-wrap.apstack tbody td:nth-child(1){order:1;font-weight:700}
   .table-wrap.apstack tbody td:nth-child(2){order:2}
-  .table-wrap.apstack tbody td:nth-child(4){order:3;justify-self:end}
+  .table-wrap.apstack tbody td:nth-child(4){order:3;justify-self:end;align-self:start;grid-row:1}
   .table-wrap.apstack tbody td:nth-child(3){order:4;grid-column:1 / -1;font-size:12px;color:var(--muted)}
   .table-wrap.apstack tbody td:nth-child(5){order:5;grid-column:1 / -1;justify-self:end}
   .table-wrap.memberstack tbody td:nth-child(7){order:7;grid-column:1 / -1;margin-top:6px}
