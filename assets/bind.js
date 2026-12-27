@@ -128,7 +128,7 @@
     ['data-plan-add', () => {
       const n = $('#np-name'), pr = $('#np-price'), dy = $('#np-days');
       if (!n || !n.value.trim()) return toast(tr('required'), true);
-      db().plans.push({ id: 'p' + Date.now().toString().slice(-5), name: n.value.trim(), price: parseInt(pr.value, 10) || 0, days: parseInt(dy.value, 10) || 30 });
+      db().plans.push({ id: 'p' + Date.now().toString().slice(-5), name: n.value.trim(), price: E.parseMoney(pr.value) || 0, days: parseInt(dy.value, 10) || 30 });
       E.save(); toast(tr('added')); window.SEERA.go(window.SEERA.view);
     }],
     ['data-plan-del', (v) => {
@@ -204,6 +204,7 @@
       if (sub('data-dopay', (v) => M().doPay(v || null))) return;
       if (sub('data-void-do', (v) => M().doVoid(v))) return;
       if (sub('data-reset-do', () => M().doReset())) return;
+      if (sub('data-dopay-force', () => M().savePay(window.__pay))) return;
       if (sub('data-xdel-do', (v) => M().doXdel(v))) return;
       if (sub('data-dotr', (v) => M().doTr(v || null))) return;
       if (sub('data-doitem', (v) => M().doItem(v || null))) return;

@@ -9,7 +9,9 @@
   function fmt(value, market, lang) {
     const v = Number(value || 0);
     const dec = decimalsFor(market);
-    const num = v.toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+    /* a whole pound prints as 1,800 and a typed 12.75 prints as 12.75: the screen never rounds a
+       stored value away, because the receipt has to carry the number the books hold */
+    const num = v.toLocaleString('en-US', { minimumFractionDigits: 0, maximumFractionDigits: dec });
     const sym = /^ar/.test(lang || '') ? (market && market.symbol_ar) : ((market && (market.symbol_fr || market.currency)) || 'EGP');
     const before = market && market.side === 'before';
     return before ? sym + ' ' + num : num + ' ' + sym;

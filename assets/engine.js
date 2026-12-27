@@ -190,6 +190,36 @@
     }
     return 'cash';
   };
+  /* one parser for every money field in all three trades. The old code stripped everything that
+     was not a digit, so 12.75 became 1275 - a hundredfold error, silently. Money is read against
+     the market's decimals and never multiplied to look like an integer. */
+  const moneyDecimals = () => { const d = MARKET && (MARKET.decimals != null ? MARKET.decimals : MARKET.dec); return d == null ? 2 : Math.max(0, Math.min(3, Number(d) || 0)); };
+  const parseMoney = (raw) => {
+    let s = String(raw == null ? '' : raw).trim();
+    s = s.replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660))
+         .replace(/[\u06F0-\u06F9]/g, (d) => String(d.charCodeAt(0) - 0x06F0));
+    if (!s) return NaN;
+    const neg = /^[-\u2212]/.test(s);
+    s = s.replace(/[^\d.,]/g, '');
+    if (!s) return NaN;
+    const dec = moneyDecimals();
+    /* the last separator is a decimal mark unless it is plainly a thousands group; the number is
+       then rounded to the currency's own decimals, never reinterpreted by dropping the mark */
+    let cleaned;
+    const lc = s.lastIndexOf(','), ld = s.lastIndexOf('.');
+    const sep = Math.max(lc, ld);
+    if (sep < 0) cleaned = s;
+    else {
+      const frac = s.slice(sep + 1).replace(/[.,]/g, '');
+      const thousands = s[sep] === ',' && ld < 0 && frac.length === 3 && s.length - sep > 4;
+      cleaned = thousands ? s.replace(/[.,]/g, '') : s.slice(0, sep).replace(/[.,]/g, '') + '.' + frac;
+    }
+    let v = Number(cleaned);
+    if (!isFinite(v)) return NaN;
+    if (neg) v = -v;
+    const f = Math.pow(10, dec);
+    return Math.round(v * f) / f;
+  };
   const methodName = (v) => {
     const k = 'm_' + String(v || '');
     const t = tr(k);
@@ -1033,6 +1063,6 @@
     cards, cardFind, cardGenerate, cardClaim, cardVoid, cardReplace, cardStats,
     get DB() { return db; },
     revenueBetween, expensesBetween, attendOn, activeCount, expiringCount, newBetween, deltaPct,
-    CUR, COUNTRY, MARKET, APP, KIND, AUTH, curCfg, hijri, vatCfg, vatLabel, methodName, methodKeyOf, METHOD_KEYS, LIC, licenceReadOnly, loadLicence, firstRun
+    CUR, COUNTRY, MARKET, APP, KIND, AUTH, curCfg, hijri, vatCfg, vatLabel, methodName, methodKeyOf, METHOD_KEYS, parseMoney, moneyDecimals, LIC, licenceReadOnly, loadLicence, firstRun
   };
 })();

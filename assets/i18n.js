@@ -684,7 +684,11 @@ window.SEERA_I18N = {
   "back": "رجوع",
   "inv_latest": "أحدث {n}",
   "inv_more": "اعرض المزيد",
-  "s_reset_ask": "ده هيرجّع بيانات العرض زي ما كانت، ويمسح أي حاجة اتسجلت هنا. مفيش رجوع بعد كده."
+  "s_reset_ask": "ده هيرجّع بيانات العرض زي ما كانت، ويمسح أي حاجة اتسجلت هنا. مفيش رجوع بعد كده.",
+  "amount_positive": "المبلغ لازم يكون أكبر من صفر.",
+  "over_ask": "المطلوب {due} وإنت بتسجل {amount}. متأكد؟",
+  "over_hint": "الزيادة بتتسجل دفعة مقدمة.",
+  "p_save_anyway": "سجّلها زي ما هي"
  },
  "ar-iq": {
   "nav_dashboard": "الرئيسية",
@@ -1369,7 +1373,11 @@ window.SEERA_I18N = {
   "back": "رجوع",
   "inv_latest": "أحدث {n}",
   "inv_more": "اعرض المزيد",
-  "s_reset_ask": "هذا يرجع بيانات العرض كما كانت، ويمسح أي شي انسجل هنا. ما يرجع بعدين."
+  "s_reset_ask": "هذا يرجع بيانات العرض كما كانت، ويمسح أي شي انسجل هنا. ما يرجع بعدين.",
+  "amount_positive": "المبلغ لازم يكون أكبر من صفر.",
+  "over_ask": "المطلوب {due} وأنت تسجّل {amount}. متأكد؟",
+  "over_hint": "الزيادة تتسجل دفعة مقدمة.",
+  "p_save_anyway": "سجّلها مثل ما هي"
  },
  "ar": {
   "nav_dashboard": "لوحة التحكم",
@@ -2054,7 +2062,11 @@ window.SEERA_I18N = {
   "back": "رجوع",
   "inv_latest": "أحدث {n}",
   "inv_more": "عرض المزيد",
-  "s_reset_ask": "سيُعيد هذا بيانات العرض كما كانت، ويمسح كل ما سُجّل هنا. لا يمكن التراجع بعد ذلك."
+  "s_reset_ask": "سيُعيد هذا بيانات العرض كما كانت، ويمسح كل ما سُجّل هنا. لا يمكن التراجع بعد ذلك.",
+  "amount_positive": "المبلغ يجب أن يكون أكبر من صفر.",
+  "over_ask": "المطلوب {due} وأنت تسجّل {amount}. متأكد؟",
+  "over_hint": "الزيادة تُسجَّل دفعةً مقدَّمة.",
+  "p_save_anyway": "سجّلها كما هي"
  },
  "fr": {
   "nav_dashboard": "Tableau de bord",
@@ -2739,7 +2751,11 @@ window.SEERA_I18N = {
   "back": "Retour",
   "inv_latest": "Les {n} plus récentes",
   "inv_more": "Afficher plus",
-  "s_reset_ask": "Cela remet les données de démonstration en place et efface tout ce qui a été saisi ici. C'est définitif."
+  "s_reset_ask": "Cela remet les données de démonstration en place et efface tout ce qui a été saisi ici. C'est définitif.",
+  "amount_positive": "Le montant doit être supérieur à zéro.",
+  "over_ask": "Le solde est {due} et vous enregistrez {amount}. Confirmer ?",
+  "over_hint": "Le surplus est enregistré comme avance.",
+  "p_save_anyway": "Enregistrer"
  },
  "en": {
   "nav_dashboard": "Dashboard",
@@ -3424,10 +3440,14 @@ window.SEERA_I18N = {
   "back": "Back",
   "inv_latest": "Latest {n}",
   "inv_more": "Show more",
-  "s_reset_ask": "This puts the demo data back as it was and clears anything recorded here. It cannot be undone."
+  "s_reset_ask": "This puts the demo data back as it was and clears anything recorded here. It cannot be undone.",
+  "amount_positive": "The amount has to be more than zero.",
+  "over_ask": "The balance is {due} and you are recording {amount}. Sure?",
+  "over_hint": "The extra is recorded as an advance.",
+  "p_save_anyway": "Record it"
  }
 };
-window.SEERA_COUNTRIES = {"_note":"One entry per market. Prices are set per country in prices.json; this file only says how money, dates and weeks look there.","EG":{"currency":"EGP","symbol_ar":"ج.م","symbol_fr":"EGP","decimals":0,"side":"after","weekStart":6,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"مصر","name_en":"Egypt","name_fr":"Égypte","vatRate":14},"SA":{"currency":"SAR","symbol_ar":"ر.س","symbol_fr":"SAR","decimals":0,"side":"after","weekStart":0,"vatInclusive":true,"date":"dd/mm/yyyy","hijri":true,"name_ar":"السعودية","name_en":"Saudi Arabia","name_fr":"Arabie saoudite","vatRate":15},"AE":{"currency":"AED","symbol_ar":"د.إ","symbol_fr":"AED","decimals":0,"side":"after","weekStart":1,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"الإمارات","name_en":"UAE","name_fr":"Émirats arabes unis","vatRate":5},"KW":{"currency":"KWD","symbol_ar":"د.ك","symbol_fr":"KWD","decimals":3,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"الكويت","name_en":"Kuwait","name_fr":"Koweït","vatRate":0},"BH":{"currency":"BHD","symbol_ar":"د.ب","symbol_fr":"BHD","decimals":3,"side":"after","weekStart":0,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"البحرين","name_en":"Bahrain","name_fr":"Bahreïn","vatRate":10},"QA":{"currency":"QAR","symbol_ar":"ر.ق","symbol_fr":"QAR","decimals":0,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"قطر","name_en":"Qatar","name_fr":"Qatar","vatRate":0},"OM":{"currency":"OMR","symbol_ar":"ر.ع","symbol_fr":"OMR","decimals":3,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"عُمان","name_en":"Oman","name_fr":"Oman","vatRate":5},"JO":{"currency":"JOD","symbol_ar":"د.أ","symbol_fr":"JOD","decimals":3,"side":"after","weekStart":0,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"الأردن","name_en":"Jordan","name_fr":"Jordanie","vatRate":16},"IQ":{"currency":"IQD","symbol_ar":"د.ع","symbol_fr":"IQD","decimals":0,"side":"after","weekStart":6,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"العراق","name_en":"Iraq","name_fr":"Irak","vatRate":0},"MA":{"currency":"MAD","symbol_ar":"د.م","symbol_fr":"MAD","decimals":0,"side":"after","weekStart":1,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"المغرب","name_en":"Morocco","name_fr":"Maroc","vatRate":20},"DZ":{"currency":"DZD","symbol_ar":"د.ج","symbol_fr":"DZD","decimals":0,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"الجزائر","name_en":"Algeria","name_fr":"Algérie","vatRate":19},"TN":{"currency":"TND","symbol_ar":"د.ت","symbol_fr":"TND","decimals":3,"side":"after","weekStart":1,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"تونس","name_en":"Tunisia","name_fr":"Tunisie","vatRate":19},"LY":{"currency":"LYD","symbol_ar":"د.ل","symbol_fr":"LYD","decimals":3,"side":"after","weekStart":6,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"ليبيا","name_en":"Libya","name_fr":"Libye","vatRate":0}};
+window.SEERA_COUNTRIES = {"_note":"One entry per market. Prices are set per country in prices.json; this file only says how money, dates and weeks look there.","EG":{"currency":"EGP","symbol_ar":"ج.م","symbol_fr":"EGP","decimals":2,"side":"after","weekStart":6,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"مصر","name_en":"Egypt","name_fr":"Égypte","vatRate":14},"SA":{"currency":"SAR","symbol_ar":"ر.س","symbol_fr":"SAR","decimals":0,"side":"after","weekStart":0,"vatInclusive":true,"date":"dd/mm/yyyy","hijri":true,"name_ar":"السعودية","name_en":"Saudi Arabia","name_fr":"Arabie saoudite","vatRate":15},"AE":{"currency":"AED","symbol_ar":"د.إ","symbol_fr":"AED","decimals":0,"side":"after","weekStart":1,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"الإمارات","name_en":"UAE","name_fr":"Émirats arabes unis","vatRate":5},"KW":{"currency":"KWD","symbol_ar":"د.ك","symbol_fr":"KWD","decimals":3,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"الكويت","name_en":"Kuwait","name_fr":"Koweït","vatRate":0},"BH":{"currency":"BHD","symbol_ar":"د.ب","symbol_fr":"BHD","decimals":3,"side":"after","weekStart":0,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"البحرين","name_en":"Bahrain","name_fr":"Bahreïn","vatRate":10},"QA":{"currency":"QAR","symbol_ar":"ر.ق","symbol_fr":"QAR","decimals":0,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"قطر","name_en":"Qatar","name_fr":"Qatar","vatRate":0},"OM":{"currency":"OMR","symbol_ar":"ر.ع","symbol_fr":"OMR","decimals":3,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"عُمان","name_en":"Oman","name_fr":"Oman","vatRate":5},"JO":{"currency":"JOD","symbol_ar":"د.أ","symbol_fr":"JOD","decimals":3,"side":"after","weekStart":0,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"الأردن","name_en":"Jordan","name_fr":"Jordanie","vatRate":16},"IQ":{"currency":"IQD","symbol_ar":"د.ع","symbol_fr":"IQD","decimals":0,"side":"after","weekStart":6,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"العراق","name_en":"Iraq","name_fr":"Irak","vatRate":0},"MA":{"currency":"MAD","symbol_ar":"د.م","symbol_fr":"MAD","decimals":0,"side":"after","weekStart":1,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"المغرب","name_en":"Morocco","name_fr":"Maroc","vatRate":20},"DZ":{"currency":"DZD","symbol_ar":"د.ج","symbol_fr":"DZD","decimals":0,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"الجزائر","name_en":"Algeria","name_fr":"Algérie","vatRate":19},"TN":{"currency":"TND","symbol_ar":"د.ت","symbol_fr":"TND","decimals":3,"side":"after","weekStart":1,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"تونس","name_en":"Tunisia","name_fr":"Tunisie","vatRate":19},"LY":{"currency":"LYD","symbol_ar":"د.ل","symbol_fr":"LYD","decimals":3,"side":"after","weekStart":6,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"ليبيا","name_en":"Libya","name_fr":"Libye","vatRate":0}};
 window.SEERA_LOCALE_NAMES = {"ar-eg":"العربية (مصر)","ar-iq":"العربية (العراق)","ar":"العربية","fr":"Français","en":"English"};
 window.SEERA_PLURALS = {"ar-eg":{"debtor":{"zero":"لا يوجد متأخر","one":"متأخر واحد","two":"متأخران","few":"متأخرين","many":"متأخرًا"},"member":{"zero":"لا يوجد أعضاء","one":"عضو واحد","two":"عضوان","few":"أعضاء","many":"عضوًا"},"patient":{"zero":"لا يوجد مرضى","one":"مريض واحد","two":"مريضان","few":"مرضى","many":"مريضًا"},"customer":{"zero":"لا يوجد عملاء","one":"عميل واحد","two":"عميلان","few":"عملاء","many":"عميلًا"},"invoice":{"zero":"لا يوجد فواتير","one":"فاتورة واحدة","two":"فاتورتان","few":"فواتير","many":"فاتورة"},"day":{"zero":"لا يوجد أيام","one":"يوم واحد","two":"يومان","few":"أيام","many":"يومًا"},"session":{"zero":"لا يوجد حصص","one":"حصة واحدة","two":"حصتان","few":"حصص","many":"حصة"},"payment":{"zero":"لا يوجد دفعات","one":"دفعة واحدة","two":"دفعتان","few":"دفعات","many":"دفعة"},"item":{"zero":"لا يوجد أصناف","one":"صنف واحد","two":"صنفان","few":"أصناف","many":"صنفًا"},"visit":{"zero":"لا يوجد زيارات","one":"زيارة واحدة","two":"زيارتان","few":"زيارات","many":"زيارة"}},"ar-iq":{"debtor":{"zero":"لا يوجد متأخر","one":"متأخر واحد","two":"متأخران","few":"متأخرين","many":"متأخرًا"},"member":{"zero":"لا يوجد أعضاء","one":"عضو واحد","two":"عضوان","few":"أعضاء","many":"عضوًا"},"patient":{"zero":"لا يوجد مرضى","one":"مريض واحد","two":"مريضان","few":"مرضى","many":"مريضًا"},"customer":{"zero":"لا يوجد عملاء","one":"عميل واحد","two":"عميلان","few":"عملاء","many":"عميلًا"},"invoice":{"zero":"لا يوجد فواتير","one":"فاتورة واحدة","two":"فاتورتان","few":"فواتير","many":"فاتورة"},"day":{"zero":"لا يوجد أيام","one":"يوم واحد","two":"يومان","few":"أيام","many":"يومًا"},"session":{"zero":"لا يوجد حصص","one":"حصة واحدة","two":"حصتان","few":"حصص","many":"حصة"},"payment":{"zero":"لا يوجد دفعات","one":"دفعة واحدة","two":"دفعتان","few":"دفعات","many":"دفعة"},"item":{"zero":"لا يوجد أصناف","one":"صنف واحد","two":"صنفان","few":"أصناف","many":"صنفًا"},"visit":{"zero":"لا يوجد زيارات","one":"زيارة واحدة","two":"زيارتان","few":"زيارات","many":"زيارة"}},"ar":{"debtor":{"zero":"لا يوجد متأخر","one":"متأخر واحد","two":"متأخران","few":"متأخرين","many":"متأخرًا"},"member":{"zero":"لا يوجد أعضاء","one":"عضو واحد","two":"عضوان","few":"أعضاء","many":"عضوًا"},"patient":{"zero":"لا يوجد مرضى","one":"مريض واحد","two":"مريضان","few":"مرضى","many":"مريضًا"},"customer":{"zero":"لا يوجد عملاء","one":"عميل واحد","two":"عميلان","few":"عملاء","many":"عميلًا"},"invoice":{"zero":"لا يوجد فواتير","one":"فاتورة واحدة","two":"فاتورتان","few":"فواتير","many":"فاتورة"},"day":{"zero":"لا يوجد أيام","one":"يوم واحد","two":"يومان","few":"أيام","many":"يومًا"},"session":{"zero":"لا يوجد حصص","one":"حصة واحدة","two":"حصتان","few":"حصص","many":"حصة"},"payment":{"zero":"لا يوجد دفعات","one":"دفعة واحدة","two":"دفعتان","few":"دفعات","many":"دفعة"},"item":{"zero":"لا يوجد أصناف","one":"صنف واحد","two":"صنفان","few":"أصناف","many":"صنفًا"},"visit":{"zero":"لا يوجد زيارات","one":"زيارة واحدة","two":"زيارتان","few":"زيارات","many":"زيارة"}},"fr":{"debtor":{"zero":"no overdue","one":"1 overdue","few":"overdue","many":"overdue"},"member":{"zero":"no members","one":"1 member","few":"members","many":"members"},"patient":{"zero":"no patients","one":"1 patient","few":"patients","many":"patients"},"customer":{"zero":"no customers","one":"1 customer","few":"customers","many":"customers"},"invoice":{"zero":"no invoices","one":"1 invoice","few":"invoices","many":"invoices"},"day":{"zero":"no days","one":"1 day","few":"days","many":"days"},"session":{"zero":"no sessions","one":"1 session","few":"sessions","many":"sessions"},"payment":{"zero":"no payments","one":"1 payment","few":"payments","many":"payments"},"item":{"zero":"no items","one":"1 item","few":"items","many":"items"},"visit":{"zero":"no visits","one":"1 visit","few":"visits","many":"visits"}},"en":{"debtor":{"zero":"no overdue","one":"1 overdue","few":"overdue","many":"overdue"},"member":{"zero":"no members","one":"1 member","few":"members","many":"members"},"patient":{"zero":"no patients","one":"1 patient","few":"patients","many":"patients"},"customer":{"zero":"no customers","one":"1 customer","few":"customers","many":"customers"},"invoice":{"zero":"no invoices","one":"1 invoice","few":"invoices","many":"invoices"},"day":{"zero":"no days","one":"1 day","few":"days","many":"days"},"session":{"zero":"no sessions","one":"1 session","few":"sessions","many":"sessions"},"payment":{"zero":"no payments","one":"1 payment","few":"payments","many":"payments"},"item":{"zero":"no items","one":"1 item","few":"items","many":"items"},"visit":{"zero":"no visits","one":"1 visit","few":"visits","many":"visits"}}};
 window.SEERA_I18N_META = {"default":"ar-eg","fallbacks":{"ar-eg":["ar"],"ar-iq":["ar"],"ar":["en"],"fr":["en"],"en":[]},"ship":["ar-eg","ar-iq","ar","fr","en"],"pending":[]};

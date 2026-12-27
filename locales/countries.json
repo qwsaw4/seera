@@ -4,7 +4,7 @@
   "currency": "EGP",
   "symbol_ar": "ج.م",
   "symbol_fr": "EGP",
-  "decimals": 0,
+  "decimals": 2,
   "side": "after",
   "weekStart": 6,
   "vatInclusive": true,

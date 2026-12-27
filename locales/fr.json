@@ -681,5 +681,9 @@
  "back": "Retour",
  "inv_latest": "Les {n} plus récentes",
  "inv_more": "Afficher plus",
- "s_reset_ask": "Cela remet les données de démonstration en place et efface tout ce qui a été saisi ici. C'est définitif."
+ "s_reset_ask": "Cela remet les données de démonstration en place et efface tout ce qui a été saisi ici. C'est définitif.",
+ "amount_positive": "Le montant doit être supérieur à zéro.",
+ "over_ask": "Le solde est {due} et vous enregistrez {amount}. Confirmer ?",
+ "over_hint": "Le surplus est enregistré comme avance.",
+ "p_save_anyway": "Enregistrer"
 }

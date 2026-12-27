@@ -55,7 +55,7 @@
   function doItem(id) {
     const d = db(), f = $('#iform');
     const nn = (v) => Math.max(0, parseInt(v, 10) || 0);
-    const obj = { name: f.name.value.trim() || '—', cost: nn(f.cost.value), price: nn(f.price.value), stock: nn(f.stock.value), low: nn(f.low.value), code: f.code.value.trim() };
+    const obj = { name: f.name.value.trim() || '—', cost: E.parseMoney(f.cost.value) || 0, price: E.parseMoney(f.price.value) || 0, stock: nn(f.stock.value), low: nn(f.low.value), code: f.code.value.trim() };
     if (id) Object.assign(d.items.find((x) => x.id === id), obj);
     else d.items.push(Object.assign({ id: 'i' + Date.now().toString().slice(-6) }, obj));
     E.save(); M.closeModal(); toast(tr('saved')); window.SEERA.go('items');
@@ -116,7 +116,7 @@
       ${M.mFoot('data-docheckout', tr('confirm'))}`);
     const paid = $('#coform input[name=paid]');
     const chg = $('#chg');
-    const upd = () => { chg.textContent = money(Math.max(0, (parseInt(paid.value, 10) || 0) - total)); };
+    const upd = () => { chg.textContent = money(Math.max(0, (E.parseMoney(paid.value) || 0) - total)); };
     paid.oninput = upd; upd();
   }
   function doCheckout() {
@@ -125,9 +125,10 @@
     const sub = cart.reduce((s, l) => s + l.price * l.qty, 0);
     const disc = +st.discount || 0;
     const total = Math.max(0, sub - disc);
-    const paid = parseInt(f.paid.value, 10) || total;
+    const paid = E.parseMoney(f.paid.value); if (isNaN(paid) || paid <= 0) { toast(tr('amount_positive'), true); return; }
+    const paidAmt = paid || total;
     const no = 'INV-' + String(1000 + (d.invoices || []).length + 1);
-    const inv = { id: 'v' + Date.now().toString().slice(-7), no, date: iso(today()), ts: Date.now(), items: cart.map((l) => ({ id: l.id, name: l.name, qty: l.qty, price: l.price })), sub, discount: disc, total, method: f.method.value, customer: f.customer.value.trim(), paid, change: Math.max(0, paid - total) };
+    const inv = { id: 'v' + Date.now().toString().slice(-7), no, date: iso(today()), ts: Date.now(), items: cart.map((l) => ({ id: l.id, name: l.name, qty: l.qty, price: l.price })), sub, discount: disc, total, method: f.method.value, customer: f.customer.value.trim(), paid: paidAmt, change: Math.max(0, paidAmt - total) };
     d.invoices = d.invoices || []; d.invoices.push(inv);
     cart.forEach((l) => { const it = d.items.find((x) => x.id === l.id); if (it) it.stock = Math.max(0, it.stock - l.qty); });
     st.cart = []; st.discount = 0;
@@ -355,7 +356,7 @@
       });
     } else if (kind === 'payments') {
       rows = [[tr('date'), tr('name'), tr('notes'), tr('method'), tr('p_expected'), tr('amount')]];
-      d.payments.forEach((p) => { const m = d.members.find((x) => x.id === p.memberId); rows.push([p.date, m ? m.name : '', p.kind || '', tr('m_' + E.methodKeyOf(p)), p.expected || p.amount, p.amount]); });
+      d.payments.filter((p) => !p.void).forEach((p) => { const m = d.members.find((x) => x.id === p.memberId); rows.push([p.date, m ? m.name : '', p.kind || '', tr('m_' + E.methodKeyOf(p)), p.expected || p.amount, p.amount]); });
     } else if (kind === 'expenses') {
       rows = [[tr('date'), tr('x_category'), tr('notes'), tr('amount')]];
       (d.expenses || []).forEach((x) => rows.push([x.date, tr('x_cat_' + x.category), x.note || '', x.amount]));

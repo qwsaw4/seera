@@ -601,7 +601,11 @@
   "s_licence_active",
   "s_licence_bad",
   "s_licence_ok",
-  "ro_banner"
+  "ro_banner",
+  "amount_positive",
+  "over_ask",
+  "over_hint",
+  "p_save_anyway"
  ],
  "internal-admin": [
   "exportCsv",

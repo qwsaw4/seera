@@ -681,5 +681,9 @@
  "back": "Back",
  "inv_latest": "Latest {n}",
  "inv_more": "Show more",
- "s_reset_ask": "This puts the demo data back as it was and clears anything recorded here. It cannot be undone."
+ "s_reset_ask": "This puts the demo data back as it was and clears anything recorded here. It cannot be undone.",
+ "amount_positive": "The amount has to be more than zero.",
+ "over_ask": "The balance is {due} and you are recording {amount}. Sure?",
+ "over_hint": "The extra is recorded as an advance.",
+ "p_save_anyway": "Record it"
 }

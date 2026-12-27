@@ -225,7 +225,7 @@
       E.log('edit', name); toast(tr('e_saved'));
     } else {
       const nid = 'm' + Date.now().toString().slice(-7);
-      const paid = parseInt(String(f.paid.value).replace(/[^\d]/g, ''), 10) || 0;
+      const paid = E.parseMoney(f.paid.value); if (isNaN(paid) || paid < 0) { toast(tr('amount_positive'), true); return; }
       d.members.push({ id: nid, name, phone, planId: plan.id, start, end, notes: f.notes.value.trim(), code, photo, active: true, frozen: [] });
       if (paid > 0) d.payments.push({ id: 'p' + Date.now().toString().slice(-7), memberId: nid, amount: Math.min(paid, E.priceFor({ planId: plan.id })), expected: E.priceFor({ planId: plan.id }), method: f.method.value, methodKey: f.method.value, date: iso(today()), kind: tr('kindSub') + ' ' + plan.name });
       else d.payments.push({ id: 'p' + Date.now().toString().slice(-7), memberId: nid, amount: 0, expected: E.priceFor({ planId: plan.id }), method: f.method.value, methodKey: f.method.value, date: iso(today()), kind: tr('kindSub') + ' ' + plan.name });
@@ -264,8 +264,8 @@
     const f = $('#rform'), pv = $('#rpreview');
     const upd = () => {
       const plan2 = d.plans.find((p) => p.id === f.planId.value) || plan;
-      const exp2 = parseInt(String(f.expected.value).replace(/[^\d]/g, ''), 10) || 0;
-      const amt2 = parseInt(String(f.amount.value).replace(/[^\d]/g, ''), 10) || 0;
+      const exp2 = E.parseMoney(f.expected.value) || 0;
+      const amt2 = E.parseMoney(f.amount.value) || 0;
       const base2 = new Date(m.end) > today() ? new Date(m.end) : today();
       pv.innerHTML = `<div class="row"><span>${esc(tr('b_new_end'))}</span><b class="num">${esc(dtFull(addDays(base2, plan2.days)))}</b></div>
         <div class="row"><span>${esc(tr('p_remaining'))}</span><b class="num ${exp2 - amt2 > 0 ? 'neg' : 'pos'}">${money(Math.max(0, exp2 - amt2))}</b></div>`;
@@ -278,8 +278,9 @@
     const d = db(), m = d.members.find((x) => x.id === id); if (!m) return;
     const f = $('#rform');
     const plan = d.plans.find((p) => p.id === f.planId.value) || E.planOf(m);
-    const expected = parseInt(String(f.expected.value).replace(/[^\d]/g, ''), 10) || plan.price;
-    const amount = parseInt(String(f.amount.value).replace(/[^\d]/g, ''), 10);
+    const expected = E.parseMoney(f.expected.value) || plan.price;
+    const amount = E.parseMoney(f.amount.value);
+    if (isNaN(amount) || amount < 0) { toast(tr('amount_positive'), true); return; }
     const method = (f.querySelector('input[name=method]:checked') || {}).value || 'cash';
     const base = new Date(m.end) > today() ? new Date(m.end) : today();
     m.end = iso(E.planEnd(base, plan)); m.planId = plan.id; m.active = true;
@@ -429,7 +430,7 @@
       <div class="kpis k3">
         ${window.SEERA.kpi(tr('p_this_month'), money(monthRev), null, null, 'cash')}
         ${window.SEERA.kpi(tr('p_debt_total'), `<span class="num neg">${money(E.debtTotal())}</span>`, `${E.plural('debtor', debtors.length)}`, 'flat', 'wallet')}
-        ${window.SEERA.kpi(tr('p_paid_total'), money(d.payments.filter((p) => !p.void).reduce((s, p) => s + p.amount, 0)), `${E.plural('payment', d.payments.length)}`, 'flat', 'receipt')}
+        ${window.SEERA.kpi(tr('p_paid_total'), money(d.payments.filter((p) => !p.void).reduce((s, p) => s + p.amount, 0)), `${E.plural('payment', d.payments.filter((p) => !p.void).length)}`, 'flat', 'receipt')}
       </div>
       <div class="card">
         <div class="toolbar">
@@ -474,14 +475,36 @@
       ${mFoot(`data-dopay="${m ? m.id : ''}"`, tr('save'))}`);
   }
   function doPay(memberId) {
-    const d = db(), f = $('#pform');
+    const f = $('#pform');
     const mid = memberId || f.memberId.value;
-    const amount = parseInt(String(f.amount.value).replace(/[^\d]/g, ''), 10) || 0;
-    if (!amount) { toast(tr('amount') + ' ' + tr('required'), true); return; }
+    const amount = E.parseMoney(f.amount.value);
+    if (isNaN(amount) || amount <= 0) { toast(tr('amount_positive'), true); return; }
     const method = f.method.value;
-    d.payments.push({ id: 'p' + Date.now().toString().slice(-7), memberId: mid, amount, expected: amount, method, methodKey: method, date: iso(today()), kind: f.note.value.trim() || tr('kindPayment') });
-    E.log('pay', amount + ' ' + method); E.save(); closeModal();
-    toast(tr('saved') + ' — ' + money(amount)); window.SEERA.go(window.SEERA.view);
+    const note = f.note.value.trim() || tr('kindPayment');
+    const due = E.dueOf(mid);
+    /* an advance over the balance is legitimate, but nothing that large is saved in silence */
+    if (due > 0 && amount > due) {
+      window.__pay = { mid, amount, method, note };
+      openModal(`
+        ${mHead(tr('p_add'), money(amount))}
+        <div class="modal-body">
+          <div class="alert bad" style="margin-bottom:12px">${esc(tr('over_ask').replace('{due}', money(due)).replace('{amount}', money(amount)))}</div>
+          <div class="cell-muted" style="font-size:12.5px">${esc(tr('over_hint'))}</div>
+        </div>
+        <div class="modal-foot">
+          <button class="btn ghost danger" data-dopay-force>${I.check}<span>${esc(tr('p_save_anyway'))}</span></button>
+          <button class="btn" data-close>${esc(tr('back'))}</button>
+        </div>`);
+      return;
+    }
+    savePay({ mid, amount, method, note });
+  }
+  function savePay(p) {
+    const d = db();
+    if (!p) return;
+    d.payments.push({ id: 'p' + Date.now().toString().slice(-7), memberId: p.mid, amount: p.amount, expected: p.amount, method: p.method, methodKey: p.method, date: iso(today()), kind: p.note });
+    E.log('pay', p.amount + ' ' + p.method); E.save(); closeModal();
+    toast(tr('saved') + ' — ' + money(p.amount)); window.SEERA.go(window.SEERA.view);
   }
 
   /* voiding a payment or deleting an expense changes the month's figures and the balance,
@@ -601,13 +624,13 @@
   }
   function doExp() {
     const d = db(), f = $('#xform');
-    const amount = parseInt(String(f.amount.value).replace(/[^\d]/g, ''), 10) || 0;
-    if (!amount) { toast(tr('amount') + ' ' + tr('required'), true); return; }
+    const amount = E.parseMoney(f.amount.value);
+    if (isNaN(amount) || amount <= 0) { toast(tr('amount_positive'), true); return; }
     d.expenses.push({ id: 'e' + Date.now().toString().slice(-7), date: f.date.value || iso(today()), category: f.category.value, amount, method: f.method.value, note: f.note.value.trim() });
     E.log('expense', amount); E.save(); closeModal(); toast(tr('saved')); window.SEERA.go('expenses');
   }
 
   window.SEERA_VIEWS = { members: viewMembers, attendance: viewAttendance, payments: viewPayments, expenses: viewExpenses };
-  window.SEERA_MODALS = { memberModal, saveMember, renewModal, doRenew, freezeModal, doFreeze, cardModal, voidAsk, doVoid, xdelAsk, doXdel,
+  window.SEERA_MODALS = { memberModal, saveMember, renewModal, doRenew, freezeModal, doFreeze, cardModal, voidAsk, doVoid, xdelAsk, doXdel, savePay,
     payModal, doPay, receiptModal, expModal, doExp, checkin, checkout, blockedModal, closeModal, openModal, readPhoto, mHead, mFoot, dateField, wireDateFields, dmy, toIso };
 })();
