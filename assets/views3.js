@@ -234,7 +234,7 @@
         ${window.SEERA.kpi(tr('r_revenue'), money(rev), null, null, 'cash')}
         ${window.SEERA.kpi(tr('r_expenses'), money(exp), null, null, 'wallet')}
         ${window.SEERA.kpi(tr('r_net'), `<span class="num ${net < 0 ? 'neg' : ''}">${money(net)}</span>`, null, null, 'chart')}
-        ${window.SEERA.kpi(tr(V === 'store' ? 's_new_customers' : 'r_new'), String(newM), `${E.plural(V === 'store' ? 'customer' : 'member', expired)}`, 'flat', 'users')}
+        ${window.SEERA.kpi(tr(V === 'store' ? 's_new_customers' : 'r_new'), String(newM), V === 'store' ? null : `${E.plural('ended', expired)}`, 'flat', 'users')}
       </div>
       <div class="grid-2">
         ${window.SEERA.card(tr('r_by_method'), `${esc(mon(ms))} ${ms.getFullYear()}`, `<div class="table-wrap"><table><thead><tr><th>${esc(tr('method'))}</th><th>${esc(tr('amount'))}</th><th>${esc(tr('count'))}</th></tr></thead><tbody>

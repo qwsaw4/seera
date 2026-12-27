@@ -235,6 +235,13 @@
     "two": "مريضان",
     "few": "مرضى",
     "many": "مريضًا"
+   },
+   "ended": {
+    "zero": "لا توجد خدمة انتهت",
+    "one": "خدمة واحدة انتهت",
+    "two": "خدمتان انتهتا",
+    "few": "انتهت مدّتهم",
+    "many": "انتهت مدّتهم"
    }
   },
   "ar-iq": {
@@ -244,6 +251,13 @@
     "two": "مريضان",
     "few": "مرضى",
     "many": "مريضًا"
+   },
+   "ended": {
+    "zero": "لا توجد خدمة انتهت",
+    "one": "خدمة واحدة انتهت",
+    "two": "خدمتان انتهتا",
+    "few": "انتهت مدّتهم",
+    "many": "انتهت مدّتهم"
    }
   },
   "ar": {
@@ -253,6 +267,13 @@
     "two": "مريضان",
     "few": "مرضى",
     "many": "مريضًا"
+   },
+   "ended": {
+    "zero": "لا توجد خدمة انتهت",
+    "one": "خدمة واحدة انتهت",
+    "two": "خدمتان انتهتا",
+    "few": "انتهت مدّتهم",
+    "many": "انتهت مدّتهم"
    }
   },
   "fr": {
@@ -261,6 +282,12 @@
     "one": "1 patient",
     "few": "patients",
     "many": "patients"
+   },
+   "ended": {
+    "zero": "aucune visite terminée",
+    "one": "1 visite terminée",
+    "few": "visites terminées",
+    "many": "visites terminées"
    }
   },
   "en": {
@@ -269,6 +296,12 @@
     "one": "1 patient",
     "few": "patients",
     "many": "patients"
+   },
+   "ended": {
+    "zero": "no visits ended",
+    "one": "1 visit ended",
+    "few": "visits ended",
+    "many": "visits ended"
    }
   }
  },

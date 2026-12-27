@@ -69,6 +69,13 @@
    "two": "زيارتان",
    "few": "زيارات",
    "many": "زيارة"
+  },
+  "ended": {
+   "zero": "لا يوجد اشتراك انتهى",
+   "one": "اشتراك واحد انتهى",
+   "two": "اشتراكان انتهيا",
+   "few": "انتهى اشتراكهم",
+   "many": "انتهى اشتراكهم"
   }
  },
  "en": {
@@ -131,6 +138,12 @@
    "one": "1 visit",
    "few": "visits",
    "many": "visits"
+  },
+  "ended": {
+   "zero": "no subscriptions ended",
+   "one": "1 subscription ended",
+   "few": "subscriptions ended",
+   "many": "subscriptions ended"
   }
  }
 }

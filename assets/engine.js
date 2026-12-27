@@ -75,11 +75,14 @@
     let form;
     if (v === 0) form = forms.zero;
     else if (v === 1) form = forms.one;
-    else if (v === 2) form = forms.two;
+    else if (IS_AR && v === 2) form = forms.two;   /* the dual form exists in Arabic only */
     else if (IS_AR) {
       const r = v % 100;
       form = (r >= 3 && r <= 10) ? forms.few : forms.many;
     } else form = forms.few;
+    /* a count of exactly two used to print "2 undefined" in every non-Arabic locale: the form
+       for it does not exist there, so fall back to a form the language does have */
+    if (form == null) form = forms.few != null ? forms.few : (forms.many != null ? forms.many : forms.one != null ? forms.one : forms.zero != null ? forms.zero : '');
     if (v === 0 || v === 1 || (v === 2 && IS_AR)) return form;
     return NUM(v) + ' ' + form;
   }
@@ -609,6 +612,8 @@
     return sum + (due > 0 && dayDiff(pd(m.end), today()) > 0 ? due : 0);
   }, 0);
   const unpaidUpcoming = () => Math.max(0, debtTotal() - overdueTotal());
+  /* the members the owner should actually chase: the paid period is over and money is still owed */
+  const lateDebtors = () => debtors().filter(({ m }) => dayDiff(pd(m.end), today()) > 0);
   const sumIn = (arr, from, to) => arr.filter((x) => { const d = pd(x.date); return d >= from && d <= to; }).reduce((s, x) => s + (x.amount || 0), 0);
   const revenueBetween = (from, to) => sumIn(db.payments.filter((p) => !p.void), from, to);
   const expensesBetween = (from, to) => sumIn(db.expenses || [], from, to);
@@ -1172,7 +1177,7 @@
     esc, initials, clamp, I, toast, tr, plural, IS_AR, T, LANG, VERT, pd, norm,
     bars, line, heatmap, donut, download, csv, niceMax,
     get db() { return db; }, set db(v) { db = v; }, save: (s, opts) => save(s, opts), seed, migrate, log, can, ROLE,
-    planOf, statusOf, STATUS, statusText, paidOf, dueOf, debtors, debtTotal, overdueTotal, unpaidUpcoming, priceFor, agingOf, atRisk,
+    planOf, statusOf, STATUS, statusText, paidOf, dueOf, debtors, debtTotal, overdueTotal, unpaidUpcoming, lateDebtors, priceFor, agingOf, atRisk,
     riskOf, riskList, riskCount, riskModel, learnChurn, RISK_FACTOR_KEYS,
     blockReason, insideNow, todayRow, checkOut, shiftToday, shiftSave, shiftMine, shiftCreate, shiftTotals, shiftClose,
     cards, cardFind, cardGenerate, cardClaim, cardVoid, cardReplace, cardStats,

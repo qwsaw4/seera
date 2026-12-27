@@ -89,7 +89,6 @@ What the control actually is: a div.meta-single-select containing span > div.c3f
 State reached in that pass, none of it persisted because the wizard does not save a draft until the step validates: title "build a one page portfolio website in 24 hours" with "Just perfect!" underneath; category PROGRAMMING & TECH > WEBSITE DEVELOPMENT > CUSTOM WEBSITES (hidden inputs gig[category_id]=10, gig[sub_category_id]=514, gig[service_type_id]=2617).
 
 Hypothesis worth testing next time: the session reports fiverrmeta:is_known_crawler true, and a control that refuses to render its menu is what a bot check looks like. Next attempt should use a fresh config with no automation history on the site. If it still refuses, the fallback is a Fiverr support ticket rather than more attempts from the same browser.
-<<<<<<< HEAD
 
 ## 27 Dec 2026, 06:40 - deploy freeze, and what is live
 
@@ -227,5 +226,39 @@ no key -> trial, 14 days from first run; trial over -> read-only, with backup, r
 still free. There is no expiry inside a key - "issued" is carried but never enforced - so a key
 never expires. And the licensed name does not print on receipts: those print the name the owner
 typed in settings, which is deliberate but worth saying out loud.
-=======
->>>>>>> main
+
+## Renewal banks the old price (batch, 27 Dec ~10:25)
+The tester renewed a gym member from شهر واحد 400 onto ٣ شهور 1,000: the modal kept 400 in قيمة
+الاشتراك and المبلغ المدفوع, the preview date printed a dash, and the renewal wrote a payment of 400
+as paid in full - six hundred pounds missing from payments, المتأخرات and the dashboard, with the
+screen saying تم التجديد. Two causes in one modal: the money inputs were prefilled with the member's
+current plan price and the change handler only re-rendered the preview; and the preview used
+addDays(plan.days) while gym plans carry months, so it computed NaN. The save path was right, which
+is why only the money was wrong.
+
+Fixed in views.js renewModal: the preview calls E.planEnd (the same months-aware function the save
+uses), and picking a plan rewrites both money fields to that plan's price. The clinic had it in the
+opposite direction (كشف 250 onto متابعة 150 kept 250, banking a hundred extra), same modal, same fix.
+Verified on a local build: gym m->q 400->1000 with end 16 Apr 2027, clinic c->f 250->150 end 31 Jan,
+clinic f->c 150->250 end 5 Feb; each renewal stored amount = expected = the chosen plan's price and
+the stored end date matched the preview. The shop has no members screen at all, so the modal is
+unreachable there and nothing was changed for it.
+
+## متأخرات was two numbers under one word (batch, 27 Dec ~10:29)
+The payments card printed debtTotal (every unpaid remainder, 10,480) under إجمالي المتأخرات while the
+dashboard printed overdueTotal (genuinely late, 960), and the debtor counts split the same way, 20
+against 6. The payments card now shows the split where the big number was: متأخرات 960 with 6
+متأخرين, and متبقي داخل المدة 9,520 with 14 عضوًا. The nav badge on المدفوعات counts the late ones
+(6, not 20), and the dashboard's أكبر المتأخرات card leads with the late members and tags each row
+متأخرات or ينتهي <date>. Same code serves the clinic: 1,490 late / 220 not yet due, badge 2.
+
+## Reports: the fourth KPI said nothing (batch, 27 Dec ~10:29)
+أعضاء جدد 23 carried a subtitle that was E.plural('member', expired) - the month's churn under the
+new-members heading. It now reads 13 انتهى اشتراكهم, from a new plural key ended (clinic override:
+خدمتان انتهتا). The shop's fourth KPI has no subtitle, because a shop has no periods to end.
+
+## A count of two printed "2 undefined" in every English build (batch, 27 Dec ~10:30)
+Found while checking the clinic-en reports page: plural() took forms.two for v === 2 in every locale,
+and only Arabic has a dual form, so any English count of exactly two rendered "2 undefined". Fixed in
+engine.js: the dual branch is Arabic-only and a missing form falls back to one the language has.
+Verified: 2 members, 2 invoices, 2 visits ended, and 3 members / 1 member / no members unchanged.

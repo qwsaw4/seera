@@ -223,7 +223,7 @@
   }
   function badgeFor(id) {
     if (id === 'members' && E.expiringCount()) return `<span class="nav-badge">${E.expiringCount()}</span>`;
-    if (id === 'payments' && E.debtors().length) return `<span class="nav-badge warn">${E.debtors().length}</span>`;
+    if (id === 'payments' && E.lateDebtors().length) return `<span class="nav-badge warn">${E.lateDebtors().length}</span>`;
     if (id === 'items' && lowStock().length) return `<span class="nav-badge warn">${lowStock().length}</span>`;
     return '';
   }
@@ -310,7 +310,10 @@
     /* gym */
     const expiring = d.members.filter((m) => E.statusOf(m) === 'expiring').slice().sort((a, b) => new Date(a.end) - new Date(b.end));
     const recent = d.payments.filter((p) => !p.void).slice().sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 6);
-    const debts = E.debtors().slice(0, 5);
+    /* the card is titled "largest overdue": the late ones lead it, and each row says whether the
+       money is actually late or only becomes due when the paid period ends */
+    const lateDebts = E.lateDebtors();
+    const debts = lateDebts.slice(0, 5).concat(E.debtors().filter(({ m }) => !lateDebts.some((x) => x.m.id === m.id)).slice(0, Math.max(0, 5 - lateDebts.length)));
     return head + `
       <div class="kpis">
         ${kpi(tr('kpi_active'), `<span class="num">${E.activeCount()}</span> <small>/ ${d.members.length}</small>`, E.newBetween(ms, me) ? `${E.newBetween(ms, me)} ${tr('new_month')}` : tr('no_new'), 'up', 'users')}
@@ -349,7 +352,7 @@
         ${card(tr('tbl_debts'), tr('tbl_debts_sub'),
           debts.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('nav_members'))}</th><th>${esc(tr('p_debt'))}</th><th>${esc(tr('phone'))}</th><th></th></tr></thead><tbody>
             ${debts.map(({ m, due }) => `<tr><td>${person(m.name, m.code, m.photo)}</td>
-              <td class="cell-strong num neg">${money(due)}</td><td class="num cell-muted">${esc(m.phone)}</td>
+              <td class="cell-strong num neg">${money(due)}<div class="cell-muted">${E.dayDiff(E.pd(m.end), E.today()) > 0 ? esc(tr('b_overdue')) : `${esc(tr('e_col_end'))} ${esc(dt(m.end))}`}</div></td><td class="num cell-muted">${esc(m.phone)}</td>
               <td><div class="row-actions"><button class="btn sm mini" data-collect="${m.id}">${esc(tr('p_collect'))}</button></div></td></tr>`).join('')}
             </tbody></table></div>` : emptyBox(tr('all_good'), tr('tbl_debts_sub'), 'cash'),
           `<button class="btn ghost sm" data-go="payments">${esc(tr('log'))}</button>`)}
