@@ -11,7 +11,7 @@
   function methodRows(t) {
     const keys = Object.keys(t.by);
     if (!keys.length) return `<div class="cell-muted">${esc(tr('sh_none_yet'))}</div>`;
-    return `<div class="table-wrap"><table><tbody>${keys.map((k) => `<tr><td>${esc(k)}</td><td class="num cell-strong">${money(t.by[k])}</td></tr>`).join('')}</tbody></table></div>`;
+    return `<div class="table-wrap"><table><tbody>${keys.map((k) => `<tr><td>${esc(E.methodName(k))}</td><td class="num cell-strong">${money(t.by[k])}</td></tr>`).join('')}</tbody></table></div>`;
   }
 
   function viewShift() {
@@ -45,6 +45,7 @@
         ${SEERA().kpi(tr('sh_all'), money(t.all), null, null, 'receipt', num(t.pays) + ' ' + tr('sh_ops'))}
         ${SEERA().kpi(tr('sh_expected'), money(t.expected), null, null, 'check', tr('sh_expected_hint'))}
       </div>
+      <div class="hint" style="margin:8px 0 12px">${esc(tr('s_vat'))}: ${esc(E.vatLabel())}</div>
       <div class="grid-2">
         ${SEERA().card(tr('sh_by_method'), '', methodRows(t))}
         ${SEERA().card(tr('sh_close_title'), tr('sh_close_sub'), `

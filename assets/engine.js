@@ -874,6 +874,10 @@
     });
     series[0].data.forEach((d, i) => {
       const cx = pad.l + gw * i + gw / 2;
+      /* on a phone the month names are wider than their slot, so show only as many as fit */
+      const maxLen = Math.max(...series[0].data.map((x) => String(x.k).length));
+      const every = Math.max(1, Math.ceil((maxLen * 6.4 + 8) / gw));
+      if (i % every) return;
       svg += '<text class="ax' + (opts.boldX ? ' strong' : '') + '" x="' + cx.toFixed(1) + '" y="' + (H - 12) + '" text-anchor="middle">' + esc(d.k) + '</text>';
     });
     svg += '</svg>';
@@ -901,8 +905,10 @@
     pts.forEach((p, i) => {
       svg += '<circle class="dot" cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '" r="3.6"><title>' + esc(data[i].k + ' — ' + (opts.fmt ? opts.fmt(data[i].v) : data[i].v)) + '</title></circle>';
     });
+    const maxLen2 = Math.max(...data.map((x) => String(x.k).length));
+    const every2 = Math.max(1, Math.ceil((maxLen2 * 6.4 + 8) / step));
     data.forEach((d, i) => {
-      if (data.length > 16 && i % 2) return;
+      if (i % every2) return;
       svg += '<text class="ax" x="' + (pad.l + step * i).toFixed(1) + '" y="' + (H - 12) + '" text-anchor="middle">' + esc(d.k) + '</text>';
     });
     svg += '</svg>';

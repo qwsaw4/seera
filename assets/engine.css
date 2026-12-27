@@ -12,6 +12,7 @@
   --sh-2:0 4px 12px rgba(15,23,42,.07), 0 2px 4px rgba(15,23,42,.04);
   --sh-3:0 18px 40px rgba(15,23,42,.16);
   --sidebar:256px; --topbar:68px;
+  --banner-h:0px; /* measured from the demo banner at runtime, see SEERA_SYNC_BANNER */
 }
 [data-theme="dark"]{
   --accent:#2dd4bf; --accent-soft:#2dd4bf1f; --accent-strong:#5eead4;
@@ -60,7 +61,7 @@ a{color:inherit;text-decoration:none}
 
 .main{margin-inline-start:var(--sidebar);min-width:0;min-height:100vh;display:flex;flex-direction:column}
 .topbar{
-  position:sticky;top:0;z-index:30;height:var(--topbar);display:flex;align-items:center;gap:14px;
+  position:sticky;top:var(--banner-h,0px);z-index:30;height:var(--topbar);display:flex;align-items:center;gap:14px;
   padding:0 28px;background:color-mix(in srgb,var(--surface) 88%,transparent);
   backdrop-filter:blur(10px);border-bottom:1px solid var(--border);
 }
@@ -386,7 +387,7 @@ tbody tr:hover{background:var(--surface-2)}
 .pos-name{font-weight:700;font-size:13.5px}
 .pos-price{font-weight:800;color:var(--accent)}
 .pos-stock{font-size:11.5px;color:var(--muted)}
-.pos-cart{position:sticky;top:84px}
+.pos-cart{position:sticky;top:calc(var(--banner-h,0px) + 84px)}
 .cart-list{display:flex;flex-direction:column;gap:8px;max-height:340px;overflow:auto}
 .cart-row{display:flex;align-items:center;gap:10px;border-bottom:1px dashed var(--border);padding-bottom:8px}
 .qty{display:flex;align-items:center;gap:6px}
@@ -586,8 +587,10 @@ tbody tr:hover td{background:color-mix(in srgb,var(--accent) 4%,transparent)}
   padding:7px 14px;font-size:12.5px;background:#fff6e0;color:#7a5300;border-bottom:1px solid #f0dcae}
 .demo-banner b{background:#f0c14b33;border:1px solid #e5b64f;border-radius:7px;padding:1px 8px;font-size:11.5px}
 .demo-banner .btn{margin-inline-start:8px}
-body:has(.demo-banner) .shell{padding-top:34px}
-body:has(.demo-banner) .sidebar{top:34px;height:calc(100vh - 34px)}
+/* the banner is fixed above the app and its height changes with the text and the screen, so every
+   pinned element follows a height measured in JS (--banner-h), never a fixed number */
+body:has(.demo-banner) .shell{padding-top:var(--banner-h,0px)}
+body:has(.demo-banner) .sidebar{top:var(--banner-h,0px);height:calc(100vh - var(--banner-h,0px))}
 .alert{padding:11px 13px;border-radius:11px;font-size:13px;line-height:1.7}
 .alert.bad{background:#fdecec;color:#b3261e;border:1px solid #f3c9c9}
 
@@ -626,3 +629,11 @@ html[data-kind="clinic"] .pill.neutral{background:#f0f3f8;border-color:#dfe4ea;c
 html[data-kind="clinic"] .pill i{display:none}
 html[data-kind="clinic"] .btn-primary{background:var(--accent)}
 html[data-kind="clinic"] .kpi{border-color:var(--border);box-shadow:none}
+
+/* ---------- phone width: KPI cards go to two columns, never four ----------
+   the later .kpis.k4 rule above outranks the plain mobile rule, so the k-variants are named here too */
+@media (max-width:700px){
+  .kpis,.kpis.k3,.kpis.k4,.kpis.k5{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kpi-val{font-size:22px}
+  .kpi-label{font-size:11.5px}
+}

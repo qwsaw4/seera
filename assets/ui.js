@@ -120,6 +120,26 @@
   }
 
   /* ---------- shell ---------- */
+  /* The demo banner is fixed above the app, and its height depends on the text and the screen:
+     three lines at 390px, more at 360. Everything pinned under it (shell padding, sidebar, sticky
+     topbar, sticky cart) follows this measured height, so nothing is ever covered. */
+  function syncBannerH() {
+    const b = document.querySelector('.demo-banner');
+    const h = b ? Math.ceil(b.getBoundingClientRect().height) : 0;
+    document.documentElement.style.setProperty('--banner-h', h + 'px');
+  }
+  let bannerObs = null;
+  function watchBanner() {
+    syncBannerH();
+    const b = document.querySelector('.demo-banner');
+    if (bannerObs) { bannerObs.disconnect(); bannerObs = null; }
+    if (b && window.ResizeObserver) { bannerObs = new ResizeObserver(syncBannerH); bannerObs.observe(b); }
+  }
+  window.SEERA_SYNC_BANNER = watchBanner;
+  window.addEventListener('resize', syncBannerH);
+  window.addEventListener('orientationchange', syncBannerH);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(syncBannerH);
+
   function shell() {
     const s = db().settings;
     document.body.innerHTML = `
@@ -163,6 +183,7 @@
       </div>
       <div class="overlay" id="overlay"><div class="modal" id="modal" role="dialog" aria-modal="true"></div></div>
       <div class="toasts"></div>`;
+    watchBanner();
   }
 
   function paintNav() {
