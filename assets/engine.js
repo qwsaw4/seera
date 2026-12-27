@@ -530,6 +530,9 @@
      the settings he typed (name, phone, tax, currency, licence) survive the wipe */
   function clearSample() {
     if (!db || !db.settings || !db.settings.sample) return false;
+    /* the demo is a picture a buyer walks, not an install: a sale in it must not empty it. A real
+       install still wipes the sample on the first real record - that part does not change. */
+    if (db.settings.demo) return false;
     const keep = db.settings;
     const fresh = emptyDb();
     fresh.settings = Object.assign({}, fresh.settings, {
