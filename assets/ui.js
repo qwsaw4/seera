@@ -162,6 +162,10 @@
     const s = db().settings;
     document.body.innerHTML = `
       ${E.licenceReadOnly && E.licenceReadOnly() ? `<div class="demo-banner" id="roBanner" style="background:#fff4e5;color:#8a4b00"><b>${esc(tr('s_licence'))}</b><span>${esc(tr('ro_banner'))}</span></div>` : ''}
+      ${(!E.AUTH.isDemo() && s.sample) ? `<div class="demo-banner" id="sampleBanner" style="background:#fff4e5;color:#7a3d00">
+        <b>${esc(tr('sample_badge'))}</b><span>${esc(tr('sample_note'))}</span>
+        <button class="btn ghost sm" data-sample-clear>${esc(tr('sample_start'))}</button>
+      </div>` : ''}
       ${E.AUTH.isDemo() ? `<div class="demo-banner" id="demoBanner">
         <b>${esc(tr('demo_badge'))}</b><span>${esc(tr('demo_banner'))}</span>
         <button class="btn ghost sm" id="demoExit" data-demo-exit>${esc(tr('demo_exit'))}</button>
@@ -191,7 +195,7 @@
             <div class="topbar-spacer"></div>
             <label class="search hide-sm">${I.search}<input id="globalSearch" placeholder="${esc(tr('search_ph'))}" /></label>
             <button class="icon-btn" id="themeBtn" aria-label="theme">${I.moon}</button>
-            <button class="icon-btn" id="bellBtn" aria-label="alerts" style="position:relative">${I.bell}${(() => { const n = (E.expiringCount ? E.expiringCount() : 0) + (E.debtors ? E.debtors().length : 0); return n > 0 && n !== Number(s.bellSeen || 0) ? '<span id="bellDot" class="dot-badge"></span>' : ''; })()}
+            <button class="icon-btn" id="bellBtn" aria-label="alerts" style="position:relative">${I.bell}${(() => { const n = alerts().total; return n > 0 && n !== Number(s.bellSeen || 0) ? '<span id="bellDot" class="dot-badge"></span>' : ''; })()}
             </button>
           </header>
           <main class="content" id="content"></main>
@@ -619,6 +623,22 @@
   /* the header's three controls, in one place: the shell is painted twice on a cold load (once to
      show the app at once, once more when the licence state arrives), and a control wired only in the
      first paint was dead in the second - the moon, the bell and the search all did nothing */
+  /* what this trade actually worries about: a gym chases expiring members and late payers, a shop
+     runs out of an item. The bell counts that, so it never says "all good" over a low shelf */
+  function alerts() {
+    const exp = E.expiringCount ? E.expiringCount() : 0;
+    const debt = E.debtors ? E.debtors().length : 0;
+    const low = (V === 'store' && window.SEERA && window.SEERA.lowStock) ? window.SEERA.lowStock().length : 0;
+    if (V === 'store') {
+      const n = low + debt;
+      const txt = [low ? `${low} ${tr('kpi_low')}` : '', debt ? E.plural('debtor', debt) : ''].filter(Boolean).join(' · ');
+      return { total: n, text: txt };
+    }
+    const n = exp + debt;
+    const txt = [exp ? `${exp} ${tr('kpi_expiring')}` : '', debt ? E.plural('debtor', debt) : ''].filter(Boolean).join(' · ');
+    return { total: n, text: txt };
+  }
+
   function wireTopbar() {
     const s2 = db().settings;
     const tb = $('#themeBtn');
@@ -633,8 +653,9 @@
     }
     const bb = $('#bellBtn');
     if (bb) bb.onclick = () => {
-      const exp = E.expiringCount(), debt = E.debtors().length, n = exp + debt;
-      toast(n ? `${exp} ${tr('kpi_expiring')} · ${E.plural('debtor', debt)}` : tr('all_good'), !n);
+      const parts = alerts();
+      const n = parts.total;
+      toast(n ? parts.text : tr('all_good'), !n);
       /* the dot means "there is something you have not looked at": once she looks, it goes */
       db().settings.bellSeen = n; E.save();
       const dot = $('#bellDot'); if (dot) dot.remove();

@@ -257,10 +257,15 @@
       const st = db().settings; st.licence = Object.assign({}, st.licence, { key });
       E.save(null, { force: true });
       await E.loadLicence();
-      toast(E.LIC.state === 'licensed' ? tr('s_licence_ok') : tr('s_licence_bad'));
+      /* a key that arrives by email gets line-wrapped, so "format" gets its own sentence: telling a
+         paying customer to check his copy is the only useful thing on his worst day */
+      const why = E.LIC.state === 'licensed' ? 'ok' : (E.LIC.reason === 'format' ? 'format' : 'sig');
+      toast(why === 'ok' ? tr('s_licence_ok') : why === 'format' ? tr('s_licence_bad_format') : tr('s_licence_bad'));
       window.SEERA.go('settings');
     };
     const vatRate = $('#vat-rate'); if (vatRate) vatRate.onchange = () => { const st = db().settings; st.vat = Object.assign({}, st.vat, { rate: Number(vatRate.value) || 0, rateSet: true }); E.save(); toast(tr('saved')); window.SEERA.go('settings'); };
+    const sampleBtn = $('[data-sample-clear]');
+    if (sampleBtn) sampleBtn.onclick = () => { if (E.clearSample()) { toast(tr('sample_cleared')); window.SEERA.go('dashboard'); } };
     const countrySel = $('#countrySel'); if (countrySel) countrySel.onchange = () => {
       /* the market's default rate comes back with the market; a rate the owner typed stays his */
       try {

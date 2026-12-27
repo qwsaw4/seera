@@ -208,6 +208,8 @@
   }
 
   function saveMember(id) {
+    /* the sample business goes the moment a real record is created */
+    if (db().settings && db().settings.sample) E.clearSample();
     const d = db(), f = $('#mform');
     const name = f.name.value.trim(), phone = f.phone.value.trim();
     const okName = name.length >= 3, okPhone = /^01\d{9}$/.test(phone) || /^\+?\d{9,15}$/.test(phone);

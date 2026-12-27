@@ -484,7 +484,7 @@
     }, l)));
     return {
       meta: { version: 2, kind: KIND, createdAt: iso(t) },
-      settings: { name: APP.defaultName || 'Seera', phone: APP.phone || '', address: APP.address || '', theme: 'light', role: 'owner', accent: APP.accent || '' },
+      settings: { name: APP.defaultName || 'Seera', phone: APP.phone || '', address: APP.address || '', theme: 'light', role: 'owner', accent: APP.accent || '', sample: true },
       plans, members, payments, attendance, expenses, trainers, classes,
       staff: APP.staff || [{ id: 's1', name: APP.user || '', role: 'owner', phone: '' }],
       users: [],
@@ -520,6 +520,25 @@
     try { return seed(); }
     catch (e) { console.warn('seed failed, starting empty', e); return emptyDb(); }
   }
+  /* the sample business is a picture, not a record: the first real thing an owner does wipes it, and
+     the settings he typed (name, phone, tax, currency, licence) survive the wipe */
+  function clearSample() {
+    if (!db || !db.settings || !db.settings.sample) return false;
+    const keep = db.settings;
+    const fresh = emptyDb();
+    fresh.settings = Object.assign({}, fresh.settings, {
+      name: keep.name, phone: keep.phone || '', address: keep.address || '', theme: keep.theme || 'light',
+      accent: keep.accent || '', vat: keep.vat, cur: keep.cur, licence: keep.licence, bellSeen: keep.bellSeen,
+      sample: false
+    });
+    fresh.items = (db.items || []).map((x) => Object.assign({}, x, { stock: x.stock }));
+    fresh.users = (db.users || []).slice();
+    db = fresh;
+    save();
+    log('sample-cleared', 'started with real data');
+    return true;
+  }
+
   function load() {
     try { const raw = localStorage.getItem(KEY); if (raw) return JSON.parse(raw); } catch (e) {}
     try {
@@ -1135,6 +1154,6 @@
     cards, cardFind, cardGenerate, cardClaim, cardVoid, cardReplace, cardStats,
     get DB() { return db; },
     revenueBetween, expensesBetween, attendOn, activeCount, expiringCount, newBetween, deltaPct,
-    CUR, COUNTRY, MARKET, APP, KIND, AUTH, curCfg, hijri, vatCfg, vatLabel, vatAmount, methodName, methodKeyOf, METHOD_KEYS, parseMoney, moneyDecimals, LIC, licenceReadOnly, loadLicence, firstRun
+    CUR, COUNTRY, MARKET, APP, KIND, AUTH, curCfg, hijri, vatCfg, vatLabel, vatAmount, methodName, methodKeyOf, METHOD_KEYS, parseMoney, moneyDecimals, LIC, licenceReadOnly, loadLicence, firstRun, clearSample
   };
 })();

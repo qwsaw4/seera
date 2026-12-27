@@ -120,6 +120,9 @@
     paid.oninput = upd; upd();
   }
   function doCheckout() {
+    /* the first real sale wipes the sample book; the catalogue and the cart survive, so the sale
+       the owner is in the middle of still goes through, into his own numbers */
+    if (db().settings && db().settings.sample) E.clearSample();
     const d = db(), st = S(), f = $('#coform');
     const cart = st.cart || [];
     const sub = cart.reduce((s, l) => s + l.price * l.qty, 0);

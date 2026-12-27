@@ -709,5 +709,10 @@
  "i_subtotal": "Subtotal",
  "d_left": "Left",
  "ends_today": "Ends today",
- "auth_demo_staff": "Enter as the cashier"
+ "auth_demo_staff": "Enter as the cashier",
+ "sample_badge": "Sample data",
+ "sample_note": "These numbers are for trying the program, not your business. The first real record you add wipes them and starts your own book.",
+ "sample_start": "Clear it and start mine",
+ "sample_cleared": "Sample data cleared. The program is yours now.",
+ "s_licence_bad_format": "The key is incomplete - copy the whole key from the email, with no line breaks or spaces"
 }

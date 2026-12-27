@@ -712,7 +712,12 @@ window.SEERA_I18N = {
   "i_subtotal": "المجموع",
   "d_left": "فاضل",
   "ends_today": "ينتهي النهاردة",
-  "auth_demo_staff": "دخول كحساب الكاشير"
+  "auth_demo_staff": "دخول كحساب الكاشير",
+  "sample_badge": "بيانات نموذجية",
+  "sample_note": "دي أرقام معمولة للتجربة، مش بيانات محلك. أول ما تبدأ تسجّل بياناتك الحقيقية، البرنامج يمسحها ويبدأ بحسابك.",
+  "sample_start": "امسحها وابدأ بحسابي",
+  "sample_cleared": "تمسحت البيانات النموذجية — البرنامج بقى على حسابك",
+  "s_licence_bad_format": "المفتاح ناقص أو متقطّع — انسخه كامل من الإيميل، من غير سطور جديدة أو مسافات"
  },
  "ar-iq": {
   "nav_dashboard": "الرئيسية",
@@ -1425,7 +1430,12 @@ window.SEERA_I18N = {
   "i_subtotal": "المجموع",
   "d_left": "فاضل",
   "ends_today": "ينتهي اليوم",
-  "auth_demo_staff": "الدخول بحساب الكاشير"
+  "auth_demo_staff": "الدخول بحساب الكاشير",
+  "sample_badge": "بيانات تجريبية",
+  "sample_note": "هاي أرقام للتجربة بس، مو بيانات محلك. أول ما تبدي تسجّل بياناتك الحقيقية، يمسحها ويبدي بحسابك.",
+  "sample_start": "امسحها وابدي بحسابي",
+  "sample_cleared": "انمسحت البيانات التجريبية — البرنامج صار على حسابك",
+  "s_licence_bad_format": "المفتاح ناقص أو متقطع — انسخه كامل من الإيميل، بلا أسطر جديدة أو مسافات"
  },
  "ar": {
   "nav_dashboard": "لوحة التحكم",
@@ -2138,7 +2148,12 @@ window.SEERA_I18N = {
   "i_subtotal": "المجموع",
   "d_left": "فاضل",
   "ends_today": "ينتهي اليوم",
-  "auth_demo_staff": "الدخول بحساب الكاشير"
+  "auth_demo_staff": "الدخول بحساب الكاشير",
+  "sample_badge": "بيانات تجريبية",
+  "sample_note": "هذه أرقام للتجربة فقط، ليست بيانات محلك. أول ما تبدأ بتسجيل بياناتك الحقيقية، يمسحها البرنامج ويبدأ بحسابك.",
+  "sample_start": "امسحها وابدأ بحسابي",
+  "sample_cleared": "تم مسح البيانات التجريبية — البرنامج الآن على حسابك",
+  "s_licence_bad_format": "المفتاح ناقص أو متقطع — انسخه كاملاً من البريد، بدون أسطر جديدة أو مسافات"
  },
  "fr": {
   "nav_dashboard": "Tableau de bord",
@@ -2851,7 +2866,12 @@ window.SEERA_I18N = {
   "i_subtotal": "Sous-total",
   "d_left": "Reste",
   "ends_today": "Fin aujourd'hui",
-  "auth_demo_staff": "Entrer comme caissier"
+  "auth_demo_staff": "Entrer comme caissier",
+  "sample_badge": "Données d’exemple",
+  "sample_note": "Ces chiffres servent à essayer le programme, pas vos données. Le premier enregistrement réel les efface et commence votre livre.",
+  "sample_start": "Effacer et commencer",
+  "sample_cleared": "Données d’exemple effacées. Le programme est à vous.",
+  "s_licence_bad_format": "La clé est incomplète - copiez-la entière depuis l’e-mail, sans retours à la ligne ni espaces"
  },
  "en": {
   "nav_dashboard": "Dashboard",
@@ -3564,7 +3584,12 @@ window.SEERA_I18N = {
   "i_subtotal": "Subtotal",
   "d_left": "Left",
   "ends_today": "Ends today",
-  "auth_demo_staff": "Enter as the cashier"
+  "auth_demo_staff": "Enter as the cashier",
+  "sample_badge": "Sample data",
+  "sample_note": "These numbers are for trying the program, not your business. The first real record you add wipes them and starts your own book.",
+  "sample_start": "Clear it and start mine",
+  "sample_cleared": "Sample data cleared. The program is yours now.",
+  "s_licence_bad_format": "The key is incomplete - copy the whole key from the email, with no line breaks or spaces"
  }
 };
 window.SEERA_COUNTRIES = {"_note":"One entry per market. Prices are set per country in prices.json; this file only says how money, dates and weeks look there.","EG":{"currency":"EGP","symbol_ar":"ج.م","symbol_fr":"EGP","decimals":2,"side":"after","weekStart":6,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"مصر","name_en":"Egypt","name_fr":"Égypte","vatRate":14},"SA":{"currency":"SAR","symbol_ar":"ر.س","symbol_fr":"SAR","decimals":0,"side":"after","weekStart":0,"vatInclusive":true,"date":"dd/mm/yyyy","hijri":true,"name_ar":"السعودية","name_en":"Saudi Arabia","name_fr":"Arabie saoudite","vatRate":15},"AE":{"currency":"AED","symbol_ar":"د.إ","symbol_fr":"AED","decimals":0,"side":"after","weekStart":1,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"الإمارات","name_en":"UAE","name_fr":"Émirats arabes unis","vatRate":5},"KW":{"currency":"KWD","symbol_ar":"د.ك","symbol_fr":"KWD","decimals":3,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"الكويت","name_en":"Kuwait","name_fr":"Koweït","vatRate":0},"BH":{"currency":"BHD","symbol_ar":"د.ب","symbol_fr":"BHD","decimals":3,"side":"after","weekStart":0,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"البحرين","name_en":"Bahrain","name_fr":"Bahreïn","vatRate":10},"QA":{"currency":"QAR","symbol_ar":"ر.ق","symbol_fr":"QAR","decimals":0,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"قطر","name_en":"Qatar","name_fr":"Qatar","vatRate":0},"OM":{"currency":"OMR","symbol_ar":"ر.ع","symbol_fr":"OMR","decimals":3,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"عُمان","name_en":"Oman","name_fr":"Oman","vatRate":5},"JO":{"currency":"JOD","symbol_ar":"د.أ","symbol_fr":"JOD","decimals":3,"side":"after","weekStart":0,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"الأردن","name_en":"Jordan","name_fr":"Jordanie","vatRate":16},"IQ":{"currency":"IQD","symbol_ar":"د.ع","symbol_fr":"IQD","decimals":0,"side":"after","weekStart":6,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"العراق","name_en":"Iraq","name_fr":"Irak","vatRate":0},"MA":{"currency":"MAD","symbol_ar":"د.م","symbol_fr":"MAD","decimals":0,"side":"after","weekStart":1,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"المغرب","name_en":"Morocco","name_fr":"Maroc","vatRate":20},"DZ":{"currency":"DZD","symbol_ar":"د.ج","symbol_fr":"DZD","decimals":0,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"الجزائر","name_en":"Algeria","name_fr":"Algérie","vatRate":19},"TN":{"currency":"TND","symbol_ar":"د.ت","symbol_fr":"TND","decimals":3,"side":"after","weekStart":1,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"تونس","name_en":"Tunisia","name_fr":"Tunisie","vatRate":19},"LY":{"currency":"LYD","symbol_ar":"د.ل","symbol_fr":"LYD","decimals":3,"side":"after","weekStart":6,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"ليبيا","name_en":"Libya","name_fr":"Libye","vatRate":0}};
