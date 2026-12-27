@@ -43,3 +43,18 @@ The six remaining ads still need their covers. The logo ad's original مزاج l
 All seven ads are set to المنوفية / أشمون. The post form offers 26 entries, one per governorate, and no nationwide option — a governorate is mandatory. Since the whole offer is online work for the whole country, that placement puts all seven ads on a shelf most buyers never browse.
 Changing location on a live ad is possible (الموقع and المدينة are ordinary edit fields), but saving sends the ad back to «قيد المراجعة» and its public page 404s for a few minutes — observed on 209859943 at 21:15, back a minute later. Whether feed position survives a location change is unproven from outside; decide before moving anything.
 Not yet measured: how many ads sit under خدمات شركات with no location filter versus المنوفية. Do that first next run — it sizes the shelf we are on.
+
+## Cover replacement done on the six, night of 27-28 Dec (01:16-01:20)
+Method per ad: unhide the hidden file input on the edit form, upload the new cover first and the sample after it, delete every old image, confirm the form shows the cover first with the غلاف badge, then متابعة. Verified afterwards on the public page: counter and first-image id are new.
+
+| ad | offer | images now | first image id |
+|----|-------|-----------|----------------|
+| 209859993 | posts | 1/3 | 195384872 |
+| 209860040 | menu | 1/2 | 195384855 |
+| 209860048 | card | 1/2 | 195384892 |
+| 209860061 | invoice | 1/2 | 195384904 |
+| 209860106 | bags | 1/2 | 195384925 |
+| 209860124 | signage | 1/2 | 195384931 |
+
+209859943 already had its cover from 21:15. All seven ads now open on a designed card.
+Note: the posts ad dropped from 4 images to 3 (cover + two post samples) because only two of the original four post files were in /downloads; nothing was lost that we still hold.
