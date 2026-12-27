@@ -170,3 +170,9 @@ Verified on disk, dimensions read off the files:
 - Mazag square 1080x1080 is already live as 195385689 and stays; do not re-upload it if the swap keeps it in place.
 Order to end with: grid cover, Mazag, KHEET square, bayad story. Description edit in the same pass; «مقاس مربع + ستوري» unchanged. One pass, one check after, and if it fails partway stop and report rather than retrying blind.
 Observation for the owner, not acted on: the KHEET square's own artwork carries the season label «شتاء ٢٠٢٦/٢٠٢٧» in Arabic-Indic digits. That is inside a fictional brand's artwork rather than a claim about us, so the Western-digits rule does not obviously reach it - but it is the only Arabic-Indic text left anywhere in the gallery, and it is his call whether the sample's label should match the rule.
+
+## Numeral rule, boundary settled (owner, 28 Dec 01:45)
+The Western-digits rule is about our voice, not about where the pixels are.
+- Ours, always Western: ad titles, descriptions, prices, delivery times, counts, the pills, the honesty line, our own phone number, anything we write as Seera.
+- The client's artefact, their convention: a fictional brand's own artwork inside a sample. KHEET's «شتاء ٢٠٢٦/٢٠٢٧» stays Arabic-Indic, as do the certificate caption and the letterhead spec lines. An Egyptian garment label in Western digits would read like a foreign catalogue.
+So the gallery goes in as it stands; no Western-digit version of the KHEET sample is needed.
