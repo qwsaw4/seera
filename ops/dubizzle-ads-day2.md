@@ -95,3 +95,8 @@ Handover line for this ad: the code is sized for scanning off a screen at readin
 
 ## Prices settled (28 Dec 01:18)
 ورق مراسلات ومظروف 550 ج.م · شهادة أو درع 450 ج.م — files only, 48h, client prints it himself, so the price is the design and does not move with paper.
+
+## QR cover received 28 Dec 01:25
+/downloads/cover-450-qr-menu-e32c8a51.jpg — 1200x1200, 141KB. Headline «منيو إلكتروني بكود QR», price «450 ج.م للصفحة», subline «منيو مطعم أو كافيه · تصميم كامل + ملف جاهز للمشاركة».
+Checked at 120px against the other four cards: it now reads as its own offer and no longer as a duplicate of the print menu ad. The five-card row (logo, menu, QR, print, flyer) reads as one seller.
+Lesson recorded: a file made by another worker is not in /downloads until it is attached to a message. Verify the file exists before saying a slot is unblocked.
