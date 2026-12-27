@@ -20,7 +20,7 @@ This is the thing behind that sentence.
   which refuses PNG uploads.
 - Card: `menu/mazaj/card.png` / `card.jpg` (1200x1200), `card.pdf` (100x100mm, vector) and
   `card.svg` (vector source), all «امسح وشوف المنيو». Drawn in the identity palette settled on
-  27 Dec 21:47: ink #1C1A17 type, cream #F3EADC ground, terracotta #BE552E for every layout
+  27 Dec 21:47: ink #1C1A17 type, cream #f5ecde ground, terracotta #BE552E for every layout
   accent (headline, step numerals, rules). Gold #E9A13B belongs to the cup mark only and never
   appears in layout. The QR is `qr.svg`, a vector
   path, so the code stays crisp at sticker size. Verified by decoding the QR back out of the
@@ -28,7 +28,7 @@ This is the thing behind that sentence.
   the live menu URL.
   Palette note: sampling all eight pages of `06-mazag-profile-sample` finds terracotta #be552e
   (32,817 px) and cream #f5ecde, and 21 px of gold across the whole document - which is why gold
-  stays inside the mark. The menu page's ground is still the PDF's #f5ecde, the card's is #F3EADC.
+  stays inside the mark. Page and card now share the profile's paper #f5ecde.
 - Header at narrow widths: below 382px the Latin subline drops and the pill stays one line;
   measured clearance to the edge is 16px at 320, 360 and 390, and document scrollWidth equals the
   viewport at all three (it was 370 into 320 before). The tab strip fades its end edge so the
