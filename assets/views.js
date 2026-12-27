@@ -414,7 +414,7 @@
     const d = db(), st = S();
     const tab = st.payTab || 'all';
     let rows = d.payments.filter((p) => !p.void).slice().sort((a, b) => new Date(b.date) - new Date(a.date));
-    if (st.payMethod !== 'all') rows = rows.filter((p) => (p.methodKey || 'cash') === st.payMethod);
+    if (st.payMethod !== 'all') rows = rows.filter((p) => E.methodKeyOf(p) === st.payMethod);
     if (st.payMonth !== 'all') rows = rows.filter((p) => String(p.date).slice(0, 7) === st.payMonth);
     const total = rows.reduce((s, p) => s + p.amount, 0);
     const monthRev = E.revenueBetween(E.monthStart(today()), E.monthEnd(today()));
@@ -447,7 +447,7 @@
             <td class="num">${esc(dtFull(p.date))}</td>
             <td>${m ? window.SEERA.person(m.name, m.code, m.photo) : '—'}</td>
             <td class="cell-muted">${esc(p.kind || '')}</td>
-            <td><span class="pill neutral">${esc(E.methodName(p.methodKey || p.method || 'cash'))}</span></td>
+            <td><span class="pill neutral">${esc(E.methodName(E.methodKeyOf(p)))}</span></td>
             <td class="num cell-muted">${rest ? esc(tr('p_expected')) + ' ' + money(p.expected) : ''}</td>
             <td class="cell-strong num">${money(p.amount)}${rest ? `<div class="cell-muted neg">${esc(tr('p_remaining'))} ${money(rest)}</div>` : ''}</td>
             <td><div class="row-actions"><button class="btn ghost sm mini" data-print="${p.id}" title="${esc(tr('print'))}">${I.print}</button>
@@ -496,7 +496,7 @@
         <div class="alert bad" style="margin-bottom:12px">${esc(tr('p_void_ask').replace('{name}', who).replace('{amount}', money(p.amount)))}</div>
         <div class="mini-card" style="margin:0">${m ? window.SEERA.person(m.name, m.code, m.photo) : `<div class="cell-strong">${esc(who)}</div>`}<div class="spacer"></div>
           <div style="text-align:end"><div class="cell-muted">${esc(tr('date'))}</div><div class="num">${esc(dtFull(p.date))}</div></div></div>
-        <div class="row" style="display:flex;justify-content:space-between;padding:8px 0 0"><span class="cell-muted">${esc(tr('method'))}</span><span class="cell-strong">${esc(E.methodName(p.methodKey || p.method || 'cash'))}</span></div>
+        <div class="row" style="display:flex;justify-content:space-between;padding:8px 0 0"><span class="cell-muted">${esc(tr('method'))}</span><span class="cell-strong">${esc(E.methodName(E.methodKeyOf(p)))}</span></div>
         <div class="row" style="display:flex;justify-content:space-between;padding:6px 0"><span class="cell-muted">${esc(tr('amount'))}</span><span class="cell-strong num">${money(p.amount)}</span></div>
       </div>
       <div class="modal-foot">
@@ -541,7 +541,7 @@
         <div class="row"><span>${esc(tr('date'))}</span><span class="num">${esc(dtFull(p.date))}</span></div>
         <div class="row"><span>${esc(ENT())}</span><span>${esc(m ? m.name : '—')}</span></div>
         <div class="row"><span>${esc(tr('notes'))}</span><span>${esc(p.kind || '')}</span></div>
-        <div class="row"><span>${esc(tr('method'))}</span><span>${esc(E.methodName(p.methodKey || p.method || 'cash'))}</span></div>
+        <div class="row"><span>${esc(tr('method'))}</span><span>${esc(E.methodName(E.methodKeyOf(p)))}</span></div>
         <hr/>
         <div class="row"><span>${esc(tr('s_vat'))}</span><span>${esc(E.vatLabel())}</span></div>
         <div class="row total"><span>${esc(tr('amount'))}</span><span class="num">${money(p.amount)}</span></div>

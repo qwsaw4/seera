@@ -146,7 +146,7 @@
       ${E.licenceReadOnly && E.licenceReadOnly() ? `<div class="demo-banner" id="roBanner" style="background:#fff4e5;color:#8a4b00"><b>${esc(tr('s_licence'))}</b><span>${esc(tr('ro_banner'))}</span></div>` : ''}
       ${E.AUTH.isDemo() ? `<div class="demo-banner" id="demoBanner">
         <b>${esc(tr('demo_badge'))}</b><span>${esc(tr('demo_banner'))}</span>
-        <button class="btn ghost sm" id="demoExit">${esc(tr('demo_exit'))}</button>
+        <button class="btn ghost sm" id="demoExit" data-demo-exit>${esc(tr('demo_exit'))}</button>
       </div>` : ''}
       <div class="shell${E.AUTH.isDemo() ? ' has-demo' : ''}">
         <aside class="sidebar" id="sidebar">
@@ -162,7 +162,7 @@
                 <div style="font-weight:700;font-size:13px">${esc((E.AUTH.current() || {}).name || '')}</div>
                 <div style="font-size:11.5px;color:var(--muted)">${esc(tr('auth_role_' + (((E.AUTH.current() || {}).role) || 'admin')))}</div>
               </div>
-              <button class="icon-btn" id="signOut" title="${esc(tr('auth_logout'))}" aria-label="${esc(tr('auth_logout'))}">${I.logout}</button>
+              <button class="icon-btn" id="signOut" data-signout title="${esc(tr('auth_logout'))}" aria-label="${esc(tr('auth_logout'))}">${I.logout}</button>
             </div>
           </div>
         </aside>
@@ -333,7 +333,7 @@
           <td class="num">${esc(dtFull(p.date))}</td>
           <td>${m ? person(m.name, '', m.photo) : '—'}</td>
           <td class="cell-muted">${esc(p.kind || '')}</td>
-          <td><span class="pill neutral">${esc(tr('m_' + (p.methodKey || 'cash')) || p.method)}</span></td>
+          <td><span class="pill neutral">${esc(tr('m_' + E.methodKeyOf(p)))}</span></td>
           <td class="cell-strong num">${money(p.amount)}</td>
           <td><div class="row-actions"><button class="btn ghost sm mini" data-print="${p.id}" aria-label="print">${I.print}</button></div></td></tr>`; }).join('')}
         </tbody></table></div>` : emptyBox(tr('p_none'), tr('p_none_sub')), `<button class="btn ghost sm" data-go="payments">${esc(tr('log'))}</button>`) : ''}`;
@@ -505,9 +505,8 @@
       const val = (1640).toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec });
       prev.textContent = before ? sym + ' ' + val : val + ' ' + sym;
     });
-    document.querySelectorAll('#signOut').forEach((b) => b.onclick = () => { E.AUTH.logout(); location.reload(); });
-    const dx = document.querySelector('#demoExit');
-    if (dx) dx.onclick = () => { const st = db().settings; st.demo = false; E.save(); E.AUTH.logout(); location.reload(); };
+    /* sign-out and the demo exit are wired in bind.js as delegated actions: binding them here
+       only worked until the next render replaced the shell, which left both buttons dead */
     init();
   }
 

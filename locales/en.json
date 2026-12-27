@@ -680,5 +680,6 @@
  "x_del_ask": "Delete the expense {name} of {amount}? This changes the month's expenses.",
  "back": "Back",
  "inv_latest": "Latest {n}",
- "inv_more": "Show more"
+ "inv_more": "Show more",
+ "s_reset_ask": "This puts the demo data back as it was and clears anything recorded here. It cannot be undone."
 }

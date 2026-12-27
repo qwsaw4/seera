@@ -7,6 +7,8 @@
   const M = () => window.SEERA_MODALS;
   const ACTIONS = [
     ['data-go', (v) => window.SEERA.go(v)],
+    ['data-signout', () => { E.AUTH.logout(); location.reload(); }],
+    ['data-demo-exit', () => { const st = db().settings; st.demo = false; E.save(); E.AUTH.logout(); location.reload(); }],
     ['data-act', (v) => (v === 'add' ? M().memberModal(null) : v === 'sell' ? window.SEERA.go('sell') : null)],
     ['data-edit', (v) => M().memberModal(v)],
     ['data-renew', (v) => M().renewModal(v)],
@@ -161,12 +163,7 @@
       toast(tr('s_backup') + ' ✓');
     }],
     ['data-import', () => { const f = $('#impFile'); if (f) f.click(); }],
-    ['data-reset', () => {
-      if (!confirm(tr('s_danger_hint'))) return;
-      localStorage.removeItem('seera:' + E.KIND + ':v2');
-      localStorage.removeItem('seera:' + E.KIND + ':pre-import');
-      location.reload();
-    }],
+    ['data-reset', () => M().resetAsk()],
     ['data-billtab', (v) => { S().billTab = v; window.SEERA.render(); }],
     ['data-bill-run', () => {
       const list = M().dueList(14);
@@ -206,6 +203,7 @@
       if (sub('data-dofreeze', (v) => M().doFreeze(v))) return;
       if (sub('data-dopay', (v) => M().doPay(v || null))) return;
       if (sub('data-void-do', (v) => M().doVoid(v))) return;
+      if (sub('data-reset-do', () => M().doReset())) return;
       if (sub('data-xdel-do', (v) => M().doXdel(v))) return;
       if (sub('data-dotr', (v) => M().doTr(v || null))) return;
       if (sub('data-doitem', (v) => M().doItem(v || null))) return;

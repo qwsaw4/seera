@@ -669,6 +669,7 @@
   "s_vat_hint",
   "s_licence",
   "s_licence_key",
-  "s_licence_enter"
+  "s_licence_enter",
+  "s_reset_ask"
  ]
 }

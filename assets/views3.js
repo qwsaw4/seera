@@ -192,14 +192,10 @@
     const newM = d.members.filter((m) => String(m.start).slice(0, 7) === month).length;
     const expired = d.members.filter((m) => String(m.end).slice(0, 7) === month && E.statusOf(m) === 'expired').length;
     const visits = d.attendance.filter((a) => a.date >= iso(ms) && a.date <= iso(me)).length;
-    /* a sale can carry the method as a key (cash) or as the shop's own words (كاش); both must land in the same row */
-    const keyOfInv = (i) => {
-      const m = i.method, mk = i.methodKey;
-      if (m && METHODS.indexOf(m) >= 0) return m;
-      if (m) { const hit = METHODS.find((k) => tr('m_' + k) === m); if (hit) return hit; }
-      return mk || 'cash';
-    };
-    const methods = METHODS.map((k) => ({ k, v: V === 'store' ? (d.invoices || []).filter((i) => i.date >= iso(ms) && i.date <= iso(me) && keyOfInv(i) === k).reduce((s, i) => s + i.total, 0) : d.payments.filter((p) => p.date >= iso(ms) && p.date <= iso(me) && (p.methodKey || 'cash') === k).reduce((s, p) => s + p.amount, 0) })).filter((x) => x.v);
+    /* a payment or a sale can carry the method as a key (cash) or as the shop's own words (كاش);
+       one resolver for both, so a month's rows and its by-method table are the same set */
+    const keyOfInv = (i) => E.methodKeyOf(i);
+    const methods = METHODS.map((k) => ({ k, v: V === 'store' ? (d.invoices || []).filter((i) => i.date >= iso(ms) && i.date <= iso(me) && keyOfInv(i) === k).reduce((s, i) => s + i.total, 0) : d.payments.filter((p) => !p.void && p.date >= iso(ms) && p.date <= iso(me) && E.methodKeyOf(p) === k).reduce((s, p) => s + p.amount, 0) })).filter((x) => x.v);
     const cats = ['rent', 'salary', 'util', 'tools', 'maint', 'marketing', 'other'].map((c) => ({ k: c, v: d.expenses.filter((x) => x.date >= iso(ms) && x.date <= iso(me) && x.category === c).reduce((s, x) => s + x.amount, 0) })).filter((x) => x.v);
     return `
       <div class="page-head"><div><h2 class="page-title">${esc(tr('r_title'))}</h2><div class="page-sub">${esc(tr('r_summary'))} — ${esc(mon(ms))} ${ms.getFullYear()}</div></div>
@@ -220,13 +216,13 @@
           ${cats.map((x) => `<tr><td>${esc(tr('x_cat_' + x.k))}</td><td class="cell-strong num">${money(x.v)}</td><td class="num cell-muted">${Math.round((x.v / (exp || 1)) * 100)}%</td></tr>`).join('') || `<tr><td colspan="3" class="cell-muted">${esc(tr('noData'))}</td></tr>`}
           <tr class="sum"><td>${esc(tr('total'))}</td><td class="cell-strong num">${money(exp)}</td><td></td></tr></tbody></table></div>`)}
       </div>
-      <div class="hint" style="margin:10px 0 0">${esc(tr('s_vat'))}: ${esc(E.vatLabel())}</div>
       ${window.SEERA.card(tr('r_pnl'), `${esc(mon(ms))} ${ms.getFullYear()}`, `<div class="pnl">
         <div class="row"><span>${esc(tr('r_revenue'))}</span><b class="num">${money(rev)}</b></div>
         <div class="row"><span>${esc(tr('r_expenses'))}</span><b class="num neg">−${money(exp)}</b></div>
         <div class="row total"><span>${esc(tr('r_net'))}</span><b class="num ${net < 0 ? 'neg' : 'pos'}">${money(net)}</b></div>
         <div class="row"><span>${esc(tr(V === 'store' ? 's_sales_moves' : 'r_attendance'))}</span><b class="num">${visits}</b></div>
         <div class="row"><span>${esc(tr(V === 'store' ? 's_new_customers' : 'r_new'))}</span><b class="num">${newM}</b></div>
+        <div class="pnl-note">${esc(tr('s_vat'))}: ${esc(E.vatLabel())}</div>
       </div>`)}`;
   }
 
@@ -318,6 +314,26 @@
   }
 
   /* ================= EXPORT / IMPORT ================= */
+  /* wiping the demo data is the last thing an owner can do and there is no undo: it asks in the
+     app's own dialog, says what goes, and the way out is رجوع */
+  function resetAsk() {
+    M.openModal(`
+      ${M.mHead(tr('s_reset'), tr('s_danger'))}
+      <div class="modal-body">
+        <div class="alert bad" style="margin-bottom:12px">${esc(tr('s_danger_hint'))}</div>
+        <div class="cell-muted" style="font-size:12.5px">${esc(tr('s_reset_ask'))}</div>
+      </div>
+      <div class="modal-foot">
+        <button class="btn ghost danger" data-reset-do>${I.alert}<span>${esc(tr('s_reset'))}</span></button>
+        <button class="btn" data-close>${esc(tr('back'))}</button>
+      </div>`);
+  }
+  function doReset() {
+    localStorage.removeItem('seera:' + E.KIND + ':v2');
+    localStorage.removeItem('seera:' + E.KIND + ':pre-import');
+    location.reload();
+  }
+
   function exportCSV(kind) {
     const d = db();
     let rows = [];
@@ -339,7 +355,7 @@
       });
     } else if (kind === 'payments') {
       rows = [[tr('date'), tr('name'), tr('notes'), tr('method'), tr('p_expected'), tr('amount')]];
-      d.payments.forEach((p) => { const m = d.members.find((x) => x.id === p.memberId); rows.push([p.date, m ? m.name : '', p.kind || '', tr('m_' + (p.methodKey || 'cash')), p.expected || p.amount, p.amount]); });
+      d.payments.forEach((p) => { const m = d.members.find((x) => x.id === p.memberId); rows.push([p.date, m ? m.name : '', p.kind || '', tr('m_' + E.methodKeyOf(p)), p.expected || p.amount, p.amount]); });
     } else if (kind === 'expenses') {
       rows = [[tr('date'), tr('x_category'), tr('notes'), tr('amount')]];
       (d.expenses || []).forEach((x) => rows.push([x.date, tr('x_cat_' + x.category), x.note || '', x.amount]));
@@ -383,5 +399,5 @@
   }
 
   Object.assign(window.SEERA_VIEWS, { items: viewItems, sell: viewSell, invoices: viewInvoices, reports: viewReports, settings: viewSettings });
-  Object.assign(window.SEERA_MODALS, { itemModal, doItem, checkout, doCheckout, invModal, exportCSV, doImport });
+  Object.assign(window.SEERA_MODALS, { itemModal, doItem, checkout, doCheckout, invModal, exportCSV, doImport, resetAsk, doReset });
 })();

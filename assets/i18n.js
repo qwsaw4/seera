@@ -683,7 +683,8 @@ window.SEERA_I18N = {
   "x_del_ask": "تحذف مصروف {name} بمبلغ {amount}؟ ده بيغيّر مصاريف الشهر.",
   "back": "رجوع",
   "inv_latest": "أحدث {n}",
-  "inv_more": "اعرض المزيد"
+  "inv_more": "اعرض المزيد",
+  "s_reset_ask": "ده هيرجّع بيانات العرض زي ما كانت، ويمسح أي حاجة اتسجلت هنا. مفيش رجوع بعد كده."
  },
  "ar-iq": {
   "nav_dashboard": "الرئيسية",
@@ -1367,7 +1368,8 @@ window.SEERA_I18N = {
   "x_del_ask": "تحذف مصروف {name} بمبلغ {amount}؟ هذا يغيّر مصاريف الشهر.",
   "back": "رجوع",
   "inv_latest": "أحدث {n}",
-  "inv_more": "اعرض المزيد"
+  "inv_more": "اعرض المزيد",
+  "s_reset_ask": "هذا يرجع بيانات العرض كما كانت، ويمسح أي شي انسجل هنا. ما يرجع بعدين."
  },
  "ar": {
   "nav_dashboard": "لوحة التحكم",
@@ -2051,7 +2053,8 @@ window.SEERA_I18N = {
   "x_del_ask": "هل تريد حذف مصروف {name} بمبلغ {amount}؟ سيغيّر هذا مصاريف الشهر.",
   "back": "رجوع",
   "inv_latest": "أحدث {n}",
-  "inv_more": "عرض المزيد"
+  "inv_more": "عرض المزيد",
+  "s_reset_ask": "سيُعيد هذا بيانات العرض كما كانت، ويمسح كل ما سُجّل هنا. لا يمكن التراجع بعد ذلك."
  },
  "fr": {
   "nav_dashboard": "Tableau de bord",
@@ -2735,7 +2738,8 @@ window.SEERA_I18N = {
   "x_del_ask": "Supprimer la dépense {name} de {amount} ? Cela change les dépenses du mois.",
   "back": "Retour",
   "inv_latest": "Les {n} plus récentes",
-  "inv_more": "Afficher plus"
+  "inv_more": "Afficher plus",
+  "s_reset_ask": "Cela remet les données de démonstration en place et efface tout ce qui a été saisi ici. C'est définitif."
  },
  "en": {
   "nav_dashboard": "Dashboard",
@@ -3419,7 +3423,8 @@ window.SEERA_I18N = {
   "x_del_ask": "Delete the expense {name} of {amount}? This changes the month's expenses.",
   "back": "Back",
   "inv_latest": "Latest {n}",
-  "inv_more": "Show more"
+  "inv_more": "Show more",
+  "s_reset_ask": "This puts the demo data back as it was and clears anything recorded here. It cannot be undone."
  }
 };
 window.SEERA_COUNTRIES = {"_note":"One entry per market. Prices are set per country in prices.json; this file only says how money, dates and weeks look there.","EG":{"currency":"EGP","symbol_ar":"ج.م","symbol_fr":"EGP","decimals":0,"side":"after","weekStart":6,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"مصر","name_en":"Egypt","name_fr":"Égypte","vatRate":14},"SA":{"currency":"SAR","symbol_ar":"ر.س","symbol_fr":"SAR","decimals":0,"side":"after","weekStart":0,"vatInclusive":true,"date":"dd/mm/yyyy","hijri":true,"name_ar":"السعودية","name_en":"Saudi Arabia","name_fr":"Arabie saoudite","vatRate":15},"AE":{"currency":"AED","symbol_ar":"د.إ","symbol_fr":"AED","decimals":0,"side":"after","weekStart":1,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"الإمارات","name_en":"UAE","name_fr":"Émirats arabes unis","vatRate":5},"KW":{"currency":"KWD","symbol_ar":"د.ك","symbol_fr":"KWD","decimals":3,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"الكويت","name_en":"Kuwait","name_fr":"Koweït","vatRate":0},"BH":{"currency":"BHD","symbol_ar":"د.ب","symbol_fr":"BHD","decimals":3,"side":"after","weekStart":0,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"البحرين","name_en":"Bahrain","name_fr":"Bahreïn","vatRate":10},"QA":{"currency":"QAR","symbol_ar":"ر.ق","symbol_fr":"QAR","decimals":0,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"قطر","name_en":"Qatar","name_fr":"Qatar","vatRate":0},"OM":{"currency":"OMR","symbol_ar":"ر.ع","symbol_fr":"OMR","decimals":3,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"عُمان","name_en":"Oman","name_fr":"Oman","vatRate":5},"JO":{"currency":"JOD","symbol_ar":"د.أ","symbol_fr":"JOD","decimals":3,"side":"after","weekStart":0,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"الأردن","name_en":"Jordan","name_fr":"Jordanie","vatRate":16},"IQ":{"currency":"IQD","symbol_ar":"د.ع","symbol_fr":"IQD","decimals":0,"side":"after","weekStart":6,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"العراق","name_en":"Iraq","name_fr":"Irak","vatRate":0},"MA":{"currency":"MAD","symbol_ar":"د.م","symbol_fr":"MAD","decimals":0,"side":"after","weekStart":1,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"المغرب","name_en":"Morocco","name_fr":"Maroc","vatRate":20},"DZ":{"currency":"DZD","symbol_ar":"د.ج","symbol_fr":"DZD","decimals":0,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"الجزائر","name_en":"Algeria","name_fr":"Algérie","vatRate":19},"TN":{"currency":"TND","symbol_ar":"د.ت","symbol_fr":"TND","decimals":3,"side":"after","weekStart":1,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"تونس","name_en":"Tunisia","name_fr":"Tunisie","vatRate":19},"LY":{"currency":"LYD","symbol_ar":"د.ل","symbol_fr":"LYD","decimals":3,"side":"after","weekStart":6,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"ليبيا","name_en":"Libya","name_fr":"Libye","vatRate":0}};

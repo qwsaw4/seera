@@ -88,6 +88,25 @@ window.addEventListener('error', function (e) { window.__errs.push((e.message ||
 
 AR_NAMES = ['أحمد سيد','محمود عبد الله','كريم فتحي','مصطفى ناصر','يوسف حسن','عمر خالد','هشام رفعت','سارة أحمد','منة الله سامي','نور محمود','ريم عمرو','حسام الدين','طه إبراهيم','زياد شريف','أمير وليد','فاطمة علي','سلمى يوسف','مروان أشرف']
 EN_NAMES = ['Ahmed Sayed','Mahmoud Abdullah','Karim Fathy','Mostafa Nasser','Youssef Hassan','Omar Khaled','Hesham Refaat','Sara Ahmed','Mennah Samy','Nour Mahmoud','Reem Amr','Hossam Eldin','Taha Ibrahim','Ziad Sherif','Amir Walid','Fatma Ali','Salma Youssef','Marwan Ashraf']
+# a neighbourhood gym has more than a handful of members: build a long, duplicate-free roster
+# from first and family names so the demo shows a gym that looks like a gym
+_AR_FIRST = ['أحمد','محمود','كريم','مصطفى','يوسف','عمر','هشام','حسام','طه','زياد','أمير','مروان','إسلام','سامح','أيمن','رامي','طارق','خالد','محمد','علي','سيد','إبراهيم','فتحي','ناصر','شريف','وليد','عبد الله','رفعت','سليم','فؤاد','صابر','منير','جمال','ماهر','حمدي','عزت','بدر','أنس','عماد','شادي']
+_AR_LAST = ['سيد','عبد الله','فتحي','ناصر','حسن','خالد','رفعت','أحمد','سامي','محمود','عمرو','الدين','إبراهيم','شريف','وليد','علي','يوسف','أشرف','سليم','فؤاد','كمال','جمال','ماهر','صابر','عادل','لطفي','حمدي','منير','فتحي','عزت']
+AR_GYM_NAMES = []
+for _f in _AR_FIRST:
+    for _l in _AR_LAST:
+        _n = _f + ' ' + _l
+        if _n not in AR_GYM_NAMES: AR_GYM_NAMES.append(_n)
+AR_GYM_NAMES = AR_GYM_NAMES[:96]
+_EN_FIRST = ['Ahmed','Mahmoud','Karim','Mostafa','Youssef','Omar','Hesham','Hossam','Taha','Ziad','Amir','Marwan','Islam','Sameh','Ayman','Ramy','Tarek','Khaled','Mohamed','Ali','Sayed','Ibrahim','Fathy','Nasser','Sherif','Walid','Abdullah','Refaat','Selim','Fouad']
+_EN_LAST = ['Sayed','Abdullah','Fathy','Nasser','Hassan','Khaled','Refaat','Ahmed','Samy','Mahmoud','Amr','Eldin','Ibrahim','Sherif','Walid','Ali','Youssef','Ashraf','Selim','Fouad']
+EN_GYM_NAMES = []
+for _f in _EN_FIRST:
+    for _l in _EN_LAST:
+        _n = _f + ' ' + _l
+        if _n not in EN_GYM_NAMES: EN_GYM_NAMES.append(_n)
+EN_GYM_NAMES = EN_GYM_NAMES[:96]
+
 AR_PATIENTS = ['مريم عبد الرحمن','خالد سليم','هدى فؤاد','إسلام رشاد','نهى كمال','سامح جمال','دعاء ماهر','أيمن صابر','شيماء عادل','عمرو لطفي','بسمة حمدي','طارق منير','ياسمين فتحي','رامي عزت']
 EN_PATIENTS = ['Mariam Abdelrahman','Khaled Selim','Hoda Fouad','Islam Rashad','Noha Kamal','Sameh Gamal','Duaa Maher','Ayman Saber','Shaimaa Adel','Amr Lotfy','Basmah Hamdy','Tarek Mounir','Yasmin Fathy','Ramy Ezzat']
 
@@ -148,14 +167,14 @@ CFG = {
     phone:'01001234567', address:'٦ شارع التحرير، المنوفية', currency:'ج.م', currencyBefore:false,
     plans: %s,
     seed: { names: %s, methods: ['كاش','فودافون كاش','انستاباي'], trainers: %s, classes: %s, expenses: %s,
-      notes: ['إصابة قديمة في الركبة','هدف: نزول وزن','مبتدئ — برنامج تأهيل',''] }""" % (GYM_PLANS_AR, AR_NAMES, AR_TRAINERS, GYM_CLASSES, AR_EXP)),
+      notes: ['إصابة قديمة في الركبة','هدف: نزول وزن','مبتدئ — برنامج تأهيل',''] }""" % (GYM_PLANS_AR, AR_GYM_NAMES, AR_TRAINERS, GYM_CLASSES, AR_EXP)),
  'gym-en': dict(title='Gym Manager — Seera', desc='Gym management software: members, plans, attendance, payments, classes, trainers, expenses and reports. Live demo by Seera.',
    strip="'Live demo with sample data — the full program is <b>2,500 EGP</b> once, set up with your own data. <a href=\"https://wa.me/201030162567\" target=\"_blank\" rel=\"noopener\" style=\"text-decoration:underline\">Message us on WhatsApp</a>'",
    body="""kind:'gym-en', lang:'en', locale:'en-US', currency:'EGP', currencyBefore:true, codePrefix:'GM',
     user:'Omar Khaled', defaultName:'Elite Fitness Club', phone:'+20 100 123 4567', address:'12 Tahrir St, Menoufia',
     plans: %s,
     seed: { names: %s, methods: ['Cash','Card','InstaPay'], trainers: %s, classes: %s, expenses: %s,
-      notes: ['Old knee injury','Goal: lose weight','Beginner - rehab plan',''] }""" % (GYM_PLANS_EN, EN_NAMES, EN_TRAINERS, GYM_CLASSES_EN, EN_EXP)),
+      notes: ['Old knee injury','Goal: lose weight','Beginner - rehab plan',''] }""" % (GYM_PLANS_EN, EN_GYM_NAMES, EN_TRAINERS, GYM_CLASSES_EN, EN_EXP)),
  'clinic': dict(title='إدارة العيادة — سيرة', desc='برنامج إدارة عيادة: مرضى، مواعيد، خدمات، مدفوعات، مصاريف وتقارير — نسخة تجريبية من سيرة.',
    strip="'نسخة تجريبية ببيانات وهمية — برنامج إدارة العيادة <b>٢٥٠٠ ج.م</b> مرة واحدة، باسم عيادتك وعلى بياناتك. <a href=\"https://wa.me/201030162567?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D9%88%D9%81%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9\" target=\"_blank\" rel=\"noopener\" style=\"text-decoration:underline\">اطلبه على الواتس</a>'",
    body="""kind:'clinic', lang:'ar-eg', codePrefix:'PT', user:'د. هالة منصور', defaultName:'عيادة د. هالة منصور',

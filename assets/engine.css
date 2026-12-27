@@ -201,11 +201,14 @@ tbody tr:hover{background:var(--surface-2)}
 .modal{
   width:min(560px,100%);background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);
   box-shadow:var(--sh-3);transform:translateY(8px) scale(.99);transition:transform .18s;max-height:92vh;display:flex;flex-direction:column;
+  /* a dialog never grows past the glass, whatever it holds: a receipt with a long address used to
+     push this wider than a 360 phone and bleed past both edges */
+  min-width:0;max-width:calc(100vw - 24px);
 }
 .overlay.open .modal{transform:none}
 .modal-head{display:flex;align-items:center;gap:10px;padding:18px 20px;border-bottom:1px solid var(--border)}
 .modal-head h3{margin:0;font-size:16px;font-weight:800}
-.modal-body{padding:18px 20px;overflow:auto}
+.modal-body{padding:18px 20px;overflow:auto;min-width:0}
 .modal-foot{display:flex;gap:10px;justify-content:flex-start;padding:16px 20px;border-top:1px solid var(--border);background:var(--surface-2);border-radius:0 0 var(--r-lg) var(--r-lg)}
 .x-btn{margin-inline-start:auto;width:32px;height:32px;border-radius:9px;border:1px solid var(--border);background:var(--surface);cursor:pointer;display:grid;place-items:center}
 .x-btn svg{width:15px;height:15px;stroke:var(--text-2);stroke-width:2;fill:none}
@@ -231,7 +234,7 @@ tbody tr:hover{background:var(--surface-2)}
 @keyframes shimmer{from{background-position:100% 0}to{background-position:0 0}}
 
 /* receipt */
-.receipt{width:340px;max-width:100%;margin:0 auto;font-family:'Cairo',monospace}
+.receipt{width:340px;max-width:100%;margin:0 auto;font-family:'Cairo',monospace;min-width:0}
 .receipt h4{margin:0 0 2px;font-size:16px;text-align:center}
 .receipt .muted{text-align:center;color:var(--muted);font-size:11.5px}
 .receipt hr{border:0;border-top:1px dashed var(--border);margin:12px 0}
@@ -398,7 +401,9 @@ tbody tr:hover{background:var(--surface-2)}
 .cart-foot input{width:110px;text-align:end}
 
 /* receipt extras */
-.rc-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.rc-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;min-width:0}
+.rc-head>div{min-width:0}
+.rc-head .rc-biz,.rc-head .muted{overflow-wrap:anywhere}
 .rc-biz{font-weight:800;font-size:16px}
 .rc-no{font-size:11.5px;color:var(--muted);font-weight:700}
 .rc-table{width:100%;border-collapse:collapse;font-size:13px;margin:6px 0}
@@ -442,6 +447,8 @@ table tr.sum td{border-top:2px solid var(--border);font-weight:800}
 .sign-row{display:flex;justify-content:space-between;gap:16px;align-items:flex-end;margin-top:16px}
 #sigpad{border:1px dashed var(--border);border-radius:10px;background:var(--surface-2);width:420px;max-width:100%;touch-action:none}
 .mini-h{font-size:12.5px;color:var(--muted);margin:0 0 6px;font-weight:800}
+/* the tax note is a footnote of the profit block, never a loose line between two cards */
+.pnl-note{margin-top:12px;padding-top:10px;border-top:1px dashed var(--border);font-size:11.5px;color:var(--muted)}
 /* one page of a long ledger says which page it is, and offers the next one */
 .list-label{font-size:12px;font-weight:800;color:var(--muted);padding:14px 14px 8px}
 .more-row{display:flex;align-items:center;justify-content:center;gap:10px;padding:14px;border-top:1px solid var(--border);flex-wrap:wrap}

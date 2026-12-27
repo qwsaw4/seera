@@ -680,5 +680,6 @@
  "x_del_ask": "Supprimer la dépense {name} de {amount} ? Cela change les dépenses du mois.",
  "back": "Retour",
  "inv_latest": "Les {n} plus récentes",
- "inv_more": "Afficher plus"
+ "inv_more": "Afficher plus",
+ "s_reset_ask": "Cela remet les données de démonstration en place et efface tout ce qui a été saisi ici. C'est définitif."
 }

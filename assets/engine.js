@@ -175,6 +175,21 @@
     return { on: v.on != null ? v.on === true : MARKET.vatInclusive === true, rate: v.rate != null ? Number(v.rate) : defRate };
   };
   /* a method saved as its own name (كاش, فودافون كاش) is shown as typed; a method saved as a key is translated */
+  /* a payment or a sale may carry the method as a key (cash) or as the words the shop uses (كاش);
+     one resolver, so a report, a filter chip and a receipt can never disagree about the bucket */
+  const METHOD_KEYS = ['cash', 'wallet', 'instapay', 'card'];
+  const methodKeyOf = (o) => {
+    const src = typeof o === 'string' ? { method: o } : (o || {});
+    /* the words the shop prints win when they name a method: older rows carry a methodKey that was
+       filled in with a default, and trusting it first collapsed every sale into one bucket */
+    for (const c of [src.method, src.methodKey]) {
+      if (!c) continue;
+      if (METHOD_KEYS.indexOf(c) >= 0) return c;
+      const hit = METHOD_KEYS.find((k) => tr('m_' + k) === c);
+      if (hit) return hit;
+    }
+    return 'cash';
+  };
   const methodName = (v) => {
     const k = 'm_' + String(v || '');
     const t = tr(k);
@@ -321,6 +336,23 @@
         }
       }
     }
+    /* ---- gym: the till over the last four months. A neighbourhood gym renews a few members a day
+       and sells a new subscription most days, so the current month reads like a business that
+       works - and every row is a real payment the reports, the shift and the debts count ---- */
+    if (VERT === 'gym' && members.length) {
+      const methods = S.methods || ['cash'];
+      const mix = [0, 0, 0, 1, 0, 0, 2];   /* mostly monthly, some quarterly, the odd six-month */
+      for (let d = 120; d >= 0; d--) {
+        const date = addDays(t, -d);
+        const load = date.getDay() === 5 ? 1 : 2;   /* Friday is the light day */
+        for (let k = 0; k < load; k++) {
+          const m = members[(d * 5 + k * 11) % members.length];
+          const plan = plans[mix[(d + k) % mix.length]] || plans[0];
+          payments.push({ id: 'p' + (7000 + payments.length), memberId: m.id, amount: plan.price, expected: plan.price,
+            method: methods[(d + k) % methods.length], date: iso(date), kind: tr('kindRenew') + ' ' + plan.name });
+        }
+      }
+    }
     // attendance: realistic hours, busier 17-21
     const hoursPool = [7, 8, 9, 10, 11, 16, 17, 17, 18, 18, 19, 19, 20, 21];
     for (let d = 0; d < (VERT === 'clinic' ? 0 : 60); d++) {
@@ -359,7 +391,7 @@
           }
           const sub = lines.reduce((a, l) => a + l.price * l.qty, 0);
           const hour = d2 === 0 ? 9 + (k % 10) : 9 + (k % 12);
-          invoices.push({ id: 'v' + (9000 + invoices.length), no: 'INV-' + (1000 + invoices.length), date: iso(date), ts: date.getTime() + hour * 3600000 + (k * 7 % 60) * 60000, items: lines, sub, discount: 0, total: sub, method: S.methods[(d2 + k) % 3] || 'cash', methodKey: S.methodKeys ? S.methodKeys[(d2 + k) % 3] : 'cash', customer: '', paid: sub, change: 0 });
+          invoices.push({ id: 'v' + (9000 + invoices.length), no: 'INV-' + (1000 + invoices.length), date: iso(date), ts: date.getTime() + hour * 3600000 + (k * 7 % 60) * 60000, items: lines, sub, discount: 0, total: sub, method: S.methods[(d2 + k) % 3] || 'cash', methodKey: (S.methodKeys && S.methodKeys[(d2 + k) % 3]) || undefined, customer: '', paid: sub, change: 0 });
         }
       }
     }
@@ -643,7 +675,7 @@
   function shiftToday() {
     const d0 = iso(today());
     const sh = (db.shifts || []).find((x) => x.date === d0);
-    const cash = db.payments.filter((p) => p.date === d0 && !p.void && /كاش|cash/i.test(String(p.method || ''))).reduce((a, p) => a + (Number(p.amount) || 0), 0);
+    const cash = db.payments.filter((p) => p.date === d0 && !p.void && methodKeyOf(p) === 'cash').reduce((a, p) => a + (Number(p.amount) || 0), 0);
     const all = db.payments.filter((p) => p.date === d0 && !p.void).reduce((a, p) => a + (Number(p.amount) || 0), 0);
     const open = sh ? Number(sh.open) || 0 : 0;
     return { date: d0, shift: sh || null, open, cash, all, expected: open + cash };
@@ -1001,6 +1033,6 @@
     cards, cardFind, cardGenerate, cardClaim, cardVoid, cardReplace, cardStats,
     get DB() { return db; },
     revenueBetween, expensesBetween, attendOn, activeCount, expiringCount, newBetween, deltaPct,
-    CUR, COUNTRY, MARKET, APP, KIND, AUTH, curCfg, hijri, vatCfg, vatLabel, methodName, LIC, licenceReadOnly, loadLicence, firstRun
+    CUR, COUNTRY, MARKET, APP, KIND, AUTH, curCfg, hijri, vatCfg, vatLabel, methodName, methodKeyOf, METHOD_KEYS, LIC, licenceReadOnly, loadLicence, firstRun
   };
 })();

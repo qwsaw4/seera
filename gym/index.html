@@ -7,7 +7,7 @@
 <meta name="description" content="برنامج إدارة جيم: أعضاء، اشتراكات، حضور، مدفوعات، حصص، مدربين، مصاريف وتقارير — نسخة تجريبية من سيرة." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="../assets/engine.css?v=c4a83229b3" />
+<link rel="stylesheet" href="../assets/engine.css?v=ce14e2d4e0" />
 <style>
   
   .demo-strip{background:var(--accent-soft);color:var(--accent);font-size:12.5px;font-weight:700;padding:9px 16px;text-align:center;border-bottom:1px solid color-mix(in srgb,var(--accent) 20%,transparent)}
@@ -26,7 +26,7 @@
     <div class="sk" style="width:60%;height:14px"></div>
   </div></div>
 </div>
-<script src="../assets/i18n.js?v=c4a83229b3"></script>
+<script src="../assets/i18n.js?v=ce14e2d4e0"></script>
 <script>
 /* ---- app config (the only per-vertical difference) ---- */
 window.__errs = [];
@@ -38,27 +38,27 @@ window.addEventListener('error', function (e) { window.__errs.push((e.message ||
   window.APP = { kind:'gym', lang:'ar-eg', codePrefix:'GM', user:'أحمد المصري', defaultName:'جيم النخبة',
     phone:'01001234567', address:'٦ شارع التحرير، المنوفية', currency:'ج.م', currencyBefore:false,
     plans: [{id:'m',name:'شهر واحد',months:1,price:400},{id:'q',name:'3 شهور',months:3,price:1000},{id:'h',name:'6 شهور',months:6,price:1800}],
-    seed: { names: ['أحمد سيد', 'محمود عبد الله', 'كريم فتحي', 'مصطفى ناصر', 'يوسف حسن', 'عمر خالد', 'هشام رفعت', 'سارة أحمد', 'منة الله سامي', 'نور محمود', 'ريم عمرو', 'حسام الدين', 'طه إبراهيم', 'زياد شريف', 'أمير وليد', 'فاطمة علي', 'سلمى يوسف', 'مروان أشرف'], methods: ['كاش','فودافون كاش','انستاباي'], trainers: [{name:'كابتن محمود',phone:'01001112223',specialty:'كمال أجسام',rate:6000,type:'monthly'},{name:'كابتن رامي',phone:'01112223334',specialty:'كروس فيت',rate:80,type:'session'},{name:'كابتن هبة',phone:'01223334445',specialty:'زومبا',rate:70,type:'session'}], classes: [{name:'كروس فيت',day:0,hour:18,minute:0,duration:60,trainerId:'t10',capacity:14},{name:'زومبا',day:1,hour:19,minute:30,duration:45,trainerId:'t12',capacity:18},{name:'حديد',day:2,hour:17,minute:0,duration:60,trainerId:'t10',capacity:12},{name:'كارديو',day:3,hour:8,minute:0,duration:45,trainerId:'t11',capacity:16},{name:'كروس فيت',day:4,hour:18,minute:0,duration:60,trainerId:'t11',capacity:14},{name:'زومبا',day:5,hour:11,minute:0,duration:45,trainerId:'t12',capacity:18},{name:'حديد',day:6,hour:10,minute:0,duration:60,trainerId:'t10',capacity:12}], expenses: [{daysAgo:4,category:'rent',amount:6000,note:'إيجار الشهر'},{daysAgo:3,category:'salary',amount:9500,note:'مرتبات الفريق'},{daysAgo:6,category:'util',amount:1350,note:'كهربا ومياه'},{daysAgo:9,category:'tools',amount:780,note:'أدوات ومستلزمات'},{daysAgo:12,category:'marketing',amount:600,note:'إعلان ممول'},{daysAgo:33,category:'rent',amount:6000,note:'إيجار الشهر اللي فات'},{daysAgo:35,category:'salary',amount:9500,note:'مرتبات'}],
+    seed: { names: ['أحمد سيد', 'أحمد عبد الله', 'أحمد فتحي', 'أحمد ناصر', 'أحمد حسن', 'أحمد خالد', 'أحمد رفعت', 'أحمد أحمد', 'أحمد سامي', 'أحمد محمود', 'أحمد عمرو', 'أحمد الدين', 'أحمد إبراهيم', 'أحمد شريف', 'أحمد وليد', 'أحمد علي', 'أحمد يوسف', 'أحمد أشرف', 'أحمد سليم', 'أحمد فؤاد', 'أحمد كمال', 'أحمد جمال', 'أحمد ماهر', 'أحمد صابر', 'أحمد عادل', 'أحمد لطفي', 'أحمد حمدي', 'أحمد منير', 'أحمد عزت', 'محمود سيد', 'محمود عبد الله', 'محمود فتحي', 'محمود ناصر', 'محمود حسن', 'محمود خالد', 'محمود رفعت', 'محمود أحمد', 'محمود سامي', 'محمود محمود', 'محمود عمرو', 'محمود الدين', 'محمود إبراهيم', 'محمود شريف', 'محمود وليد', 'محمود علي', 'محمود يوسف', 'محمود أشرف', 'محمود سليم', 'محمود فؤاد', 'محمود كمال', 'محمود جمال', 'محمود ماهر', 'محمود صابر', 'محمود عادل', 'محمود لطفي', 'محمود حمدي', 'محمود منير', 'محمود عزت', 'كريم سيد', 'كريم عبد الله', 'كريم فتحي', 'كريم ناصر', 'كريم حسن', 'كريم خالد', 'كريم رفعت', 'كريم أحمد', 'كريم سامي', 'كريم محمود', 'كريم عمرو', 'كريم الدين', 'كريم إبراهيم', 'كريم شريف', 'كريم وليد', 'كريم علي', 'كريم يوسف', 'كريم أشرف', 'كريم سليم', 'كريم فؤاد', 'كريم كمال', 'كريم جمال', 'كريم ماهر', 'كريم صابر', 'كريم عادل', 'كريم لطفي', 'كريم حمدي', 'كريم منير', 'كريم عزت', 'مصطفى سيد', 'مصطفى عبد الله', 'مصطفى فتحي', 'مصطفى ناصر', 'مصطفى حسن', 'مصطفى خالد', 'مصطفى رفعت', 'مصطفى أحمد', 'مصطفى سامي'], methods: ['كاش','فودافون كاش','انستاباي'], trainers: [{name:'كابتن محمود',phone:'01001112223',specialty:'كمال أجسام',rate:6000,type:'monthly'},{name:'كابتن رامي',phone:'01112223334',specialty:'كروس فيت',rate:80,type:'session'},{name:'كابتن هبة',phone:'01223334445',specialty:'زومبا',rate:70,type:'session'}], classes: [{name:'كروس فيت',day:0,hour:18,minute:0,duration:60,trainerId:'t10',capacity:14},{name:'زومبا',day:1,hour:19,minute:30,duration:45,trainerId:'t12',capacity:18},{name:'حديد',day:2,hour:17,minute:0,duration:60,trainerId:'t10',capacity:12},{name:'كارديو',day:3,hour:8,minute:0,duration:45,trainerId:'t11',capacity:16},{name:'كروس فيت',day:4,hour:18,minute:0,duration:60,trainerId:'t11',capacity:14},{name:'زومبا',day:5,hour:11,minute:0,duration:45,trainerId:'t12',capacity:18},{name:'حديد',day:6,hour:10,minute:0,duration:60,trainerId:'t10',capacity:12}], expenses: [{daysAgo:4,category:'rent',amount:6000,note:'إيجار الشهر'},{daysAgo:3,category:'salary',amount:9500,note:'مرتبات الفريق'},{daysAgo:6,category:'util',amount:1350,note:'كهربا ومياه'},{daysAgo:9,category:'tools',amount:780,note:'أدوات ومستلزمات'},{daysAgo:12,category:'marketing',amount:600,note:'إعلان ممول'},{daysAgo:33,category:'rent',amount:6000,note:'إيجار الشهر اللي فات'},{daysAgo:35,category:'salary',amount:9500,note:'مرتبات'}],
       notes: ['إصابة قديمة في الركبة','هدف: نزول وزن','مبتدئ — برنامج تأهيل',''] } };
 })();
 </script>
-<script src="../assets/money.js?v=c4a83229b3"></script>
-<script src="../assets/licence.pub.js?v=c4a83229b3"></script>
-<script src="../assets/licence.js?v=c4a83229b3"></script>
-<script src="../assets/engine.js?v=c4a83229b3"></script>
-<script src="../assets/ui.js?v=c4a83229b3"></script>
-<script src="../assets/views.js?v=c4a83229b3"></script>
-<script src="../assets/views2.js?v=c4a83229b3"></script>
-<script src="../assets/views3.js?v=c4a83229b3"></script>
-<script src="../assets/views4.js?v=c4a83229b3"></script>
-<script src="../assets/views5.js?v=c4a83229b3"></script>
-<script src="../assets/views6.js?v=c4a83229b3"></script>
-<script src="../assets/views7.js?v=c4a83229b3"></script>
-<script src="../assets/views8.js?v=c4a83229b3"></script>
-<script src="../assets/bind.js?v=c4a83229b3"></script>
-<script src="../assets/vendor/qrcode.min.js?v=c4a83229b3"></script>
-<script src="../assets/vendor/jsQR.js?v=c4a83229b3"></script>
-<script src="../assets/qr.js?v=c4a83229b3"></script>
+<script src="../assets/money.js?v=ce14e2d4e0"></script>
+<script src="../assets/licence.pub.js?v=ce14e2d4e0"></script>
+<script src="../assets/licence.js?v=ce14e2d4e0"></script>
+<script src="../assets/engine.js?v=ce14e2d4e0"></script>
+<script src="../assets/ui.js?v=ce14e2d4e0"></script>
+<script src="../assets/views.js?v=ce14e2d4e0"></script>
+<script src="../assets/views2.js?v=ce14e2d4e0"></script>
+<script src="../assets/views3.js?v=ce14e2d4e0"></script>
+<script src="../assets/views4.js?v=ce14e2d4e0"></script>
+<script src="../assets/views5.js?v=ce14e2d4e0"></script>
+<script src="../assets/views6.js?v=ce14e2d4e0"></script>
+<script src="../assets/views7.js?v=ce14e2d4e0"></script>
+<script src="../assets/views8.js?v=ce14e2d4e0"></script>
+<script src="../assets/bind.js?v=ce14e2d4e0"></script>
+<script src="../assets/vendor/qrcode.min.js?v=ce14e2d4e0"></script>
+<script src="../assets/vendor/jsQR.js?v=ce14e2d4e0"></script>
+<script src="../assets/qr.js?v=ce14e2d4e0"></script>
 <script>
 (function () {
   window.SEERA_BOOT();

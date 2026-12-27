@@ -7,7 +7,7 @@
 <meta name="description" content="Gym management software: members, plans, attendance, payments, classes, trainers, expenses and reports. Live demo by Seera." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="../assets/engine.css?v=c4a83229b3" />
+<link rel="stylesheet" href="../assets/engine.css?v=ce14e2d4e0" />
 <style>
   body{font-family:'Inter','Segoe UI',system-ui,sans-serif;letter-spacing:-.01em}
   .demo-strip{background:var(--accent-soft);color:var(--accent);font-size:12.5px;font-weight:700;padding:9px 16px;text-align:center;border-bottom:1px solid color-mix(in srgb,var(--accent) 20%,transparent)}
@@ -26,7 +26,7 @@
     <div class="sk" style="width:60%;height:14px"></div>
   </div></div>
 </div>
-<script src="../assets/i18n.js?v=c4a83229b3"></script>
+<script src="../assets/i18n.js?v=ce14e2d4e0"></script>
 <script>
 /* ---- app config (the only per-vertical difference) ---- */
 window.__errs = [];
@@ -38,27 +38,27 @@ window.addEventListener('error', function (e) { window.__errs.push((e.message ||
   window.APP = { kind:'gym-en', lang:'en', locale:'en-US', currency:'EGP', currencyBefore:true, codePrefix:'GM',
     user:'Omar Khaled', defaultName:'Elite Fitness Club', phone:'+20 100 123 4567', address:'12 Tahrir St, Menoufia',
     plans: [{id:'m',name:'Monthly',months:1,price:35},{id:'q',name:'3 months',months:3,price:90},{id:'h',name:'6 months',months:6,price:165}],
-    seed: { names: ['Ahmed Sayed', 'Mahmoud Abdullah', 'Karim Fathy', 'Mostafa Nasser', 'Youssef Hassan', 'Omar Khaled', 'Hesham Refaat', 'Sara Ahmed', 'Mennah Samy', 'Nour Mahmoud', 'Reem Amr', 'Hossam Eldin', 'Taha Ibrahim', 'Ziad Sherif', 'Amir Walid', 'Fatma Ali', 'Salma Youssef', 'Marwan Ashraf'], methods: ['Cash','Card','InstaPay'], trainers: [{name:'Coach Mahmoud',phone:'01001112223',specialty:'Strength',rate:400,type:'monthly'},{name:'Coach Rami',phone:'01112223334',specialty:'CrossFit',rate:25,type:'session'},{name:'Coach Heba',phone:'01223334445',specialty:'Zumba',rate:22,type:'session'}], classes: [{name:'CrossFit',day:0,hour:18,minute:0,duration:60,trainerId:'t10',capacity:14},{name:'Zumba',day:1,hour:19,minute:30,duration:45,trainerId:'t12',capacity:18},{name:'Strength',day:2,hour:17,minute:0,duration:60,trainerId:'t10',capacity:12},{name:'Cardio',day:3,hour:8,minute:0,duration:45,trainerId:'t11',capacity:16},{name:'CrossFit',day:4,hour:18,minute:0,duration:60,trainerId:'t11',capacity:14},{name:'Zumba',day:5,hour:11,minute:0,duration:45,trainerId:'t12',capacity:18},{name:'Strength',day:6,hour:10,minute:0,duration:60,trainerId:'t10',capacity:12}], expenses: [{daysAgo:4,category:'rent',amount:900,note:'Rent'},{daysAgo:3,category:'salary',amount:1400,note:'Team salaries'},{daysAgo:6,category:'util',amount:180,note:'Utilities'},{daysAgo:9,category:'tools',amount:120,note:'Supplies'},{daysAgo:12,category:'marketing',amount:90,note:'Paid ads'},{daysAgo:33,category:'rent',amount:900,note:'Rent'},{daysAgo:35,category:'salary',amount:1400,note:'Salaries'}],
+    seed: { names: ['Ahmed Sayed', 'Ahmed Abdullah', 'Ahmed Fathy', 'Ahmed Nasser', 'Ahmed Hassan', 'Ahmed Khaled', 'Ahmed Refaat', 'Ahmed Ahmed', 'Ahmed Samy', 'Ahmed Mahmoud', 'Ahmed Amr', 'Ahmed Eldin', 'Ahmed Ibrahim', 'Ahmed Sherif', 'Ahmed Walid', 'Ahmed Ali', 'Ahmed Youssef', 'Ahmed Ashraf', 'Ahmed Selim', 'Ahmed Fouad', 'Mahmoud Sayed', 'Mahmoud Abdullah', 'Mahmoud Fathy', 'Mahmoud Nasser', 'Mahmoud Hassan', 'Mahmoud Khaled', 'Mahmoud Refaat', 'Mahmoud Ahmed', 'Mahmoud Samy', 'Mahmoud Mahmoud', 'Mahmoud Amr', 'Mahmoud Eldin', 'Mahmoud Ibrahim', 'Mahmoud Sherif', 'Mahmoud Walid', 'Mahmoud Ali', 'Mahmoud Youssef', 'Mahmoud Ashraf', 'Mahmoud Selim', 'Mahmoud Fouad', 'Karim Sayed', 'Karim Abdullah', 'Karim Fathy', 'Karim Nasser', 'Karim Hassan', 'Karim Khaled', 'Karim Refaat', 'Karim Ahmed', 'Karim Samy', 'Karim Mahmoud', 'Karim Amr', 'Karim Eldin', 'Karim Ibrahim', 'Karim Sherif', 'Karim Walid', 'Karim Ali', 'Karim Youssef', 'Karim Ashraf', 'Karim Selim', 'Karim Fouad', 'Mostafa Sayed', 'Mostafa Abdullah', 'Mostafa Fathy', 'Mostafa Nasser', 'Mostafa Hassan', 'Mostafa Khaled', 'Mostafa Refaat', 'Mostafa Ahmed', 'Mostafa Samy', 'Mostafa Mahmoud', 'Mostafa Amr', 'Mostafa Eldin', 'Mostafa Ibrahim', 'Mostafa Sherif', 'Mostafa Walid', 'Mostafa Ali', 'Mostafa Youssef', 'Mostafa Ashraf', 'Mostafa Selim', 'Mostafa Fouad', 'Youssef Sayed', 'Youssef Abdullah', 'Youssef Fathy', 'Youssef Nasser', 'Youssef Hassan', 'Youssef Khaled', 'Youssef Refaat', 'Youssef Ahmed', 'Youssef Samy', 'Youssef Mahmoud', 'Youssef Amr', 'Youssef Eldin', 'Youssef Ibrahim', 'Youssef Sherif', 'Youssef Walid', 'Youssef Ali'], methods: ['Cash','Card','InstaPay'], trainers: [{name:'Coach Mahmoud',phone:'01001112223',specialty:'Strength',rate:400,type:'monthly'},{name:'Coach Rami',phone:'01112223334',specialty:'CrossFit',rate:25,type:'session'},{name:'Coach Heba',phone:'01223334445',specialty:'Zumba',rate:22,type:'session'}], classes: [{name:'CrossFit',day:0,hour:18,minute:0,duration:60,trainerId:'t10',capacity:14},{name:'Zumba',day:1,hour:19,minute:30,duration:45,trainerId:'t12',capacity:18},{name:'Strength',day:2,hour:17,minute:0,duration:60,trainerId:'t10',capacity:12},{name:'Cardio',day:3,hour:8,minute:0,duration:45,trainerId:'t11',capacity:16},{name:'CrossFit',day:4,hour:18,minute:0,duration:60,trainerId:'t11',capacity:14},{name:'Zumba',day:5,hour:11,minute:0,duration:45,trainerId:'t12',capacity:18},{name:'Strength',day:6,hour:10,minute:0,duration:60,trainerId:'t10',capacity:12}], expenses: [{daysAgo:4,category:'rent',amount:900,note:'Rent'},{daysAgo:3,category:'salary',amount:1400,note:'Team salaries'},{daysAgo:6,category:'util',amount:180,note:'Utilities'},{daysAgo:9,category:'tools',amount:120,note:'Supplies'},{daysAgo:12,category:'marketing',amount:90,note:'Paid ads'},{daysAgo:33,category:'rent',amount:900,note:'Rent'},{daysAgo:35,category:'salary',amount:1400,note:'Salaries'}],
       notes: ['Old knee injury','Goal: lose weight','Beginner - rehab plan',''] } };
 })();
 </script>
-<script src="../assets/money.js?v=c4a83229b3"></script>
-<script src="../assets/licence.pub.js?v=c4a83229b3"></script>
-<script src="../assets/licence.js?v=c4a83229b3"></script>
-<script src="../assets/engine.js?v=c4a83229b3"></script>
-<script src="../assets/ui.js?v=c4a83229b3"></script>
-<script src="../assets/views.js?v=c4a83229b3"></script>
-<script src="../assets/views2.js?v=c4a83229b3"></script>
-<script src="../assets/views3.js?v=c4a83229b3"></script>
-<script src="../assets/views4.js?v=c4a83229b3"></script>
-<script src="../assets/views5.js?v=c4a83229b3"></script>
-<script src="../assets/views6.js?v=c4a83229b3"></script>
-<script src="../assets/views7.js?v=c4a83229b3"></script>
-<script src="../assets/views8.js?v=c4a83229b3"></script>
-<script src="../assets/bind.js?v=c4a83229b3"></script>
-<script src="../assets/vendor/qrcode.min.js?v=c4a83229b3"></script>
-<script src="../assets/vendor/jsQR.js?v=c4a83229b3"></script>
-<script src="../assets/qr.js?v=c4a83229b3"></script>
+<script src="../assets/money.js?v=ce14e2d4e0"></script>
+<script src="../assets/licence.pub.js?v=ce14e2d4e0"></script>
+<script src="../assets/licence.js?v=ce14e2d4e0"></script>
+<script src="../assets/engine.js?v=ce14e2d4e0"></script>
+<script src="../assets/ui.js?v=ce14e2d4e0"></script>
+<script src="../assets/views.js?v=ce14e2d4e0"></script>
+<script src="../assets/views2.js?v=ce14e2d4e0"></script>
+<script src="../assets/views3.js?v=ce14e2d4e0"></script>
+<script src="../assets/views4.js?v=ce14e2d4e0"></script>
+<script src="../assets/views5.js?v=ce14e2d4e0"></script>
+<script src="../assets/views6.js?v=ce14e2d4e0"></script>
+<script src="../assets/views7.js?v=ce14e2d4e0"></script>
+<script src="../assets/views8.js?v=ce14e2d4e0"></script>
+<script src="../assets/bind.js?v=ce14e2d4e0"></script>
+<script src="../assets/vendor/qrcode.min.js?v=ce14e2d4e0"></script>
+<script src="../assets/vendor/jsQR.js?v=ce14e2d4e0"></script>
+<script src="../assets/qr.js?v=ce14e2d4e0"></script>
 <script>
 (function () {
   window.SEERA_BOOT();
