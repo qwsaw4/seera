@@ -131,8 +131,8 @@
             return `<tr>
               <td>${window.SEERA.person(m.name, m.phone, m.photo)}</td>
               <td class="num cell-muted">${esc(m.code || '')}</td>
-              <td class="mplan"><div class="cell-strong"><span class="mlbl">${esc(tr('e_col_plan'))}</span>${esc(E.planOf(m).name)}</div><div class="cell-muted num"><span class="mlbl">${esc(tr('s_plan_price'))}</span>${money(E.planOf(m).price)}</div></td>
-              <td class="num"><span class="mlbl">${esc(tr('e_col_end'))}</span>${esc(dt(m.end))}<div class="cell-muted">${left === 0 ? esc(tr('ends_today')) : `<span class="mlbl">${esc(left < 0 ? tr('late_days') : tr('d_left'))}</span>${esc(E.plural('day', Math.abs(left)))}`}</div></td>
+              <td class="mplan"><div class="cell-strong"><span class="mlbl">${esc(tr('e_col_plan'))}</span>${m.planId ? esc(E.planOf(m).name) : esc(tr('e_col_none'))}</div><div class="cell-muted num"><span class="mlbl">${esc(tr('s_plan_price'))}</span>${m.planId ? money(E.planOf(m).price) : esc(tr('e_col_none'))}</div></td>
+              <td class="num"><span class="mlbl">${esc(tr('e_col_end'))}</span>${m.end ? esc(dt(m.end)) : esc(tr('e_col_none'))}<div class="cell-muted">${!m.end ? '' : left === 0 ? esc(tr('ends_today')) : `<span class="mlbl">${esc(left < 0 ? tr('late_days') : tr('d_left'))}</span>${esc(E.plural('day', Math.abs(left)))}`}</div></td>
               <td>${window.SEERA.pill(s)}</td>
               <td class="num ${due ? (pastDue(m) ? 'neg cell-strong' : 'cell-strong') : 'cell-muted'}">${due ? `<span class="mlbl">${esc(tr('p_debt'))}</span>` + money(due) + (pastDue(m) ? '' : ` <span class="cell-muted" style="font-weight:600">${esc(tr('unpaid_rest'))}</span>`) : ''}</td>
               <td><div class="row-actions">

@@ -5,7 +5,7 @@
 (function () {
   const E = window.SeeraEngine;
   const { esc, toast } = E;
-  const T = (ar, en) => (E.IS_AR ? ar : en);
+  const T = (k) => E.tr(k);   /* every string here is a catalogue key, in all five locales */
 
   /* ---------------- text helpers ---------------- */
   const digits = (v) => String(v == null ? '' : v).replace(/[^\d]/g, '');
