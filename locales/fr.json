@@ -715,5 +715,6 @@
  "sample_start": "Effacer et commencer",
  "sample_cleared": "Données d’exemple effacées. Le programme est à vous.",
  "s_licence_bad_format": "La clé est incomplète - copiez-la entière depuis l’e-mail, sans retours à la ligne ni espaces",
- "ro_refused": "L’essai est terminé. Le programme est en lecture seule jusqu’à l’activation avec votre clé, dans les réglages - ou écrivez-nous."
+ "ro_refused": "L’essai est terminé. Le programme est en lecture seule jusqu’à l’activation avec votre clé, dans les réglages - ou écrivez-nous.",
+ "e_no_results_q_sub": "Rien ne correspond. Essayez une partie du nom, ou effacez la recherche."
 }

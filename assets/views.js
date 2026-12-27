@@ -108,6 +108,7 @@
         <div class="spacer"></div>
         ${V === 'gym' ? `<button class="btn" data-go="scan">${I.card}<span>${esc(tr('sc_scan'))}</span></button>` : ''}
         <button class="btn ghost" data-exportcsv="members">${I.download}<span>${esc(tr('exportCsv'))}</span></button>
+        <button class="btn ghost" data-importrecords>${I.download}<span>${esc(tr('imp_btn', 'استيراد من ملف'))}</span></button>
         <button class="btn" data-act="add">${I.plus}<span>${esc(tr('e_new'))} ${esc(ENT())}</span></button>
       </div>
       ${V === 'gym' ? `<div class="card" style="margin-bottom:14px"><div class="card-body" style="display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap">
@@ -150,7 +151,9 @@
             <span class="num">${st.page} / ${pages}</span>
             <button class="btn ghost sm" data-page="${st.page + 1}" ${st.page === pages ? 'disabled' : ''}>${esc(tr('next'))}</button>
           </div>`
-        : window.SEERA.emptyBox(tr('e_no_results'), tr('e_no_results_sub'), 'users')}
+        : (st.q
+          ? window.SEERA.emptyBox(`${tr('e_no_results')} «${st.q}»`, tr('e_no_results_q_sub'), 'users')
+          : window.SEERA.emptyBox(tr('e_no_results'), tr('e_no_results_sub'), 'users'))}
       </div>`;
   }
 

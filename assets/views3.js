@@ -21,6 +21,7 @@
       <div class="page-head"><div><h2 class="page-title">${esc(tr('i_title'))}</h2>
         <div class="page-sub">${list.length} ${esc(tr('i_title'))} · ${window.SEERA.lowStock().length} ${esc(tr('kpi_low'))}</div></div>
         <div class="spacer"></div><button class="btn ghost" data-exportcsv="items">${I.download}<span>${esc(tr('exportCsv'))}</span></button>
+        <button class="btn ghost" data-importrecords>${I.download}<span>${esc(tr('imp_btn', 'استيراد من ملف'))}</span></button>
         <button class="btn" data-item-add>${I.plus}<span>${esc(tr('i_add'))}</span></button></div>
       <div class="card">
         <div class="toolbar"><label class="search">${I.search}<input id="iq" value="${esc(st.itemQ)}" placeholder="${esc(tr('i_scan_hint'))}" /></label></div>
@@ -31,7 +32,9 @@
             ${E.AUTH.seesMoney() ? `<td class="num cell-muted i-profit"><span class="mlbl">${esc(tr('i_profit'))}</span> ${money(i.price - (i.cost || 0))}</td>` : ''}
             <td class="i-act"><div class="row-actions"><button class="btn ghost sm mini" data-item-edit="${i.id}">${I.edit}</button>
               <button class="btn ghost sm mini danger" data-item-del="${i.id}">${I.trash}</button></div></td></tr>`).join('')}
-          </tbody></table></div>` : window.SEERA.emptyBox(tr('noData'), tr('add_first'), 'box')}
+          </tbody></table></div>` : (st.itemQ
+            ? window.SEERA.emptyBox(`${tr('e_no_results')} «${st.itemQ}»`, tr('e_no_results_q_sub'), 'box')
+            : window.SEERA.emptyBox(tr('noData'), tr('add_first'), 'box'))}
       </div>`;
   }
   function itemModal(id) {
@@ -334,7 +337,7 @@
           <button class="btn sm" data-user-add>${I.plus}<span>${esc(tr('s_add_user'))}</span></button></div>`)}
       ${window.SEERA.card(tr('s_data'), tr('s_backup_hint'), `<div class="row-wrap">
         <button class="btn ghost" data-export>${I.download}<span>${esc(tr('s_backup'))}</span></button>
-        <button class="btn ghost" data-import>${I.upload}<span>${esc(tr('s_restore'))}</span></button>
+        <button class="btn ghost" data-importrecords>${I.upload}<span>${esc(tr('s_restore'))}</span></button>
         <button class="btn ghost" data-undo-import>${I.clock}<span>${esc(tr('s_undo'))}</span></button>
         <input type="file" id="impFile" accept="application/json" hidden />
         <span class="cell-muted" style="font-size:12.5px">${esc(tr('s_restore_hint'))}</span>
