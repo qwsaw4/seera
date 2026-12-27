@@ -89,3 +89,6 @@ The onboarding "Review your new profile" screen would not let Continue through. 
   plan deletion blocked while members use it, local-date parsing so day counts never drift,
   hamza-insensitive search, month labels instead of raw 2026-12, renewal shows the new end date and balance.
 - Delivery kit added: what a buyer gets, customisation checklist, setup guide, training sheet, handover messages.
+- Neutral demo pages finished (27 Dec, night): header bar on both reads "صفحة مثال من سيرة — الاسم والأسعار أمثلة، وبتتبدّل بأسعارك وصورك",
+  each tagline closes with "دي صفحة مثال عملناها", gym badge shortened to "الأشهر" so nothing clips at phone width.
+  Live at /sites/demo-market/ (14,965 B) and /sites/demo-gym/ (8,449 B), 200 on Vercel and Pages. No /sites/ index, both noindex.
