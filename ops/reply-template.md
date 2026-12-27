@@ -42,7 +42,7 @@ Then stop. No discount, no instalments, no "هشوفلك". If he still says the 
 > يعني التابليت أو الموبايل بيقعد على الاستقبال، والكاشير بتسجل عليه، وانت بتدخل بحسابك على نفس الجهاز. ولو عايز نسخة عندك، بتصدّر وتستورد.
 
 **"بيشتغل من غير نت؟"**
-> محتاج نت عشان يفتح أول مرة، وبعد كده بياناتك على جهازك مش على سيرفر حد تاني.
+> محتاج نت أول مرة بس عشان تفتحه وتثبته. بعد كده بيفتح من غير نت، والبيانات على جهازه مش على سيرفر حد تاني.
 
 **"بيوصل الإيصال واتساب؟"**
 > لأ، الإيصال بيطبع من الجهاز. الواتساب بنكلمك عليه إحنا، مش البرنامج.
@@ -69,6 +69,6 @@ Stop. Do not invent payment details. Report to main at once with: name, business
 
 Those 49 messages went out before the copy was corrected. One of them (B3yond, Oman) said the system runs "without internet", which is not true today. If anyone from that batch writes back, the first line fixes the claim before anything else, in plain words, once, with no paragraph of apology:
 
-> قبل أي حاجة: في رسالتي القديمة كتبت إن البرنامج شغال من غير نت. مش دقيق. البرنامج محتاج نت عشان يفتح أول مرة، وبعد كده بياناتك على جهازك مش على سيرفر حد تاني.
+> قبل أي حاجة: في رسالتي القديمة كتبت إن البرنامج شغال من غير نت. التصحيح: محتاج نت أول مرة بس عشان تفتحه وتثبته، وبعد كده بيفتح من غير نت وبياناتك على جهازك مش على سيرفر حد تاني.
 
 Then answer his actual question from A–G. Never email that list again.
