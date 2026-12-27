@@ -372,7 +372,7 @@
       (d.items || []).forEach((i) => rows.push([i.name, i.code || '', i.cost || 0, i.price, i.stock]));
     } else if (kind === 'invoices') {
       rows = [[tr('i_invoice'), tr('date'), tr('i_customer'), tr('method'), tr('total')]];
-      (d.invoices || []).forEach((i) => rows.push([i.no, i.date, i.customer || '', tr('m_' + (i.method || 'cash')), i.total]));
+      (d.invoices || []).forEach((i) => rows.push([i.no, i.date, i.customer || '', E.methodName(i.method || 'cash'), i.total]));
     } else if (kind === 'attendance') {
       rows = [[tr('date'), tr('time'), tr('name'), tr('phone')]];
       d.attendance.slice().sort((a, b) => (a.date < b.date ? 1 : -1)).forEach((a) => { const m = d.members.find((x) => x.id === a.memberId); rows.push([a.date, a.time, m ? m.name : '', m ? m.phone : '']); });

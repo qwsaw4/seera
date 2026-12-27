@@ -209,7 +209,7 @@
     const T2 = T();
     const st = S();
     let rows = db.payments.slice().sort((a, b) => new Date(b.date) - new Date(a.date));
-    if (st.payMethod !== 'all') rows = rows.filter((p) => p.method === st.payMethod);
+    if (st.payMethod !== 'all') rows = rows.filter((p) => E.methodKeyOf(p) === st.payMethod);
     const total = rows.reduce((s, p) => s + p.amount, 0);
     const thisMonth = rows.filter((p) => new Date(p.date) >= E.monthStart(today())).reduce((s, p) => s + p.amount, 0);
     return `
@@ -226,7 +226,7 @@
           <td class="num">${esc(dtFull(p.date))}</td>
           <td><div class="person"><div class="avatar">${esc(initials(m ? m.name : '?'))}</div><div class="cell-strong">${esc(m ? m.name : 'Deleted')}</div></div></td>
           <td class="cell-muted">${esc(p.kind || 'Payment')}</td>
-          <td><span class="pill neutral">${esc(p.method)}</span></td>
+          <td><span class="pill neutral">${esc(E.methodName(p.method || 'cash'))}</span></td>
           <td class="cell-strong num">${money(p.amount)}</td>
           <td><div class="row-actions"><button class="btn ghost sm mini" data-print="${p.id}" aria-label="Receipt">${I.print}</button></div></td></tr>`; }).join('')}</tbody></table></div>`
         : emptyBox('No payments', 'Every payment is logged here automatically.')}
@@ -246,7 +246,7 @@
           <div class="row"><span>Date</span><span class="num">${esc(dtFull(p.date))}</span></div>
           <div class="row"><span>${esc(T().entity)}</span><span>${esc(m ? m.name : '—')}</span></div>
           <div class="row"><span>Description</span><span>${esc(p.kind || 'Payment')}</span></div>
-          <div class="row"><span>Payment method</span><span>${esc(p.method)}</span></div>
+          <div class="row"><span>Payment method</span><span>${esc(E.methodName(p.method || 'cash'))}</span></div>
           <hr/>
           <div class="row total"><span>Total</span><span class="num">${money(p.amount)}</span></div>
           <div class="barcode"></div>

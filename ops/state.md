@@ -156,3 +156,35 @@ off the right is caught as "WIDTH 668px (expected 728/780/1456/1560)". A crop is
 
 Next deliberate step: clear the orphans, checking each against the other pages (portfolio, film,
 sites, ops notes) before deleting, then drop --allow-orphans.
+
+## The drawer, 27 Dec ~07:30 (branch batch-27dec) - first thing to deploy
+Symptom: a sale taken after the shift opened never reached كاش اليوم or المتوقع في الدرج, and the
+by-method card showed two cash rows. Cause: shiftTotals bucketed rows by the raw method text.
+The seed writes the words (كاش, فودافون كاش) and the forms write the key (cash, wallet), so the
+same money landed in two buckets and the cash line took the first match - which, in the gym, was
+فودافون كاش: كاش اليوم showed 560 while the real cash in that shift was 800. Not an under-count,
+a wrong number, and it was snapshotted at close, so a closed row could tell a shopkeeper his
+cashier was 30 over on a day he was exact.
+
+Fix, read-side only, no stored field changed: bucket with methodKeyOf(p) and read by.cash.
+Nothing in the database moves; closed shifts keep the snapshot they were closed with, deliberately,
+because a corrected past cannot be told apart from an edited one.
+
+Sweep for every other raw .method read (by search, not memory):
+- engine.js shiftTotals - the bug, fixed.
+- views3.js invoice CSV export - tr('m_' + i.method) built tr('m_كاش') for seeded invoices and
+  printed a key into the exported file. Fixed to E.methodName.
+- the English build, assets/en/views.js - the method filter compared p.method === key, so seeded
+  rows never matched the chips, and two places printed the raw value. Fixed (3 lines).
+- views.js E.log('pay', ... p.method) - the audit line keeps the raw text. Cosmetic, left alone.
+- everything else already resolves: the month report and its by-method breakdown (methodKeyOf), the
+  payments list, invoice view, receipt, the today KPI (methodName / methodKeyOf).
+
+Regression check: tools/drawer-check.mjs. Store - open a shift, sell one item for cash, reload,
+assert cash and expected move by the sale and that there is one cash row. Gym - open a shift, take
+one cash payment and one Vodafone payment, reload, assert cash moved by the cash payment only, one
+cash row and a separate Vodafone row, expected equals opening plus cash, and then close the shift
+and assert the snapshot records that same expected with a zero difference.
+Proof it discriminates: on the frozen live build both cases FAIL (store cash 260 -> 260 with two
+cash rows; gym cash 560 - the Vodafone total - with two cash rows). On the branch build both PASS
+(store 260 -> 290; gym 800 -> 900, expected 1,900, snapshot expected 1,900 diff 0).

@@ -170,7 +170,7 @@
             ${recent.map((p) => { const m = db.members.find((x) => x.id === p.memberId); return `
               <div class="today-row">
                 <div class="avatar">${esc(initials(m ? m.name : '?'))}</div>
-                <div style="flex:1;min-width:0"><div class="cell-strong">${esc(m ? m.name : 'Deleted')}</div><div class="cell-muted">${esc(p.kind || 'Payment')} · ${esc(p.method)}</div></div>
+                <div style="flex:1;min-width:0"><div class="cell-strong">${esc(m ? m.name : 'Deleted')}</div><div class="cell-muted">${esc(p.kind || 'Payment')} · ${esc(E.methodName(p.method || 'cash'))}</div></div>
                 <div style="text-align:end"><div class="cell-strong num">${money(p.amount)}</div><div class="cell-muted num">${esc(dt(p.date))}</div></div>
               </div>`; }).join('') || emptyBox('No payments yet', 'The first payment will show here.')}
           </div>

@@ -732,10 +732,12 @@
     };
     const pays = db.payments.filter((p) => !p.void && afterOpen(p) && (p.by ? p.by === sh.userId : true))
       .concat((db.invoices || []).filter((i) => afterOpen(i)).map((i) => ({ amount: i.total, method: i.method, methodKey: i.method })));
+    /* one bucket per method, whatever the row stored: a sale saved with the key "cash" and a seeded
+       row saved as "كاش" are the same money. Bucketing by the raw text put them in two rows and the
+       drawer counted only the first, so every sale made in the app went missing from the till. */
     const by = {};
-    pays.forEach((p) => { const k = String(p.method || '—'); by[k] = (by[k] || 0) + (Number(p.amount) || 0); });
-    const cashKey = Object.keys(by).find((k) => /كاش|cash/i.test(k));
-    const cash = cashKey ? by[cashKey] : 0;
+    pays.forEach((p) => { const k = methodKeyOf(p); by[k] = (by[k] || 0) + (Number(p.amount) || 0); });
+    const cash = by.cash || 0;
     const all = pays.reduce((a, p) => a + (Number(p.amount) || 0), 0);
     const open = Number(sh.open) || 0, paidIn = Number(sh.paidIn) || 0, paidOut = Number(sh.paidOut) || 0;
     const expected = open + cash + paidIn - paidOut;
