@@ -188,3 +188,14 @@ and assert the snapshot records that same expected with a zero difference.
 Proof it discriminates: on the frozen live build both cases FAIL (store cash 260 -> 260 with two
 cash rows; gym cash 560 - the Vodafone total - with two cash rows). On the branch build both PASS
 (store 260 -> 290; gym 800 -> 900, expected 1,900, snapshot expected 1,900 diff 0).
+
+## Deploy checklist for the batch (first thing when the quota resets)
+1. Deploy from branch batch-27dec, then run drawer-check against the LIVE host, not a folder:
+   node tools/drawer-check.mjs - it must pass all three cases there, or the drawer fix is not out.
+2. Store items went from a table to cards, so its picture moved too: store-items-v3.png is shot on
+   the branch build and the store page already points at it. Check it on the live host in the same
+   pass, the way main checks the pages himself.
+3. Then node tools/keyscan.mjs against the live host (no raw key on any screen), and
+   python3 tools/buy-images.py to confirm the pictures on the buy pages.
+4. Only after those: the worker (network-first navigation, stamp-keyed cache) is already in the
+   same batch, so it ships with this deploy - reload a warm profile and confirm the new build.
