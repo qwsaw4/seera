@@ -19,7 +19,9 @@ This is the thing behind that sentence.
   same string, and that string curled 200. `qr.jpg` is the same code as JPEG for Dubizzle,
   which refuses PNG uploads.
 - Card: `menu/mazaj/card.png` / `card.jpg` (1200x1200), `card.pdf` (100x100mm, vector) and
-  `card.svg` (vector source), all «امسح وشوف المنيو». Drawn in the identity palette settled on
+  `card.svg` (vector source), all «امسح وشوف المنيو». The code's ink measures 42.25mm on the
+  100mm card (the floor is 42mm), and the shipped card still decodes when the whole card is
+  shrunk to 300px wide, so there is margin under the floor, not on it. Drawn in the identity palette settled on
   27 Dec 21:47: ink #1C1A17 type, cream #f5ecde ground, terracotta #BE552E for every layout
   accent (headline, step numerals, rules). Gold #E9A13B belongs to the cup mark only and never
   appears in layout. The QR is `qr.svg`, a vector
