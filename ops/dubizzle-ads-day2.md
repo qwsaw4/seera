@@ -87,3 +87,11 @@ QR — fails at 120px. The headline says «منيو مطعم أو كافيه», 
 
 ## QR card — second fix (27 Dec 22:29)
 Headline becomes «منيو إلكتروني بكود QR», print-menu wording moves to the subline, and the price line reads «450 ج.م للصفحة» rather than a bare 450 — otherwise the QR ad and the print menu ad both say 450 in the same gold in the same place and read as one offer repeated. Per-page pill stays but is no longer load-bearing.
+
+## QR cover FINAL (28 Dec 01:19) — supersedes all earlier QR covers
+/downloads/cover-450-qr-menu-e32c8a51.jpg — headline «منيو إلكتروني بكود QR», price «450 ج.م للصفحة», passes at 120 and 400.
+Mark do-not-use: cover-450-qr-menu-be6cdd6b.jpg and cover-450-qr-menu-231e83df.jpg.
+Handover line for this ad: the code is sized for scanning off a screen at reading distance, not for print. The printed table card is the one that scans on a table. Do not offer to print this cover.
+
+## Prices settled (28 Dec 01:18)
+ورق مراسلات ومظروف 550 ج.م · شهادة أو درع 450 ج.م — files only, 48h, client prints it himself, so the price is the design and does not move with paper.
