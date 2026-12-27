@@ -429,9 +429,11 @@
     if (VERT === 'gym' && members.length) {
       const methods = S.methods || ['cash'];
       const mix = [0, 0, 0, 1, 0, 0, 2];   /* mostly monthly, some quarterly, the odd six-month */
-      for (let d = 120; d >= 0; d--) {
+      /* a year behind the four busy months, thinner but present, so the twelve-month chart has twelve
+         months - the same shape the shop's year has */
+      for (let d = 365; d >= 0; d--) {
         const date = addDays(t, -d);
-        const load = date.getDay() === 5 ? 1 : 2;   /* Friday is the light day */
+        const load = d > 120 ? (date.getDay() === 5 ? 0 : 1) : (date.getDay() === 5 ? 1 : 2);   /* Friday is the light day */
         for (let k = 0; k < load; k++) {
           const m = members[(d * 5 + k * 11) % members.length];
           const plan = plans[mix[(d + k) % mix.length]] || plans[0];
@@ -464,9 +466,11 @@
     if (items.length) {
       /* a shop that has been open since morning: 10-18 tickets a day, spread over the hours,
          and today only up to the hour it is now, so the day reads like a working day */
-      for (let d2 = 60; d2 >= 0; d2--) {
+      /* a shop that has traded all year, not one that opened in September: dense for the last two
+         months, thinner but present behind them, so the twelve-month chart has twelve months */
+      for (let d2 = 365; d2 >= 0; d2--) {
         const date = addDays(t, -d2);
-        const n = 10 + ((d2 * 3) % 9);
+        const n = d2 > 60 ? 3 + ((d2 * 3) % 4) : 10 + ((d2 * 3) % 9);
         for (let k = 0; k < n; k++) {
           const lines = [];
           const count = 1 + ((d2 + k) % 3);
@@ -478,6 +482,9 @@
           }
           const sub = lines.reduce((a, l) => a + l.price * l.qty, 0);
           const hour = d2 === 0 ? 9 + (k % 10) : 9 + (k % 12);
+          /* today up to this hour: a morning's worth, so the fourteen-day chart does not fall off a
+             cliff on the day the buyer is looking at */
+          if (d2 === 0 && k >= Math.max(4, Math.round(n * Math.min(1, (now.getHours() - 8) / 11)))) continue;
           /* nothing seeded is dated in the future: a ticket stamped 18:03 at ten in the morning sat
              in a shift that had just opened and told the owner his drawer held money he never took */
           if (d2 === 0 && (hour > now.getHours() || (hour === now.getHours() && (k * 7 % 60) > now.getMinutes()))) continue;
@@ -929,13 +936,41 @@
   const SESSION_KEY = 'seera:session:' + KIND;
   /* a buyer's first move in the demo is a sale, and a sale with no shift beside it lands in a drawer
      he cannot see. The demo arrives with the drawer already open and a float in it. */
+  /* a profile emptied before this build existed carries the wreckage forever, because the seed only
+     runs when nothing is stored. Entering the demo puts the sample business back, so nobody - buyer,
+     us, or a colleague who walked the demo on the same machine - lands on an empty shop. */
+  function demoReseed() {
+    try {
+      const d = db;
+      const has = d && ((d.members || []).length || (d.items || []).length || (d.invoices || []).length);
+      if (d && d.settings && d.settings.sample && has) return false;
+      const fresh = safeSeed();
+      fresh.settings = Object.assign({}, fresh.settings, {
+        name: (d && d.settings && d.settings.name) || fresh.settings.name,
+        theme: (d && d.settings && d.settings.theme) || fresh.settings.theme,
+        cur: (d && d.settings && d.settings.cur) || fresh.settings.cur
+      });
+      fresh.users = (d && d.users) || fresh.users;
+      db = fresh;
+      db.settings.demo = true;
+      save();
+      return true;
+    } catch (e) { return false; }
+  }
+
   function demoFloat(u) {
     try {
       if (!db.settings || !db.settings.demo) return;
       const day = iso(new Date());
       const open = (db.shifts || []).find((x) => x.date === day && !x.closedAt);
       if (open) return;
-      shiftCreate(500, u || { id: 'demo', name: 'demo' });
+      const r = shiftCreate(500, u || { id: 'demo', name: 'demo' });
+      /* the demo's own sales are seeded from 09:00. A drawer opened at 10:58 sits beside them, and
+         the dashboard and the shift then disagree about the buyer's own day. */
+      try {
+        const sh = (r && r.shift) || (db.shifts || []).filter((x) => x.date === day).slice(-1)[0];
+        if (sh && !sh.closedAt) { const t0 = new Date(); t0.setHours(8, 0, 0, 0); sh.openedAt = t0.toISOString(); sh.ts = t0.getTime(); save(); }
+      } catch (e) {}
     } catch (e) {}
   }
 
@@ -987,6 +1022,7 @@
       if (!u) u = await AUTH.addUser(NAME, 'demo-' + Math.random().toString(36).slice(2, 12), 'admin');
       sessionStorage.setItem(SESSION_KEY, JSON.stringify({ id: u.id, at: Date.now() }));
       db.settings.demo = true; save();
+      demoReseed();
       demoFloat(u);
       return u;
     },
@@ -1000,6 +1036,7 @@
       if (!u) u = await AUTH.addUser(NAME, 'demo-' + Math.random().toString(36).slice(2, 12), 'staff');
       sessionStorage.setItem(SESSION_KEY, JSON.stringify({ id: u.id, at: Date.now() }));
       db.settings.demo = true; save();
+      demoReseed();
       demoFloat(u);
       return u;
     },
