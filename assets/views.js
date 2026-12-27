@@ -460,7 +460,7 @@
   /* a refusal the person can see where they are looking: the message under the field it is about,
      the field marked, and its text selected so the retype replaces the wrong number */
   function refuse(el, errId, msg) {
-    toast(msg, true);
+    /* the message lives under the field it is about; a second copy in the corner is noise */
     if (el) {
       el.classList.add('bad');
       try { el.focus(); el.select(); } catch (e) {}
