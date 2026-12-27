@@ -30,6 +30,15 @@ This is the thing behind that sentence.
   conditions a customer produces. Hand this table to delivery for the handover note - a client who
   knows the card has to fill about a third of the phone's frame gets a scan; one who does not
   blames the card.
+- Print file: `menu/mazaj/card-cmyk.pdf`, 100x100mm, one page, all colour as DeviceCMYK with no
+  RGB operator left in the content stream (checked: 50 operators converted, 0 remaining). Blacks
+  are K-only so nothing fringes on a small press: the code is K100, the ink type K90, the body
+  K76, the muted grey K60. The warm colours are builds measured through FOGRA39L rather than a
+  straight conversion: terracotta #BE552E = C4.7 M74.1 Y90.6 K23.5, cream #f5ecde = C5.9 M7.1
+  Y15.3 K0, rule #ded2bd = C16.5 M16.9 Y28.6 K0. A straight conversion turns the ink into
+  C71 M70 Y58 K98 - rich black on all four plates, which is exactly what smears a QR edge.
+  The code still decodes from a 200dpi raster of the CMYK file. The RGB `card.pdf` and the
+  `card.svg` stay in the pack alongside it; the CMYK file is the one that goes to a printer.
   Method note: two artefacts tested through one harness with a stated difference is what a
   measurement looks like. Testing only the new thing and calling the number good proves nothing. Drawn in the identity palette settled on
   27 Dec 21:47: ink #1C1A17 type, cream #f5ecde ground, terracotta #BE552E for every layout
