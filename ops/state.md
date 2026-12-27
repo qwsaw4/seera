@@ -137,3 +137,22 @@ Store items on a phone: the table squeezed the item name into three lines and wr
 across two. Now a card per item - name as the headline, code under it, then سعر الشراء، سعر البيع،
 الكمية، الربح in two columns with their words, actions on the card. Proven on a locally served copy
 (ops/store-items-phone.png), 390 wide, no horizontal overflow.
+
+## tools/buy-images.py - the check the sales agent needed (branch batch-27dec)
+A 200 and a real byte count prove nothing: the six filenames that were verified this morning were
+orphans, and the page shows different files. This tool reads the image srcs out of the three buy
+pages, opens each file, and prints its true pixel size, byte size and the ink on its left and right
+edge. It fails when a referenced image is missing, under 20 KB, unreadable, or not one of the widths
+a phone screenshot can be (728, 780, 1456, 1560 - 364 or 390 CSS at 2x or 4x), and it names every
+file in buy/img that no page references.
+
+Run on the repo now: 18 referenced images, all pass, 41 orphans named (clinic-receipt.png beside
+clinic-receipt-v2.png, store-shift.png beside store-shift-v2.png, the drawer shots, the cashier
+shots, and so on). The deploy gate runs it with --allow-orphans until those files are cleared, so
+the build is not blocked but the names are in the log every time.
+
+Self-test that it finds rather than confirms: a copy of clinic-appointments-v3.png with 60 px cut
+off the right is caught as "WIDTH 668px (expected 728/780/1456/1560)". A crop is now a number.
+
+Next deliberate step: clear the orphans, checking each against the other pages (portfolio, film,
+sites, ops notes) before deleting, then drop --allow-orphans.
