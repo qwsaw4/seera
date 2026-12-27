@@ -18,7 +18,7 @@ Anything else is a guess dressed as data.
 Interest, high. He is already imagining using it. Answer inside fifteen minutes: the demo link with the exact screen his question is about, one sentence, then one question back ("أوريك الشاشة على تليفونك في مكالمة ١٠ دقايق؟"). Never a brochure.
 
 **2. Price pushback.** "غالي" "كام؟" "فيه خصم؟" "وأنا ليه أدفع ٢٥٠٠ مرة واحدة؟"
-Interest with an objection, not a no. The answer is the comparison, not a discount: 200 a month elsewhere is 2,400 a year and you pay it again every year; ours is 2,500 once and the data is on your machine. If money is the real problem he says so, and then we talk about two payments — that is the only place a discount ever comes up, and it is the owner's call, not mine.
+Interest with an objection, not a no. The answer is the comparison, not a discount: 200 a month elsewhere is 2,400 a year and you pay it again every year; ours is 2,500 once and the data is on your machine. No discount exists. Not a smaller number, not instalments, not "هشوفلك". The price is the owner's and it does not move; if he says money is the wall even after the comparison, his exact words go to main and the answer today is no.
 
 **3. "ابعتلي تفاصيل" / "ممكن نعرف أكتر".**
 Weak interest. He is being polite and has not decided to spend attention. Answer with the page and one question, and treat silence afterwards as a no. Do not send a PDF he did not ask for.
