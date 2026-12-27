@@ -512,10 +512,12 @@
   const CATS = ['rent', 'salary', 'util', 'tools', 'maint', 'marketing', 'other'];
   function viewExpenses() {
     const d = db(), st = S();
-    let rows = (d.expenses || []).slice().sort((a, b) => new Date(b.date) - new Date(a.date));
-    if (st.cat !== 'all') rows = rows.filter((x) => x.category === st.cat);
+    /* this screen is the month: the header, the count card and the rows are one set of rows.
+       a previous month's rent belongs to that month, not to this list. */
     const ms = E.monthStart(today()), me = E.monthEnd(today());
-    const monthTotal = E.expensesBetween(ms, me);
+    let rows = (d.expenses || []).filter((x) => x.date >= iso(ms) && x.date <= iso(me)).slice().sort((a, b) => new Date(b.date) - new Date(a.date));
+    if (st.cat !== 'all') rows = rows.filter((x) => x.category === st.cat);
+    const monthTotal = rows.reduce((s, x) => s + x.amount, 0);
     const byCat = CATS.map((c) => ({ k: c, v: rows.filter((x) => x.category === c).reduce((s, x) => s + x.amount, 0) })).filter((x) => x.v);
     return `
       <div class="page-head"><div><h2 class="page-title">${esc(tr('x_title'))}</h2>
@@ -525,7 +527,7 @@
         <button class="btn" data-exp-add>${I.plus}<span>${esc(tr('x_add'))}</span></button></div>
       <div class="kpis k2">
         ${window.SEERA.kpi(tr('x_total'), money(monthTotal), tr('x_month'), 'flat', 'wallet')}
-        ${window.SEERA.kpi(tr('x_count'), String(rows.filter((x) => String(x.date).slice(0, 7) === iso(ms).slice(0, 7)).length), tr('x_entries'), 'flat', 'receipt')}
+        ${window.SEERA.kpi(tr('x_count'), String(rows.length), tr('x_entries'), 'flat', 'receipt')}
       </div>
       <div class="card">
         <div class="toolbar"><div class="segmented">${['all'].concat(CATS).map((c) => `<button data-cat="${c}" class="${st.cat === c ? 'on' : ''}">${esc(c === 'all' ? tr('all') : tr('x_cat_' + c))}</button>`).join('')}</div></div>
