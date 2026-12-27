@@ -104,7 +104,9 @@
     return `
       <div class="page-head">
         <div><h2 class="page-title">${esc(ENT())}</h2>
-          <div class="page-sub">${esc(E.plural(ENTK, rows.length))} · ${esc(tr('status_expiring'))}: ${esc(E.plural(ENTK, E.expiringCount()))} · ${esc(lateWord(db().members.filter(pastDue).length))} · ${esc(tr('unpaid_rest'))}: ${esc(E.plural(ENTK, db().members.filter((m) => E.dueOf(m.id) > 0 && !pastDue(m)).length))}</div></div>
+          <div class="page-sub">${st.q && !rows.length
+            ? esc(`${tr('e_no_results')} «${st.q}»`) + ' · ' + esc(E.plural(ENTK, db().members.length)) + ' ' + esc(tr('in_all'))
+            : esc(E.plural(ENTK, rows.length)) + ' · ' + esc(tr('status_expiring')) + ': ' + esc(E.plural(ENTK, E.expiringCount())) + ' · ' + esc(lateWord(db().members.filter(pastDue).length)) + ' · ' + esc(tr('unpaid_rest')) + ': ' + esc(E.plural(ENTK, db().members.filter((m) => E.dueOf(m.id) > 0 && !pastDue(m)).length))}</div></div>
         <div class="spacer"></div>
         ${V === 'gym' ? `<button class="btn" data-go="scan">${I.card}<span>${esc(tr('sc_scan'))}</span></button>` : ''}
         <button class="btn ghost" data-exportcsv="members">${I.download}<span>${esc(tr('exportCsv'))}</span></button>

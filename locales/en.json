@@ -715,5 +715,6 @@
  "sample_start": "Clear it and start mine",
  "sample_cleared": "Sample data cleared. The program is yours now.",
  "s_licence_bad_format": "The key is incomplete - copy the whole key from the email, with no line breaks or spaces",
- "ro_refused": "The trial has ended. The program is read-only until you activate it with your licence key, in Settings - or contact us and we will send one."
+ "ro_refused": "The trial has ended. The program is read-only until you activate it with your licence key, in Settings - or contact us and we will send one.",
+ "in_all": "in the whole list"
 }

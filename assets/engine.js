@@ -913,7 +913,9 @@
      The app is local-first, so this is a real sign-in and a real role scope inside the app,
      not server-side security: whoever owns the machine and the browser profile owns the data.
      Passwords are stored as PBKDF2-SHA256 hashes with a per-user salt, never in clear. */
-  const SESSION_KEY = 'seera:session';
+  /* one session per trade: a buyer who opens two demos in the same tab must not be logged out of
+     the first one by the second, and sessionStorage is shared by every page on the origin */
+  const SESSION_KEY = 'seera:session:' + KIND;
   const AUTH = {
     users: () => (db && db.users) || [],
     hasAdmin: () => AUTH.users().some((u) => u.role === 'admin'),
