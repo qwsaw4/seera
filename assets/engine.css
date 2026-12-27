@@ -231,7 +231,7 @@ tbody tr:hover{background:var(--surface-2)}
 @keyframes shimmer{from{background-position:100% 0}to{background-position:0 0}}
 
 /* receipt */
-.receipt{width:340px;margin:0 auto;font-family:'Cairo',monospace}
+.receipt{width:340px;max-width:100%;margin:0 auto;font-family:'Cairo',monospace}
 .receipt h4{margin:0 0 2px;font-size:16px;text-align:center}
 .receipt .muted{text-align:center;color:var(--muted);font-size:11.5px}
 .receipt hr{border:0;border-top:1px dashed var(--border);margin:12px 0}
