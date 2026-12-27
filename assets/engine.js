@@ -153,7 +153,9 @@
   };
   /* ---- licence: 14 days full, then read-only; backup, restore and export stay free in every state ---- */
   const LIC = { state: 'unknown', left: 0, biz: '', reason: '' };
-  const licenceCfg = () => { try { return (db().settings || {}).licence || {}; } catch (e) { return {}; } };
+  /* db is the data object, not a function: calling it threw, the catch swallowed it, and the licence
+     key was never read - so no key ever activated anything. */
+  const licenceCfg = () => { try { return (db.settings || {}).licence || {}; } catch (e) { return {}; } };
   function firstRun() {
     let t = null;
     try { t = localStorage.getItem('seera:firstrun:' + KIND); } catch (e) {}
