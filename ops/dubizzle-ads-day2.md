@@ -84,3 +84,6 @@ Downscaled both covers to 120px (Dubizzle grid) and 400px (list) and judged at t
 FLYER — passes. «تصميم فلاير» reads at 120px, the yellow 450 is unmistakable at both sizes, and at 400px the subline, both pills and the sample all read. Weaker than the logo card but legible and obvious. Approved for 09:30.
 
 QR — fails at 120px. The headline says «منيو مطعم أو كافيه», which is the print-menu message; the electronic part is only in the small right-hand label and the pills, which are a smudge at 120px. In the grid it reads as a duplicate of the print menu ad at the same 450. Fix: headline becomes «منيو إلكتروني بكود QR», print-menu wording moves to the subline. The QR square and phone mockup already work. Do not post the QR ad until the headline changes.
+
+## QR card — second fix (27 Dec 22:29)
+Headline becomes «منيو إلكتروني بكود QR», print-menu wording moves to the subline, and the price line reads «450 ج.م للصفحة» rather than a bare 450 — otherwise the QR ad and the print menu ad both say 450 in the same gold in the same place and read as one offer repeated. Per-page pill stays but is no longer load-bearing.
