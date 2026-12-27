@@ -66,3 +66,11 @@ Then take it down the same day and log it. No defence of the practice, no second
 | Gyms, clubs, fitness | https://seera-deploy.vercel.app/sites/gabal-gym/ |
 | Clinics, dental, labs, hospitals | https://seera-deploy.vercel.app/portfolio/ |
 | Restaurants and cafes | none yet - the offer and the ask carry the message |
+
+## List hygiene (27 Dec, 04:20)
+
+`ops/check_mx.py` checks every `To:` in a batch file against its domain's mail records. Run it before a batch is approved: `python3 ops/check_mx.py ops/email-batch-*.md`. A domain with no MX, a null MX (`0 .`) or NXDOMAIN cannot receive mail, so the address is dropped, not guessed around.
+
+- Clinic batch: 6 of 20 were dead (dentalcareegypt.com, changemeclinic.net, dentika.com, confidentsmiledc.com, mousadental.com, bassemelfah.com). Replaced with six live clinics.
+- eg-1..6: 16 of 134 dead (souqtanta, 7daygym, eltarshouby-eg, hamzapharmacyeg, one.pharmacy, aswaqelsantawy, hypermakka, setelkol, elobourhospital, mukhaeg, fdentalcenter, dariaeg, bioegyptgroup, tgpprint, zamzam.eg, grandforcefit). Not yet replaced: those files still sell the 500 EGP one-page site, which is not what the buyer pages sell.
+- Master file ceiling: 236 rows = 134 already in batches, 68 role inboxes untouched (53 of them deliverable), 14 consumer domains (rule: never), 13 named people (rule: never), 7 already emailed.
