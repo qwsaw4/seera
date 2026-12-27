@@ -492,7 +492,7 @@
     return `
       <div class="kpis">
         ${kpi(tr('kpi_sales'), money0(rev), `${E.plural('invoice', inv.filter((i) => i.date.slice(0, 7) === iso(ms).slice(0, 7)).length)}`, 'up', 'cash')}
-        ${kpi(tr('i_sales_today'), money0(todayTotal), `${todayInv.length} ${tr('i_invoice')}`, 'flat', 'receipt')}
+        ${kpi(tr('i_sales_today'), money0(todayTotal), E.plural('invoice', todayInv.length), 'flat', 'receipt')}
         ${kpi(tr('kpi_expenses'), money0(exp), '', 'flat', 'wallet')}
         ${(() => { const dlt = E.deltaPct(rev, revOf(new Date(ms.getFullYear(), ms.getMonth() - 1, 1), new Date(ms.getFullYear(), ms.getMonth() - 1, t.getDate())));
           return kpi(tr('kpi_net'), money0(net), `${E.pct(dlt)} ${tr('vs_prev')}`, net >= 0 ? 'up' : 'down', 'chart'); })()}
@@ -504,7 +504,7 @@
       </div>
       <div class="grid-3">
         ${card(tr('s_mix_by_item'), tr('s_mix_by_item_sub'), `<div id="chartMix"></div><div class="legend wrap" id="mixLegend"></div>`)}
-        ${card(tr('chart_peak'), 'المبيعات بالساعة', `<div id="chartPeak"></div>`)}
+        ${card(tr('chart_peak'), tr('chart_peak_sub'), `<div id="chartPeak"></div>`)}
         ${card(tr('chart_exp'), tr('chart_exp_sub'), `<div id="chartExp"></div>`)}
       </div>
       <div class="grid-2">

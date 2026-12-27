@@ -955,7 +955,11 @@
     },
     /* one-click demo session: a throwaway admin that sees the sample data, never the owner's */
     async demo() {
-      const NAME = VERT === 'clinic' ? 'زيارة تجريبية' : VERT === 'store' ? 'تجربة المتجر' : 'تجربة الجيم';
+      /* the demo session's name is read in the greeting and on the avatar: in an English build an
+         Arabic word there is the first thing a stranger sees, so it is a name in his own language */
+      const NAME = IS_AR
+        ? (VERT === 'clinic' ? 'زيارة تجريبية' : VERT === 'store' ? 'تجربة المتجر' : 'تجربة الجيم')
+        : (VERT === 'clinic' ? 'Sara' : VERT === 'store' ? 'Ahmed' : 'Karim');
       let u = AUTH.users().find((x) => x.name === NAME);
       if (!u) u = await AUTH.addUser(NAME, 'demo-' + Math.random().toString(36).slice(2, 12), 'admin');
       sessionStorage.setItem(SESSION_KEY, JSON.stringify({ id: u.id, at: Date.now() }));
@@ -965,7 +969,9 @@
     /* the other half of the demo: the cashier's own session. Same lock, real staff role, so what
        the buyer sees on that screen is the product and not a picture of it */
     async demoStaff() {
-      const NAME = VERT === 'clinic' ? 'كاشير الاستقبال' : VERT === 'store' ? 'كاشير المحل' : 'كاشير الجيم';
+      const NAME = IS_AR
+        ? (VERT === 'clinic' ? 'كاشير الاستقبال' : VERT === 'store' ? 'كاشير المحل' : 'كاشير الجيم')
+        : (VERT === 'clinic' ? 'Nour' : VERT === 'store' ? 'Mona' : 'Hassan');
       let u = AUTH.users().find((x) => x.name === NAME);
       if (!u) u = await AUTH.addUser(NAME, 'demo-' + Math.random().toString(36).slice(2, 12), 'staff');
       sessionStorage.setItem(SESSION_KEY, JSON.stringify({ id: u.id, at: Date.now() }));

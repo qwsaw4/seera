@@ -45,7 +45,7 @@
     const slice = rows.slice((st.page - 1) * st.per, st.page * st.per);
     return `
       <div class="page-head">
-        <div><h2 class="page-title">${T2.entities}</h2><div class="page-sub">${rows.length} ${T2.entity} · ${db.members.filter((m) => statusOf(m) === 'expiring').length} Expiring</div></div>
+        <div><h2 class="page-title">${T2.entities}</h2><div class="page-sub">${E.plural(T2.entity, rows.length)} · ${E.plural('member', db.members.filter((m) => statusOf(m) === 'expiring').length)} ${T2.expiringWord || 'expiring'}</div></div>
         <div class="spacer"></div>
         <button class="btn" data-act="add">${I.plus}<span>Add ${T2.entity}</span></button>
       </div>
@@ -213,7 +213,7 @@
     const total = rows.reduce((s, p) => s + p.amount, 0);
     const thisMonth = rows.filter((p) => new Date(p.date) >= E.monthStart(today())).reduce((s, p) => s + p.amount, 0);
     return `
-      <div class="page-head"><div><h2 class="page-title">${T2.payments}</h2><div class="page-sub">${rows.length} transactions· Total ${money(total)}</div></div>
+      <div class="page-head"><div><h2 class="page-title">${T2.payments}</h2><div class="page-sub">${E.plural('payment', rows.length)} · Total ${money(total)}</div></div>
         <div class="spacer"></div><div class="segmented">${['all', 'Cash', 'Card', 'Bank transfer'].map((m) => `<button data-pay="${m}" class="${st.payMethod === m ? 'on' : ''}">${m === 'all' ? 'All' : m}</button>`).join('')}</div></div>
       <div class="kpis" style="grid-template-columns:repeat(3,1fr)">
         <div class="kpi"><div class="kpi-top"><span class="kpi-label">This month</span><span class="kpi-ico">${I.cash}</span></div><div class="kpi-val num">${money(thisMonth)}</div></div>
