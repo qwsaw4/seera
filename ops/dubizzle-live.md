@@ -38,3 +38,8 @@ The edit form has no «أضف الصور» button — only a «انقر للرف
 Fix: unhide the input from the page (give it display:block, a size, a position and an aria-label), re-read the page, and upload against its new ref. Once visible it takes files one after another. The file dialog does not take a second file; the revealed input does.
 Order that produces the right gallery: upload the new images first (they append after the existing ones), then remove the old ones with «Remove image», confirm the form shows the cover first with the غلاف badge, and only then click متابعة. Done on 209859943: live counter 1 / 2, image ids changed from 195367814/195367815 to 195371174/195371175.
 The six remaining ads still need their covers. The logo ad's original مزاج logo and cup shots are no longer on it; add them back as images 3 and 4 if wanted.
+
+## Location finding (27 Dec 21:18, read off each live ad)
+All seven ads are set to المنوفية / أشمون. The post form offers 26 entries, one per governorate, and no nationwide option — a governorate is mandatory. Since the whole offer is online work for the whole country, that placement puts all seven ads on a shelf most buyers never browse.
+Changing location on a live ad is possible (الموقع and المدينة are ordinary edit fields), but saving sends the ad back to «قيد المراجعة» and its public page 404s for a few minutes — observed on 209859943 at 21:15, back a minute later. Whether feed position survives a location change is unproven from outside; decide before moving anything.
+Not yet measured: how many ads sit under خدمات شركات with no location filter versus المنوفية. Do that first next run — it sizes the shelf we are on.
