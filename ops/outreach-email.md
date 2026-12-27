@@ -155,3 +155,13 @@ Twenty out. Two bounces: aljawharadental (mailbox does not exist) and onedayclin
 ## Deploy list for when the host resets
 
 - Gym page, attendance card: the heading "حضور النهاردة" and its line describe a list of who came in, but the screenshot under it is the "الدخول مرفوض" modal (a member turned away because his subscription lapsed). Keep the picture, change the words: heading "الاشتراك اللي خلص بيمنعه عند الباب", line about the refusal and the renewal recorded in the same second. Rule from main: a caption describes the screen under it; when they disagree the caption changes, the picture is evidence.
+
+### Gym wave, 27 Dec — stopped at three
+
+1. info@thepowerhouseeg.com — 10:33:19
+2. info@ksc-club.com — 10:35:00
+3. info@ignitegypt.com — 10:36:45 — BOUNCED 10:36:46: 550 user does not exist. Marked do_not_contact.
+
+Third bounce of the day, so the wave stopped there per the standing rule. Messages 4-13 are written and waiting.
+
+Also noticed while generating them: five of the thirteen gym messages are addressed to spas (Harmony Bliss, Castle, Coccole, Mera, Emma) because "spa" sits in the gym keyword list. The copy says "اشتراكات أعضائك" and "إيصال باسم جيمك" and links the gym page — workable for a spa, but "جيمك" to a spa owner is the same mistake as "برنامج إدارة العملاء" to a shop. Those five should either be reworded for a spa or held.
