@@ -4,7 +4,7 @@ Posted at 10:00 and 14:00. Category: same as the print-menu ad (خدمات ← �
 
 ## A — تصميم فلاير وبروشور · 450 · 10:00
 Cover: /downloads/cover-450-flyer-6a947be2.jpg
-Title: تصميم فلاير وبروشور لمشروعك — ورقة واحدة · تسليم ٤٨ ساعة | أونلاين لكل مصر
+Title: تصميم فلاير وبروشور ورقة واحدة — تسليم ٤٨ ساعة | أونلاين لكل مصر   (64 chars, limit 70)
 
 عندك عرض أو خصم أو افتتاح ومحتاج ورقة توزعها؟ الفلاير بتاعك بيتصمم وبيطلع ملف جاهز للمطبعة.
 
@@ -23,14 +23,14 @@ Title: تصميم فلاير وبروشور لمشروعك — ورقة واحد
 
 الدفع بعد ما تشوف الشغل. التعديلات مجانية. التسليم على واتساب أو إيميل.
 
-ابعتلي اسم مشروعك ونشاطك، وأنا أعملك أول مقترح مجاني قبل أي دفع. مش عاجبك؟ مفيش حاجة عليك.
+وأعملك أول مقترح مجاني قبل أي دفع. مش عاجبك؟ مفيش حاجة عليك.
 
 سيرة
 
 ## B — منيو إلكتروني بكود QR · 450 (صفحة واحدة) · 14:00
 Cover: /downloads/cover-450-qr-menu-be6cdd6b.jpg
 Price field: 450. The per-page line lives in the description, exactly as the print-menu ad does it.
-Title: منيو إلكتروني بكود QR لمطعمك أو كافيهك — تسليم ٤٨ ساعة | أونلاين لكل مصر
+Title: منيو إلكتروني بكود QR لمطعمك أو كافيهك — ٤٨ ساعة | أونلاين لكل مصر   (66 chars, limit 70)
 
 مطعمك أو كافيهك محتاج منيو يتغيّر من غير ما تطبع من جديد؟ بنعمله إلكتروني، والعميل بيمسح كود واحد ويشوف المنيو على موبايله.
 
@@ -107,3 +107,8 @@ What I said caused it, and it was wrong: I called them an earlier generation of 
 The real cause, one card only: the posts card is a cream phone on a cream ground, so at 120px it has no weight. Same fault the print card had, and the same fix — darken the ground. In hand from the designer.
 The business-card card needs nothing: its ground is already dark, which is why it holds at 120px despite sitting at the end of the row.
 Rule for the next row: write the symptom as what the pixels show, and label any cause as a guess until it has been checked at full size.
+
+## Copy fixes before the 09:30 and 17:30 posts (28 Dec 01:30)
+- Both titles were over Dubizzle's 70-character field: the flyer was 74, the QR ad 72. Retitled to 64 and 66 with nothing dropped except a word of padding. The counter on the edit form reads n/70, so anything over that cannot be typed in.
+- The flyer description asked for the same thing twice, three lines apart («ابعتلي اسم مشروعك ونشاطك…» then again before the free-first-direction line). The repeat is gone; the ask now appears once and the free-first-direction promise stands on its own line.
+- Flyer card checked in the row with the seven live covers at 120 and 240 (row-eight-120.png, row-eight-240.png). It passes: the orange sheet on cream gives it weight, so it does not repeat the posts card's cream-on-cream fault. It is the second light ground in the row after the logo card, and the owner has ruled the logo card's light ground correct.
