@@ -699,5 +699,7 @@
  "st_here": "Here today",
  "st_invoices_today": "invoices today",
  "st_items": "items on the shelf",
- "b_owes": "owes"
+ "b_owes": "owes",
+ "debtors_count": "Late payers",
+ "b_closed": "This screen is for the owner"
 }

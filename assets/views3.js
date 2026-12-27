@@ -24,11 +24,11 @@
         <button class="btn" data-item-add>${I.plus}<span>${esc(tr('i_add'))}</span></button></div>
       <div class="card">
         <div class="toolbar"><label class="search">${I.search}<input id="iq" value="${esc(st.itemQ)}" placeholder="${esc(tr('i_scan_hint'))}" /></label></div>
-        ${list.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('i_item'))}</th><th>${esc(tr('code'))}</th><th>${esc(tr('i_cost'))}</th><th>${esc(tr('i_price'))}</th><th>${esc(tr('i_stock'))}</th><th>${esc(tr('i_profit'))}</th><th></th></tr></thead><tbody>
+        ${list.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('i_item'))}</th><th>${esc(tr('code'))}</th>${E.AUTH.seesMoney() ? `<th>${esc(tr('i_cost'))}</th>` : ''}<th>${esc(tr('i_price'))}</th><th>${esc(tr('i_stock'))}</th>${E.AUTH.seesMoney() ? `<th>${esc(tr('i_profit'))}</th>` : ''}<th></th></tr></thead><tbody>
           ${list.map((i) => `<tr><td class="cell-strong">${esc(i.name)}</td><td class="num cell-muted">${esc(i.code || '')}</td>
-            <td class="num">${money(i.cost || 0)}</td><td class="num">${money(i.price)}</td>
+            ${E.AUTH.seesMoney() ? `<td class="num">${money(i.cost || 0)}</td>` : ''}<td class="num">${money(i.price)}</td>
             <td class="num ${i.stock <= (i.low || 0) ? 'neg cell-strong' : ''}">${i.stock} ${esc(tr('i_units'))}</td>
-            <td class="num cell-muted">${money(i.price - (i.cost || 0))}</td>
+            ${E.AUTH.seesMoney() ? `<td class="num cell-muted">${money(i.price - (i.cost || 0))}</td>` : ''}
             <td><div class="row-actions"><button class="btn ghost sm mini" data-item-edit="${i.id}">${I.edit}</button>
               <button class="btn ghost sm mini danger" data-item-del="${i.id}">${I.trash}</button></div></td></tr>`).join('')}
           </tbody></table></div>` : window.SEERA.emptyBox(tr('noData'), tr('add_first'), 'box')}
@@ -72,7 +72,7 @@
     const list = (d.items || []).filter((i) => !q || (i.name || '').toLowerCase().includes(q) || (i.code || '').toLowerCase().includes(q));
     return `
       <div class="page-head"><div><h2 class="page-title">${esc(tr('nav_sell'))}</h2>
-        <div class="page-sub">${esc(dtFull(today()))} · ${esc(tr('i_sales_today'))}: ${money((d.invoices || []).filter((i) => i.date === iso(today())).reduce((s, i) => s + i.total, 0))}</div></div></div>
+        <div class="page-sub">${esc(dtFull(today()))}${E.AUTH.seesMoney() ? ` · ${esc(tr('i_sales_today'))}: ${money((d.invoices || []).filter((i) => i.date === iso(today())).reduce((s, i) => s + i.total, 0))}` : ''}</div></div></div>
       <div class="pos">
         <div class="card pos-items">
           <div class="toolbar"><label class="search big">${I.search}<input id="iq" value="${esc(st.itemQ)}" placeholder="${esc(tr('i_scan_hint'))}" /></label></div>
@@ -148,7 +148,7 @@
     const rest = list.length - shown;
     return `
       <div class="page-head"><div><h2 class="page-title">${esc(tr('i_invoices'))}</h2>
-        <div class="page-sub">${E.plural('invoice', list.length)} · ${esc(tr('total'))} ${money(total)}</div></div>
+        <div class="page-sub">${E.plural('invoice', list.length)}${E.AUTH.seesMoney() ? ` · ${esc(tr('total'))} ${money(total)}` : ''}</div></div>
         <div class="spacer"></div><button class="btn ghost" data-exportcsv="invoices">${I.download}<span>${esc(tr('exportCsv'))}</span></button></div>
       <div class="card">${list.length ? `<div class="list-label">${esc(tr('inv_latest').replace('{n}', String(shown)))}</div>
         <div class="table-wrap"><table><thead><tr><th>${esc(tr('i_invoice'))}</th><th>${esc(tr('date'))}</th><th>${esc(tr('i_customer'))}</th><th>${esc(tr('method'))}</th><th>${esc(tr('total'))}</th><th></th></tr></thead><tbody>

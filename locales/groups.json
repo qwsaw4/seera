@@ -619,7 +619,9 @@
   "st_here",
   "st_invoices_today",
   "st_items",
-  "b_owes"
+  "b_owes",
+  "debtors_count",
+  "b_closed"
  ],
  "internal-admin": [
   "exportCsv",

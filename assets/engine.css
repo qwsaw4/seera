@@ -663,7 +663,12 @@ html[data-kind="clinic"] .kpi{border-color:var(--border);box-shadow:none}
    the amount column was running off the screen, so the numbers looked broken. Small tables
    shrink to fit; the expense list becomes one card per row with its labels. */
 @media (max-width:600px){
-  .table-wrap{overflow:visible}
+  /* a table on a phone grows its card: the 640px scroll cap belongs to a desktop pane, and with
+     visible overflow it let rows paint outside the card and collide with the next one. A plain
+     table that cannot fit scrolls inside its card instead of painting over the next one; the
+     lists that became cards fit by construction and keep visible overflow. */
+  .table-wrap{overflow-x:auto;max-height:none}
+  .table-wrap.stack,.table-wrap.paystack,.table-wrap.memberstack,.table-wrap.fit{overflow:visible}
   .table-wrap table{min-width:0;width:100%}
   .table-wrap thead th{padding:8px 5px;font-size:11px}
   .table-wrap tbody td{padding:9px 5px;font-size:12.5px}
@@ -679,6 +684,29 @@ html[data-kind="clinic"] .kpi{border-color:var(--border);box-shadow:none}
   .table-wrap.stack tbody td[data-l]::before{content:attr(data-l) " · ";color:var(--muted);font-size:11px;font-weight:700}
   .table-wrap.stack tbody td:nth-child(3):empty,.table-wrap.stack tbody td:nth-child(3)[data-l]::before{content:attr(data-l) " · "}
   .table-wrap.stack tbody td:nth-child(3):empty{display:none}
+}
+@media (max-width:420px){
+  /* four payment methods never fit a narrow phone: one row that scrolls beats a ragged wrap */
+  .segmented.methods{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+  .segmented.methods::-webkit-scrollbar{display:none}
+  .segmented.methods>button{flex:0 0 auto}
+}
+@media (max-width:600px){
+  /* members: a card per person on a phone - the name leads, the status sits opposite it, the plan
+     and its price follow, the end date and the balance share a line, and every action is on the
+     card where a thumb can reach it. The table kept 777px of columns in a 334px card. */
+  .table-wrap.memberstack thead{display:none}
+  .table-wrap.memberstack tbody tr{display:grid;grid-template-columns:1fr auto;gap:4px 10px;padding:12px 2px;border-bottom:1px solid var(--border)}
+  .table-wrap.memberstack tbody td{border:0;padding:0;min-width:0}
+  .table-wrap.memberstack tbody td:nth-child(1){order:1;grid-column:1 / -1}
+  .table-wrap.memberstack tbody td:nth-child(5){order:2;grid-column:1 / -1;margin-top:2px}
+  .table-wrap.memberstack tbody td:nth-child(3){order:3}
+  .table-wrap.memberstack tbody td:nth-child(6){order:4;text-align:end;align-self:center}
+  .table-wrap.memberstack tbody td:nth-child(4){order:5;font-size:11.5px;color:var(--muted)}
+  .table-wrap.memberstack tbody td:nth-child(2){order:6;text-align:end;font-size:11px;color:var(--muted);align-self:center}
+  .table-wrap.memberstack tbody td:nth-child(7){order:7;grid-column:1 / -1;margin-top:6px}
+  .table-wrap.memberstack tbody td:nth-child(7) .row-actions{flex-wrap:wrap;gap:6px}
+  .table-wrap.memberstack tbody td:nth-child(7) .row-actions .btn{height:34px;min-width:34px}
 }
 @media (max-width:600px){
   /* the amount is why this table exists: on a phone the notes column folds away, never the money */

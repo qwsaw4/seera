@@ -699,5 +699,7 @@
  "st_here": "Présents aujourd'hui",
  "st_invoices_today": "factures aujourd'hui",
  "st_items": "articles en rayon",
- "b_owes": "doit"
+ "b_owes": "doit",
+ "debtors_count": "Retards",
+ "b_closed": "Cet écran est réservé au propriétaire"
 }

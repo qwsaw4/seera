@@ -702,7 +702,9 @@ window.SEERA_I18N = {
   "st_here": "اللي حضروا النهاردة",
   "st_invoices_today": "فواتير النهاردة",
   "st_items": "أصناف على الرف",
-  "b_owes": "عليه باقي"
+  "b_owes": "عليه باقي",
+  "debtors_count": "عدد المتأخرين",
+  "b_closed": "الشاشة دي للإدارة"
  },
  "ar-iq": {
   "nav_dashboard": "الرئيسية",
@@ -1405,7 +1407,9 @@ window.SEERA_I18N = {
   "st_here": "اللي حضروا اليوم",
   "st_invoices_today": "فواتير اليوم",
   "st_items": "أصناف على الرف",
-  "b_owes": "عليه باقي"
+  "b_owes": "عليه باقي",
+  "debtors_count": "عدد المتأخرين",
+  "b_closed": "هذه الشاشة للإدارة"
  },
  "ar": {
   "nav_dashboard": "لوحة التحكم",
@@ -2108,7 +2112,9 @@ window.SEERA_I18N = {
   "st_here": "الحاضرون اليوم",
   "st_invoices_today": "فواتير اليوم",
   "st_items": "أصناف على الرف",
-  "b_owes": "عليه متبقٍ"
+  "b_owes": "عليه متبقٍ",
+  "debtors_count": "عدد المتأخرين",
+  "b_closed": "هذه الشاشة للإدارة"
  },
  "fr": {
   "nav_dashboard": "Tableau de bord",
@@ -2811,7 +2817,9 @@ window.SEERA_I18N = {
   "st_here": "Présents aujourd'hui",
   "st_invoices_today": "factures aujourd'hui",
   "st_items": "articles en rayon",
-  "b_owes": "doit"
+  "b_owes": "doit",
+  "debtors_count": "Retards",
+  "b_closed": "Cet écran est réservé au propriétaire"
  },
  "en": {
   "nav_dashboard": "Dashboard",
@@ -3514,7 +3522,9 @@ window.SEERA_I18N = {
   "st_here": "Here today",
   "st_invoices_today": "invoices today",
   "st_items": "items on the shelf",
-  "b_owes": "owes"
+  "b_owes": "owes",
+  "debtors_count": "Late payers",
+  "b_closed": "This screen is for the owner"
  }
 };
 window.SEERA_COUNTRIES = {"_note":"One entry per market. Prices are set per country in prices.json; this file only says how money, dates and weeks look there.","EG":{"currency":"EGP","symbol_ar":"ج.م","symbol_fr":"EGP","decimals":2,"side":"after","weekStart":6,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"مصر","name_en":"Egypt","name_fr":"Égypte","vatRate":14},"SA":{"currency":"SAR","symbol_ar":"ر.س","symbol_fr":"SAR","decimals":0,"side":"after","weekStart":0,"vatInclusive":true,"date":"dd/mm/yyyy","hijri":true,"name_ar":"السعودية","name_en":"Saudi Arabia","name_fr":"Arabie saoudite","vatRate":15},"AE":{"currency":"AED","symbol_ar":"د.إ","symbol_fr":"AED","decimals":0,"side":"after","weekStart":1,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"الإمارات","name_en":"UAE","name_fr":"Émirats arabes unis","vatRate":5},"KW":{"currency":"KWD","symbol_ar":"د.ك","symbol_fr":"KWD","decimals":3,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"الكويت","name_en":"Kuwait","name_fr":"Koweït","vatRate":0},"BH":{"currency":"BHD","symbol_ar":"د.ب","symbol_fr":"BHD","decimals":3,"side":"after","weekStart":0,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"البحرين","name_en":"Bahrain","name_fr":"Bahreïn","vatRate":10},"QA":{"currency":"QAR","symbol_ar":"ر.ق","symbol_fr":"QAR","decimals":0,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"قطر","name_en":"Qatar","name_fr":"Qatar","vatRate":0},"OM":{"currency":"OMR","symbol_ar":"ر.ع","symbol_fr":"OMR","decimals":3,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"عُمان","name_en":"Oman","name_fr":"Oman","vatRate":5},"JO":{"currency":"JOD","symbol_ar":"د.أ","symbol_fr":"JOD","decimals":3,"side":"after","weekStart":0,"vatInclusive":true,"date":"dd/mm/yyyy","name_ar":"الأردن","name_en":"Jordan","name_fr":"Jordanie","vatRate":16},"IQ":{"currency":"IQD","symbol_ar":"د.ع","symbol_fr":"IQD","decimals":0,"side":"after","weekStart":6,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"العراق","name_en":"Iraq","name_fr":"Irak","vatRate":0},"MA":{"currency":"MAD","symbol_ar":"د.م","symbol_fr":"MAD","decimals":0,"side":"after","weekStart":1,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"المغرب","name_en":"Morocco","name_fr":"Maroc","vatRate":20},"DZ":{"currency":"DZD","symbol_ar":"د.ج","symbol_fr":"DZD","decimals":0,"side":"after","weekStart":0,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"الجزائر","name_en":"Algeria","name_fr":"Algérie","vatRate":19},"TN":{"currency":"TND","symbol_ar":"د.ت","symbol_fr":"TND","decimals":3,"side":"after","weekStart":1,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"تونس","name_en":"Tunisia","name_fr":"Tunisie","vatRate":19},"LY":{"currency":"LYD","symbol_ar":"د.ل","symbol_fr":"LYD","decimals":3,"side":"after","weekStart":6,"vatInclusive":false,"date":"dd/mm/yyyy","name_ar":"ليبيا","name_en":"Libya","name_fr":"Libye","vatRate":0}};

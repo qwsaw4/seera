@@ -16,6 +16,9 @@
       .sort((a, b) => a.left - b.left);
   }
   function viewBilling() {
+    /* not in ALLOW.staff today, but a screen that computes revenue must never be one list edit
+       away from showing it to a staff session */
+    if (!E.AUTH.seesMoney()) return window.SEERA.emptyBox(tr('b_closed'), '', 'lock');
     const d = db(), st = S(), tab = st.billTab || 'due';
     const due = dueList(14);
     const overdue = d.members.map((m) => ({ m, due: E.dueOf(m.id), age: E.agingOf(m) })).filter((x) => x.due > 0)

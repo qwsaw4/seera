@@ -883,7 +883,13 @@
       const list = AUTH.ALLOW[(c && c.role) || 'admin'];
       return !list || list.indexOf(route) >= 0;
     },
-    /* the money figures a staff session must not read */
+    /* THE MONEY LINE, for every screen in all three trades:
+       a staff session sees the money it needs to do the job in front of it - what this person owes,
+       what this payment was and how much it was, the price of the thing she is selling, and her own
+       till when she closes the shift.
+       a staff session never sees the business's performance - monthly revenue, net, expenses, total
+       debts, any chart, any comparison to last month, any total of what the business earned.
+       In code: gate the totals, the charts and the series, not the rows. */
     seesMoney() { const c = AUTH.current(); return !c || c.role === 'admin'; }
   };
 
