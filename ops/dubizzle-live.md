@@ -63,3 +63,9 @@ Note: the posts ad dropped from 4 images to 3 (cover + two post samples) because
 1. `git pull --rebase` immediately before every push, even five minutes after the last one. Another worker is writing to the repo tonight and will keep writing.
 2. File ownership: `ops/dubizzle-*` is this worker's alone; nobody else writes there. Everything else belongs to whoever is working on it.
 3. A note about a card can go stale within minutes. The row check outranks the note: the row is what a buyer sees, the note is what we thought at the time.
+
+## Posts ad cover swap, 28 Dec 01:29
+Ad 209859993 (١٠ بوستات سوشيال, 600). New cover /downloads/cover-posts-600-1fe745ae.jpg (walnut ground, phone unchanged).
+What the edit form allows, checked again tonight: no reorder, no set-as-cover, only «Remove image». The غلاف badge is always the first tile, so a new image can only become the cover if the gallery is empty when it is uploaded. Uploading first and deleting the old cover moves the badge to the next old image, not the new one.
+So the gallery was emptied and rebuilt. Live now: 1 image, first-image id 195385389 (was 195384872). Public page confirmed, title unchanged.
+Cost, and it is real: the ad's two post samples are gone. The only copies still reachable are Dubizzle's own 800x600 thumbnails, and they carry a "dubizzle" watermark in the corner - re-uploading those would put another company's mark on our samples, so I did not. To restore them we need the two original post design files.
