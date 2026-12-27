@@ -74,9 +74,11 @@ He taps, writes, and gets an answer in minutes. The call happens later, when the
 
 ## H. He asks for a video
 
-There is a clinic walkthrough being finished. Until main sends the link: do not describe a video that does not exist. Answer his question in writing and say the walkthrough is coming today:
+There is a walkthrough and it is not online. Do not name a day, do not describe it as if he can watch it now, and do not promise a time:
 
-> في فيديو للعيادة بيخلص النهاردة، هبعتهولك أول ما يجهز. وفي الوقت ده دي النسخة التجريبية تشوفها بنفسك: https://seera-deploy.vercel.app/clinic/?demo=1
+> في فيديو للعيادة، وهبعتهولك أول ما يرفع على النت. وفي الوقت ده دي النسخة التجريبية تشوفها بنفسك: https://seera-deploy.vercel.app/clinic/?demo=1
+
+Then answer his actual question in writing, so he is not waiting on the video for anything.
 
 ## I. He asks the price a second time
 
