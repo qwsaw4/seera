@@ -118,3 +118,16 @@ store-6: 19 messages, 13 name the product. Gym lane closed at sixteen (Egyptian 
 Read the image filenames out of the live page (`<img src=...>`), then pull exactly those. Never pull a filename from memory: the page points at versioned names (clinic-shift-v3.png, clinic-receipt-v2.png, clinic-balance-v8.png …), the un-versioned files stay on the host for ever, return 200 and look plausible, and a check against them proves nothing. I confirmed three "fixed" screenshots on orphan files before main caught it.
 
 Send helper: `python3 ops/send_one.py ops/email-batch-clinic-1.md N` prints {to, subject, body_path} and writes the body to /tmp/outreach-msg-N.txt, so a send uses the file's own text rather than anything retyped.
+
+## Clinic wave, block one — 27 Dec
+
+Sent from abdelrahman086r@gmail.com, plain text, no attachment, one link each: https://seera-deploy.vercel.app/buy/clinic/
+
+1. info@cityasnan.com — 08:52:20 — City Asnan — مواعيدك وفلوس مرضاك في مكان واحد
+2. info@dental360eg.com — 08:54:12 — Dental 360 — ٢٥٠٠ جنيه ومفيش اشتراك شهري، وإيصال باسم عيادتك
+3. info@brightandwhiteclinic.com — 08:56:00 — Bright and White — العيادة على الموبايل، وإيصال مطبوع
+4. info@qdccenters.com — 08:57:51 — QDC Centers — مواعيدك وفلوس مرضاك في مكان واحد
+5. info@degladentalclinic.com — 08:59:38 — Degla Dental Clinic — ٢٥٠٠ جنيه ومفيش اشتراك شهري، وإيصال باسم عيادتك
+
+Before the first send: page loaded, img src values read out of the page, those six files pulled (100,733 / 108,653 / 404,530 / 210,676 / 91,364 / 202,099 bytes), all real captures, none blank or cut.
+After the fifth: 5 in the sent folder, 0 bounces, 0 Gmail warnings or limit notices, 0 replies.
