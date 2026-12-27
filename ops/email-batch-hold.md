@@ -1,0 +1,58 @@
+# Held: trades with no buyer page
+
+No copy is written for these. A restaurant, a shipping company or a print shop has no page to land on, so they wait until one exists.
+
+- Mya Cafe (كافيه/مطعم/حلواني) — info@myacafecairo.com
+- Saudi Kaeif (كافيه/مطعم/حلواني) — info@saudikaeif.com
+- Caffee Egypt (كافيه/مطعم/حلواني) — info@caffeeegy.com
+- Seelaz (كافيه/مطعم/حلواني) — info@seelaz.com
+- Moca Coffee (كافيه/مطعم/حلواني) — info@mocacoffee.net
+- Puro Coffee (كافيه/مطعم/حلواني) — info@purocoffee.shop
+- Al Hallab Egypt (كافيه/مطعم/حلواني) — info@alhallabeg.com
+- Bonalqahera (كافيه/مطعم/حلواني) — hello@bonalqahera.com
+- The Gourmand Bakery (كافيه/مطعم/حلواني) — hello@thegourmandbakery.com
+- Freedom Bakery (كافيه/مطعم/حلواني) — info@freedom-bakery.com
+- El Rashidy (كافيه/مطعم/حلواني) — info@elrashidy.com
+- Pistachio (كافيه/مطعم/حلواني) — info@pistachio.com.eg
+- Lucaffé Egypt (كافيه) — info@lucaffeegypt.com
+- Deals Restobar (restaurant) — info@dealsrestobar.com
+- Al Saraya Group (restaurant group) — admin@alsarayagroup.com
+- PIER88 (restaurant group) — info@pier88group.com
+- Gogi Restaurant (restaurant) — info@gogiegy.com
+- Vittorios Restaurant (restaurant) — info@vittorios.restaurant
+- Turkish Pasha (restaurant) — info@turkish-pasha.com
+- Clove Restaurant (restaurant) — sales@clove-restaurant.com
+- PAO (restaurant) — info@paoeg.com
+- Slice and Dice (food supplier) — sales@sliceanddiceegypt.com
+- Nahrain Food Industries (DARIA) (food manufacturer) — info@dariaeg.com
+- Newport Egypt (food supplier) — sales@newport-egypt.com
+- Sushi Box (sushi restaurant and grocery) — info@sushiboxshop.com
+- Paper Press (printing) — info@paperpress-eg.com
+- Shorouk Press (printing and packaging) — info@shorouk.com
+- El Ahram Printing and Packaging (printing and packaging) — info@ahramco.com
+- Tulip Printing (printing) — info@tulipforprinting.com
+- TG Print (printing and packaging) — info@tgpprint.com
+- Roto House (packaging) — info@roto-house.com
+- Zamzam Printing (printing and binding) — info@zamzam.eg
+- Salama Printing (printing) — info@salamaprinting.com
+- Cairo Shipping Company (shipping and freight) — info@cairoshippingco.com
+- Tire and Tech (auto service) — info@tireandtech.com
+- Wheel Pro Garage (auto service) — info@wheelpro.org
+- Nacita Auto Care (auto service) — info@nacitaautocare.com
+- Go Mina (tire and battery service) — info@go-mina.com
+- GB Auto (automotive group) — info@gb-auto.com
+- Speedo Trade (tire trading) — sales@speedotrade.com
+- Tabarak (food manufacturing) — info@tabarak.com.eg
+- Cairo FS (freight forwarding) — info@cairofs.com
+- Beta Cargo Cairo (shipping) — info@betacargocairo.com
+- SLS Logistic Solutions (sea freight) — info@sls.com.eg
+- One Logistics (freight forwarding) — info@onelogisticseg.com
+- Cairo Freight (freight forwarding) — sales@cairofreight.com
+- Dynamic Freight and Trading (logistics and relocation) — info@dftegypt.net
+- OCL Egypt (logistics) — info@oclegypt.com
+- Cairo Marine (CMS) (freight services) — sales@cms-cairo.com
+- Trefl Cafe (cafe and restaurant chain) — info@treflcafe.com
+- El Tantawy Mall (mall) — info@eltantawymall.com
+- Kafr El Zayat Pesticides (chemicals and pesticides) — sales@kz.com.eg
+- Kreaz Sweets (sweets and cakes) — info@kreazdesserts.com
+- Hero Pest Control (pest control) — contact@heroforpestcontrol.com
