@@ -1,3 +1,4 @@
+import json
 #!/usr/bin/env python3
 """Generate the six demo app pages (ar/en x gym/clinic/store) from one template.
 
@@ -15,6 +16,10 @@ HEAD = """<!doctype html>
 <meta name="description" content="__DESC__" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="manifest" href="./manifest.webmanifest" />
+<meta name="theme-color" content="#0f766e" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<link rel="apple-touch-icon" href="../assets/logo-256.png" />
 <link rel="stylesheet" href="../assets/engine.css?v=__VER__" />
 <style>
   __FONTCSS__
@@ -50,6 +55,9 @@ window.addEventListener('error', function (e) { window.__errs.push((e.message ||
 <script src="../assets/licence.pub.js?v=__VER__"></script>
 <script src="../assets/licence.js?v=__VER__"></script>
 <script src="../assets/engine.js?v=__VER__"></script>
+<script>
+  if ('serviceWorker' in navigator) { window.addEventListener('load', () => { navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(() => {}); }); }
+</script>
 <script src="../assets/ui.js?v=__VER__"></script>
 <script src="../assets/views.js?v=__VER__"></script>
 <script src="../assets/views2.js?v=__VER__"></script>
@@ -235,6 +243,44 @@ def main():
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(html, encoding='utf-8')
         print('wrote', out.relative_to(root))
+        name = c['title'].split(' — ')[0]
+        man = {
+            'name': c['title'], 'short_name': name[:12],
+            'start_url': './', 'scope': './', 'display': 'standalone',
+            'background_color': '#ffffff', 'theme_color': '#0f766e',
+            'dir': 'ltr' if en else 'rtl', 'lang': 'en' if en else 'ar-EG',
+            'icons': [
+                {'src': '../assets/logo-256.png', 'sizes': '256x256', 'type': 'image/png', 'purpose': 'any'},
+                {'src': '../assets/logo.svg', 'sizes': 'any', 'type': 'image/svg+xml'},
+            ],
+        }
+        (root / kind / 'manifest.webmanifest').write_text(json.dumps(man, ensure_ascii=False, indent=1), encoding='utf-8')
+        assets = ['index.html', 'manifest.webmanifest',
+                  '../assets/engine.js', '../assets/engine.css', '../assets/money.js', '../assets/ui.js',
+                  '../assets/views.js', '../assets/views2.js', '../assets/views3.js', '../assets/views4.js',
+                  '../assets/views5.js', '../assets/views6.js', '../assets/views7.js', '../assets/views8.js',
+                  '../assets/bind.js', '../assets/i18n.js', '../assets/qr.js', '../assets/licence.js',
+                  '../assets/licence.pub.js', '../assets/logo.svg', '../assets/logo-256.png']
+        sw = ("/* Seera service worker - the shell opens with no signal. Data already lives on the device. */\n"
+              "const CACHE = 'seera-%s-%s';\n"
+              "const PRECACHE = %s;\n"
+              "self.addEventListener('install', (e) => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then((c) => c.addAll(PRECACHE).catch(() => {}))); });\n"
+              "self.addEventListener('activate', (e) => { e.waitUntil(self.clients.claim()); });\n"
+              "self.addEventListener('fetch', (e) => {\n"
+              "  const req = e.request;\n"
+              "  if (req.method !== 'GET') return;\n"
+              "  const url = new URL(req.url);\n"
+              "  if (url.origin !== location.origin) return;\n"
+              "  e.respondWith((async () => {\n"
+              "    const cache = await caches.open(CACHE);\n"
+              "    const hit = await cache.match(req, { ignoreSearch: true });\n"
+              "    if (hit) { fetch(req).then((r) => { if (r && r.ok) cache.put(req, r.clone()); }).catch(() => {}); return hit; }\n"
+              "    try { const res = await fetch(req); if (res && res.ok) cache.put(req, res.clone()); return res; }\n"
+              "    catch (err) { if (req.mode === 'navigate') { const s = await cache.match('index.html', { ignoreSearch: true }); if (s) return s; } throw err; }\n"
+              "  })());\n"
+              "});\n") % (kind, VER, json.dumps(assets))
+        (root / kind / 'sw.js').write_text(sw, encoding='utf-8')
+        print('wrote', (root / kind / 'sw.js').relative_to(root))
 
 if __name__ == '__main__':
     main()

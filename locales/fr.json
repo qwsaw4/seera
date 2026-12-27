@@ -650,7 +650,7 @@
  "s_vat": "TVA",
  "s_vat_on": "Les prix incluent la TVA",
  "s_vat_rate": "Taux %",
- "s_vat_hint": "Affiché sur le reçu et la facture. L'application ne calcule pas la TVA : elle indique ce qui est enregistré.",
+ "s_vat_hint": "S'imprime sur le reçu et la facture. Si le prix est TTC, le programme calcule la taxe incluse et l'imprime sur sa propre ligne ; sinon il imprime le taux que vous avez saisi.",
  "vat_incl": "TVA {rate}% incluse",
  "vat_excl": "Hors TVA",
  "date_ph": "jj/mm/aaaa",

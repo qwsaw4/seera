@@ -240,6 +240,10 @@ tbody tr:hover{background:var(--surface-2)}
 .receipt hr{border:0;border-top:1px dashed var(--border);margin:12px 0}
 .receipt .row{display:flex;justify-content:space-between;font-size:13px;padding:4px 0}
 .receipt .total{font-weight:800;font-size:15px}
+/* the tax rows on a slip are read by an accountant: label on one line, amount aligned beside it */
+.receipt .row{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.receipt .row>span:first-child{white-space:nowrap;overflow-wrap:normal}
+.receipt .row>span:last-child{white-space:nowrap}
 .barcode{height:34px;margin-top:12px;background:repeating-linear-gradient(90deg,var(--text) 0 2px,transparent 2px 4px,var(--text) 4px 5px,transparent 5px 9px)}
 
 /* attendance */

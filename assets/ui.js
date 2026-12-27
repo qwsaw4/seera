@@ -328,7 +328,7 @@
             ${expiring.slice(0, 6).map((m) => `<tr>
               <td>${person(m.name, m.phone, m.photo)}</td>
               <td>${esc(E.planOf(m).name)}</td>
-              <td class="num">${esc(dt(m.end))}<div class="cell-muted">${esc(E.plural('day', dayDiff(today(), new Date(m.end))))}</div></td>
+              <td class="num">${esc(dt(m.end))}<div class="cell-muted">${(() => { const dd = dayDiff(today(), new Date(m.end)); return dd === 0 ? esc(tr('ends_today')) : esc(E.plural('day', dd)); })()}</div></td>
               <td>${pill(E.statusOf(m))}</td>
               <td><div class="row-actions"><button class="btn sm mini" data-renew="${m.id}">${esc(tr('e_renew'))}</button></div></td></tr>`).join('')}
             </tbody></table></div>` : emptyBox(tr('all_good'), tr('tbl_expiring_sub'), 'check'),
@@ -427,7 +427,7 @@
         </tbody></table></div>` : emptyBox(tr('a_no_today'), '', 'check'), `<button class="btn ghost sm" data-go="attendance">${esc(tr('viewAll'))}</button>`)}
       ${card(tr('tbl_expiring'), tr('tbl_expiring_sub'), expiring.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('nav_members'))}</th><th>${esc(tr('e_col_end'))}</th><th>${esc(tr('st_balance'))}</th><th></th></tr></thead><tbody>
         ${expiring.map((m) => `<tr><td>${person(m.name, m.code, m.photo)}</td>
-          <td class="num">${esc(dt(m.end))}<div class="cell-muted">${esc(E.plural('day', dayDiff(today(), new Date(m.end))))}</div></td>
+          <td class="num">${esc(dt(m.end))}<div class="cell-muted">${(() => { const dd = dayDiff(today(), new Date(m.end)); return dd === 0 ? esc(tr('ends_today')) : esc(E.plural('day', dd)); })()}</div></td>
           <td class="num ${E.dueOf(m.id) ? 'cell-strong' : 'cell-muted'}">${money(E.dueOf(m.id))}</td>
           <td><div class="row-actions"><button class="btn sm mini" data-renew="${m.id}">${esc(tr('e_renew'))}</button></div></td></tr>`).join('')}
         </tbody></table></div>` : emptyBox(tr('all_good'), tr('tbl_expiring_sub'), 'check'))}`;
