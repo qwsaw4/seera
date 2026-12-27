@@ -206,3 +206,7 @@ Held, not sent: 19 info@dimajewellery.com, 20 info@joliegoldeg.com.
 Rate: 5 bounces of 46 sent today (10.9%), past one in ten, so the wave stopped at 18 and main was told. 0 replies.
 
 Note on the first two: they went 5 seconds apart, not 110, because the wait sat at the end of the first call instead of before the second send. Everything after message 3 is spaced properly.
+
+Third bounce, at 14:35, after I had already stopped: contact@alfouadpharmacies.com (message 18) — 550 5.4.1 Access denied at outlook.com. Same shape as ghataty. So the store wave is 18 sent, 3 bounced, 15 delivered; the day is 46 sent, 6 bounced, 13%.
+
+Two of the three store bounces are Microsoft tenants refusing with "Recipient address rejected: Access denied", from two different tenants (eurprd04 and eurprd03). That is either two recipients whose tenant blocks outside mail, or Exchange filtering the sender. I cannot tell which from here without a test send I do not have permission for, and I am not going to guess it into the log as list quality.
