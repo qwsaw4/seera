@@ -112,3 +112,34 @@ Rule for the next row: write the symptom as what the pixels show, and label any 
 - Both titles were over Dubizzle's 70-character field: the flyer was 74, the QR ad 72. Retitled to 64 and 66 with nothing dropped except a word of padding. The counter on the edit form reads n/70, so anything over that cannot be typed in.
 - The flyer description asked for the same thing twice, three lines apart («ابعتلي اسم مشروعك ونشاطك…» then again before the free-first-direction line). The repeat is gone; the ask now appears once and the free-first-direction promise stands on its own line.
 - Flyer card checked in the row with the seven live covers at 120 and 240 (row-eight-120.png, row-eight-240.png). It passes: the orange sheet on cream gives it weight, so it does not repeat the posts card's cream-on-cream fault. It is the second light ground in the row after the logo card, and the owner has ruled the logo card's light ground correct.
+
+## Posts ad description — rewritten 28 Dec 01:40, for the NEXT edit window only
+Not edited into the live ad tonight (owner's rule: no live-ad edits without his ask). When it goes in, this replaces the description on 209859993 word for word.
+
+10 بوستات متصممين على شكل واحد، بلون وهوية مشروعك، وجاهزين للنشر.
+- 600 جنيه للعشرة، أو 350 للخمسة.
+- المقاسين مع كل بوست: مربع للفيد + مقاس الستوري.
+- الكابشن مكتوب مع كل بوست: تبعتلي عرضك، وأنا أصيغ الكلام العربي وأبعتهولك تراجعه قبل التصميم.
+- تعديلات مجانية، والتسليم في يومين.
+الصور اللي في الإعلان نماذج تصميم عملناها بنفسنا، مش شغل عميل.
+الدفع بعد ما تشوف الشغل. التسليم على واتساب أو إيميل.
+ابعتلي اسم مشروعك ونشاطك، وأنا أعملك أول مقترح مجاني قبل أي دفع. مش عاجبك؟ مفيش حاجة عليك.
+سيرة
+
+What changed and why: the old text mentioned the sizes and the delivery in passing, and the captions were implied by «أنا أكتب الكلام العربي». Each of the four things the owner asked for now has its own line, in his order: sizes, captions, revisions, delivery. No number was invented — «تعديلات مجانية» is the promise already on the ad, so no count is stated. The phone line came out because Dubizzle strips it and swaps in its own button; the signature stays.
+
+## Tuesday 17:30 ad — copy rewritten 28 Dec 01:40, logo-led
+Owner's instruction: lead with the logo at 900, never with an identity price. The full identity is a +700 step offered after the logo is delivered, to somebody who has already seen the work.
+Title (Western digits, 70-character field): تصميم لوجو وهوية بصرية لمشروعك — 3 مقترحات في 48 ساعة
+Copy:
+لوجو يليق بمشروعك، مش قالب جاهز ولا صورة من النت.
+- 900 جنيه: 3 مقترحات تختار منهم واحد، والتسليم في 48 ساعة.
+- الملفات اللي بتاخدها: PNG شفاف + PDF للطباعة + نسخة للعرض على السوشيال.
+- الاسم واللوجو بيطلعوا بأي مقاس تحتاجه من غير ما ترجعلي.
+بعد ما اللوجو يخلص وتشوفه شغال، تقدر تكمل الهوية الكاملة بـ 700 جنيه زيادة: كارت شخصي، ورق مراسلات، وبوستات أول أسبوع.
+الصور اللي في الإعلان نماذج تصميم عملناها بنفسنا، مش شغل عميل.
+الدفع بعد ما تشوف الشغل. تعديلات مجانية. التسليم على واتساب أو إيميل.
+ابعتلي اسم مشروعك ونشاطك، وأنا أعملك أول مقترح مجاني قبل أي دفع. مش عاجبك؟ مفيش حاجة عليك.
+سيرة
+
+Open question for the owner, and it decides the price field: does this ad carry 900 in the price field (logo-led, identity as the +700 step) or 690 (the بروفايل شركة ad as planned)? The copy above is written for 900. If the profile ad is still going at 690 on Tuesday, this copy is a different ad and needs its own slot.
