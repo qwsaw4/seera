@@ -37,3 +37,27 @@ These ten carry the first wave. Each returns only as a different sentence, never
 
 ## What this needs before the rate goes up
 Four card templates (identity, print, digital/social, business stationery), built before the 2/day fortnight starts. If a template or a sample is missing, that slot is skipped, not filled with a reworded title.
+
+# v3 — the first three days, with the cards as the dependency (28 Dec 00:xx)
+
+The rate is not a target, it is a consequence of how many cards exist. So:
+
+## Mon 28 Dec
+- **09:30 — فلاير.** Card passed at 120px and 400px. This is the only post that is genuinely ready.
+- **17:30 — nothing, unless the rebuilt menu/QR card lands by 16:00.** The print menu ad is already live at 450; posting another print-menu ad would duplicate it. So the second slot belongs to the QR ad and to nothing else, and it needs both fixes: headline «منيو إلكتروني بكود QR» and price «450 ج.م للصفحة». If those are not in the file by 16:00, the slot is skipped. A skipped slot costs nothing; a duplicate post costs one of the 43.
+- The six cover edits are not posts and do not consume allowance.
+- Card templates for the identity and print families are the day's real work, on the design side.
+
+## Tue 29 Dec
+- **17:30 — بروفايل شركة, 690.** Needs the inside-page exports and a card built on the template. If the exports are missing, no post.
+- **09:30 — only if a second sample-and-card pair exists** (ستيكر وليبل from the KHEET art is the cheapest). Otherwise one post that day, not two.
+
+## Wed 30 Dec
+- Two slots only if four templates exist by then. Candidates in sample-cost order: ورق مراسلات ومظروف, شهادة أو درع, غلاف وبانر (from the posts sample).
+
+## Revised arithmetic with the ramp
+1 post a day for days 1-2 (2 posts), 2 a day for days 3-20 (36), 1 a day for days 21-25 (5) = **43 posts over 25 days, ending 21 Jan**, with five days of slack before the first seven free up around 26 Jan.
+If templates land faster, the 2-a-day stretch starts earlier and the month finishes earlier — the allowance then sits unused until 26 Jan, which is the correct outcome: the constraint is cards, not slots.
+
+## Venue note (for the record, not for the plan)
+Nafezly, an Egyptian marketplace, draws about a fifth of Mostaql's bids on the same kind of brief — a menu brief had four offers there against Mostaql's forty-four. That does not change the Dubizzle posting plan. It does mean the earlier conclusion was about Mostaql, not about marketplaces in general, and Nafezly is worth a look once the Dubizzle engine is running.
