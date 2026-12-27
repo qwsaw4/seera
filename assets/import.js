@@ -328,8 +328,9 @@
     M.openModal(`
       ${M.mHead(T('تم الاستيراد', 'Import finished'))}
       <div class="modal-body">
-        <div class="alert" style="margin-bottom:10px">${esc(T(`أضفت ${added.length}، ${dupe} موجودين بالفعل، ${bad} اتجاهلوا.`,
-          `Added ${added.length}, ${dupe} already there, ${bad} skipped.`))}</div>
+        <div class="alert" style="margin-bottom:10px">${esc(T(
+          `اللي أضفته: ${added.length} · اللي كان موجود: ${dupe} · اللي اتخطى: ${bad}`,
+          `Added: ${added.length} · Already there: ${dupe} · Skipped: ${bad}`))}</div>
         <div class="hint">${esc(T('اللي اتخطى: صف بدون اسم أو بدون رقم تليفون صالح، أو رقم موجود بالفعل. مفيش حاجة اتكتبت فوق حد.',
           'Skipped rows had no name, no usable phone number, or a number already in the list. Nothing was overwritten.'))}</div>
       </div>
