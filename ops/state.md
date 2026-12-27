@@ -199,3 +199,11 @@ cash rows; gym cash 560 - the Vodafone total - with two cash rows). On the branc
    python3 tools/buy-images.py to confirm the pictures on the buy pages.
 4. Only after those: the worker (network-first navigation, stamp-keyed cache) is already in the
    same batch, so it ships with this deploy - reload a warm profile and confirm the new build.
+
+## Gym staff card re-shot (batch, 27 Dec ~09:35)
+gym-staff-v2.png was shot on an older seed: جيم تجريبي, سارة, عمرو ل. / X-160, 30 نوفمبر, while the
+live demo runs كاشير, كريم فتحي / GM-1100, 24 نوفمبر. Same screen, different people - which makes
+two builds look like two builds. Re-shot against the live demo (?staff=1, cashier session) at 390
+wide doubled: أهلاً، كاشير, جيم النخبة 27 ديسمبر, حضور اليوم 13, أعضاء نشطين 57/96, قرب ينتهي 3,
+and the check-in list showing كريم فتحي / GM-1100 20:36. No revenue, no net, no reports word on the
+screen, and the نسخة تجريبية strip kept out of frame. Same filename, so the page did not move.
