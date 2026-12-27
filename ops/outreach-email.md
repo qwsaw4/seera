@@ -165,3 +165,10 @@ Twenty out. Two bounces: aljawharadental (mailbox does not exist) and onedayclin
 Third bounce of the day, so the wave stopped there per the standing rule. Messages 4-13 are written and waiting.
 
 Also noticed while generating them: five of the thirteen gym messages are addressed to spas (Harmony Bliss, Castle, Coccole, Mera, Emma) because "spa" sits in the gym keyword list. The copy says "اشتراكات أعضائك" and "إيصال باسم جيمك" and links the gym page — workable for a spa, but "جيمك" to a spa owner is the same mistake as "برنامج إدارة العملاء" to a shop. Those five should either be reworded for a spa or held.
+
+Gym wave resumed on main's instruction (stop on a rate, not a count). The eight real gyms:
+1. thepowerhouseeg 10:33:19 · 2. ksc-club 10:35:00 · 3. ignitegypt 10:36:44 BOUNCED (550 user does not exist) · 4. fitness-factory 10:38:24 · 5. tsgfitness 10:40:04 · 6. cairogyms 10:42:09 · 7. movegymfitness 10:43:09 · 8. edveg 10:44:42
+
+Held: the five spas in gym-1 (harmonyblissspa, castlespaeg, coccolespa, meraspa, emmaspaegypt) — the copy says جيمك and the page says جيم, and a spa owner would see we did not look. Waiting on a decision about a spa page.
+
+Day so far: 28 sent (20 clinic + 8 gym), 3 bounced, 0 replies.
