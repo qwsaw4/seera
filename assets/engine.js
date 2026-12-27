@@ -330,7 +330,9 @@
       const id = 'm' + (1000 + i);
       const paidFull = i % 5 !== 0;
       members.push({
-        id, name, phone: '01' + (i % 2 ? '0' : '2') + String(20000000 + i * 111111).slice(0, 8),
+        /* masked, like the screenshots: a repeated-zero number says nobody typed it, a masked
+           one says a real patient whose number is protected */
+        id, name, phone: '0100 ••• ' + String(4000 + (i * 137) % 5000),
         planId: plan.id, start: iso(started), end: iso(end), active: i % 11 !== 3, frozen: [],
         notes: S.notes && S.notes[i] ? S.notes[i] : '', code: (APP.codePrefix || 'GM') + '-' + (1040 + i), photo: '',
         discount: i % 7 === 0 ? { type: 'pct', value: 10 } : null,
