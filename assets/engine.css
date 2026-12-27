@@ -442,6 +442,9 @@ table tr.sum td{border-top:2px solid var(--border);font-weight:800}
 .sign-row{display:flex;justify-content:space-between;gap:16px;align-items:flex-end;margin-top:16px}
 #sigpad{border:1px dashed var(--border);border-radius:10px;background:var(--surface-2);width:420px;max-width:100%;touch-action:none}
 .mini-h{font-size:12.5px;color:var(--muted);margin:0 0 6px;font-weight:800}
+/* one page of a long ledger says which page it is, and offers the next one */
+.list-label{font-size:12px;font-weight:800;color:var(--muted);padding:14px 14px 8px}
+.more-row{display:flex;align-items:center;justify-content:center;gap:10px;padding:14px;border-top:1px solid var(--border);flex-wrap:wrap}
 textarea{width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:10px;background:var(--surface);resize:vertical}
 @media (max-width:1250px){.board{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:900px){.board{grid-template-columns:1fr}}

@@ -8,7 +8,7 @@
   let view = 'dashboard';
   const state = {
     q: '', filter: 'all', sort: 'end', page: 1, per: 10,
-    payMethod: 'all', payMonth: 'all', payTab: 'all', ciQ: '',
+    payMethod: 'all', payMonth: 'all', payTab: 'all', ciQ: '', invShow: 20,
     month: iso(E.monthStart(today())).slice(0, 7), apptDate: iso(today()), cat: 'all',
     itemQ: '', cart: [], discount: 0, clsDay: 0, tab: 'main'
   };

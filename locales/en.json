@@ -678,5 +678,7 @@
  "s_sales_moves": "Sales recorded",
  "p_void_ask": "Void {name}'s payment of {amount}? This changes the month's income and the outstanding balance.",
  "x_del_ask": "Delete the expense {name} of {amount}? This changes the month's expenses.",
- "back": "Back"
+ "back": "Back",
+ "inv_latest": "Latest {n}",
+ "inv_more": "Show more"
 }

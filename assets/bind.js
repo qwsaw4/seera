@@ -75,6 +75,7 @@
     ['data-sort', (v) => { S().sort = v; window.SEERA.render(); }],
     ['data-page', (v) => { const p = +v; if (p > 0) { S().page = p; window.SEERA.render(); } }],
     ['data-exportcsv', (v) => M().exportCSV(v)],
+    ['data-invmore', () => { S().invShow = (S().invShow || 20) + 20; window.SEERA.render(); }],
     ['data-exp-add', () => M().expModal()],
     ['data-xdel', (v) => M().xdelAsk(v)],
     ['data-cat', (v) => { S().cat = v; window.SEERA.render(); }],

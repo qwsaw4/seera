@@ -279,6 +279,8 @@
   "i_checkout",
   "i_invoice",
   "i_invoices",
+  "inv_more",
+  "inv_latest",
   "i_no_invoices",
   "i_paid",
   "i_change",

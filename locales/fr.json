@@ -678,5 +678,7 @@
  "s_sales_moves": "Ventes enregistrées",
  "p_void_ask": "Annuler le paiement de {name} de {amount} ? Cela change les recettes du mois et le solde restant.",
  "x_del_ask": "Supprimer la dépense {name} de {amount} ? Cela change les dépenses du mois.",
- "back": "Retour"
+ "back": "Retour",
+ "inv_latest": "Les {n} plus récentes",
+ "inv_more": "Afficher plus"
 }
