@@ -295,6 +295,12 @@ tbody tr:hover{background:var(--surface-2)}
   /* the foot of the rail stays put while the items scroll: خروج must never be the thing that
      needs a scroll to find on a phone */
   body .sidebar .sidebar-foot{position:sticky;bottom:0;background:inherit;padding:10px 0 6px;margin-top:auto}
+  /* arrears on a phone: five money columns and a button, sized to fit instead of scrolling under
+     the edge - a debtor's name and what he still owes, both readable without a sideways swipe */
+  .table-wrap.debtfit table{min-width:0;width:100%}
+  .table-wrap.debtfit th,.table-wrap.debtfit td{padding:8px 3px;font-size:11px;white-space:nowrap}
+  .table-wrap.debtfit .btn.sm,.table-wrap.debtfit .btn.mini{padding:6px 7px;font-size:11px}
+  .table-wrap.debtfit td:nth-child(2){font-size:10.5px}
   body.nav-open::before{content:'';position:fixed;inset:0;background:rgba(15,23,42,.45);z-index:39}
 }
 @media print{

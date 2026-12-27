@@ -443,7 +443,7 @@
           ${staff ? '' : `<div class="segmented">${[['all', tr('p_title')], ['debt', tr('p_debt')]].map(([k, v]) => `<button data-paytab="${k}" class="${tab === k ? 'on' : ''}">${esc(v)}</button>`).join('')}</div>`}
           <div class="segmented methods">${['all'].concat(METHODS).map((k) => `<button data-pay="${k}" class="${st.payMethod === k ? 'on' : ''}">${esc(k === 'all' ? tr('all') : tr('m_' + k))}</button>`).join('')}</div>
         </div>
-        ${tab === 'debt' ? (debtors.length ? `<div class="table-wrap paystack"><table><thead><tr><th>${esc(tr('name'))}</th><th>${esc(tr('phone'))}</th><th>${esc(tr('p_expected'))}</th><th>${esc(tr('p_paid'))}</th><th>${esc(tr('p_remaining'))}</th><th></th></tr></thead><tbody>
+        ${tab === 'debt' ? (debtors.length ? `<div class="table-wrap debtfit"><table><thead><tr><th>${esc(tr('name'))}</th><th>${esc(tr('phone'))}</th><th>${esc(tr('p_expected'))}</th><th>${esc(tr('p_paid'))}</th><th>${esc(tr('p_remaining'))}</th><th></th></tr></thead><tbody>
           ${debtors.map(({ m, due }) => `<tr><td>${window.SEERA.person(m.name, m.code, m.photo)}</td><td class="num cell-muted">${esc(m.phone)}</td>
             <td class="num">${money(d.payments.filter((p) => p.memberId === m.id).reduce((s, p) => s + (p.expected || 0), 0))}</td>
             <td class="num">${money(E.paidOf(m.id))}</td><td class="cell-strong num neg">${money(due)}</td>
