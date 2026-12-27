@@ -383,6 +383,12 @@ tbody tr:hover{background:var(--surface-2)}
 .daystrip button b{font-size:16px}
 .daystrip button.on{background:var(--accent);border-color:var(--accent);color:#fff}
 .daystrip button.on span{color:rgba(255,255,255,.85)}
+@media (max-width:480px){
+  /* a week of days on a phone: two short rows, every day whole - a strip that scrolls cuts a
+     day name in half at the edge, and a half-word reads as a broken page */
+  .daystrip{flex-wrap:wrap;overflow-x:visible;padding-bottom:0}
+  .daystrip button{flex:1 1 calc(25% - 6px);min-width:0;padding:7px 4px}
+}
 
 /* POS */
 .pos{display:grid;grid-template-columns:1.6fr 1fr;gap:16px;align-items:start}
