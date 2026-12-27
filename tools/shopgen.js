@@ -98,7 +98,7 @@ function page(shop) {
 <style>:root{--accent:${esc(accent)}}</style>
 </head>
 <body>
-${sample ? `<div class="sample-bar">${shop.demo ? `صفحة مثال من سيرة — الاسم والأسعار هنا أمثلة، والصور والأسعار بتتبدّل بتاعتك` : `عرض تجريبي من سيرة — الصفحة دي معروضة على صاحب ${esc(shop.name)}، مش موقعهم الرسمي`}</div>` : ''}
+${sample ? `<div class="sample-bar">${shop.demo ? `صفحة مثال من سيرة — الاسم والأسعار أمثلة، وبتتبدّل بأسعارك وصورك` : `عرض تجريبي من سيرة — الصفحة دي معروضة على صاحب ${esc(shop.name)}، مش موقعهم الرسمي`}</div>` : ''}
 <header class="hero${shop.cover ? ' with-photo' : ''}"${shop.cover ? ` style="background-image:linear-gradient(180deg,rgba(6,12,18,.45),rgba(6,12,18,.88)),url('${esc(shop.cover)}')"` : ''}>
   ${shop.cover ? '' : heroPattern(shop.pattern || 'awning')}
   <div class="hero-in">
