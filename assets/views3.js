@@ -166,7 +166,7 @@
     M.openModal(`
       ${M.mHead(tr('i_invoice'))}
       <div class="modal-body"><div class="receipt" id="receipt">
-        <div class="rc-head"><div><div class="rc-biz">${esc(d.settings.name)}</div><div class="muted">${esc(d.settings.address || '')} · ${esc(d.settings.phone || '')}</div></div>
+        <div class="rc-head"><div><div class="rc-biz">${esc(d.settings.name)}</div><div class="muted">${esc(d.settings.address || '')} · ${esc(d.settings.phone || '')}</div>${d.settings.taxNo ? `<div class="muted rc-tax">${esc(tr('s_tax_no'))}: ${esc(d.settings.taxNo)}</div>` : ''}</div>
           <div class="rc-no num">${esc(i.no)}</div></div>
         <hr/><div class="row"><span>${esc(tr('date'))}</span><span class="num">${esc(dtFull(i.date))}</span></div>
         ${i.customer ? `<div class="row"><span>${esc(tr('i_customer'))}</span><span>${esc(i.customer)}</span></div>` : ''}
@@ -180,6 +180,7 @@
         <div class="row total"><span>${esc(tr('i_total'))}</span><span class="num">${money(i.total)}</span></div>
         <div class="row"><span>${esc(tr('method'))}</span><span>${esc(E.methodName(i.method || 'cash'))}</span></div>
         <div class="row"><span>${esc(tr('s_vat'))}</span><span>${esc(E.vatLabel())}</span></div>
+        ${(() => { const v = E.vatAmount(i.total); return v ? `<div class="row"><span>${esc(tr('vat_amount'))} ${v.rate}%</span><span class="num">${money(v.amount)}</span></div>` : ''; })()}
         <div class="rc-foot muted">${esc(tr('powered'))}</div>
       </div></div>
       ${M.mFoot('data-printnow', tr('print'))}`);
@@ -240,6 +241,8 @@
               <div class="field"><label>${esc(tr('phone'))}</label><input name="phone" value="${esc(s.phone || '')}" /></div>
               <div class="field"><label>${esc(tr('address'))}</label><input name="address" value="${esc(s.address || '')}" /></div>
             </div>
+            <div class="field"><label>${esc(tr('s_tax_no'))}</label><input name="taxNo" inputmode="numeric" placeholder="${esc(tr('s_tax_no_ph'))}" value="${esc(s.taxNo || '')}" />
+              <div class="hint">${esc(tr('s_tax_no_hint'))}</div></div>
             <button class="btn" type="button" data-savesettings>${I.check}<span>${esc(tr('save'))}</span></button>
           </form>
         </div></div>

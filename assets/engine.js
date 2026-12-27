@@ -225,6 +225,16 @@
     const t = tr(k);
     return t === k ? String(v || '') : t;
   };
+  /* the tax inside the price, on its own line: an accountant reads the amount, not only the sentence.
+     prices are marked tax-inclusive in this market, so the tax portion is the price less the net. */
+  const vatAmount = (total) => {
+    const v = vatCfg();
+    const rate = Number(v.rate) || 0;
+    const t = Number(total) || 0;
+    if (!v.on || !rate || !t) return null;
+    const round2 = (n) => Math.round(n * 100) / 100;
+    return { rate, amount: round2(t * rate / (100 + rate)), net: round2(t - t * rate / (100 + rate)) };
+  };
   const vatLabel = () => {
     const v = vatCfg();
     return v.on ? tr('vat_incl', '').replace('{rate}', String(v.rate || 0)) : tr('vat_excl');
@@ -1069,6 +1079,6 @@
     cards, cardFind, cardGenerate, cardClaim, cardVoid, cardReplace, cardStats,
     get DB() { return db; },
     revenueBetween, expensesBetween, attendOn, activeCount, expiringCount, newBetween, deltaPct,
-    CUR, COUNTRY, MARKET, APP, KIND, AUTH, curCfg, hijri, vatCfg, vatLabel, methodName, methodKeyOf, METHOD_KEYS, parseMoney, moneyDecimals, LIC, licenceReadOnly, loadLicence, firstRun
+    CUR, COUNTRY, MARKET, APP, KIND, AUTH, curCfg, hijri, vatCfg, vatLabel, vatAmount, methodName, methodKeyOf, METHOD_KEYS, parseMoney, moneyDecimals, LIC, licenceReadOnly, loadLicence, firstRun
   };
 })();

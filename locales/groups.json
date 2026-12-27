@@ -621,7 +621,11 @@
   "st_items",
   "b_owes",
   "debtors_count",
-  "b_closed"
+  "b_closed",
+  "s_tax_no",
+  "s_tax_no_ph",
+  "s_tax_no_hint",
+  "vat_amount"
  ],
  "internal-admin": [
   "exportCsv",

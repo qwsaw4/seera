@@ -573,7 +573,7 @@
     openModal(`
       ${mHead(tr('p_receipt'))}
       <div class="modal-body"><div class="receipt" id="receipt">
-        <div class="rc-head"><div><div class="rc-biz">${esc(d.settings.name)}</div><div class="muted">${esc(d.settings.address || '')} · ${esc(d.settings.phone || '')}</div></div>
+        <div class="rc-head"><div><div class="rc-biz">${esc(d.settings.name)}</div><div class="muted">${esc(d.settings.address || '')} · ${esc(d.settings.phone || '')}</div>${d.settings.taxNo ? `<div class="muted rc-tax">${esc(tr('s_tax_no'))}: ${esc(d.settings.taxNo)}</div>` : ''}</div>
           <div class="rc-no num">${esc(tr('p_no'))} ${esc(p.id)}</div></div>
         <hr/>
         <div class="row"><span>${esc(tr('date'))}</span><span class="num">${esc(dtFull(p.date))}</span></div>
@@ -582,6 +582,7 @@
         <div class="row"><span>${esc(tr('method'))}</span><span>${esc(E.methodName(E.methodKeyOf(p)))}</span></div>
         <hr/>
         <div class="row"><span>${esc(tr('s_vat'))}</span><span>${esc(E.vatLabel())}</span></div>
+        ${(() => { const v = E.vatAmount(p.amount); return v ? `<div class="row"><span>${esc(tr('vat_amount'))} ${v.rate}%</span><span class="num">${money(v.amount)}</span></div>` : ''; })()}
         <div class="row total"><span>${esc(tr('amount'))}</span><span class="num">${money(p.amount)}</span></div>
         ${(p.expected || 0) > p.amount ? `<div class="row"><span>${esc(tr('p_remaining'))}</span><span class="num">${money(p.expected - p.amount)}</span></div>` : ''}
         <div class="rc-foot muted">${esc(tr('powered'))}</div>

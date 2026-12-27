@@ -113,6 +113,7 @@
       const f = $('#sform');
       db().settings.name = f.name.value.trim() || db().settings.name;
       db().settings.phone = f.phone.value.trim(); db().settings.address = f.address.value.trim();
+      db().settings.taxNo = (f.taxNo && f.taxNo.value.trim()) || '';
       E.save(); toast(tr('s_saved'));
       const bn = document.querySelector('.brand-name'); if (bn) bn.textContent = db().settings.name;
     }],

@@ -701,5 +701,9 @@
  "st_items": "articles en rayon",
  "b_owes": "doit",
  "debtors_count": "Retards",
- "b_closed": "Cet écran est réservé au propriétaire"
+ "b_closed": "Cet écran est réservé au propriétaire",
+ "s_tax_no": "Numéro d'enregistrement fiscal",
+ "s_tax_no_ph": "ex. 123-456-789",
+ "s_tax_no_hint": "S'imprime sur le reçu sous le nom de l'entreprise.",
+ "vat_amount": "dont TVA"
 }

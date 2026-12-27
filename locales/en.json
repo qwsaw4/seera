@@ -701,5 +701,9 @@
  "st_items": "items on the shelf",
  "b_owes": "owes",
  "debtors_count": "Late payers",
- "b_closed": "This screen is for the owner"
+ "b_closed": "This screen is for the owner",
+ "s_tax_no": "Tax registration number",
+ "s_tax_no_ph": "e.g. 123-456-789",
+ "s_tax_no_hint": "Prints on the receipt under the business name.",
+ "vat_amount": "VAT included"
 }
