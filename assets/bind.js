@@ -278,6 +278,7 @@
   /* the drawer closes on a tap outside the rail, and on Escape: a phone user must never be left
      looking at a scrim with no way back */
   document.addEventListener('click', (e) => {
+    if (e.target.closest && e.target.closest('#navToggle')) { document.body.classList.toggle('nav-open'); return; }
     if (!document.body.classList.contains('nav-open')) return;
     if (e.target.closest('.sidebar') || e.target.closest('#navToggle')) return;
     document.body.classList.remove('nav-open');

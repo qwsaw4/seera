@@ -624,7 +624,8 @@
         if (view === 'dashboard') drawCharts();
       };
     }
-    const nt = $('#navToggle'); if (nt) nt.onclick = () => document.body.classList.toggle('nav-open');
+    /* the toggle is wired in bind.js, which runs on every render: the topbar button does not
+       exist yet when the shell is first painted */
     const bb = $('#bellBtn');
     if (bb) bb.onclick = () => {
       const n = E.expiringCount() + E.debtors().length;
