@@ -59,7 +59,12 @@ def main():
         srcs = re.findall(r'<img[^>]+src="([^"]+)"', html)
         print('\n%s: %d image%s' % (page, len(srcs), '' if len(srcs) == 1 else 's'))
         for src in srcs:
-            path = os.path.join(root, src.lstrip('/'))
+            # resolve the way a browser does: a relative src is relative to the page's own
+            # directory (the pages are host-agnostic on purpose), an absolute one to the site root
+            if src.startswith('/'):
+                path = os.path.join(root, src.lstrip('/'))
+            else:
+                path = os.path.normpath(os.path.join(root, 'buy', page, src))
             used.add(os.path.normpath(path))
             name = os.path.basename(src)
             if not os.path.exists(path):
