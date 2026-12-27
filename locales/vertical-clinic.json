@@ -62,7 +62,10 @@
    "chart_heat_sub": "كل خلية ساعة في يوم. اللون الغامق = وقت مزدحم",
    "m_cash": "كاش",
    "m_wallet": "فودافون كاش",
-   "m_instapay": "انستاباي"
+   "m_instapay": "انستاباي",
+   "s_plan_edit": "تعديل الخدمة",
+   "s_plan_edit_hint": "السعر الجديد بيمشي على الزيارات الجديدة بس — الدفعات اللي اتسجلت قبل كده بتفضل بأرقامها.",
+   "renew_price_moved": "سعر الخدمة اتغيّر: كان {was}، بقى {now}"
   },
   "ar-iq": {
    "chart_att": "الزيارات آخر ١٤ يوم",
@@ -96,7 +99,10 @@
    "chart_heat_sub": "كل خلية ساعة بيوم. اللون الغامق = وقت مزدحم",
    "m_cash": "كاش",
    "m_wallet": "فودافون كاش",
-   "m_instapay": "انستاباي"
+   "m_instapay": "انستاباي",
+   "s_plan_edit": "تعديل الخدمة",
+   "s_plan_edit_hint": "السعر الجديد يمشي على الزيارات الجديدة بس — الدفعات المسجلة قبل هيك تبقى بأرقامها.",
+   "renew_price_moved": "سعر الخدمة تغيّر: كان {was}، صار {now}"
   },
   "ar": {
    "chart_att": "الزيارات خلال ١٤ يومًا",
@@ -130,7 +136,10 @@
    "chart_heat_sub": "كل خلية ساعة في يوم. اللون الغامق = وقت مزدحم",
    "m_cash": "كاش",
    "m_wallet": "فودافون كاش",
-   "m_instapay": "انستاباي"
+   "m_instapay": "انستاباي",
+   "s_plan_edit": "تعديل الخدمة",
+   "s_plan_edit_hint": "السعر الجديد يسري على الزيارات الجديدة فقط — الدفعات المسجلة سابقًا تحتفظ بأرقامها.",
+   "renew_price_moved": "تغيّر سعر الخدمة: كان {was}، أصبح {now}"
   },
   "fr": {
    "chart_att": "Visites sur 14 jours",
@@ -161,7 +170,10 @@
    "blk_renew": "Renouveler la licence",
    "blk_unfreeze": "Réactiver la licence",
    "chart_heat": "Carte des visites — jours × heures",
-   "chart_heat_sub": "Chaque case est une heure d'une journée. Plus la couleur est foncée, plus c'est chargé"
+   "chart_heat_sub": "Chaque case est une heure d'une journée. Plus la couleur est foncée, plus c'est chargé",
+   "s_plan_edit": "Modifier la prestation",
+   "s_plan_edit_hint": "Le nouveau tarif s'applique aux prochaines visites — les paiements déjà enregistrés gardent leurs montants.",
+   "renew_price_moved": "Tarif modifié : avant {was}, maintenant {now}"
   },
   "en": {
    "chart_att": "Visits, last 14 days",
@@ -192,7 +204,10 @@
    "blk_renew": "Renew the licence",
    "blk_unfreeze": "Reactivate the licence",
    "chart_heat": "Visits heatmap — days × hours",
-   "chart_heat_sub": "Each cell is an hour of a day. Darker means busier"
+   "chart_heat_sub": "Each cell is an hour of a day. Darker means busier",
+   "s_plan_edit": "Edit service",
+   "s_plan_edit_hint": "The new price applies to new visits only — payments already recorded keep their numbers.",
+   "renew_price_moved": "Service price changed: was {was}, now {now}"
   }
  },
  "gym_only_prefixes": [

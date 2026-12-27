@@ -178,7 +178,7 @@
       <div class="modal-body"><form id="pcform">
         <div class="mini-card">${window.SEERA.person(m.name, m.phone, m.photo)}<div class="spacer"></div>
           <div style="text-align:end"><div class="cell-muted">${esc(cur.name)}</div><div class="cell-strong num">${money(E.priceFor(m))}</div>
-          <div class="cell-muted">${esc(E.plural('day', leftDays))} ${esc(tr('left_days'))}</div></div></div>
+          <div class="cell-muted">${leftDays === 0 ? esc(tr('ends_today')) : `${esc(E.plural('day', leftDays))} ${esc(tr('left_days'))}`}</div></div></div>
         <div class="grid-form">
           <div class="field"><label>${esc(tr('pc_new'))}</label><select name="planId">${d.plans.map((p) => `<option value="${p.id}" ${m.planId === p.id ? 'selected' : ''}>${esc(p.name)} — ${money(p.price)}</option>`).join('')}</select></div>
           <div class="field"><label>${esc(tr('pc_start'))}</label>${M.dateField('start', iso(today()))}</div>

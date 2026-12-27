@@ -132,9 +132,15 @@
     ['data-plan-add', () => {
       const n = $('#np-name'), pr = $('#np-price'), dy = $('#np-days');
       if (!n || !n.value.trim()) return toast(tr('required'), true);
-      db().plans.push({ id: 'p' + Date.now().toString().slice(-5), name: n.value.trim(), price: E.parseMoney(pr.value) || 0, days: parseInt(dy.value, 10) || 30 });
+      const monthsMode = (db().plans || []).some((p) => p.months);
+      const per = parseInt(dy.value, 10) || (monthsMode ? 1 : 30);
+      db().plans.push(monthsMode
+        ? { id: 'p' + Date.now().toString().slice(-5), name: n.value.trim(), price: E.parseMoney(pr.value) || 0, months: per }
+        : { id: 'p' + Date.now().toString().slice(-5), name: n.value.trim(), price: E.parseMoney(pr.value) || 0, days: per });
       E.save(); toast(tr('added')); window.SEERA.go(window.SEERA.view);
     }],
+    ['data-plan-edit', (v) => M().planEditModal(v)],
+    ['data-doplan-save', (v) => M().doPlanSave(v)],
     ['data-plan-del', (v) => {
       if (db().plans.length <= 1) return toast(tr('required'), true);
       const used = db().members.filter((m) => m.planId === v).length;

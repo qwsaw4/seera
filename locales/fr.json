@@ -716,5 +716,10 @@
  "sample_cleared": "Données d’exemple effacées. Le programme est à vous.",
  "s_licence_bad_format": "La clé est incomplète - copiez-la entière depuis l’e-mail, sans retours à la ligne ni espaces",
  "ro_refused": "L’essai est terminé. Le programme est en lecture seule jusqu’à l’activation avec votre clé, dans les réglages - ou écrivez-nous.",
- "in_all": "dans toute la liste"
+ "in_all": "dans toute la liste",
+ "s_plan_edit": "Modifier la formule",
+ "s_plan_edit_hint": "Le nouveau prix s'applique aux prochains renouvellements — les paiements déjà enregistrés gardent leurs montants.",
+ "s_plan_unit_months": "mois",
+ "s_plan_unit_days": "jours",
+ "renew_price_moved": "Prix modifié : avant {was}, maintenant {now}"
 }

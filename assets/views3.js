@@ -254,6 +254,49 @@
       </div>`)}`;
   }
 
+  /* A price that cannot change is a price that gets worked around: the owner adds a second plan
+     with the new price, and every member on the old one is stranded there. Editing in place keeps
+     the plan's id, so the members stay on it and only what happens next moves. */
+  function planEditModal(pid) {
+    const d = db(), p = (d.plans || []).find((x) => x.id === pid);
+    if (!p) return;
+    const on = d.members.filter((m) => m.planId === p.id).length;
+    const ENTK = V === 'clinic' ? 'patient' : V === 'store' ? 'customer' : 'member';
+    const months = !!p.months;
+    M.openModal(`
+      ${M.mHead(`${tr('s_plan_edit')} — ${p.name}`, E.plural(ENTK, on))}
+      <div class="modal-body"><form id="pform" novalidate>
+        <div class="field"><label>${esc(tr('name'))}</label><input name="name" value="${esc(p.name)}" /></div>
+        <div class="grid-form">
+          <div class="field"><label>${esc(tr('s_plan_days'))}</label>
+            <div class="row-wrap"><input name="period" inputmode="numeric" class="num" value="${months ? p.months : (p.days || 30)}" style="max-width:110px" />
+              <select name="unit" style="max-width:140px">
+                <option value="months" ${months ? 'selected' : ''}>${esc(tr('s_plan_unit_months'))}</option>
+                <option value="days" ${months ? '' : 'selected'}>${esc(tr('s_plan_unit_days'))}</option>
+              </select></div></div>
+          <div class="field"><label>${esc(tr('s_plan_price'))}</label><input name="price" inputmode="numeric" class="num" value="${p.price}" /></div>
+        </div>
+        ${V === 'store' ? '' : `<div class="hint">${esc(tr('s_plan_edit_hint'))}</div>`}
+      </form></div>
+      ${M.mFoot(`data-doplan-save="${p.id}"`, tr('save'))}`);
+  }
+
+  function doPlanSave(pid) {
+    const d = db(), p = (d.plans || []).find((x) => x.id === pid), f = $('#pform');
+    if (!p || !f) return;
+    const name = f.name.value.trim();
+    const period = parseInt(String(f.period.value).replace(/[^\d]/g, ''), 10);
+    const price = E.parseMoney(f.price.value);
+    if (name.length < 2) { toast(tr('required') + ': ' + tr('name'), true); return; }
+    if (!(period >= 1) || period > 1200) { toast(tr('required') + ': ' + tr('s_plan_days'), true); return; }
+    if (isNaN(price) || price < 0) { toast(tr('amount_positive'), true); return; }
+    const was = p.price;
+    p.name = name; p.price = price;
+    if (f.unit.value === 'months') { p.months = period; delete p.days; } else { p.days = period; delete p.months; }
+    E.log('plan', name + ' ' + was + ' -> ' + price);
+    E.save(); M.closeModal(); toast(tr('saved')); window.SEERA.go(window.SEERA.view);
+  }
+
   /* ================= SETTINGS ================= */
   function viewSettings() {
     const d = db(), s = d.settings;
@@ -319,9 +362,9 @@
       ${window.SEERA.card(tr('s_plans'), '', `<div class="table-wrap"><table><thead><tr><th>${esc(tr('name'))}</th><th>${esc(tr('s_plan_days'))}</th><th>${esc(tr('s_plan_price'))}</th><th>${esc(tr('count'))}</th><th></th></tr></thead><tbody>
         ${d.plans.map((p) => `<tr><td class="cell-strong">${esc(p.name)}</td><td class="num">${esc(E.planLabel(p))}</td><td class="num">${money(p.price)}</td>
           <td class="num cell-muted">${d.members.filter((m) => m.planId === p.id).length}</td>
-          <td><div class="row-actions"><button class="btn ghost sm mini" data-plan-del="${p.id}">${I.trash}</button></div></td></tr>`).join('')}
+          <td><div class="row-actions"><button class="btn ghost sm mini" data-plan-edit="${p.id}" title="${esc(tr('s_plan_edit'))}">${I.edit}</button><button class="btn ghost sm mini" data-plan-del="${p.id}">${I.trash}</button></div></td></tr>`).join('')}
         </tbody></table></div>
-        <div class="plan-add"><input id="np-name" placeholder="${esc(tr('name'))}" /><input id="np-days" inputmode="numeric" placeholder="${esc(tr('s_plan_days'))}" style="max-width:120px" />
+        <div class="plan-add"><input id="np-name" placeholder="${esc(tr('name'))}" /><input id="np-days" inputmode="numeric" placeholder="${esc(tr('s_plan_days'))} (${esc(tr((d.plans || []).some((x) => x.months) ? 's_plan_unit_months' : 's_plan_unit_days'))})" style="max-width:120px" />
           <input id="np-price" inputmode="numeric" placeholder="${esc(tr('s_plan_price'))}" style="max-width:120px" />
           <button class="btn sm" data-plan-add>${I.plus}<span>${esc(tr('s_add_plan'))}</span></button></div>`)}
       ${window.SEERA.card(tr('s_users'), tr('s_users_hint'), `<div class="table-wrap"><table><thead><tr><th>${esc(tr('name'))}</th><th>${esc(tr('role'))}</th><th>${esc(tr('date'))}</th><th></th></tr></thead><tbody>
@@ -431,5 +474,5 @@
   }
 
   Object.assign(window.SEERA_VIEWS, { items: viewItems, sell: viewSell, invoices: viewInvoices, reports: viewReports, settings: viewSettings });
-  Object.assign(window.SEERA_MODALS, { itemModal, doItem, checkout, doCheckout, invModal, exportCSV, doImport, resetAsk, doReset });
+  Object.assign(window.SEERA_MODALS, { itemModal, doItem, checkout, doCheckout, invModal, exportCSV, doImport, resetAsk, doReset, planEditModal, doPlanSave });
 })();

@@ -716,5 +716,10 @@
  "sample_cleared": "Sample data cleared. The program is yours now.",
  "s_licence_bad_format": "The key is incomplete - copy the whole key from the email, with no line breaks or spaces",
  "ro_refused": "The trial has ended. The program is read-only until you activate it with your licence key, in Settings - or contact us and we will send one.",
- "in_all": "in the whole list"
+ "in_all": "in the whole list",
+ "s_plan_edit": "Edit plan",
+ "s_plan_edit_hint": "The new price applies to new renewals only — payments already recorded keep their numbers.",
+ "s_plan_unit_months": "months",
+ "s_plan_unit_days": "days",
+ "renew_price_moved": "Price changed: was {was}, now {now}"
 }

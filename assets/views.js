@@ -231,8 +231,8 @@
       const nid = 'm' + Date.now().toString().slice(-7);
       const paid = E.parseMoney(f.paid.value); if (isNaN(paid) || paid < 0) { toast(tr('amount_positive'), true); return; }
       d.members.push({ id: nid, name, phone, planId: plan.id, start, end, notes: f.notes.value.trim(), code, photo, active: true, frozen: [] });
-      if (paid > 0) d.payments.push({ id: 'p' + Date.now().toString().slice(-7), memberId: nid, amount: Math.min(paid, E.priceFor({ planId: plan.id })), expected: E.priceFor({ planId: plan.id }), method: f.method.value, methodKey: f.method.value, date: iso(today()), kind: tr('kindSub') + ' ' + plan.name });
-      else d.payments.push({ id: 'p' + Date.now().toString().slice(-7), memberId: nid, amount: 0, expected: E.priceFor({ planId: plan.id }), method: f.method.value, methodKey: f.method.value, date: iso(today()), kind: tr('kindSub') + ' ' + plan.name });
+      if (paid > 0) d.payments.push({ id: 'p' + Date.now().toString().slice(-7), memberId: nid, planId: plan.id, amount: Math.min(paid, E.priceFor({ planId: plan.id })), expected: E.priceFor({ planId: plan.id }), method: f.method.value, methodKey: f.method.value, date: iso(today()), kind: tr('kindSub') + ' ' + plan.name });
+      else d.payments.push({ id: 'p' + Date.now().toString().slice(-7), memberId: nid, planId: plan.id, amount: 0, expected: E.priceFor({ planId: plan.id }), method: f.method.value, methodKey: f.method.value, date: iso(today()), kind: tr('kindSub') + ' ' + plan.name });
       const card = E.cardFind(code);
       if (card && card.status === 'unused') {
         const r = E.cardClaim(code, nid);
@@ -267,6 +267,14 @@
       ${mFoot(`data-dorenew="${m.id}"`, tr('e_renew'))}`);
     const f = $('#rform'), pv = $('#rpreview');
     const chosen = () => d.plans.find((p) => p.id === f.planId.value) || plan;
+    /* what this member last paid for this plan: the newest payment that names it. Newer rows carry
+       the plan id; older ones carry the plan's name inside their kind, which is how they were written. */
+    const lastPaidFor = (plan2) => {
+      const rows = d.payments.filter((p) => p.memberId === m.id && !p.void && (p.expected || 0) > 0
+        && (p.planId ? p.planId === plan2.id : String(p.kind || '').indexOf(plan2.name) >= 0))
+        .sort((a, b) => (String(a.date) < String(b.date) ? 1 : -1));
+      return rows.length ? rows[0].expected : null;
+    };
     /* the preview date is the date the save writes: same months-aware planEnd, so a
        gym plan sold in months never shows a dash while the stored end date is right */
     const upd = () => {
@@ -274,8 +282,10 @@
       const exp2 = E.parseMoney(f.expected.value) || 0;
       const amt2 = E.parseMoney(f.amount.value) || 0;
       const base2 = new Date(m.end) > today() ? new Date(m.end) : today();
+      const was = lastPaidFor(plan2);
       pv.innerHTML = `<div class="row"><span>${esc(tr('b_new_end'))}</span><b class="num">${esc(dtFull(E.planEnd(base2, plan2)))}</b></div>
-        <div class="row"><span>${esc(tr('p_remaining'))}</span><b class="num ${exp2 - amt2 > 0 ? 'neg' : 'pos'}">${money(Math.max(0, exp2 - amt2))}</b></div>`;
+        <div class="row"><span>${esc(tr('p_remaining'))}</span><b class="num ${exp2 - amt2 > 0 ? 'neg' : 'pos'}">${money(Math.max(0, exp2 - amt2))}</b></div>
+        ${was != null && was !== plan2.price ? `<div class="row"><span class="cell-muted">${esc(tr('renew_price_moved').replace('{was}', money(was)).replace('{now}', money(plan2.price)))}</span></div>` : ''}`;
     };
     /* money follows the plan on screen: picking another plan rewrites both fields to that
        plan's price, so a renewal can never bank the price of the plan being replaced */
@@ -296,7 +306,7 @@
     const method = (f.querySelector('input[name=method]:checked') || {}).value || 'cash';
     const base = new Date(m.end) > today() ? new Date(m.end) : today();
     m.end = iso(E.planEnd(base, plan)); m.planId = plan.id; m.active = true;
-    d.payments.push({ id: 'p' + Date.now().toString().slice(-7), memberId: m.id, amount: isNaN(amount) ? expected : amount, expected, method, methodKey: method, date: iso(today()), kind: tr('kindRenew') + ' ' + plan.name });
+    d.payments.push({ id: 'p' + Date.now().toString().slice(-7), memberId: m.id, planId: plan.id, amount: isNaN(amount) ? expected : amount, expected, method, methodKey: method, date: iso(today()), kind: tr('kindRenew') + ' ' + plan.name });
     E.log('renew', m.name); E.save(); closeModal();
     toast(`${tr('renew_done')} ${dtFull(m.end)}`);
     window.SEERA.go(window.SEERA.view);

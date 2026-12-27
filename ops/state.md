@@ -262,3 +262,24 @@ Found while checking the clinic-en reports page: plural() took forms.two for v =
 and only Arabic has a dual form, so any English count of exactly two rendered "2 undefined". Fixed in
 engine.js: the dual branch is Arabic-only and a missing form falls back to one the language has.
 Verified: 2 members, 2 invoices, 2 visits ended, and 3 members / 1 member / no members unchanged.
+
+## Next batch (branch plans-edit, 27 Dec ~10:37) - NOT in the 27 Dec deploy
+A gym could not change a price: the plans table had only delete, and delete refuses while a member is
+on the plan, so the only way to raise a price was to add a second plan - which then walked straight
+into the renewal bug. Settings now has an edit action per plan (pencil next to the bin): name, price,
+and the period with its unit, months for a gym and days for a clinic. It edits in place, so the plan
+keeps its id and the members stay on it; the modal head says how many are on it. The add form now
+follows the trade's unit too - a new gym plan is sold in months, not 30 days.
+
+And nobody should discover a price change from a receipt: when a member renews onto a plan whose price
+moved since he last paid for it, the renewal preview says so - "السعر اتغيّر: كان 1,000 ج.م، بقى
+1,200 ج.م". The comparison reads the newest payment for that member and plan: new rows carry planId,
+older ones carry the plan name inside their kind. Verified: raise 3 شهور from 1,000 to 1,200, open a
+renewal for a member on it - the line appears with both numbers; switch to a plan whose price did not
+move and it goes away; switch back and it returns.
+
+Day counts: the plural rule was already right (3 أيام, 7 أيام, 16 يومًا, 27 يومًا) - main read the
+tanween at screenshot size. He asked for the plainer form, so the Arabic "many" form of day is now
+يوم: فاضل 16 يوم, فاضل 27 يوم. Zero days prints انتهى اليوم instead of a count in the plan-change
+credit line. Verified on gym and clinic members lists: 3 أيام, 7 أيام, 10 أيام, 13 يوم, 16 يوم, 19 يوم,
+يومان, 4 أيام, 14 يوم, 25 يوم.
