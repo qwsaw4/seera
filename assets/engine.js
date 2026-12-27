@@ -349,6 +349,24 @@
         method: S.methods[(i + 1) % 3], date: iso(addDays(started, -planDays(plan))), kind: tr('kindRenew') + ' ' + plan.name
       });
     });
+    /* gym: money comes in every day, so the till is never empty on the day someone opens the
+       demo. Three members who still owed the rest of their plan settled it today - which is
+       what a cashier's screen should show: her day, not a blank page */
+    if (VERT === 'gym' && members.length) {
+      let settled = 0;
+      members.forEach((m, i) => {
+        if (i % 5 !== 0 || settled >= 3) return;
+        const plan = plans.find((p) => p.id === m.planId) || plans[0] || { price: 0, name: '—' };
+        const rest = (plan.price || 0) - Math.round((plan.price || 0) * 0.6);
+        if (!rest) return;
+        payments.push({
+          id: 'p' + (4100 + i), memberId: m.id, amount: rest, expected: plan.price || 0,
+          method: S.methods[(settled + 1) % 3], date: iso(t), kind: tr('kindSub') + ' ' + plan.name
+        });
+        settled++;
+      });
+    }
+
     /* ---- clinic: the visit is the unit of work, so the seed is a real day-by-day clinic,
        with a weekday rhythm, a doctor's normal load and the money taken per visit ---- */
     if (VERT === 'clinic' && members.length) {
