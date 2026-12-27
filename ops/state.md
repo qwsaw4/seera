@@ -89,3 +89,176 @@ What the control actually is: a div.meta-single-select containing span > div.c3f
 State reached in that pass, none of it persisted because the wizard does not save a draft until the step validates: title "build a one page portfolio website in 24 hours" with "Just perfect!" underneath; category PROGRAMMING & TECH > WEBSITE DEVELOPMENT > CUSTOM WEBSITES (hidden inputs gig[category_id]=10, gig[sub_category_id]=514, gig[service_type_id]=2617).
 
 Hypothesis worth testing next time: the session reports fiverrmeta:is_known_crawler true, and a control that refuses to render its menu is what a bot check looks like. Next attempt should use a fresh config with no automation history on the site. If it still refuses, the fallback is a Fiverr support ticket rather than more attempts from the same browser.
+
+## 27 Dec 2026, 06:40 - deploy freeze, and what is live
+
+Vercel free tier refused further deploys at 06:34 ("more than 100, api-deployments-free-per-day").
+So: no deploys until it resets. Nothing customer-facing is missing.
+
+Live build: stamp 628d23bdb7 (commit c9475cd). Everything below that commit is live and checked:
+the cashier boundary, the phone drawer (store included - the store had no shift nav entry at all,
+so go('shift') fell back to the dashboard), the members card on a phone with labelled values, the
+expiring card shot, the currency symbol actually reaching every amount, the one-token rule, and the
+cashier demo login (login screen button + ?staff=1, real staff-role user, staff allowlist).
+
+Committed but NOT live, waiting for quota (repo stamp 1b8abf32d1, one batch, ready to go): the members
+"ends today" stutter fix, the raw-key scan (tools/keyscan.mjs), the deploy's asset-reachability check,
+and the service worker rewrite below. tools/stamp.js now hashes the three sw.js files as well, so a
+worker change moves the stamp and with it the cache name.
+
+## Service worker (written and proven locally, not deployed)
+Old worker was cache-first with ignoreSearch, so the ?v= stamp was ignored and a returning visitor
+kept the old build. New worker, same for the three trades (gym|clinic|store)/sw.js:
+- navigation: network-first, cache only as the offline fallback, so a warm lead gets the live build;
+- every other request: matched on the exact URL, which carries the stamp, so new code is a miss;
+- cache name carries the stamp (seera-<trade>-<stamp>, rewritten by tools/stamp.js), and activate
+  deletes every other seera-<trade>-* cache;
+- registration uses updateViaCache: 'none'.
+
+Proof, local folder build served with python http.server, one persistent Chrome profile:
+before - cache seera-gym-44cc943018, dictionary d_welcome = "أهلاً";
+then i18n.js edited and re-stamped (a deploy) - plain reload, nothing cleared;
+after - dictionary = "أهلاً — النسخة الجديدة", engine.css?v=b1a4c41936, and the only cache left is
+seera-gym-b1a4c41936. No blank screen: the page rendered throughout.
+
+## Checks that do not need Vercel
+- node tools/keyscan.mjs            -> walks gym/clinic/store demos, every nav screen, fails on a raw key
+- KEYS_BASE=http://127.0.0.1:PORT node tools/keyscan.mjs  -> same against a built folder
+- tools/deploy.sh now also fetches engine.css, i18n.js, engine.js, ui.js on the new stamp and fails
+  if any is not 200 (the store once rendered raw keys only because a page pointed at a stamp the
+  edge did not have yet)
+
+## Process from 28 Dec
+One deploy per verified batch, not one per commit. The stamp discipline (one token for every asset,
+cache name keyed to it) is what makes a batch checkable in one look.
+
+## In the batch (branch batch-27dec), added 27 Dec ~06:45
+Store items on a phone: the table squeezed the item name into three lines and wrapped the code
+across two. Now a card per item - name as the headline, code under it, then سعر الشراء، سعر البيع،
+الكمية، الربح in two columns with their words, actions on the card. Proven on a locally served copy
+(ops/store-items-phone.png), 390 wide, no horizontal overflow.
+
+## tools/buy-images.py - the check the sales agent needed (branch batch-27dec)
+A 200 and a real byte count prove nothing: the six filenames that were verified this morning were
+orphans, and the page shows different files. This tool reads the image srcs out of the three buy
+pages, opens each file, and prints its true pixel size, byte size and the ink on its left and right
+edge. It fails when a referenced image is missing, under 20 KB, unreadable, or not one of the widths
+a phone screenshot can be (728, 780, 1456, 1560 - 364 or 390 CSS at 2x or 4x), and it names every
+file in buy/img that no page references.
+
+Run on the repo now: 18 referenced images, all pass, 41 orphans named (clinic-receipt.png beside
+clinic-receipt-v2.png, store-shift.png beside store-shift-v2.png, the drawer shots, the cashier
+shots, and so on). The deploy gate runs it with --allow-orphans until those files are cleared, so
+the build is not blocked but the names are in the log every time.
+
+Self-test that it finds rather than confirms: a copy of clinic-appointments-v3.png with 60 px cut
+off the right is caught as "WIDTH 668px (expected 728/780/1456/1560)". A crop is now a number.
+
+Next deliberate step: clear the orphans, checking each against the other pages (portfolio, film,
+sites, ops notes) before deleting, then drop --allow-orphans.
+
+## The drawer, 27 Dec ~07:30 (branch batch-27dec) - first thing to deploy
+Symptom: a sale taken after the shift opened never reached كاش اليوم or المتوقع في الدرج, and the
+by-method card showed two cash rows. Cause: shiftTotals bucketed rows by the raw method text.
+The seed writes the words (كاش, فودافون كاش) and the forms write the key (cash, wallet), so the
+same money landed in two buckets and the cash line took the first match - which, in the gym, was
+فودافون كاش: كاش اليوم showed 560 while the real cash in that shift was 800. Not an under-count,
+a wrong number, and it was snapshotted at close, so a closed row could tell a shopkeeper his
+cashier was 30 over on a day he was exact.
+
+Fix, read-side only, no stored field changed: bucket with methodKeyOf(p) and read by.cash.
+Nothing in the database moves; closed shifts keep the snapshot they were closed with, deliberately,
+because a corrected past cannot be told apart from an edited one.
+
+Sweep for every other raw .method read (by search, not memory):
+- engine.js shiftTotals - the bug, fixed.
+- views3.js invoice CSV export - tr('m_' + i.method) built tr('m_كاش') for seeded invoices and
+  printed a key into the exported file. Fixed to E.methodName.
+- the English build, assets/en/views.js - the method filter compared p.method === key, so seeded
+  rows never matched the chips, and two places printed the raw value. Fixed (3 lines).
+- views.js E.log('pay', ... p.method) - the audit line keeps the raw text. Cosmetic, left alone.
+- everything else already resolves: the month report and its by-method breakdown (methodKeyOf), the
+  payments list, invoice view, receipt, the today KPI (methodName / methodKeyOf).
+
+Regression check: tools/drawer-check.mjs. Store - open a shift, sell one item for cash, reload,
+assert cash and expected move by the sale and that there is one cash row. Gym - open a shift, take
+one cash payment and one Vodafone payment, reload, assert cash moved by the cash payment only, one
+cash row and a separate Vodafone row, expected equals opening plus cash, and then close the shift
+and assert the snapshot records that same expected with a zero difference.
+Proof it discriminates: on the frozen live build both cases FAIL (store cash 260 -> 260 with two
+cash rows; gym cash 560 - the Vodafone total - with two cash rows). On the branch build both PASS
+(store 260 -> 290; gym 800 -> 900, expected 1,900, snapshot expected 1,900 diff 0).
+
+## Deploy checklist for the batch (first thing when the quota resets)
+1. Deploy from branch batch-27dec, then run drawer-check against the LIVE host, not a folder:
+   node tools/drawer-check.mjs - it must pass all three cases there, or the drawer fix is not out.
+2. Store items went from a table to cards, so its picture moved too: store-items-v3.png is shot on
+   the branch build and the store page already points at it. Check it on the live host in the same
+   pass, the way main checks the pages himself.
+3. Then node tools/keyscan.mjs against the live host (no raw key on any screen), and
+   python3 tools/buy-images.py to confirm the pictures on the buy pages.
+4. Only after those: the worker (network-first navigation, stamp-keyed cache) is already in the
+   same batch, so it ships with this deploy - reload a warm profile and confirm the new build.
+
+## Gym staff card re-shot (batch, 27 Dec ~09:35)
+gym-staff-v2.png was shot on an older seed: جيم تجريبي, سارة, عمرو ل. / X-160, 30 نوفمبر, while the
+live demo runs كاشير, كريم فتحي / GM-1100, 24 نوفمبر. Same screen, different people - which makes
+two builds look like two builds. Re-shot against the live demo (?staff=1, cashier session) at 390
+wide doubled: أهلاً، كاشير, جيم النخبة 27 ديسمبر, حضور اليوم 13, أعضاء نشطين 57/96, قرب ينتهي 3,
+and the check-in list showing كريم فتحي / GM-1100 20:36. No revenue, no net, no reports word on the
+screen, and the نسخة تجريبية strip kept out of frame. Same filename, so the page did not move.
+
+## Activation was broken (branch batch-27dec, 27 Dec ~09:52)
+A validly signed key did not activate the app. Cause, one line: licenceCfg called db() but db is the
+data object, not a function, so the call threw, the catch returned {}, and loadLicence always took the
+"no key" branch. Nothing ever read a key: the app sat in trial for 14 days and then went read-only,
+key or no key. Every paying customer would have hit that wall on day 15.
+
+Fix: db.settings instead of db().settings. Verified on a locally served build with a key minted from
+the vault private half: state licensed, "مرخّص لـ جيم الاختبار", toast تم التفعيل, survives a reload;
+the same key with one character changed gives state invalid, reason signature, "المفتاح مش صالح".
+
+Key shape (tools/licence-mint.js and assets/licence.js side by side):
+  base64url(JSON {biz, issued}) + "." + base64url(Ed25519 signature over that exact first part)
+It carries the business name and the issue date, nothing else. After the fix: valid -> licensed and
+the name shows in Settings; malformed -> refused (format); wrong signature -> refused (signature);
+no key -> trial, 14 days from first run; trial over -> read-only, with backup, restore and export
+still free. There is no expiry inside a key - "issued" is carried but never enforced - so a key
+never expires. And the licensed name does not print on receipts: those print the name the owner
+typed in settings, which is deliberate but worth saying out loud.
+
+## Renewal banks the old price (batch, 27 Dec ~10:25)
+The tester renewed a gym member from شهر واحد 400 onto ٣ شهور 1,000: the modal kept 400 in قيمة
+الاشتراك and المبلغ المدفوع, the preview date printed a dash, and the renewal wrote a payment of 400
+as paid in full - six hundred pounds missing from payments, المتأخرات and the dashboard, with the
+screen saying تم التجديد. Two causes in one modal: the money inputs were prefilled with the member's
+current plan price and the change handler only re-rendered the preview; and the preview used
+addDays(plan.days) while gym plans carry months, so it computed NaN. The save path was right, which
+is why only the money was wrong.
+
+Fixed in views.js renewModal: the preview calls E.planEnd (the same months-aware function the save
+uses), and picking a plan rewrites both money fields to that plan's price. The clinic had it in the
+opposite direction (كشف 250 onto متابعة 150 kept 250, banking a hundred extra), same modal, same fix.
+Verified on a local build: gym m->q 400->1000 with end 16 Apr 2027, clinic c->f 250->150 end 31 Jan,
+clinic f->c 150->250 end 5 Feb; each renewal stored amount = expected = the chosen plan's price and
+the stored end date matched the preview. The shop has no members screen at all, so the modal is
+unreachable there and nothing was changed for it.
+
+## متأخرات was two numbers under one word (batch, 27 Dec ~10:29)
+The payments card printed debtTotal (every unpaid remainder, 10,480) under إجمالي المتأخرات while the
+dashboard printed overdueTotal (genuinely late, 960), and the debtor counts split the same way, 20
+against 6. The payments card now shows the split where the big number was: متأخرات 960 with 6
+متأخرين, and متبقي داخل المدة 9,520 with 14 عضوًا. The nav badge on المدفوعات counts the late ones
+(6, not 20), and the dashboard's أكبر المتأخرات card leads with the late members and tags each row
+متأخرات or ينتهي <date>. Same code serves the clinic: 1,490 late / 220 not yet due, badge 2.
+
+## Reports: the fourth KPI said nothing (batch, 27 Dec ~10:29)
+أعضاء جدد 23 carried a subtitle that was E.plural('member', expired) - the month's churn under the
+new-members heading. It now reads 13 انتهى اشتراكهم, from a new plural key ended (clinic override:
+خدمتان انتهتا). The shop's fourth KPI has no subtitle, because a shop has no periods to end.
+
+## A count of two printed "2 undefined" in every English build (batch, 27 Dec ~10:30)
+Found while checking the clinic-en reports page: plural() took forms.two for v === 2 in every locale,
+and only Arabic has a dual form, so any English count of exactly two rendered "2 undefined". Fixed in
+engine.js: the dual branch is Arabic-only and a missing form falls back to one the language has.
+Verified: 2 members, 2 invoices, 2 visits ended, and 3 members / 1 member / no members unchanged.

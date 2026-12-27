@@ -45,7 +45,7 @@
     const slice = rows.slice((st.page - 1) * st.per, st.page * st.per);
     return `
       <div class="page-head">
-        <div><h2 class="page-title">${T2.entities}</h2><div class="page-sub">${rows.length} ${T2.entity} · ${db.members.filter((m) => statusOf(m) === 'expiring').length} Expiring</div></div>
+        <div><h2 class="page-title">${T2.entities}</h2><div class="page-sub">${E.plural(T2.entity, rows.length)} · ${E.plural('member', db.members.filter((m) => statusOf(m) === 'expiring').length)} ${T2.expiringWord || 'expiring'}</div></div>
         <div class="spacer"></div>
         <button class="btn" data-act="add">${I.plus}<span>Add ${T2.entity}</span></button>
       </div>
@@ -209,11 +209,11 @@
     const T2 = T();
     const st = S();
     let rows = db.payments.slice().sort((a, b) => new Date(b.date) - new Date(a.date));
-    if (st.payMethod !== 'all') rows = rows.filter((p) => p.method === st.payMethod);
+    if (st.payMethod !== 'all') rows = rows.filter((p) => E.methodKeyOf(p) === st.payMethod);
     const total = rows.reduce((s, p) => s + p.amount, 0);
     const thisMonth = rows.filter((p) => new Date(p.date) >= E.monthStart(today())).reduce((s, p) => s + p.amount, 0);
     return `
-      <div class="page-head"><div><h2 class="page-title">${T2.payments}</h2><div class="page-sub">${rows.length} transactions· Total ${money(total)}</div></div>
+      <div class="page-head"><div><h2 class="page-title">${T2.payments}</h2><div class="page-sub">${E.plural('payment', rows.length)} · Total ${money(total)}</div></div>
         <div class="spacer"></div><div class="segmented">${['all', 'Cash', 'Card', 'Bank transfer'].map((m) => `<button data-pay="${m}" class="${st.payMethod === m ? 'on' : ''}">${m === 'all' ? 'All' : m}</button>`).join('')}</div></div>
       <div class="kpis" style="grid-template-columns:repeat(3,1fr)">
         <div class="kpi"><div class="kpi-top"><span class="kpi-label">This month</span><span class="kpi-ico">${I.cash}</span></div><div class="kpi-val num">${money(thisMonth)}</div></div>
@@ -226,7 +226,7 @@
           <td class="num">${esc(dtFull(p.date))}</td>
           <td><div class="person"><div class="avatar">${esc(initials(m ? m.name : '?'))}</div><div class="cell-strong">${esc(m ? m.name : 'Deleted')}</div></div></td>
           <td class="cell-muted">${esc(p.kind || 'Payment')}</td>
-          <td><span class="pill neutral">${esc(p.method)}</span></td>
+          <td><span class="pill neutral">${esc(E.methodName(p.method || 'cash'))}</span></td>
           <td class="cell-strong num">${money(p.amount)}</td>
           <td><div class="row-actions"><button class="btn ghost sm mini" data-print="${p.id}" aria-label="Receipt">${I.print}</button></div></td></tr>`; }).join('')}</tbody></table></div>`
         : emptyBox('No payments', 'Every payment is logged here automatically.')}
@@ -246,7 +246,7 @@
           <div class="row"><span>Date</span><span class="num">${esc(dtFull(p.date))}</span></div>
           <div class="row"><span>${esc(T().entity)}</span><span>${esc(m ? m.name : '—')}</span></div>
           <div class="row"><span>Description</span><span>${esc(p.kind || 'Payment')}</span></div>
-          <div class="row"><span>Payment method</span><span>${esc(p.method)}</span></div>
+          <div class="row"><span>Payment method</span><span>${esc(E.methodName(p.method || 'cash'))}</span></div>
           <hr/>
           <div class="row total"><span>Total</span><span class="num">${money(p.amount)}</span></div>
           <div class="barcode"></div>

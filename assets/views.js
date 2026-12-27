@@ -104,7 +104,9 @@
     return `
       <div class="page-head">
         <div><h2 class="page-title">${esc(ENT())}</h2>
-          <div class="page-sub">${esc(E.plural(ENTK, rows.length))} · ${esc(tr('status_expiring'))}: ${esc(E.plural(ENTK, E.expiringCount()))} · ${esc(lateWord(db().members.filter(pastDue).length))} · ${esc(tr('unpaid_rest'))}: ${esc(E.plural(ENTK, db().members.filter((m) => E.dueOf(m.id) > 0 && !pastDue(m)).length))}</div></div>
+          <div class="page-sub">${st.q && !rows.length
+            ? esc(`${tr('e_no_results')} «${st.q}»`) + ' · ' + esc(E.plural(ENTK, db().members.length)) + ' ' + esc(tr('in_all'))
+            : esc(E.plural(ENTK, rows.length)) + ' · ' + esc(tr('status_expiring')) + ': ' + esc(E.plural(ENTK, E.expiringCount())) + ' · ' + esc(lateWord(db().members.filter(pastDue).length)) + ' · ' + esc(tr('unpaid_rest')) + ': ' + esc(E.plural(ENTK, db().members.filter((m) => E.dueOf(m.id) > 0 && !pastDue(m)).length))}</div></div>
         <div class="spacer"></div>
         ${V === 'gym' ? `<button class="btn" data-go="scan">${I.card}<span>${esc(tr('sc_scan'))}</span></button>` : ''}
         <button class="btn ghost" data-exportcsv="members">${I.download}<span>${esc(tr('exportCsv'))}</span></button>
@@ -208,6 +210,8 @@
   }
 
   function saveMember(id) {
+    /* the sample business goes the moment a real record is created */
+    if (db().settings && db().settings.sample) E.clearSample();
     const d = db(), f = $('#mform');
     const name = f.name.value.trim(), phone = f.phone.value.trim();
     const okName = name.length >= 3, okPhone = /^01\d{9}$/.test(phone) || /^\+?\d{9,15}$/.test(phone);
@@ -262,15 +266,22 @@
       </div>
       ${mFoot(`data-dorenew="${m.id}"`, tr('e_renew'))}`);
     const f = $('#rform'), pv = $('#rpreview');
+    const chosen = () => d.plans.find((p) => p.id === f.planId.value) || plan;
+    /* the preview date is the date the save writes: same months-aware planEnd, so a
+       gym plan sold in months never shows a dash while the stored end date is right */
     const upd = () => {
-      const plan2 = d.plans.find((p) => p.id === f.planId.value) || plan;
+      const plan2 = chosen();
       const exp2 = E.parseMoney(f.expected.value) || 0;
       const amt2 = E.parseMoney(f.amount.value) || 0;
       const base2 = new Date(m.end) > today() ? new Date(m.end) : today();
-      pv.innerHTML = `<div class="row"><span>${esc(tr('b_new_end'))}</span><b class="num">${esc(dtFull(addDays(base2, plan2.days)))}</b></div>
+      pv.innerHTML = `<div class="row"><span>${esc(tr('b_new_end'))}</span><b class="num">${esc(dtFull(E.planEnd(base2, plan2)))}</b></div>
         <div class="row"><span>${esc(tr('p_remaining'))}</span><b class="num ${exp2 - amt2 > 0 ? 'neg' : 'pos'}">${money(Math.max(0, exp2 - amt2))}</b></div>`;
     };
-    ['planId', 'expected', 'amount'].forEach((k) => { if (f[k]) f[k].addEventListener('input', upd); if (f[k]) f[k].addEventListener('change', upd); });
+    /* money follows the plan on screen: picking another plan rewrites both fields to that
+       plan's price, so a renewal can never bank the price of the plan being replaced */
+    const resync = () => { const plan2 = chosen(); f.expected.value = plan2.price; f.amount.value = plan2.price; upd(); };
+    if (f.planId) f.planId.addEventListener('change', resync);
+    ['expected', 'amount'].forEach((k) => { if (f[k]) { f[k].addEventListener('input', upd); f[k].addEventListener('change', upd); } });
     upd();
   }
 
@@ -278,7 +289,8 @@
     const d = db(), m = d.members.find((x) => x.id === id); if (!m) return;
     const f = $('#rform');
     const plan = d.plans.find((p) => p.id === f.planId.value) || E.planOf(m);
-    const expected = E.parseMoney(f.expected.value) || plan.price;
+    const expTyped = E.parseMoney(f.expected.value);
+    const expected = isNaN(expTyped) || expTyped < 0 ? plan.price : expTyped;
     const amount = E.parseMoney(f.amount.value);
     if (isNaN(amount) || amount < 0) { toast(tr('amount_positive'), true); return; }
     const method = (f.querySelector('input[name=method]:checked') || {}).value || 'cash';
@@ -424,6 +436,11 @@
     const total = rows.reduce((s, p) => s + p.amount, 0);
     const monthRev = E.revenueBetween(E.monthStart(today()), E.monthEnd(today()));
     const debtors = E.debtors();
+    /* money owed is two different numbers and the owner chases only one of them: what is already
+       late, and what is merely not due yet because the member is still inside a paid period */
+    const lateOf = (m) => E.dayDiff(E.pd(m.end), E.today()) > 0;
+    const lateDebtors = E.lateDebtors();
+    const notDueDebtors = debtors.filter(({ m }) => !lateOf(m));
     const months = Array.from(new Set(d.payments.map((p) => String(p.date).slice(0, 7)))).sort().reverse();
     return `
       <div class="page-head"><div><h2 class="page-title">${esc(tr('p_title'))}</h2>
@@ -431,9 +448,10 @@
         <div class="spacer"></div>
         ${staff ? '' : `<button class="btn ghost" data-exportcsv="payments">${I.download}<span>${esc(tr('exportCsv'))}</span></button>`}
         <button class="btn" data-pay-add>${I.plus}<span>${esc(tr('p_add'))}</span></button></div>
-      ${E.AUTH.seesMoney() ? `<div class="kpis k3">
+      ${E.AUTH.seesMoney() ? `<div class="kpis k4">
         ${window.SEERA.kpi(tr('p_this_month'), money(monthRev), null, null, 'cash')}
-        ${window.SEERA.kpi(tr('p_debt_total'), `<span class="num neg">${money(E.debtTotal())}</span>`, `${E.plural('debtor', debtors.length)}`, 'flat', 'wallet')}
+        ${window.SEERA.kpi(tr('b_overdue'), `<span class="num neg">${money(E.overdueTotal())}</span>`, `${E.plural('debtor', lateDebtors.length)}`, 'flat', 'alert')}
+        ${window.SEERA.kpi(tr('unpaid_rest'), `<span class="num">${money(E.unpaidUpcoming())}</span>`, `${E.plural(ENTK, notDueDebtors.length)}`, 'flat', 'wallet')}
         ${window.SEERA.kpi(tr('p_paid_total'), money(d.payments.filter((p) => !p.void).reduce((s, p) => s + p.amount, 0)), `${E.plural('payment', d.payments.filter((p) => !p.void).length)}`, 'flat', 'receipt')}
       </div>` : `<div class="kpis k1">
         ${window.SEERA.kpi(tr('today'), `<span class="num">${rows.length}</span>`, E.plural('payment', rows.length), 'flat', 'receipt')}
@@ -443,8 +461,8 @@
           ${staff ? '' : `<div class="segmented">${[['all', tr('p_title')], ['debt', tr('p_debt')]].map(([k, v]) => `<button data-paytab="${k}" class="${tab === k ? 'on' : ''}">${esc(v)}</button>`).join('')}</div>`}
           <div class="segmented methods">${['all'].concat(METHODS).map((k) => `<button data-pay="${k}" class="${st.payMethod === k ? 'on' : ''}">${esc(k === 'all' ? tr('all') : tr('m_' + k))}</button>`).join('')}</div>
         </div>
-        ${tab === 'debt' ? (debtors.length ? `<div class="table-wrap debtfit"><table><thead><tr><th>${esc(tr('name'))}</th><th>${esc(tr('phone'))}</th><th>${esc(tr('p_expected'))}</th><th>${esc(tr('p_paid'))}</th><th>${esc(tr('p_remaining'))}</th><th></th></tr></thead><tbody>
-          ${debtors.map(({ m, due }) => {
+        ${tab === 'debt' ? (lateDebtors.length ? `<div class="table-wrap debtfit"><table><thead><tr><th>${esc(tr('name'))}</th><th>${esc(tr('phone'))}</th><th>${esc(tr('p_expected'))}</th><th>${esc(tr('p_paid'))}</th><th>${esc(tr('p_remaining'))}</th><th></th></tr></thead><tbody>
+          ${lateDebtors.map(({ m, due }) => {
             /* billed and paid are the open episode, not the patient's lifetime with the clinic:
                a column that adds up three years of visits reads as a number nobody recognises */
             const open = d.payments.filter((p) => p.memberId === m.id && !p.void && (p.expected || 0) > p.amount);
@@ -452,7 +470,7 @@
             const paidOpen = open.reduce((s, p) => s + p.amount, 0);
             return `<tr><td>${window.SEERA.person(m.name, m.code, m.photo)}</td><td class="num cell-muted">${esc(m.phone)}</td>
             <td class="num">${money(billed)}</td>
-            <td class="num">${money(paidOpen)}</td><td class="cell-strong num neg">${money(due)}</td>
+            <td class="num">${money(paidOpen)}</td><td class="cell-strong num neg">${money(due)}<div class="cell-muted">${esc(tr('late_days'))} ${esc(E.plural('day', Math.abs(E.dayDiff(E.today(), E.pd(m.end)))))}</div></td>
             <td><div class="row-actions"><button class="btn sm mini" data-collect="${m.id}">${esc(tr('p_collect'))}</button></div></td></tr>`; }).join('')}
           </tbody></table></div>` : window.SEERA.emptyBox(tr('all_good'), tr('tbl_debts_sub'), 'cash'))
         : (rows.length ? `<div class="table-wrap fit paystack"><table><thead><tr><th>${esc(tr('date'))}</th><th>${esc(tr('name'))}</th><th>${esc(tr('notes'))}</th><th>${esc(tr('method'))}</th><th>${esc(tr('p_expected'))}</th><th>${esc(tr('amount'))}</th><th></th></tr></thead><tbody>

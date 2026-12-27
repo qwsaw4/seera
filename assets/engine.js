@@ -75,11 +75,14 @@
     let form;
     if (v === 0) form = forms.zero;
     else if (v === 1) form = forms.one;
-    else if (v === 2) form = forms.two;
+    else if (IS_AR && v === 2) form = forms.two;   /* the dual form exists in Arabic only */
     else if (IS_AR) {
       const r = v % 100;
       form = (r >= 3 && r <= 10) ? forms.few : forms.many;
     } else form = forms.few;
+    /* a count of exactly two used to print "2 undefined" in every non-Arabic locale: the form
+       for it does not exist there, so fall back to a form the language does have */
+    if (form == null) form = forms.few != null ? forms.few : (forms.many != null ? forms.many : forms.one != null ? forms.one : forms.zero != null ? forms.zero : '');
     if (v === 0 || v === 1 || (v === 2 && IS_AR)) return form;
     return NUM(v) + ' ' + form;
   }
@@ -487,7 +490,7 @@
     }, l)));
     return {
       meta: { version: 2, kind: KIND, createdAt: iso(t) },
-      settings: { name: APP.defaultName || 'Seera', phone: APP.phone || '', address: APP.address || '', theme: 'light', role: 'owner', accent: APP.accent || '' },
+      settings: { name: APP.defaultName || 'Seera', phone: APP.phone || '', address: APP.address || '', theme: 'light', role: 'owner', accent: APP.accent || '', sample: true },
       plans, members, payments, attendance, expenses, trainers, classes,
       staff: APP.staff || [{ id: 's1', name: APP.user || '', role: 'owner', phone: '' }],
       users: [],
@@ -523,6 +526,28 @@
     try { return seed(); }
     catch (e) { console.warn('seed failed, starting empty', e); return emptyDb(); }
   }
+  /* the sample business is a picture, not a record: the first real thing an owner does wipes it, and
+     the settings he typed (name, phone, tax, currency, licence) survive the wipe */
+  function clearSample() {
+    if (!db || !db.settings || !db.settings.sample) return false;
+    const keep = db.settings;
+    const fresh = emptyDb();
+    fresh.settings = Object.assign({}, fresh.settings, {
+      name: keep.name, phone: keep.phone || '', address: keep.address || '', theme: keep.theme || 'light',
+      accent: keep.accent || '', vat: keep.vat, cur: keep.cur, licence: keep.licence, bellSeen: keep.bellSeen,
+      sample: false
+    });
+    fresh.items = (db.items || []).map((x) => Object.assign({}, x, { stock: x.stock }));
+    fresh.users = (db.users || []).slice();
+    db = fresh;
+    save();
+    /* the banner goes with the sample: leaving it on screen after the first real sale would tell the
+       owner he is still looking at someone else's numbers */
+    try { const b = document.getElementById('sampleBanner'); if (b) b.remove(); } catch (e) {}
+    log('sample-cleared', 'started with real data');
+    return true;
+  }
+
   function load() {
     try { const raw = localStorage.getItem(KEY); if (raw) return JSON.parse(raw); } catch (e) {}
     try {
@@ -531,9 +556,20 @@
     } catch (e) {}
     const s = safeSeed(); save(s); return s;
   }
+  let refusedShown = 0;
   function save(s, opts) {
-    /* read-only after the trial: nothing new can be written, but the owner can always keep their data */
-    if (!(opts && opts.force) && licenceReadOnly()) return false;
+    /* read-only after the trial: nothing new can be written, but the owner can always keep their data.
+       A refused write must never look like a saved one - it says so, once per attempt, and returns false
+       so the caller can keep the form open instead of closing it on a lie. */
+    if (!(opts && opts.force) && licenceReadOnly()) {
+      const now = Date.now();
+      if (now - refusedShown > 1200) {
+        refusedShown = now;
+        window.__refusedAt = now;
+        try { toast(tr('ro_refused'), true); } catch (e) {}
+      }
+      return false;
+    }
     const target = s || db;
     if (target) { target.meta = target.meta || {}; target.meta.version = 2; target.meta.kind = KIND; }
     try { localStorage.setItem(KEY, JSON.stringify(target)); } catch (e) { console.warn('save failed', e); }
@@ -579,6 +615,8 @@
     return sum + (due > 0 && dayDiff(pd(m.end), today()) > 0 ? due : 0);
   }, 0);
   const unpaidUpcoming = () => Math.max(0, debtTotal() - overdueTotal());
+  /* the members the owner should actually chase: the paid period is over and money is still owed */
+  const lateDebtors = () => debtors().filter(({ m }) => dayDiff(pd(m.end), today()) > 0);
   const sumIn = (arr, from, to) => arr.filter((x) => { const d = pd(x.date); return d >= from && d <= to; }).reduce((s, x) => s + (x.amount || 0), 0);
   const revenueBetween = (from, to) => sumIn(db.payments.filter((p) => !p.void), from, to);
   const expensesBetween = (from, to) => sumIn(db.expenses || [], from, to);
@@ -883,7 +921,9 @@
      The app is local-first, so this is a real sign-in and a real role scope inside the app,
      not server-side security: whoever owns the machine and the browser profile owns the data.
      Passwords are stored as PBKDF2-SHA256 hashes with a per-user salt, never in clear. */
-  const SESSION_KEY = 'seera:session';
+  /* one session per trade: a buyer who opens two demos in the same tab must not be logged out of
+     the first one by the second, and sessionStorage is shared by every page on the origin */
+  const SESSION_KEY = 'seera:session:' + KIND;
   const AUTH = {
     users: () => (db && db.users) || [],
     hasAdmin: () => AUTH.users().some((u) => u.role === 'admin'),
@@ -923,7 +963,11 @@
     },
     /* one-click demo session: a throwaway admin that sees the sample data, never the owner's */
     async demo() {
-      const NAME = VERT === 'clinic' ? 'زيارة تجريبية' : VERT === 'store' ? 'تجربة المتجر' : 'تجربة الجيم';
+      /* the demo session's name is read in the greeting and on the avatar: in an English build an
+         Arabic word there is the first thing a stranger sees, so it is a name in his own language */
+      const NAME = IS_AR
+        ? (VERT === 'clinic' ? 'زيارة تجريبية' : VERT === 'store' ? 'تجربة المتجر' : 'تجربة الجيم')
+        : (VERT === 'clinic' ? 'Sara' : VERT === 'store' ? 'Ahmed' : 'Karim');
       let u = AUTH.users().find((x) => x.name === NAME);
       if (!u) u = await AUTH.addUser(NAME, 'demo-' + Math.random().toString(36).slice(2, 12), 'admin');
       sessionStorage.setItem(SESSION_KEY, JSON.stringify({ id: u.id, at: Date.now() }));
@@ -933,7 +977,9 @@
     /* the other half of the demo: the cashier's own session. Same lock, real staff role, so what
        the buyer sees on that screen is the product and not a picture of it */
     async demoStaff() {
-      const NAME = VERT === 'clinic' ? 'كاشير الاستقبال' : VERT === 'store' ? 'كاشير المحل' : 'كاشير الجيم';
+      const NAME = IS_AR
+        ? (VERT === 'clinic' ? 'كاشير الاستقبال' : VERT === 'store' ? 'كاشير المحل' : 'كاشير الجيم')
+        : (VERT === 'clinic' ? 'Nour' : VERT === 'store' ? 'Mona' : 'Hassan');
       let u = AUTH.users().find((x) => x.name === NAME);
       if (!u) u = await AUTH.addUser(NAME, 'demo-' + Math.random().toString(36).slice(2, 12), 'staff');
       sessionStorage.setItem(SESSION_KEY, JSON.stringify({ id: u.id, at: Date.now() }));
@@ -964,6 +1010,8 @@
 
   /* ---------- toast ---------- */
   function toast(msg, bad) {
+    /* a refusal has just been shown: a "saved" toast in the same breath would contradict it */
+    if (!bad && Date.now() - (window.__refusedAt || 0) < 600) return;
     let host = $('.toasts');
     if (!host) { host = document.createElement('div'); host.className = 'toasts'; document.body.appendChild(host); }
     const el = document.createElement('div');
@@ -1131,13 +1179,13 @@
     $, $$, uid, today, addDays, addMonths, planEnd, planDays, planLabel, dayDiff, iso, monthStart, monthEnd, num, money, pct, dt, dtFull, wd, wdLong, mon, hm, WEEK,
     esc, initials, clamp, I, toast, tr, plural, IS_AR, T, LANG, VERT, pd, norm,
     bars, line, heatmap, donut, download, csv, niceMax,
-    get db() { return db; }, set db(v) { db = v; }, save: (s) => save(s), seed, migrate, log, can, ROLE,
-    planOf, statusOf, STATUS, statusText, paidOf, dueOf, debtors, debtTotal, overdueTotal, unpaidUpcoming, priceFor, agingOf, atRisk,
+    get db() { return db; }, set db(v) { db = v; }, save: (s, opts) => save(s, opts), seed, migrate, log, can, ROLE,
+    planOf, statusOf, STATUS, statusText, paidOf, dueOf, debtors, debtTotal, overdueTotal, unpaidUpcoming, lateDebtors, priceFor, agingOf, atRisk,
     riskOf, riskList, riskCount, riskModel, learnChurn, RISK_FACTOR_KEYS,
     blockReason, insideNow, todayRow, checkOut, shiftToday, shiftSave, shiftMine, shiftCreate, shiftTotals, shiftClose,
     cards, cardFind, cardGenerate, cardClaim, cardVoid, cardReplace, cardStats,
     get DB() { return db; },
     revenueBetween, expensesBetween, attendOn, activeCount, expiringCount, newBetween, deltaPct,
-    CUR, COUNTRY, MARKET, APP, KIND, AUTH, curCfg, hijri, vatCfg, vatLabel, vatAmount, methodName, methodKeyOf, METHOD_KEYS, parseMoney, moneyDecimals, LIC, licenceReadOnly, loadLicence, firstRun
+    CUR, COUNTRY, MARKET, APP, KIND, AUTH, curCfg, hijri, vatCfg, vatLabel, vatAmount, methodName, methodKeyOf, METHOD_KEYS, parseMoney, moneyDecimals, LIC, licenceReadOnly, loadLicence, firstRun, clearSample
   };
 })();

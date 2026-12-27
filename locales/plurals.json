@@ -1,26 +1,149 @@
 {
  "ar": {
-  "debtor":  {"zero":"لا يوجد متأخر","one":"متأخر واحد","two":"متأخران","few":"متأخرين","many":"متأخرًا"},
-  "member":  {"zero":"لا يوجد أعضاء","one":"عضو واحد","two":"عضوان","few":"أعضاء","many":"عضوًا"},
-  "patient": {"zero":"لا يوجد مرضى","one":"مريض واحد","two":"مريضان","few":"مرضى","many":"مريضًا"},
-  "customer":{"zero":"لا يوجد عملاء","one":"عميل واحد","two":"عميلان","few":"عملاء","many":"عميلًا"},
-  "invoice": {"zero":"لا يوجد فواتير","one":"فاتورة واحدة","two":"فاتورتان","few":"فواتير","many":"فاتورة"},
-  "day":     {"zero":"لا يوجد أيام","one":"يوم واحد","two":"يومان","few":"أيام","many":"يومًا"},
-  "session": {"zero":"لا يوجد حصص","one":"حصة واحدة","two":"حصتان","few":"حصص","many":"حصة"},
-  "payment": {"zero":"لا يوجد دفعات","one":"دفعة واحدة","two":"دفعتان","few":"دفعات","many":"دفعة"},
-  "item":    {"zero":"لا يوجد أصناف","one":"صنف واحد","two":"صنفان","few":"أصناف","many":"صنفًا"},
-  "visit":   {"zero":"لا يوجد زيارات","one":"زيارة واحدة","two":"زيارتان","few":"زيارات","many":"زيارة"}
+  "debtor": {
+   "zero": "لا يوجد متأخر",
+   "one": "متأخر واحد",
+   "two": "متأخران",
+   "few": "متأخرين",
+   "many": "متأخرًا"
+  },
+  "member": {
+   "zero": "لا يوجد أعضاء",
+   "one": "عضو واحد",
+   "two": "عضوان",
+   "few": "أعضاء",
+   "many": "عضوًا"
+  },
+  "patient": {
+   "zero": "لا يوجد مرضى",
+   "one": "مريض واحد",
+   "two": "مريضان",
+   "few": "مرضى",
+   "many": "مريضًا"
+  },
+  "customer": {
+   "zero": "لا يوجد عملاء",
+   "one": "عميل واحد",
+   "two": "عميلان",
+   "few": "عملاء",
+   "many": "عميلًا"
+  },
+  "invoice": {
+   "zero": "لا يوجد فواتير",
+   "one": "فاتورة واحدة",
+   "two": "فاتورتان",
+   "few": "فواتير",
+   "many": "فاتورة"
+  },
+  "day": {
+   "zero": "لا يوجد أيام",
+   "one": "يوم واحد",
+   "two": "يومان",
+   "few": "أيام",
+   "many": "يومًا"
+  },
+  "session": {
+   "zero": "لا يوجد حصص",
+   "one": "حصة واحدة",
+   "two": "حصتان",
+   "few": "حصص",
+   "many": "حصة"
+  },
+  "payment": {
+   "zero": "لا يوجد دفعات",
+   "one": "دفعة واحدة",
+   "two": "دفعتان",
+   "few": "دفعات",
+   "many": "دفعة"
+  },
+  "item": {
+   "zero": "لا يوجد أصناف",
+   "one": "صنف واحد",
+   "two": "صنفان",
+   "few": "أصناف",
+   "many": "صنفًا"
+  },
+  "visit": {
+   "zero": "لا يوجد زيارات",
+   "one": "زيارة واحدة",
+   "two": "زيارتان",
+   "few": "زيارات",
+   "many": "زيارة"
+  },
+  "ended": {
+   "zero": "لا يوجد اشتراك انتهى",
+   "one": "اشتراك واحد انتهى",
+   "two": "اشتراكان انتهيا",
+   "few": "انتهى اشتراكهم",
+   "many": "انتهى اشتراكهم"
+  }
  },
  "en": {
-  "debtor":  {"zero":"no overdue","one":"1 overdue","few":"overdue","many":"overdue"},
-  "member":  {"zero":"no members","one":"1 member","few":"members","many":"members"},
-  "patient": {"zero":"no patients","one":"1 patient","few":"patients","many":"patients"},
-  "customer":{"zero":"no customers","one":"1 customer","few":"customers","many":"customers"},
-  "invoice": {"zero":"no invoices","one":"1 invoice","few":"invoices","many":"invoices"},
-  "day":     {"zero":"no days","one":"1 day","few":"days","many":"days"},
-  "session": {"zero":"no sessions","one":"1 session","few":"sessions","many":"sessions"},
-  "payment": {"zero":"no payments","one":"1 payment","few":"payments","many":"payments"},
-  "item":    {"zero":"no items","one":"1 item","few":"items","many":"items"},
-  "visit":   {"zero":"no visits","one":"1 visit","few":"visits","many":"visits"}
+  "debtor": {
+   "zero": "no overdue",
+   "one": "1 overdue",
+   "few": "overdue",
+   "many": "overdue"
+  },
+  "member": {
+   "zero": "no members",
+   "one": "1 member",
+   "few": "members",
+   "many": "members"
+  },
+  "patient": {
+   "zero": "no patients",
+   "one": "1 patient",
+   "few": "patients",
+   "many": "patients"
+  },
+  "customer": {
+   "zero": "no customers",
+   "one": "1 customer",
+   "few": "customers",
+   "many": "customers"
+  },
+  "invoice": {
+   "zero": "no invoices",
+   "one": "1 invoice",
+   "few": "invoices",
+   "many": "invoices"
+  },
+  "day": {
+   "zero": "no days",
+   "one": "1 day",
+   "few": "days",
+   "many": "days"
+  },
+  "session": {
+   "zero": "no sessions",
+   "one": "1 session",
+   "few": "sessions",
+   "many": "sessions"
+  },
+  "payment": {
+   "zero": "no payments",
+   "one": "1 payment",
+   "few": "payments",
+   "many": "payments"
+  },
+  "item": {
+   "zero": "no items",
+   "one": "1 item",
+   "few": "items",
+   "many": "items"
+  },
+  "visit": {
+   "zero": "no visits",
+   "one": "1 visit",
+   "few": "visits",
+   "many": "visits"
+  },
+  "ended": {
+   "zero": "no subscriptions ended",
+   "one": "1 subscription ended",
+   "few": "subscriptions ended",
+   "many": "subscriptions ended"
+  }
  }
 }

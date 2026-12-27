@@ -736,12 +736,22 @@ html[data-kind="clinic"] .kpi{border-color:var(--border);box-shadow:none}
   .table-wrap.memberstack tbody td:nth-child(3){order:4;grid-column:1 / -1;font-size:13px}
   .table-wrap.memberstack tbody td:nth-child(6){order:5;grid-column:1 / -1;text-align:start;font-size:13px}
   .table-wrap.memberstack tbody td:nth-child(6):empty{display:none}
+  /* items on a phone: the name is the headline, the code under it, then the four numbers in a
+     row with their words, and the actions on the card where a thumb reaches them */
+  .table-wrap.itemstack{overflow:visible}
+  .table-wrap.itemstack thead{display:none}
+  .table-wrap.itemstack tbody tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 10px;padding:12px 2px;border-bottom:1px solid var(--border);align-items:start}
+  .table-wrap.itemstack tbody td{border:0;padding:0;min-width:0;text-align:start}
+  .table-wrap.itemstack .i-name{grid-column:1 / -1;font-size:14px}
+  .table-wrap.itemstack .i-code{grid-column:1 / -1;font-size:11.5px}
+  .table-wrap.itemstack .i-cost,.table-wrap.itemstack .i-price,.table-wrap.itemstack .i-stock,.table-wrap.itemstack .i-profit{font-size:12.5px;margin-top:2px}
+  .table-wrap.itemstack .i-act{grid-column:1 / -1;margin-top:8px}
   /* the card serial is small print: it stays on the desk, not on the phone card */
   .table-wrap.memberstack tbody td:nth-child(2){display:none}
   /* every number on the card says what it is - "باقي 0" next to a price read as money owed
      when it meant days, which is a wrong number, not a cramped layout */
   .mlbl{display:none}
-  .table-wrap.memberstack .mlbl{display:inline;color:var(--muted);font-weight:600;margin-inline-end:5px}
+  .table-wrap.memberstack .mlbl,.table-wrap.itemstack .mlbl{display:inline;color:var(--muted);font-weight:600;margin-inline-end:6px}
   /* appointments: a card per visit on a phone - six columns in 360 cut the patient and the action */
   .table-wrap.apstack{overflow:visible}
   .table-wrap.apstack thead{display:none}

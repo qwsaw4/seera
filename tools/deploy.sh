@@ -21,6 +21,9 @@ node "$ROOT/tools/gate-static.js"
 echo "== rendered-string gate per vertical (real rendered text, headless Chrome)"
 for v in clinic store gym; do for l in ar en; do node "$ROOT/tools/probe-vertical.mjs" "$v" "$l" || exit 1; done; done
 
+echo "== buy images (the pictures a buyer sees, not the ones we remember)"
+python3 "$ROOT/tools/buy-images.py" --site "$ROOT" --allow-orphans | tail -8
+
 echo "== assemble $SITE"
 rm -rf "$SITE"; mkdir -p "$SITE"
 for part in $SITE_PARTS; do

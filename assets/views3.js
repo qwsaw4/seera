@@ -24,12 +24,12 @@
         <button class="btn" data-item-add>${I.plus}<span>${esc(tr('i_add'))}</span></button></div>
       <div class="card">
         <div class="toolbar"><label class="search">${I.search}<input id="iq" value="${esc(st.itemQ)}" placeholder="${esc(tr('i_scan_hint'))}" /></label></div>
-        ${list.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('i_item'))}</th><th>${esc(tr('code'))}</th>${E.AUTH.seesMoney() ? `<th>${esc(tr('i_cost'))}</th>` : ''}<th>${esc(tr('i_price'))}</th><th>${esc(tr('i_stock'))}</th>${E.AUTH.seesMoney() ? `<th>${esc(tr('i_profit'))}</th>` : ''}<th></th></tr></thead><tbody>
-          ${list.map((i) => `<tr><td class="cell-strong">${esc(i.name)}</td><td class="num cell-muted">${esc(i.code || '')}</td>
-            ${E.AUTH.seesMoney() ? `<td class="num">${money(i.cost || 0)}</td>` : ''}<td class="num">${money(i.price)}</td>
-            <td class="num ${i.stock <= (i.low || 0) ? 'neg cell-strong' : ''}">${i.stock} ${esc(tr('i_units'))}</td>
-            ${E.AUTH.seesMoney() ? `<td class="num cell-muted">${money(i.price - (i.cost || 0))}</td>` : ''}
-            <td><div class="row-actions"><button class="btn ghost sm mini" data-item-edit="${i.id}">${I.edit}</button>
+        ${list.length ? `<div class="table-wrap itemstack"><table><thead><tr><th>${esc(tr('i_item'))}</th><th>${esc(tr('code'))}</th>${E.AUTH.seesMoney() ? `<th>${esc(tr('i_cost'))}</th>` : ''}<th>${esc(tr('i_price'))}</th><th>${esc(tr('i_stock'))}</th>${E.AUTH.seesMoney() ? `<th>${esc(tr('i_profit'))}</th>` : ''}<th></th></tr></thead><tbody>
+          ${list.map((i) => `<tr><td class="cell-strong i-name">${esc(i.name)}</td><td class="num cell-muted i-code">${esc(i.code || '')}</td>
+            ${E.AUTH.seesMoney() ? `<td class="num i-cost"><span class="mlbl">${esc(tr('i_cost'))}</span> ${money(i.cost || 0)}</td>` : ''}<td class="num i-price"><span class="mlbl">${esc(tr('i_price'))}</span> ${money(i.price)}</td>
+            <td class="num i-stock ${i.stock <= (i.low || 0) ? 'neg cell-strong' : ''}"><span class="mlbl">${esc(tr('i_stock'))}</span> ${i.stock} ${esc(tr('i_units'))}</td>
+            ${E.AUTH.seesMoney() ? `<td class="num cell-muted i-profit"><span class="mlbl">${esc(tr('i_profit'))}</span> ${money(i.price - (i.cost || 0))}</td>` : ''}
+            <td class="i-act"><div class="row-actions"><button class="btn ghost sm mini" data-item-edit="${i.id}">${I.edit}</button>
               <button class="btn ghost sm mini danger" data-item-del="${i.id}">${I.trash}</button></div></td></tr>`).join('')}
           </tbody></table></div>` : window.SEERA.emptyBox(tr('noData'), tr('add_first'), 'box')}
       </div>`;
@@ -56,9 +56,23 @@
     const d = db(), f = $('#iform');
     const nn = (v) => Math.max(0, parseInt(v, 10) || 0);
     const obj = { name: f.name.value.trim() || '—', cost: E.parseMoney(f.cost.value) || 0, price: E.parseMoney(f.price.value) || 0, stock: nn(f.stock.value), low: nn(f.low.value), code: f.code.value.trim() };
-    if (id) Object.assign(d.items.find((x) => x.id === id), obj);
-    else d.items.push(Object.assign({ id: 'i' + Date.now().toString().slice(-6) }, obj));
-    E.save(); M.closeModal(); toast(tr('saved')); window.SEERA.go('items');
+    let undo = null;
+    if (id) {
+      const it = d.items.find((x) => x.id === id);
+      undo = it ? Object.assign({}, it) : null;
+      Object.assign(it, obj);
+    } else {
+      const added = Object.assign({ id: 'i' + Date.now().toString().slice(-6) }, obj);
+      d.items.push(added);
+      undo = { remove: added.id };
+    }
+    /* read-only after the trial: the row must not stay on the screen pretending it was saved */
+    if (!E.save()) {
+      if (undo && undo.remove) d.items = d.items.filter((x) => x.id !== undo.remove);
+      else if (undo) Object.assign(d.items.find((x) => x.id === id), undo);
+      return;
+    }
+    M.closeModal(); toast(tr('saved')); window.SEERA.go('items');
   }
 
   /* ================= POS ================= */
@@ -120,6 +134,9 @@
     paid.oninput = upd; upd();
   }
   function doCheckout() {
+    /* the first real sale wipes the sample book; the catalogue and the cart survive, so the sale
+       the owner is in the middle of still goes through, into his own numbers */
+    if (db().settings && db().settings.sample) E.clearSample();
     const d = db(), st = S(), f = $('#coform');
     const cart = st.cart || [];
     const sub = cart.reduce((s, l) => s + l.price * l.qty, 0);
@@ -130,9 +147,16 @@
     const no = 'INV-' + String(1000 + (d.invoices || []).length + 1);
     const inv = { id: 'v' + Date.now().toString().slice(-7), no, date: iso(today()), ts: Date.now(), items: cart.map((l) => ({ id: l.id, name: l.name, qty: l.qty, price: l.price })), sub, discount: disc, total, method: f.method.value, customer: f.customer.value.trim(), paid: paidAmt, change: Math.max(0, paidAmt - total) };
     d.invoices = d.invoices || []; d.invoices.push(inv);
+    const wasStock = cart.map((l) => { const it = d.items.find((x) => x.id === l.id); return [l.id, it ? it.stock : null]; });
     cart.forEach((l) => { const it = d.items.find((x) => x.id === l.id); if (it) it.stock = Math.max(0, it.stock - l.qty); });
     st.cart = []; st.discount = 0;
-    E.log('sale', no + ' ' + total); E.save(); M.closeModal();
+    if (!E.save()) {
+      /* no phantom invoice: take the row back, put the stock back, and keep the cart */
+      d.invoices.pop();
+      wasStock.forEach(([iid, q]) => { const it = d.items.find((x) => x.id === iid); if (it && q != null) it.stock = q; });
+      st.cart = cart; return;
+    }
+    E.log('sale', no + ' ' + total); M.closeModal();
     toast(`${tr('saved')} — ${no} · ${money(total)}`);
     window.SEERA.go('sell');
     setTimeout(() => invModal(inv.id), 150);
@@ -210,7 +234,7 @@
         ${window.SEERA.kpi(tr('r_revenue'), money(rev), null, null, 'cash')}
         ${window.SEERA.kpi(tr('r_expenses'), money(exp), null, null, 'wallet')}
         ${window.SEERA.kpi(tr('r_net'), `<span class="num ${net < 0 ? 'neg' : ''}">${money(net)}</span>`, null, null, 'chart')}
-        ${window.SEERA.kpi(tr(V === 'store' ? 's_new_customers' : 'r_new'), String(newM), `${E.plural(V === 'store' ? 'customer' : 'member', expired)}`, 'flat', 'users')}
+        ${window.SEERA.kpi(tr(V === 'store' ? 's_new_customers' : 'r_new'), String(newM), V === 'store' ? null : `${E.plural('ended', expired)}`, 'flat', 'users')}
       </div>
       <div class="grid-2">
         ${window.SEERA.card(tr('r_by_method'), `${esc(mon(ms))} ${ms.getFullYear()}`, `<div class="table-wrap"><table><thead><tr><th>${esc(tr('method'))}</th><th>${esc(tr('amount'))}</th><th>${esc(tr('count'))}</th></tr></thead><tbody>
@@ -372,7 +396,7 @@
       (d.items || []).forEach((i) => rows.push([i.name, i.code || '', i.cost || 0, i.price, i.stock]));
     } else if (kind === 'invoices') {
       rows = [[tr('i_invoice'), tr('date'), tr('i_customer'), tr('method'), tr('total')]];
-      (d.invoices || []).forEach((i) => rows.push([i.no, i.date, i.customer || '', tr('m_' + (i.method || 'cash')), i.total]));
+      (d.invoices || []).forEach((i) => rows.push([i.no, i.date, i.customer || '', E.methodName(i.method || 'cash'), i.total]));
     } else if (kind === 'attendance') {
       rows = [[tr('date'), tr('time'), tr('name'), tr('phone')]];
       d.attendance.slice().sort((a, b) => (a.date < b.date ? 1 : -1)).forEach((a) => { const m = d.members.find((x) => x.id === a.memberId); rows.push([a.date, a.time, m ? m.name : '', m ? m.phone : '']); });
