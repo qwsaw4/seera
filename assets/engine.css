@@ -637,3 +637,8 @@ html[data-kind="clinic"] .kpi{border-color:var(--border);box-shadow:none}
   .kpi-val{font-size:22px}
   .kpi-label{font-size:11.5px}
 }
+@media (max-width:420px){
+  /* a money value in a two-column card must not drop its currency onto a second line */
+  .kpi-val{font-size:19px;white-space:nowrap}
+  .kpi-val small{font-size:11px}
+}
