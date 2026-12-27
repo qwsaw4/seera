@@ -26,6 +26,7 @@ No copy is written for these. A restaurant, a shipping company or a print shop h
 - Slice and Dice (food supplier) — sales@sliceanddiceegypt.com
 - Nahrain Food Industries (DARIA) (food manufacturer) — info@dariaeg.com
 - Newport Egypt (food supplier) — sales@newport-egypt.com
+- United Company for Trading and Distribution (FMCG distributor) — customer.service@unitedgroup-ho.com
 - Sushi Box (sushi restaurant and grocery) — info@sushiboxshop.com
 - Paper Press (printing) — info@paperpress-eg.com
 - Shorouk Press (printing and packaging) — info@shorouk.com

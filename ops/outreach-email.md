@@ -87,3 +87,12 @@ One product, one price, three pages. Every batch is built by `ops/make_batches.p
 - first line names the business in 85 of 117 messages; in the other 32 the name could not be read off the business's own site, so the line is dropped rather than guessed
 - no attachments, one link, opening line "أهلاً، أنا عبدالرحمن من سيرا."
 - `ops/superseded/`: the two English Gulf batches (28 messages, every one claiming it runs without internet, 12 addresses already emailed) and the six 500-EGP page batches. Nothing sends from there.
+
+## Prospecting block, 27 Dec (81 rows)
+
+The prospecting team's file arrived as 81 addresses with mx_status "ok" on every row. Re-checking them myself: 14 have no MX record at all (theperfect-dentalcare.com, inhouse.eg, bespokefurnitureeg.com, georgekordahifashion.com, givernyparis.com, indermskinclinic.com, jonclinic.com, alshamclinics.com, dramiraelnadi.com, spectra.clinic, drhossamziada.com, drfouadelsayyad.com, ivfleaders.com, kivi.101clinics.com). Several of those resolve to Shopify, which does not receive mail. Dropped, leaving 67 appended to the master.
+
+Four more were role inboxes my own filter was too narrow for and are back in: customercare@, customer.service@, contactus@, reservation@.
+
+New batches, all mail-record checked and personalised: clinic-4 (20), clinic-5 (20), clinic-6 (1), gym-2 (3), store-4 (20), store-5 (6).
+Totals across every batch: clinic 96, gym 16, store 75. After today's 20/13/20 that leaves clinic 76, gym 3, store 55 for the next two days.

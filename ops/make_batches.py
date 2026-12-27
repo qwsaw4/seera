@@ -16,7 +16,8 @@ MASTER = 'ops/prospects-email-master.csv'
 UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
                     '(KHTML, like Gecko) Chrome/120 Safari/537.36'}
 ROLE = {'info', 'hello', 'contact', 'admin', 'secretary', 'reception', 'office',
-        'clinic', 'sales', 'hi', 'mail', 'support'}
+        'clinic', 'sales', 'hi', 'mail', 'support', 'contactus', 'customercare',
+        'customer.service', 'reservation', 'reservations', 'bookings', 'appointments'}
 
 TRADE_WORDS = [
     ('clinic', ['عياد', 'clinic', 'dental', 'أسنان', 'اسنان', 'مستشفى', 'hospital',
@@ -102,9 +103,15 @@ def site_name(row):
     return None
 
 
+GENERIC = re.compile(r'^(showroom|clinic|shop|store|gym|restaurant|cafe|salon|center|centre) (in|at|near)\b', re.I)
+
+
 def block(n, row, trade, name):
     body, subjects = BODY[trade]
-    subject = f"{row['business'].strip()} — {subjects[(n - 1) % len(subjects)]}"
+    label = row['business'].strip()
+    if name and (GENERIC.match(label) or len(label) > 42):
+        label = name
+    subject = f"{label} — {subjects[(n - 1) % len(subjects)]}"
     first = f"شفت {name}.\n" if name else ''
     return (f"## {n}. {row['business'].strip()} ({row['trade']}, {row['town'].strip() or 'Egypt'})\n\n"
             f"To: {row['email'].strip()}\n\nSubject: {subject}\n\n```\n"
@@ -119,6 +126,11 @@ def main():
         sent = {l.strip().lower() for l in open('/tmp/sent-to.txt') if l.strip()}
     except FileNotFoundError:
         pass
+    batched = set()
+    for f in glob.glob('ops/email-batch-*.md'):
+        for line in open(f, encoding='utf-8'):
+            if line.startswith('To: '):
+                batched.add(line[4:].strip().lower())
     cand, held = [], []
     for r in rows:
         e = r['email'].strip()
@@ -127,6 +139,8 @@ def main():
         if (r['do_not_contact'] or '').lower() in ('yes', 'true', '1'):
             continue
         if e.lower() in sent or re.search(r'@(gmail|hotmail|yahoo|outlook|icloud)\.', e.lower()):
+            continue
+        if e.lower() in batched:
             continue
         if e.split('@')[0].lower() not in ROLE:
             continue
@@ -152,11 +166,12 @@ def main():
     out = {}
     for trade in ('clinic', 'gym', 'store'):
         group = [(r, names.get(r['email'])) for t, r in cand if t == trade]
-        group = [g for g in group if g[0]['email'].strip().lower() not in
-                 {l[4:].strip().lower() for l in open('ops/email-batch-clinic-1.md', encoding='utf-8') if l.startswith('To: ')}] if trade == 'clinic' else group
+        existing = [int(m.group(1)) for f in glob.glob(f'ops/email-batch-{trade}-*.md')
+                    for m in [re.search(rf'email-batch-{trade}-(\d+)\.md$', f)] if m]
+        first = (max(existing) + 1) if existing else 1
         for i in range(0, len(group), 20):
             part = group[i:i + 20]
-            path = f'ops/email-batch-{trade}-{i // 20 + (2 if trade == "clinic" else 1)}.md'
+            path = f'ops/email-batch-{trade}-{first + i // 20}.md'
             head = (f'# {trade} batch — copy from the buyer page /buy/{trade}/\n\n'
                     f'The link is a placeholder on purpose: no message goes out until the page is '
                     f'live with the corrected sentence and I have clicked it.\n\n')
