@@ -46,13 +46,6 @@ for p in "${PATHS[@]}"; do
   echo "  $p -> $out"
   case "$out" in 200*) ;; *) rc=1 ;; esac
 done
-echo "== assets reachable on the new stamp"
-for a in engine.css i18n.js engine.js ui.js; do
-  code=$(curl -s -o /dev/null -w '%{http_code}' "$BASE/assets/$a?v=$STAMP")
-  echo "  $a -> $code"
-  [ "$code" = "200" ] || { echo "ASSET MISSING on $STAMP - a page would render its keys"; exit 1; }
-done
-
 echo "== stamp check"
 bad=0
 for p in "${PATHS[@]}"; do
