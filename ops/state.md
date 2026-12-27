@@ -131,3 +131,9 @@ seera-gym-b1a4c41936. No blank screen: the page rendered throughout.
 ## Process from 28 Dec
 One deploy per verified batch, not one per commit. The stamp discipline (one token for every asset,
 cache name keyed to it) is what makes a batch checkable in one look.
+
+## In the batch (branch batch-27dec), added 27 Dec ~06:45
+Store items on a phone: the table squeezed the item name into three lines and wrapped the code
+across two. Now a card per item - name as the headline, code under it, then سعر الشراء، سعر البيع،
+الكمية، الربح in two columns with their words, actions on the card. Proven on a locally served copy
+(ops/store-items-phone.png), 390 wide, no horizontal overflow.

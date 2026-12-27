@@ -3,7 +3,7 @@
    only falls back to the cached shell when the network is gone; every other request is matched on
    its exact URL, which carries the build stamp, so new code is a cache miss instead of a stale hit;
    and the cache name carries the stamp, so activate drops every older cache. */
-const CACHE = 'seera-clinic-1b8abf32d1';
+const CACHE = 'seera-clinic-9ac8e46c3d';
 const PRECACHE = ["index.html", "manifest.webmanifest", "../assets/engine.js", "../assets/engine.css", "../assets/money.js", "../assets/ui.js", "../assets/views.js", "../assets/views2.js", "../assets/views3.js", "../assets/views4.js", "../assets/views5.js", "../assets/views6.js", "../assets/views7.js", "../assets/views8.js", "../assets/bind.js", "../assets/i18n.js", "../assets/qr.js", "../assets/licence.js", "../assets/licence.pub.js", "../assets/logo.svg", "../assets/logo-256.png"];
 self.addEventListener('install', (e) => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then((c) => c.addAll(PRECACHE).catch(() => {}))); });
 self.addEventListener('activate', (e) => {

@@ -24,12 +24,12 @@
         <button class="btn" data-item-add>${I.plus}<span>${esc(tr('i_add'))}</span></button></div>
       <div class="card">
         <div class="toolbar"><label class="search">${I.search}<input id="iq" value="${esc(st.itemQ)}" placeholder="${esc(tr('i_scan_hint'))}" /></label></div>
-        ${list.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('i_item'))}</th><th>${esc(tr('code'))}</th>${E.AUTH.seesMoney() ? `<th>${esc(tr('i_cost'))}</th>` : ''}<th>${esc(tr('i_price'))}</th><th>${esc(tr('i_stock'))}</th>${E.AUTH.seesMoney() ? `<th>${esc(tr('i_profit'))}</th>` : ''}<th></th></tr></thead><tbody>
-          ${list.map((i) => `<tr><td class="cell-strong">${esc(i.name)}</td><td class="num cell-muted">${esc(i.code || '')}</td>
-            ${E.AUTH.seesMoney() ? `<td class="num">${money(i.cost || 0)}</td>` : ''}<td class="num">${money(i.price)}</td>
-            <td class="num ${i.stock <= (i.low || 0) ? 'neg cell-strong' : ''}">${i.stock} ${esc(tr('i_units'))}</td>
-            ${E.AUTH.seesMoney() ? `<td class="num cell-muted">${money(i.price - (i.cost || 0))}</td>` : ''}
-            <td><div class="row-actions"><button class="btn ghost sm mini" data-item-edit="${i.id}">${I.edit}</button>
+        ${list.length ? `<div class="table-wrap itemstack"><table><thead><tr><th>${esc(tr('i_item'))}</th><th>${esc(tr('code'))}</th>${E.AUTH.seesMoney() ? `<th>${esc(tr('i_cost'))}</th>` : ''}<th>${esc(tr('i_price'))}</th><th>${esc(tr('i_stock'))}</th>${E.AUTH.seesMoney() ? `<th>${esc(tr('i_profit'))}</th>` : ''}<th></th></tr></thead><tbody>
+          ${list.map((i) => `<tr><td class="cell-strong i-name">${esc(i.name)}</td><td class="num cell-muted i-code">${esc(i.code || '')}</td>
+            ${E.AUTH.seesMoney() ? `<td class="num i-cost"><span class="mlbl">${esc(tr('i_cost'))}</span> ${money(i.cost || 0)}</td>` : ''}<td class="num i-price"><span class="mlbl">${esc(tr('i_price'))}</span> ${money(i.price)}</td>
+            <td class="num i-stock ${i.stock <= (i.low || 0) ? 'neg cell-strong' : ''}"><span class="mlbl">${esc(tr('i_stock'))}</span> ${i.stock} ${esc(tr('i_units'))}</td>
+            ${E.AUTH.seesMoney() ? `<td class="num cell-muted i-profit"><span class="mlbl">${esc(tr('i_profit'))}</span> ${money(i.price - (i.cost || 0))}</td>` : ''}
+            <td class="i-act"><div class="row-actions"><button class="btn ghost sm mini" data-item-edit="${i.id}">${I.edit}</button>
               <button class="btn ghost sm mini danger" data-item-del="${i.id}">${I.trash}</button></div></td></tr>`).join('')}
           </tbody></table></div>` : window.SEERA.emptyBox(tr('noData'), tr('add_first'), 'box')}
       </div>`;
