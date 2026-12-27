@@ -58,3 +58,8 @@ Method per ad: unhide the hidden file input on the edit form, upload the new cov
 
 209859943 already had its cover from 21:15. All seven ads now open on a designed card.
 Note: the posts ad dropped from 4 images to 3 (cover + two post samples) because only two of the original four post files were in /downloads; nothing was lost that we still hold.
+
+## Repo rules for this worker (from the owner, 28 Dec 01:26)
+1. `git pull --rebase` immediately before every push, even five minutes after the last one. Another worker is writing to the repo tonight and will keep writing.
+2. File ownership: `ops/dubizzle-*` is this worker's alone; nobody else writes there. Everything else belongs to whoever is working on it.
+3. A note about a card can go stale within minutes. The row check outranks the note: the row is what a buyer sees, the note is what we thought at the time.
