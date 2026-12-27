@@ -72,3 +72,8 @@ The two ads with no chat button are other people's job ads (206319718 «مطلو
 
 ## Covers staged (checked 27 Dec 21:27)
 All eight covers plus the "what you get" panel are 1200x1200 JPEG, 100-134KB. The 103KB logo cover uploaded without complaint tonight, so the size class is fine — the earlier refusals were PNG, not size.
+
+## QR cover — final file (27 Dec 22:06)
+/downloads/cover-450-qr-menu-231e83df.jpg — 1200x1200 JPEG, 142KB, the rebuilt cover whose code encodes https://qwsaw4.github.io/seera/menu/mazaj/ (verified by the builder: 12 of 12 re-decodes through the upload pipeline at 800px webp across three qualities and two display sizes; menu content checked against the live page — قهوة active, فلات وايت 45, V60 60, حلوم وأفوكادو 75, دجاج مشوي 85, كوكيز 30, Latin digits).
+Do NOT use cover-450-qr-menu-be6cdd6b.jpg — that code points somewhere else.
+The QR ad goes at 17:00, logged as chosen, not measured.
