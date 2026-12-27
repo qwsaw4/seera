@@ -47,7 +47,10 @@ const readDrawer = async (ev) => {
   const exp = Number((t.match(/المتوقع في الدرج ([\d,]+)/) || [])[1]?.replace(/,/g, '') || 0);
   const rows = await ev(rowsOf);
   const cashRows = rows.filter((r) => /كاش\s*[\d,]+\s*ج\.م/.test(r) && !/فودافون|انستاباي|فيزا/.test(r)).length;
-  return { cash, exp, cashRows };
+  /* the float the drawer actually opened with: the demo now arrives with a shift already open, so a
+     check that assumes its own 1,000 was the float reads a false failure */
+  const open = Number((t.match(/كاش البداية ([\d,]+)/) || [])[1]?.replace(/,/g, '') || 0);
+  return { cash, exp, cashRows, open };
 };
 
 await withPage('store', async (ev, send) => {
@@ -83,7 +86,7 @@ await withPage('gym', async (ev, send) => {
   const rows = await ev(rowsOf);
   const oneCash = rows.filter((r) => /كاش\s*[\d,]+\s*ج\.م/.test(r) && !/فودافون|انستاباي|فيزا/.test(r)).length;
   const walletRow = rows.some((r) => /فودافون/.test(r));
-  const expectedOk = after.exp === 1000 + after.cash;
+  const expectedOk = after.exp === after.open + after.cash;
   /* the snapshot: closing must record the same expected the screen showed, not a second opinion */
   await ev(`(()=>{const i=document.querySelector('#sh-counted'); if(i){i.value=String(${after.exp}); i.dispatchEvent(new Event('input',{bubbles:true}));} const b=document.querySelector('[data-shift-close]'); if(b) b.click(); return 1})()`);
   await sleep(1200);
