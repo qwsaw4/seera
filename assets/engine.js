@@ -927,6 +927,18 @@
   /* one session per trade: a buyer who opens two demos in the same tab must not be logged out of
      the first one by the second, and sessionStorage is shared by every page on the origin */
   const SESSION_KEY = 'seera:session:' + KIND;
+  /* a buyer's first move in the demo is a sale, and a sale with no shift beside it lands in a drawer
+     he cannot see. The demo arrives with the drawer already open and a float in it. */
+  function demoFloat(u) {
+    try {
+      if (!db.settings || !db.settings.demo) return;
+      const day = iso(new Date());
+      const open = (db.shifts || []).find((x) => x.date === day && !x.closedAt);
+      if (open) return;
+      shiftCreate(500, u || { id: 'demo', name: 'demo' });
+    } catch (e) {}
+  }
+
   const AUTH = {
     users: () => (db && db.users) || [],
     hasAdmin: () => AUTH.users().some((u) => u.role === 'admin'),
@@ -975,6 +987,7 @@
       if (!u) u = await AUTH.addUser(NAME, 'demo-' + Math.random().toString(36).slice(2, 12), 'admin');
       sessionStorage.setItem(SESSION_KEY, JSON.stringify({ id: u.id, at: Date.now() }));
       db.settings.demo = true; save();
+      demoFloat(u);
       return u;
     },
     /* the other half of the demo: the cashier's own session. Same lock, real staff role, so what
@@ -987,6 +1000,7 @@
       if (!u) u = await AUTH.addUser(NAME, 'demo-' + Math.random().toString(36).slice(2, 12), 'staff');
       sessionStorage.setItem(SESSION_KEY, JSON.stringify({ id: u.id, at: Date.now() }));
       db.settings.demo = true; save();
+      demoFloat(u);
       return u;
     },
     isDemo() { try { return !!(db.settings && db.settings.demo); } catch (e) { return false; } },
