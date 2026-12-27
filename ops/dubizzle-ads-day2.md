@@ -100,3 +100,10 @@ Handover line for this ad: the code is sized for scanning off a screen at readin
 /downloads/cover-450-qr-menu-e32c8a51.jpg — 1200x1200, 141KB. Headline «منيو إلكتروني بكود QR», price «450 ج.م للصفحة», subline «منيو مطعم أو كافيه · تصميم كامل + ملف جاهز للمشاركة».
 Checked at 120px against the other four cards: it now reads as its own offer and no longer as a duplicate of the print menu ad. The five-card row (logo, menu, QR, print, flyer) reads as one seller.
 Lesson recorded: a file made by another worker is not in /downloads until it is attached to a message. Verify the file exists before saying a slot is unblocked.
+
+## Row check: what it found vs what I thought caused it (28 Dec 01:26, corrected by the owner)
+What I saw, and it holds: at 120px the posts card and the business-card card both read weaker than the logo, menu, QR and flyer cards beside them.
+What I said caused it, and it was wrong: I called them an earlier generation of the template. The owner pulled both at full size. Both are on the current template — same split, black band, kicker corner, headline weight, gold price with unit, two pills, SEERA and honesty line. The frame is current on all of them.
+The real cause, one card only: the posts card is a cream phone on a cream ground, so at 120px it has no weight. Same fault the print card had, and the same fix — darken the ground. In hand from the designer.
+The business-card card needs nothing: its ground is already dark, which is why it holds at 120px despite sitting at the end of the row.
+Rule for the next row: write the symptom as what the pixels show, and label any cause as a guess until it has been checked at full size.
