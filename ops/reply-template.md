@@ -68,9 +68,9 @@ Then ask main. Never improvise a yes.
 
 Those twenty messages said the file could be imported from Excel. It cannot - there is no records import, only a full backup restore. So the correction comes first, in plain words, once:
 
-> قبل أي حاجة: أنا كتبت في الرسالة إن فيه استيراد من إكسل، وده مش دقيق. البرنامج مابيستوردش ملفات لحد دلوقتي. اللي بنعمله: بنقعد معاك ندخّل أول بياناتك سوا، ولو ملفك طويل بناخد الملف منك ونظبطه معاك.
+> قبل أي حاجة: أنا كتبت في الرسالة إن فيه استيراد من إكسل، وده مش دقيق. مفيش استيراد ملفات في البرنامج دلوقتي. اللي بنعمله: بنقعد معاك ندخّل أول مرضاك سوا. وإحنا بنبني استيراد الملفات دلوقتي، وأول ما يجهز نعمله معاك.
 
-Then answer his actual question. Never give a date for the import, never say it is ready, and tell main at once so the count of people waiting on it is known.
+Then answer his actual question. Never say he can import today, never give a date, never say "قريب" as a way of not answering. Say what is true and what we will do, and tell main at once so the count of people waiting on it is known.
 
 ## H. He is ready to pay
 
