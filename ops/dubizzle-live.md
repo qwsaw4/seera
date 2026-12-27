@@ -32,3 +32,9 @@ Title: «لوجو مشروعك في ٤٨ ساعة — ٣ مقترحات تختا
 
 ## Watching
 The account's chat (المحادثات) is read every two hours along with ad status and views. No buyer message has arrived. Nothing is ever answered without the owner's word, and no price other than the ad's own is ever quoted.
+
+## Replacing image 1 on a live ad (route that works, found 27 Dec 21:13)
+The edit form has no «أضف الصور» button — only a «انقر للرفع» tile wrapping a hidden `<input type=file>`, and that input is invisible to the accessibility tree, so there is nothing to hand a file to and the system file dialog only offers the file just uploaded.
+Fix: unhide the input from the page (give it display:block, a size, a position and an aria-label), re-read the page, and upload against its new ref. Once visible it takes files one after another. The file dialog does not take a second file; the revealed input does.
+Order that produces the right gallery: upload the new images first (they append after the existing ones), then remove the old ones with «Remove image», confirm the form shows the cover first with the غلاف badge, and only then click متابعة. Done on 209859943: live counter 1 / 2, image ids changed from 195367814/195367815 to 195371174/195371175.
+The six remaining ads still need their covers. The logo ad's original مزاج logo and cup shots are no longer on it; add them back as images 3 and 4 if wanted.
