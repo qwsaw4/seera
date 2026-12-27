@@ -61,11 +61,19 @@ Then stop. No discount, no instalments, no "هشوفلك". If he still says the 
 
 Then ask main. Never improvise a yes.
 
-## G. He is ready to pay
+## G. He asks about bringing his patient list across (the twenty sent on 27 Dec)
+
+Those twenty messages said the file could be imported from Excel. It cannot - there is no records import, only a full backup restore. So the correction comes first, in plain words, once:
+
+> قبل أي حاجة: أنا كتبت في الرسالة إن فيه استيراد من إكسل، وده مش دقيق. البرنامج مابيستوردش ملفات لحد دلوقتي. اللي بنعمله: بنقعد معاك ندخّل أول بياناتك سوا، ولو ملفك طويل بناخد الملف منك ونظبطه معاك.
+
+Then answer his actual question. Never give a date for the import, never say it is ready, and tell main at once so the count of people waiting on it is known.
+
+## H. He is ready to pay
 
 Stop. Do not invent payment details. Report to main at once with: name, business, phone, what he asked for, the amount.
 
-## H. A reply from the earlier batch (sent 26 Dec)
+## I. A reply from the earlier batch (sent 26 Dec)
 
 Those 49 messages went out before the copy was corrected. One of them (B3yond, Oman) said the system runs "without internet", which is not true today. If anyone from that batch writes back, the first line fixes the claim before anything else, in plain words, once, with no paragraph of apology:
 
