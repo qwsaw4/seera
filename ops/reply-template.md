@@ -39,3 +39,11 @@ Rule: answer the same hour. No promise the product does not do. No talk about us
 ## G. He is ready to pay
 
 Stop. Do not invent payment details. Report to parent at once with: name, clinic, phone, what he asked for, the amount. Parent handles the payment route.
+
+## H. A reply from the earlier batch (sent 26 Dec, 20:44-20:47)
+
+Those 49 messages went out before the copy was corrected. One of them (B3yond, Oman) said the system runs "without internet", which is not true today. If anyone from that batch writes back, the first line fixes the claim before anything else, in plain words, once, with no paragraph of apology and no explaining of our process:
+
+> قبل أي حاجة: في رسالتي القديمة كتبت إن البرنامج شغال من غير نت. مش دقيق. البرنامج محتاج نت عشان يفتح أول مرة، وبعد كده بياناتك على جهازك مش على سيرفر حد تاني.
+
+Then answer his actual question from A-G above. Never email that list again: a second approach to a business that ignored the first is how a sender gets reported. If he asks for the offer, the price and the pages are the current ones (2,500 EGP, /buy/clinic/, /buy/gym/, /buy/store/).
