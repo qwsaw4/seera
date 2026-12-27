@@ -101,8 +101,10 @@ so go('shift') fell back to the dashboard), the members card on a phone with lab
 expiring card shot, the currency symbol actually reaching every amount, the one-token rule, and the
 cashier demo login (login screen button + ?staff=1, real staff-role user, staff allowlist).
 
-Committed but NOT live, waiting for quota: the members "ends today" stutter fix, the raw-key scan
-(tools/keyscan.mjs), the deploy's asset-reachability check, and the service worker rewrite below.
+Committed but NOT live, waiting for quota (repo stamp 1b8abf32d1, one batch, ready to go): the members
+"ends today" stutter fix, the raw-key scan (tools/keyscan.mjs), the deploy's asset-reachability check,
+and the service worker rewrite below. tools/stamp.js now hashes the three sw.js files as well, so a
+worker change moves the stamp and with it the cache name.
 
 ## Service worker (written and proven locally, not deployed)
 Old worker was cache-first with ignoreSearch, so the ?v= stamp was ignored and a returning visitor

@@ -16,6 +16,14 @@ fs.readdirSync(assets).sort().forEach((f) => {
   h.update(f + '\n');
   h.update(fs.readFileSync(path.join(assets, f)));
 });
+/* the workers are code too: a change there has to move the stamp, or a fixed worker would keep
+   the cache name of the broken one */
+['gym', 'clinic', 'store'].forEach((t) => {
+  const f = path.join(root, t, 'sw.js');
+  if (!fs.existsSync(f)) return;
+  h.update(t + '/sw.js\n');
+  h.update(fs.readFileSync(f).toString().replace(/seera-[a-z]+-[0-9A-Za-z_]{4,}/, 'seera-' + t + '-STAMP'));
+});
 const stamp = h.digest('hex').slice(0, 10);
 
 let pages = 0, tokens = 0;
