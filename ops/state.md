@@ -207,3 +207,22 @@ two builds look like two builds. Re-shot against the live demo (?staff=1, cashie
 wide doubled: أهلاً، كاشير, جيم النخبة 27 ديسمبر, حضور اليوم 13, أعضاء نشطين 57/96, قرب ينتهي 3,
 and the check-in list showing كريم فتحي / GM-1100 20:36. No revenue, no net, no reports word on the
 screen, and the نسخة تجريبية strip kept out of frame. Same filename, so the page did not move.
+
+## Activation was broken (branch batch-27dec, 27 Dec ~09:52)
+A validly signed key did not activate the app. Cause, one line: licenceCfg called db() but db is the
+data object, not a function, so the call threw, the catch returned {}, and loadLicence always took the
+"no key" branch. Nothing ever read a key: the app sat in trial for 14 days and then went read-only,
+key or no key. Every paying customer would have hit that wall on day 15.
+
+Fix: db.settings instead of db().settings. Verified on a locally served build with a key minted from
+the vault private half: state licensed, "مرخّص لـ جيم الاختبار", toast تم التفعيل, survives a reload;
+the same key with one character changed gives state invalid, reason signature, "المفتاح مش صالح".
+
+Key shape (tools/licence-mint.js and assets/licence.js side by side):
+  base64url(JSON {biz, issued}) + "." + base64url(Ed25519 signature over that exact first part)
+It carries the business name and the issue date, nothing else. After the fix: valid -> licensed and
+the name shows in Settings; malformed -> refused (format); wrong signature -> refused (signature);
+no key -> trial, 14 days from first run; trial over -> read-only, with backup, restore and export
+still free. There is no expiry inside a key - "issued" is carried but never enforced - so a key
+never expires. And the licensed name does not print on receipts: those print the name the owner
+typed in settings, which is deliberate but worth saying out loud.
