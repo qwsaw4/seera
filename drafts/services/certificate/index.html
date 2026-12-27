@@ -26,7 +26,7 @@ a{color:inherit;text-decoration:none}
 .tel{font-size:15px;color:var(--muted)}.tel b{color:var(--ink);font-weight:800}
 .price{margin:34px 0;border:1px solid var(--line);border-radius:var(--r);padding:22px;background:var(--soft)}
 .price .num{font-size:clamp(30px,7vw,44px);font-weight:800;letter-spacing:-.02em}
-.price .num small{font-size:15px;font-weight:700;color:var(--muted)}
+.price .num small{display:block;margin-top:8px;font-size:15px;font-weight:700;color:var(--muted)}
 .price ul{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:8px}
 .price li{font-size:15px}
 .price li b{font-weight:800}
@@ -72,7 +72,10 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 40px;font
     </div>
   </div>
 
-  <!-- PRICE: the number and the delivery time are the owner's; they are not written here and this page is not deployed until they are. -->
+  <div class="price">
+    <div class="num">450 جنيه <small>ملفات بس — إحنا مش بنطبع</small></div>
+    <p class="terms">تسليم 48 ساعة. السعر للتصميم والملفات، ومش بيتغيّر مع الورق ولا مع عدد النسخ ولا مع عدد الأسماء. الورق والمطبعة بتوعك انت.</p>
+  </div>
 
   <h2 class="sec">اللي بتستلمه</h2>
   <div class="price"><ul><li>شهادة بمقاس A4 أو A3، أو تصميم درع بمقاسه</li><li>شعار الجهة، واسم اللي هياخدها ووظيفته، والتاريخ والتوقيع</li><li>ملف PDF جاهز للطباعة بألوان CMYK</li><li>نسخة تتغيّر فيها الأسماء بس، لو عندك دفعة كاملة</li><li>ملف المصدر</li></ul></div>
