@@ -12,7 +12,7 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 SITE="${SITE_DIR:-/workspace/seera-deploy}"
 BASE="https://seera-deploy.vercel.app"
-SITE_PARTS="index.html portfolio designs menu buy gym clinic store gym-en clinic-en store-en gym-sell demos sites assets img previews gig-img film business"
+SITE_PARTS="index.html vercel.json portfolio designs buy gym clinic store gym-en clinic-en store-en gym-sell demos sites assets img previews gig-img film business"
 
 : "${VERCEL_TOKEN:?set VERCEL_TOKEN (vault entry: Vercel token (Seera))}"
 
