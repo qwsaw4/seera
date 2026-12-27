@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نماذج تصميم — سيرة</title>
+<meta name="description" content="أربع هويات كاملة من شغلنا: لوجو، وتطبيق على بوست أو بطاقة أو قائمة أسعار. لوجو وهوية ٩٠٠، منيو ٤٥٠، ١٠ بوستات سوشيال ٦٠٠.">
+<meta name="theme-color" content="#fbfaf7">
+<meta property="og:title" content="نماذج تصميم — سيرة">
+<meta property="og:description" content="أربع هويات كاملة من شغلنا، وكل هوية معاها تطبيقها. لوجو وهوية ٩٠٠، منيو ٤٥٠، ١٠ بوستات ٦٠٠.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>س</text></svg>">
+<style>
+:root{
+  --ink:#14161a; --muted:#5f6673; --line:#e7e3db; --bg:#fbfaf7; --card:#fff;
+  --accent:#0f766e; --radius:20px;
+  --font:"Noto Kufi Arabic","Noto Sans Arabic","Segoe UI",Tahoma,system-ui,-apple-system,"Geeza Pro",sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.9;
+  -webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px}
+
+/* header */
+header.top{position:sticky;top:0;z-index:9;background:rgba(251,250,247,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:58px}
+.mark{font-weight:800;font-size:18px;letter-spacing:-.01em}
+.mark small{display:block;font-size:11.5px;font-weight:600;color:var(--muted);letter-spacing:.02em;line-height:1.4}
+.call{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:700;
+  padding:8px 14px;border:1px solid var(--ink);border-radius:999px;white-space:nowrap;direction:ltr}
+.call:hover{background:var(--ink);color:#fff}
+
+/* hero */
+.hero{padding:44px 0 8px}
+.kicker{margin:0 0 12px;font-size:12.5px;font-weight:700;color:var(--accent);letter-spacing:.06em}
+h1{margin:0 0 18px;font-size:clamp(29px,8.2vw,50px);line-height:1.25;font-weight:800;letter-spacing:-.01em}
+.honest{margin:0 0 22px;padding:13px 16px;background:#fff;border:1px solid var(--line);
+  border-right:4px solid var(--accent);border-radius:12px;font-size:14.5px;font-weight:700;line-height:1.75;color:#1d2a2a}
+.lede{margin:0;color:var(--muted);font-size:15.5px;max-width:34em}
+
+/* work sections */
+.work{margin:46px 0 0;padding:0 0 4px}
+.work + .work{margin-top:52px;border-top:1px solid var(--line);padding-top:46px}
+.eyebrow{display:flex;align-items:center;gap:10px;margin:0 0 14px;font-size:12px;font-weight:700;
+  color:var(--c);letter-spacing:.08em}
+.eyebrow .num{font-variant-numeric:tabular-nums;opacity:.75}
+.eyebrow .rule{flex:1;height:1px;background:currentColor;opacity:.22}
+.work figure{margin:0;aspect-ratio:4/3;border-radius:var(--radius);overflow:hidden}
+.work figure img{width:100%;height:100%;object-fit:cover}
+.logo{box-shadow:0 1px 2px rgba(20,22,26,.06),0 10px 30px -18px rgba(20,22,26,.35)}
+.shot{margin:14px 0 0;border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 1px 2px rgba(20,22,26,.06),0 12px 34px -20px rgba(20,22,26,.4)}
+.cap{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:14px 2px 0;font-size:14.5px;color:var(--muted)}
+.cap b{color:var(--ink);font-weight:800;font-size:16px}
+.cap i{width:4px;height:4px;border-radius:50%;background:var(--c);opacity:.8}
+
+/* price strip */
+.strip{margin:56px 0 0;padding:30px 20px 26px;background:#10201f;color:#f4f1ea;border-radius:24px}
+.strip h2{margin:0 0 4px;font-size:21px;font-weight:800}
+.strip .sub{margin:0 0 20px;font-size:13.5px;color:#a9b7b3}
+.prices{list-style:none;margin:0 0 22px;padding:0}
+.prices li{display:flex;align-items:baseline;justify-content:space-between;gap:12px;
+  padding:13px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:16px;font-weight:700}
+.prices li:first-child{padding-top:0}
+.prices .p{font-size:17px;font-weight:800;color:#fff;white-space:nowrap}
+.prices .p span{font-size:12px;font-weight:600;color:#a9b7b3;margin-inline-start:4px}
+.cta{display:flex;align-items:center;justify-content:center;gap:9px;min-height:56px;
+  background:#f4f1ea;color:#10201f;border-radius:14px;font-size:17px;font-weight:800}
+.cta:hover{background:#fff}
+.note{margin:14px 0 0;font-size:12.5px;color:#8fa09c;text-align:center}
+
+footer{padding:30px 0 44px;color:var(--muted);font-size:12.5px;text-align:center;line-height:1.8}
+footer .honest-mini{color:#4c5553;font-weight:700}
+
+@media (min-width:760px){
+  .wrap{padding:0 26px}
+  .hero{padding:64px 0 10px}
+  .shot{margin-top:18px}
+  .strip{padding:36px 30px 30px}
+}
+@media (min-width:860px){
+  .work{display:grid;grid-template-columns:1fr 1fr;column-gap:18px;align-items:start}
+  .work .eyebrow,.work .cap{grid-column:1 / -1}
+  .work .shot{margin-top:0}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="mark">سيرة<small>نماذج تصميم</small></div>
+    <a class="call" href="tel:+201030162567">01030162567</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <p class="kicker">لوجو · منيو · سوشيال ميديا</p>
+    <h1>أربع هويات كاملة، وكل هوية معاها تطبيقها</h1>
+    <p class="honest">كل اللي في الصفحة دي نماذج تصميم من شغلنا إحنا — مش شغل عملاء، والبراندات اللي فيها مش براندات حقيقية.</p>
+    <p class="lede">لكل براند: اللوجو، وبعده صورة من التطبيق — بوست سوشيال، بطاقة موعد، قائمة أسعار، وفاتورة.</p>
+  </section>
+
+  <section class="work" id="mazag" style="--c:#b4552d">
+    <p class="eyebrow"><span class="num">٠١</span><span class="rule"></span><span>هوية + بوست</span></p>
+    <figure class="logo">
+      <img src="img/mazag-logo.webp" width="900" height="900" alt="لوجو مزاج — قهوة مختصة" fetchpriority="high">
+    </figure>
+    <figure class="shot">
+      <img src="img/mazag-shot.webp" width="1200" height="900" alt="بوست انستجرام لمزاج على موبايل" loading="lazy" decoding="async">
+    </figure>
+    <p class="cap"><b>مزاج</b><i></i>قهوة مختصة<i></i>القاهرة</p>
+  </section>
+
+  <section class="work" id="bayad" style="--c:#0e3538">
+    <p class="eyebrow"><span class="num">٠٢</span><span class="rule"></span><span>هوية + بطاقة موعد</span></p>
+    <figure class="logo">
+      <img src="img/bayad-logo.webp" width="900" height="900" alt="لوجو بياض — عيادة أسنان" loading="lazy" decoding="async">
+    </figure>
+    <figure class="shot">
+      <img src="img/bayad-shot.webp" width="1200" height="900" alt="بطاقة موعد لعيادة بياض" loading="lazy" decoding="async">
+    </figure>
+    <p class="cap"><b>بياض</b><i></i>عيادة أسنان<i></i>التجمع الخامس</p>
+  </section>
+
+  <section class="work" id="kheet" style="--c:#5c2c46">
+    <p class="eyebrow"><span class="num">٠٣</span><span class="rule"></span><span>هوية + بوست</span></p>
+    <figure class="logo">
+      <img src="img/kheet-logo.webp" width="900" height="900" alt="لوجو خيط — أزياء نسائية" loading="lazy" decoding="async">
+    </figure>
+    <figure class="shot">
+      <img src="img/kheet-shot.webp" width="1200" height="900" alt="بوست مجموعة خيط الشتوية" loading="lazy" decoding="async">
+    </figure>
+    <p class="cap"><b>خيط</b><i></i>أزياء نسائية<i></i>الزمالك</p>
+  </section>
+
+  <section class="work" id="zero" style="--c:#161513">
+    <p class="eyebrow"><span class="num">٠٤</span><span class="rule"></span><span>هوية + قائمة أسعار وفاتورة</span></p>
+    <figure class="logo">
+      <img src="img/zero-logo.webp" width="900" height="900" alt="لوجو زيرو — حلاقة رجالي" loading="lazy" decoding="async">
+    </figure>
+    <figure class="shot">
+      <img src="img/zero-shot.webp" width="1200" height="900" alt="قائمة أسعار وفاتورة لزيرو" loading="lazy" decoding="async">
+    </figure>
+    <p class="cap"><b>زيرو</b><i></i>حلاقة رجالي<i></i>وسط البلد</p>
+  </section>
+
+  <section class="strip">
+    <h2>الخدمات والأسعار</h2>
+    <p class="sub">السعر النهائي، مفيش إضافات مخفية.</p>
+    <ul class="prices">
+      <li><span>لوجو وهوية</span><span class="p">٩٠٠<span>ج.م</span></span></li>
+      <li><span>منيو</span><span class="p">٤٥٠<span>ج.م</span></span></li>
+      <li><span>١٠ بوستات سوشيال</span><span class="p">٦٠٠<span>ج.م</span></span></li>
+    </ul>
+    <a class="cta" href="tel:+201030162567"><span>اتصل على</span> <span dir="ltr">01030162567</span></a>
+    <p class="note">الأسعار بالجنيه المصري.</p>
+  </section>
+
+  <footer>
+    <p>سيرة — تصميم لوجو وهوية، منيو، وسوشيال ميديا.</p>
+    <p class="honest-mini">الصور اللي فوق نماذج من شغلنا، مش شغل عملاء.</p>
+  </footer>
+
+</main>
+</body>
+</html>
