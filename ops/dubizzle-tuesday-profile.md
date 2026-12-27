@@ -9,8 +9,9 @@ Show the finished work, not a cover. Every one of the eleven competing ads on th
 - No cover card as image 1. That is the whole point of this ad.
 
 ## Title
+Western digits only, per the owner's rule of 28 Dec (a title is read in a search result before anything else).
 Opens with the words a buyer types, page count in the first line, delivery in days:
-بروفايل شركة ٨ صفحات — تصميم وتسليم PDF جاهز للإرسال | تسليم ٤٨ ساعة
+بروفايل شركة 8 صفحات — تصميم وتسليم PDF جاهز للإرسال | تسليم 48 ساعة
 (adjust if the page count changes; the count must be true)
 
 ## Copy rules
@@ -21,10 +22,10 @@ Opens with the words a buyer types, page count in the first line, delivery in da
 - No invented urgency, no "first three customers" price. If the price is fair, saying so beats pretending it is temporary.
 
 ## What the 690 includes (as a list in the ad)
-- ثمانية صفحات
+- 8 صفحات
 - ملف PDF جاهز للإرسال والطباعة
 - مراجعة تعديلات واحدة
-- التسليم في ٤ أيام من استلام المادة
+- التسليم في 4 أيام من استلام المادة
 
 ## What it does not include (state it)
 - تصوير

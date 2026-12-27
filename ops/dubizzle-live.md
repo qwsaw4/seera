@@ -69,3 +69,25 @@ Ad 209859993 (١٠ بوستات سوشيال, 600). New cover /downloads/cover-p
 What the edit form allows, checked again tonight: no reorder, no set-as-cover, only «Remove image». The غلاف badge is always the first tile, so a new image can only become the cover if the gallery is empty when it is uploaded. Uploading first and deleting the old cover moves the badge to the next old image, not the new one.
 So the gallery was emptied and rebuilt. Live now: 1 image, first-image id 195385389 (was 195384872). Public page confirmed, title unchanged.
 Cost, and it is real: the ad's two post samples are gone. The only copies still reachable are Dubizzle's own 800x600 thumbnails, and they carry a "dubizzle" watermark in the corner - re-uploading those would put another company's mark on our samples, so I did not. To restore them we need the two original post design files.
+
+## Western digits sweep, live ads, 28 Dec 01:32-01:35
+Rule (owner, 28 Dec): Western digits on anything we say about ourselves. A title is read in a search result before anything else, and ٤ is a ring and ٨ a wedge at that size.
+Sweep of all seven live ads. Every field below was read off the edit form first, converted, filled back, and the ad submitted; then each public page was checked for any remaining Arabic-Indic digit in the visible text. Result on all seven: zero.
+
+| ad | title before | title now | Arabic-Indic digits removed (title / description) |
+|----|--------------|-----------|---------------------------------------------------|
+| 209859943 logo | … — ٣ مقترحات في ٤٨ ساعة | … — 3 مقترحات في 48 ساعة | 3 / 14 |
+| 209859993 posts | … — ١٠ بوستات لمشروعك | … — 10 بوستات لمشروعك | 2 / 8 |
+| 209860040 menu | (already clean) | unchanged | 0 / 12 |
+| 209860048 card | (already clean) | unchanged | 0 / 3 |
+| 209860061 invoice | (already clean) | unchanged | 0 / 3 |
+| 209860106 bags | (already clean) | unchanged | 0 / 4 |
+| 209860124 signage | (already clean) | unchanged | 0 / 4 |
+
+Two ads had the fault in the title itself (logo, posts); five had it only inside the description, mostly prices and delivery times. All titles are unchanged in length, so none came near the 70-character field.
+Same sweep applied to the two ads not yet posted: the flyer and QR copy in ops/dubizzle-ads-day2.md, and the Tuesday profile copy in ops/dubizzle-tuesday-profile.md. Both files now read 0.
+
+## Post samples restored on the posts ad, 28 Dec 01:34
+Owner sent the two originals, full resolution, no watermark: post-mazag-coffee-e8ea1034.jpg (1080x1080) and post-kheet-winter-42e7049c.jpg (1080x1350).
+Uploaded into the empty-behind-cover form in that order, so the gallery came out exactly right: cover first with the غلاف badge, then mazag, then kheet. Live ids: 195385389 (cover), 195385689, 195385690. 3 images.
+No fight with the form this time: uploads append after the cover, which is the order we wanted.
