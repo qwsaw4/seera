@@ -524,6 +524,9 @@ textarea{width:100%;padding:10px 12px;border:1px solid var(--border);border-radi
 .btn.ghost:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--border));color:var(--accent)}
 .btn.sm{height:32px;padding:0 11px;font-size:12.5px;border-radius:8px}
 .btn.mini{height:30px;padding:0 9px}
+/* a delete on a recorded money row is the quietest control in the row, never the loudest */
+.btn.mini.quiet{color:var(--muted);background:transparent;border-color:transparent;opacity:.7}
+.btn.mini.quiet:hover{opacity:1;color:var(--bad);border-color:color-mix(in srgb,var(--bad) 30%,transparent);background:var(--bad-soft)}
 .page-head .btn{height:40px}
 .page-head .btn.ghost{height:40px}
 

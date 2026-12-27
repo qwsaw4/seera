@@ -448,10 +448,10 @@
             <td>${m ? window.SEERA.person(m.name, m.code, m.photo) : '—'}</td>
             <td class="cell-muted">${esc(p.kind || '')}</td>
             <td><span class="pill neutral">${esc(E.methodName(p.methodKey || p.method || 'cash'))}</span></td>
-            <td class="num cell-muted">${money(p.expected || p.amount)}</td>
+            <td class="num cell-muted">${rest ? esc(tr('p_expected')) + ' ' + money(p.expected) : ''}</td>
             <td class="cell-strong num">${money(p.amount)}${rest ? `<div class="cell-muted neg">${esc(tr('p_remaining'))} ${money(rest)}</div>` : ''}</td>
             <td><div class="row-actions"><button class="btn ghost sm mini" data-print="${p.id}" title="${esc(tr('print'))}">${I.print}</button>
-              <button class="btn ghost sm mini danger" data-void="${p.id}" title="${esc(tr('p_void'))}">${I.x}</button></div></td></tr>`; }).join('')}
+              <button class="btn ghost sm mini quiet" data-void="${p.id}" title="${esc(tr('p_void'))}">${I.x}</button></div></td></tr>`; }).join('')}
           </tbody></table></div>` : window.SEERA.emptyBox(tr('p_none'), tr('p_none_sub'), 'cash'))}
       </div>`;
   }
@@ -482,6 +482,51 @@
     d.payments.push({ id: 'p' + Date.now().toString().slice(-7), memberId: mid, amount, expected: amount, method, methodKey: method, date: iso(today()), kind: f.note.value.trim() || tr('kindPayment') });
     E.log('pay', amount + ' ' + method); E.save(); closeModal();
     toast(tr('saved') + ' — ' + money(amount)); window.SEERA.go(window.SEERA.view);
+  }
+
+  /* voiding a payment or deleting an expense changes the month's figures and the balance,
+     so it asks first - with the name and the amount - and the destructive button is the quiet one */
+  function voidAsk(pid) {
+    const d = db(), p = d.payments.find((x) => x.id === pid); if (!p) return;
+    const m = d.members.find((x) => x.id === p.memberId);
+    const who = m ? m.name : '—';
+    openModal(`
+      ${mHead(tr('p_void'), `${who} · ${money(p.amount)}`)}
+      <div class="modal-body">
+        <div class="alert bad" style="margin-bottom:12px">${esc(tr('p_void_ask').replace('{name}', who).replace('{amount}', money(p.amount)))}</div>
+        <div class="mini-card" style="margin:0">${m ? window.SEERA.person(m.name, m.code, m.photo) : `<div class="cell-strong">${esc(who)}</div>`}<div class="spacer"></div>
+          <div style="text-align:end"><div class="cell-muted">${esc(tr('date'))}</div><div class="num">${esc(dtFull(p.date))}</div></div></div>
+        <div class="row" style="display:flex;justify-content:space-between;padding:8px 0 0"><span class="cell-muted">${esc(tr('method'))}</span><span class="cell-strong">${esc(E.methodName(p.methodKey || p.method || 'cash'))}</span></div>
+        <div class="row" style="display:flex;justify-content:space-between;padding:6px 0"><span class="cell-muted">${esc(tr('amount'))}</span><span class="cell-strong num">${money(p.amount)}</span></div>
+      </div>
+      <div class="modal-foot">
+        <button class="btn ghost danger" data-void-do="${p.id}">${I.x}<span>${esc(tr('p_void'))}</span></button>
+        <button class="btn" data-close>${esc(tr('cancel'))}</button>
+      </div>`);
+  }
+  function doVoid(pid) {
+    const p = db().payments.find((x) => x.id === pid); if (!p) return;
+    p.void = true; E.log('void', p.id); E.save(); closeModal(); toast(tr('deleted')); window.SEERA.go('payments');
+  }
+  function xdelAsk(xid) {
+    const d = db(), x = (d.expenses || []).find((e) => e.id === xid); if (!x) return;
+    const label = x.note || tr('x_cat_' + x.category);
+    openModal(`
+      ${mHead(tr('delete'), `${label} · ${money(x.amount)}`)}
+      <div class="modal-body">
+        <div class="alert bad" style="margin-bottom:12px">${esc(tr('x_del_ask').replace('{name}', label).replace('{amount}', money(x.amount)))}</div>
+        <div class="row" style="display:flex;justify-content:space-between;padding:6px 0"><span class="cell-muted">${esc(tr('date'))}</span><span class="num">${esc(dtFull(x.date))}</span></div>
+        <div class="row" style="display:flex;justify-content:space-between;padding:6px 0"><span class="cell-muted">${esc(tr('x_category'))}</span><span>${esc(tr('x_cat_' + x.category))}</span></div>
+        <div class="row" style="display:flex;justify-content:space-between;padding:6px 0"><span class="cell-muted">${esc(tr('amount'))}</span><span class="cell-strong num">${money(x.amount)}</span></div>
+      </div>
+      <div class="modal-foot">
+        <button class="btn ghost danger" data-xdel-do="${x.id}">${I.trash}<span>${esc(tr('delete'))}</span></button>
+        <button class="btn" data-close>${esc(tr('cancel'))}</button>
+      </div>`);
+  }
+  function doXdel(xid) {
+    const d = db(); d.expenses = (d.expenses || []).filter((x) => x.id !== xid);
+    E.save(); closeModal(); toast(tr('deleted')); window.SEERA.go('expenses');
   }
 
   function receiptModal(pid) {
@@ -533,7 +578,7 @@
           ${rows.slice(0, 80).map((x) => `<tr><td class="num" data-l="${esc(tr('date'))}">${esc(dtFull(x.date))}</td><td data-l="${esc(tr('x_category'))}"><span class="pill neutral">${esc(tr('x_cat_' + x.category))}</span></td>
             <td class="cell-muted" data-l="${esc(tr('notes'))}">${esc(x.note || '')}</td><td class="cell-muted" data-l="${esc(tr('method'))}">${esc(E.methodName(x.method || 'cash'))}</td>
             <td class="cell-strong num" data-l="${esc(tr('amount'))}">${money(x.amount)}</td>
-            <td><div class="row-actions"><button class="btn ghost sm mini danger" data-xdel="${x.id}">${I.trash}</button></div></td></tr>`).join('')}
+            <td><div class="row-actions"><button class="btn ghost sm mini quiet" data-xdel="${x.id}">${I.trash}</button></div></td></tr>`).join('')}
           </tbody></table></div>` : window.SEERA.emptyBox(tr('x_none'), '', 'wallet')}
       </div>`;
   }
@@ -563,6 +608,6 @@
   }
 
   window.SEERA_VIEWS = { members: viewMembers, attendance: viewAttendance, payments: viewPayments, expenses: viewExpenses };
-  window.SEERA_MODALS = { memberModal, saveMember, renewModal, doRenew, freezeModal, doFreeze, cardModal,
+  window.SEERA_MODALS = { memberModal, saveMember, renewModal, doRenew, freezeModal, doFreeze, cardModal, voidAsk, doVoid, xdelAsk, doXdel,
     payModal, doPay, receiptModal, expModal, doExp, checkin, checkout, blockedModal, closeModal, openModal, readPhoto, mHead, mFoot, dateField, wireDateFields, dmy, toIso };
 })();

@@ -196,6 +196,8 @@
   "p_receipt",
   "p_no",
   "p_void",
+  "x_del_ask",
+  "p_void_ask",
   "p_debt",
   "p_collect",
   "p_paid_total",

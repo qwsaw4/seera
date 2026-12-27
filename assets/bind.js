@@ -67,11 +67,7 @@
     }],
     ['data-collect', (v) => M().payModal(v)],
     ['data-print', (v) => M().receiptModal(v)],
-    ['data-void', (v) => {
-      const p = db().payments.find((x) => x.id === v); if (!p) return;
-      if (!confirm(tr('confirmDelete'))) return;
-      p.void = true; E.log('void', p.id); E.save(); toast(tr('deleted')); window.SEERA.go('payments');
-    }],
+    ['data-void', (v) => M().voidAsk(v)],
     ['data-pay-add', () => M().payModal(null)],
     ['data-paytab', (v) => { S().payTab = v; window.SEERA.render(); }],
     ['data-pay', (v) => { S().payMethod = v; window.SEERA.render(); }],
@@ -80,10 +76,7 @@
     ['data-page', (v) => { const p = +v; if (p > 0) { S().page = p; window.SEERA.render(); } }],
     ['data-exportcsv', (v) => M().exportCSV(v)],
     ['data-exp-add', () => M().expModal()],
-    ['data-xdel', (v) => {
-      if (!confirm(tr('confirmDelete'))) return;
-      db().expenses = db().expenses.filter((x) => x.id !== v); E.save(); toast(tr('deleted')); window.SEERA.go('expenses');
-    }],
+    ['data-xdel', (v) => M().xdelAsk(v)],
     ['data-cat', (v) => { S().cat = v; window.SEERA.render(); }],
     ['data-cls-add', () => M().clsModal()],
     ['data-clsday', (v) => { S().clsDay = +v; window.SEERA.render(); }],
@@ -211,6 +204,8 @@
       if (sub('data-dorenew', (v) => M().doRenew(v))) return;
       if (sub('data-dofreeze', (v) => M().doFreeze(v))) return;
       if (sub('data-dopay', (v) => M().doPay(v || null))) return;
+      if (sub('data-void-do', (v) => M().doVoid(v))) return;
+      if (sub('data-xdel-do', (v) => M().doXdel(v))) return;
       if (sub('data-dotr', (v) => M().doTr(v || null))) return;
       if (sub('data-doitem', (v) => M().doItem(v || null))) return;
       if (sub('data-dobook', (v) => M().doBook(v))) return;

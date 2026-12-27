@@ -675,5 +675,7 @@
  "s_mix_by_item_sub": "Total facturé par article",
  "s_items_count": "article",
  "s_new_customers": "Nouveaux clients",
- "s_sales_moves": "Ventes enregistrées"
+ "s_sales_moves": "Ventes enregistrées",
+ "p_void_ask": "Annuler le paiement de {name} de {amount} ? Cela change les recettes du mois et le solde restant.",
+ "x_del_ask": "Supprimer la dépense {name} de {amount} ? Cela change les dépenses du mois."
 }

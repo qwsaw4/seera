@@ -675,5 +675,7 @@
  "s_mix_by_item_sub": "إجمالي الفواتير لكل صنف",
  "s_items_count": "صنف",
  "s_new_customers": "عملاء جدد",
- "s_sales_moves": "حركة البيع"
+ "s_sales_moves": "حركة البيع",
+ "p_void_ask": "تلغي دفعة {name} بمبلغ {amount}؟ هذا يغيّر إيراد الشهر والمتبقي عليه.",
+ "x_del_ask": "تحذف مصروف {name} بمبلغ {amount}؟ هذا يغيّر مصاريف الشهر."
 }
