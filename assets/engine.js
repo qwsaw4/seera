@@ -590,6 +590,9 @@
   /* ---------- derived ---------- */
   const planOf = (m) => db.plans.find((p) => p.id === (m && m.planId)) || db.plans[0] || { name: '—', days: 30, price: 0 };
   const statusOf = (m) => {
+    /* imported people arrive with no service and no period: that is a real state, not a default to
+       be filled in, and it must never read as active, expiring or late */
+    if (!m.planId || !m.end) return 'none';
     if (m.active === false) return 'stopped';
     if (m.freeze && m.freeze.until && dayDiff(today(), pd(m.freeze.until)) >= 0) return 'stopped';
     const d = dayDiff(today(), pd(m.end));
@@ -597,7 +600,7 @@
     if (d <= 7) return 'expiring';
     return 'active';
   };
-  const STATUS = { active: { cls: 'ok' }, expiring: { cls: 'warn' }, expired: { cls: 'bad' }, stopped: { cls: 'neutral' } };
+  const STATUS = { active: { cls: 'ok' }, expiring: { cls: 'warn' }, expired: { cls: 'bad' }, stopped: { cls: 'neutral' }, none: { cls: 'neutral' } };
   const statusText = (k) => tr('status_' + k, k);
   const paidOf = (mid) => db.payments.filter((p) => p.memberId === mid && !p.void).reduce((s, p) => s + p.amount, 0);
   const dueOf = (mid) => db.payments.filter((p) => p.memberId === mid && !p.void).reduce((s, p) => s + Math.max(0, (p.expected || 0) - p.amount), 0);
@@ -614,6 +617,7 @@
   const expensesBetween = (from, to) => sumIn(db.expenses || [], from, to);
   const attendOn = (d) => db.attendance.filter((a) => a.date === iso(d)).length;
   const priceFor = (m) => {
+    if (!m || !m.planId) return 0;
     const base = planOf(m).price || 0;
     const d = m && m.discount;
     if (!d || !d.value) return base;

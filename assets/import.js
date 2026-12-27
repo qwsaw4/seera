@@ -175,7 +175,7 @@
 
   async function readFile(file) {
     const name = String(file.name || '').toLowerCase();
-    if (/\.xls$/.test(name)) throw new Error(T('ملف إكسل قديم (.xls). افتحه في إكسل واعمله Save As .xlsx أو CSV.', 'An old .xls file. Open it in Excel and save it as .xlsx or CSV.'));
+    if (/\.xls$/.test(name)) throw new Error(T('imp_old_xls'));
     if (/\.xlsx$/.test(name)) return readXlsx(await file.arrayBuffer());
     if (/\.csv$|\.txt$/.test(name) || file.type.indexOf('text') === 0) return parseCSV(await file.text());
     throw new Error(T('الملف ده مش إكسل ولا CSV.', 'That is not an Excel or CSV file.'));
@@ -212,7 +212,7 @@
     state = { rows: [], headerRow: 0, cols: { name: -1, phone: -1 }, file: '' };
     const M = window.SEERA_MODALS;
     M.openModal(`
-      ${M.mHead(T('استيراد من ملف', 'Import from a file'))}
+      ${M.mHead(T('imp_title'))}
       <div class="modal-body">
         <div class="hint" style="margin-bottom:10px">${esc(T(
           'اختار ملف إكسل (.xlsx) أو CSV من جهازك. الملف بيتقرا هنا على جهازك — مش بيطلع على أي سيرفر. هنعرض لك اللي هنستورده قبل ما يتسجل أي حاجة.',
@@ -220,7 +220,7 @@
         <div class="field"><input type="file" id="impFile" accept=".xlsx,.csv,.txt,text/csv" /></div>
         <div id="impBody"></div>
       </div>
-      ${M.mFoot('data-import-confirm', T('استورد', 'Import'))}`);
+      ${M.mFoot('data-import-confirm', T('imp_import_btn'))}`);
     const f = document.querySelector('#impFile');
     if (f) f.onchange = () => load(f.files && f.files[0]);
     render();
@@ -239,19 +239,17 @@
     const sample = dataRows.slice(0, 4).map((r) => `<tr><td>${esc(clean(r[name]))}</td><td class="num">${esc(clean(r[phone]))}</td></tr>`).join('');
     body.innerHTML = `
       <div class="grid-form" style="margin-top:10px">
-        <div class="field"><label>${esc(T('عمود الاسم', 'Name column'))}</label>
-          <select id="impName"><option value="-1">${esc(T('— اختار —', '— pick —'))}</option>${opts(name)}</select></div>
-        <div class="field"><label>${esc(T('عمود التليفون', 'Phone column'))}</label>
-          <select id="impPhone"><option value="-1">${esc(T('— مفيش —', '— none —'))}</option>${opts(phone)}</select></div>
+        <div class="field"><label>${esc(T('imp_name_col'))}</label>
+          <select id="impName"><option value="-1">${esc(T('imp_pick'))}</option>${opts(name)}</select></div>
+        <div class="field"><label>${esc(T('imp_phone_col'))}</label>
+          <select id="impPhone"><option value="-1">${esc(T('imp_none'))}</option>${opts(phone)}</select></div>
       </div>
       <div class="alert ${phone < 0 || name < 0 ? 'bad' : ''}" style="margin:10px 0">${esc(
         phone < 0 || name < 0
-          ? T('لازم تحدد عمود الاسم وعمود التليفون قبل الاستيراد. مفيش حاجة هتتسجل غير لما الاتنين يتحددوا.',
-              'Pick both a name column and a phone column first. Nothing is written until both are chosen.')
-          : T(`قرأت ${plan.rows} صف. هضيف ${plan.add}، ${plan.dupe} موجودين بالفعل بالتليفون، ${plan.bad} بدون اسم أو رقم صالح — هيتخطوا.`,
-              `Read ${plan.rows} rows. Will add ${plan.add}, ${plan.dupe} already there by phone, ${plan.bad} with no name or no usable number - skipped.`))}</div>
-      <div class="table-wrap"><table><thead><tr><th>${esc(T('الاسم', 'Name'))}</th><th>${esc(T('التليفون', 'Phone'))}</th></tr></thead><tbody>${sample}</tbody></table></div>
-      <div class="hint" style="margin-top:8px">${esc(T('أول 4 صفوف بس للعرض. الاستيراد بيمشي على كل الصفوف.', 'First 4 rows shown. The import takes every row.'))}</div>`;
+          ? T('imp_need_cols')
+          : T('imp_read').replace('{rows}', plan.rows).replace('{add}', plan.add).replace('{dupe}', plan.dupe).replace('{bad}', plan.bad))}</div>
+      <div class="table-wrap"><table><thead><tr><th>${esc(T('name'))}</th><th>${esc(T('phone'))}</th></tr></thead><tbody>${sample}</tbody></table></div>
+      <div class="hint" style="margin-top:8px">${esc(T('imp_first4'))}</div>`;
     const sn = document.querySelector('#impName'), sp = document.querySelector('#impPhone');
     if (sn) sn.onchange = () => { state.cols.name = Number(sn.value); render(); };
     if (sp) sp.onchange = () => { state.cols.phone = Number(sp.value); render(); };
@@ -277,18 +275,18 @@
   async function load(file) {
     const body = document.querySelector('#impBody');
     if (!file) return;
-    if (body) body.innerHTML = `<div class="hint">${esc(T('بقرا الملف…', 'Reading the file…'))}</div>`;
+    if (body) body.innerHTML = `<div class="hint">${esc(T('imp_reading'))}</div>`;
     try {
       const rows = await readFile(file);
       const clean_rows = rows.filter((r) => r.some((c) => String(c).trim() !== ''));
-      if (!clean_rows.length) throw new Error(T('الملف فاضي — مفيش صفوف فيه.', 'The file is empty - no rows in it.'));
+      if (!clean_rows.length) throw new Error(T('imp_empty'));
       state.rows = clean_rows;
       state.headerRow = guessHeader(clean_rows);
       state.cols = guessCols(clean_rows[state.headerRow] || []);
       state.file = file.name;
       render();
     } catch (err) {
-      if (body) body.innerHTML = `<div class="alert bad" style="margin-top:10px">${esc(T('مقدرتش أقرا الملف ده: ', 'Could not read that file: '))}${esc(err && err.message ? err.message : '')}</div>`;
+      if (body) body.innerHTML = `<div class="alert bad" style="margin-top:10px">${esc(T('imp_unreadable'))}${esc(err && err.message ? err.message : '')}</div>`;
       const btn = document.querySelector('[data-import-confirm]'); if (btn) btn.disabled = true;
     }
   }
@@ -310,14 +308,16 @@
       seen[k] = true;
       added.push({ name: nm, phone: ph });
     });
-    if (!added.length) { toast(T('مفيش حاجة جديدة تتضاف', 'Nothing new to add'), true); return; }
+    if (!added.length) { toast(T('imp_nothing_new'), true); return; }
     if (E.db.settings && E.db.settings.sample) E.clearSample();
     const d = E.db;
-    const plan = (d.plans || [])[0] || { id: 'x', name: '—', days: 30, price: 0 };
+    /* a name and a phone, and nothing else: no service, no price, no period. The clinic decides what
+       each patient is on - an import that invents a subscription makes its revenue and its renewals
+       fiction, and the owner cannot tell his numbers from ours afterwards */
     added.forEach((x, i) => {
       d.members.push({
-        id: 'm' + String(Date.now()).slice(-7) + i, name: x.name, phone: x.phone, planId: plan.id,
-        start: E.iso(E.today()), end: E.iso(E.planEnd(E.today(), plan)), notes: '', code: '', photo: '', active: true, frozen: []
+        id: 'm' + String(Date.now()).slice(-7) + i, name: x.name, phone: x.phone, planId: '', start: '', end: '',
+        notes: '', code: '', photo: '', active: true, frozen: []
       });
     });
     E.log('import', added.length + ' added, ' + dupe + ' existing, ' + bad + ' skipped');
@@ -326,15 +326,12 @@
        toast disappear */
     const M = window.SEERA_MODALS;
     M.openModal(`
-      ${M.mHead(T('تم الاستيراد', 'Import finished'))}
+      ${M.mHead(T('imp_done_title'))}
       <div class="modal-body">
-        <div class="alert" style="margin-bottom:10px">${esc(T(
-          `اللي أضفته: ${added.length} · اللي كان موجود: ${dupe} · اللي اتخطى: ${bad}`,
-          `Added: ${added.length} · Already there: ${dupe} · Skipped: ${bad}`))}</div>
-        <div class="hint">${esc(T('اللي اتخطى: صف بدون اسم أو بدون رقم تليفون صالح، أو رقم موجود بالفعل. مفيش حاجة اتكتبت فوق حد.',
-          'Skipped rows had no name, no usable phone number, or a number already in the list. Nothing was overwritten.'))}</div>
+        <div class="alert" style="margin-bottom:10px">${esc(T('imp_done').replace('{add}', added.length).replace('{dupe}', dupe).replace('{bad}', bad))}</div>
+        <div class="hint">${esc(T('imp_done_hint'))}</div>
       </div>
-      ${M.mFoot('data-close', T('تمام', 'Done'))}`);
+      ${M.mFoot('data-close', T('imp_done_btn'))}`);
     window.SEERA.go('members');
   }
 
