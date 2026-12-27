@@ -56,9 +56,23 @@
     const d = db(), f = $('#iform');
     const nn = (v) => Math.max(0, parseInt(v, 10) || 0);
     const obj = { name: f.name.value.trim() || '—', cost: E.parseMoney(f.cost.value) || 0, price: E.parseMoney(f.price.value) || 0, stock: nn(f.stock.value), low: nn(f.low.value), code: f.code.value.trim() };
-    if (id) Object.assign(d.items.find((x) => x.id === id), obj);
-    else d.items.push(Object.assign({ id: 'i' + Date.now().toString().slice(-6) }, obj));
-    E.save(); M.closeModal(); toast(tr('saved')); window.SEERA.go('items');
+    let undo = null;
+    if (id) {
+      const it = d.items.find((x) => x.id === id);
+      undo = it ? Object.assign({}, it) : null;
+      Object.assign(it, obj);
+    } else {
+      const added = Object.assign({ id: 'i' + Date.now().toString().slice(-6) }, obj);
+      d.items.push(added);
+      undo = { remove: added.id };
+    }
+    /* read-only after the trial: the row must not stay on the screen pretending it was saved */
+    if (!E.save()) {
+      if (undo && undo.remove) d.items = d.items.filter((x) => x.id !== undo.remove);
+      else if (undo) Object.assign(d.items.find((x) => x.id === id), undo);
+      return;
+    }
+    M.closeModal(); toast(tr('saved')); window.SEERA.go('items');
   }
 
   /* ================= POS ================= */
@@ -133,9 +147,16 @@
     const no = 'INV-' + String(1000 + (d.invoices || []).length + 1);
     const inv = { id: 'v' + Date.now().toString().slice(-7), no, date: iso(today()), ts: Date.now(), items: cart.map((l) => ({ id: l.id, name: l.name, qty: l.qty, price: l.price })), sub, discount: disc, total, method: f.method.value, customer: f.customer.value.trim(), paid: paidAmt, change: Math.max(0, paidAmt - total) };
     d.invoices = d.invoices || []; d.invoices.push(inv);
+    const wasStock = cart.map((l) => { const it = d.items.find((x) => x.id === l.id); return [l.id, it ? it.stock : null]; });
     cart.forEach((l) => { const it = d.items.find((x) => x.id === l.id); if (it) it.stock = Math.max(0, it.stock - l.qty); });
     st.cart = []; st.discount = 0;
-    E.log('sale', no + ' ' + total); E.save(); M.closeModal();
+    if (!E.save()) {
+      /* no phantom invoice: take the row back, put the stock back, and keep the cart */
+      d.invoices.pop();
+      wasStock.forEach(([iid, q]) => { const it = d.items.find((x) => x.id === iid); if (it && q != null) it.stock = q; });
+      st.cart = cart; return;
+    }
+    E.log('sale', no + ' ' + total); M.closeModal();
     toast(`${tr('saved')} — ${no} · ${money(total)}`);
     window.SEERA.go('sell');
     setTimeout(() => invModal(inv.id), 150);

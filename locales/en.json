@@ -714,5 +714,6 @@
  "sample_note": "These numbers are for trying the program, not your business. The first real record you add wipes them and starts your own book.",
  "sample_start": "Clear it and start mine",
  "sample_cleared": "Sample data cleared. The program is yours now.",
- "s_licence_bad_format": "The key is incomplete - copy the whole key from the email, with no line breaks or spaces"
+ "s_licence_bad_format": "The key is incomplete - copy the whole key from the email, with no line breaks or spaces",
+ "ro_refused": "The trial has ended. The program is read-only until you activate it with your licence key, in Settings - or contact us and we will send one."
 }

@@ -257,6 +257,10 @@
       const st = db().settings; st.licence = Object.assign({}, st.licence, { key });
       E.save(null, { force: true });
       await E.loadLicence();
+      /* the read-only banner answers to the licence state, not to the last page load */
+      const roNow = document.getElementById('roBanner');
+      if (!E.licenceReadOnly() && roNow) roNow.remove();
+      else if (E.licenceReadOnly() && !roNow) window.SEERA_SHELL && window.SEERA_SHELL();
       /* a key that arrives by email gets line-wrapped, so "format" gets its own sentence: telling a
          paying customer to check his copy is the only useful thing on his worst day */
       const why = E.LIC.state === 'licensed' ? 'ok' : (E.LIC.reason === 'format' ? 'format' : 'sig');

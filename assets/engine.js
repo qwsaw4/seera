@@ -550,9 +550,20 @@
     } catch (e) {}
     const s = safeSeed(); save(s); return s;
   }
+  let refusedShown = 0;
   function save(s, opts) {
-    /* read-only after the trial: nothing new can be written, but the owner can always keep their data */
-    if (!(opts && opts.force) && licenceReadOnly()) return false;
+    /* read-only after the trial: nothing new can be written, but the owner can always keep their data.
+       A refused write must never look like a saved one - it says so, once per attempt, and returns false
+       so the caller can keep the form open instead of closing it on a lie. */
+    if (!(opts && opts.force) && licenceReadOnly()) {
+      const now = Date.now();
+      if (now - refusedShown > 1200) {
+        refusedShown = now;
+        window.__refusedAt = now;
+        try { toast(tr('ro_refused'), true); } catch (e) {}
+      }
+      return false;
+    }
     const target = s || db;
     if (target) { target.meta = target.meta || {}; target.meta.version = 2; target.meta.kind = KIND; }
     try { localStorage.setItem(KEY, JSON.stringify(target)); } catch (e) { console.warn('save failed', e); }
@@ -983,6 +994,8 @@
 
   /* ---------- toast ---------- */
   function toast(msg, bad) {
+    /* a refusal has just been shown: a "saved" toast in the same breath would contradict it */
+    if (!bad && Date.now() - (window.__refusedAt || 0) < 600) return;
     let host = $('.toasts');
     if (!host) { host = document.createElement('div'); host.className = 'toasts'; document.body.appendChild(host); }
     const el = document.createElement('div');
@@ -1150,7 +1163,7 @@
     $, $$, uid, today, addDays, addMonths, planEnd, planDays, planLabel, dayDiff, iso, monthStart, monthEnd, num, money, pct, dt, dtFull, wd, wdLong, mon, hm, WEEK,
     esc, initials, clamp, I, toast, tr, plural, IS_AR, T, LANG, VERT, pd, norm,
     bars, line, heatmap, donut, download, csv, niceMax,
-    get db() { return db; }, set db(v) { db = v; }, save: (s) => save(s), seed, migrate, log, can, ROLE,
+    get db() { return db; }, set db(v) { db = v; }, save: (s, opts) => save(s, opts), seed, migrate, log, can, ROLE,
     planOf, statusOf, STATUS, statusText, paidOf, dueOf, debtors, debtTotal, overdueTotal, unpaidUpcoming, priceFor, agingOf, atRisk,
     riskOf, riskList, riskCount, riskModel, learnChurn, RISK_FACTOR_KEYS,
     blockReason, insideNow, todayRow, checkOut, shiftToday, shiftSave, shiftMine, shiftCreate, shiftTotals, shiftClose,
