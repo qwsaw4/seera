@@ -27,6 +27,10 @@ for part in $SITE_PARTS; do
   [ -e "$ROOT/$part" ] && cp -r "$ROOT/$part" "$SITE/"
 done
 
+echo "== stamp (one token for every asset on every page)"
+STAMP=$(node "$ROOT/tools/stamp.js" "$SITE")
+echo "   stamp $STAMP"
+
 echo "== deploy"
 cd "$SITE"
 npx --yes vercel@latest deploy --prod --yes --token "$VERCEL_TOKEN" 2>&1 | grep -E "Production|Aliased|Ready|Error" | tail -3
@@ -42,4 +46,13 @@ for p in "${PATHS[@]}"; do
   echo "  $p -> $out"
   case "$out" in 200*) ;; *) rc=1 ;; esac
 done
+echo "== stamp check"
+bad=0
+for p in "${PATHS[@]}"; do
+  toks=$(curl -s "$BASE$p" | grep -o '?v=[0-9a-f]*' | sort -u | tr '\n' ' ')
+  case "$toks" in *"$STAMP"*) ;; *) echo "  $p tokens: $toks";; esac
+  n=$(curl -s "$BASE$p" | grep -o '?v=[0-9a-f]*' | sort -u | wc -l)
+  [ "$n" -le 1 ] || { echo "  $p has $n different tokens: $toks"; bad=1; }
+done
+[ "$bad" -eq 0 ] && echo "STAMP OK $STAMP on every path" || { echo "STAMP MISMATCH - a page carries more than one token"; exit 1; }
 [ "$rc" -eq 0 ] && echo "LIVE OK $BASE" || { echo "LIVE FAILED - a path above did not return 200"; exit 1; }
