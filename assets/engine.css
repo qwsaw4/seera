@@ -447,6 +447,9 @@ table tr.sum td{border-top:2px solid var(--border);font-weight:800}
 .sign-row{display:flex;justify-content:space-between;gap:16px;align-items:flex-end;margin-top:16px}
 #sigpad{border:1px dashed var(--border);border-radius:10px;background:var(--surface-2);width:420px;max-width:100%;touch-action:none}
 .mini-h{font-size:12.5px;color:var(--muted);margin:0 0 6px;font-weight:800}
+/* a refusal belongs under the field it is about, not only in a toast at the foot of the screen */
+.field-err{color:var(--bad);font-size:11.5px;font-weight:700;margin-top:5px}
+input.bad,select.bad,textarea.bad{border-color:var(--bad)!important;background:color-mix(in srgb,var(--bad) 6%,transparent)}
 /* the tax note is a footnote of the profit block, never a loose line between two cards */
 .pnl-note{margin-top:12px;padding-top:10px;border-top:1px dashed var(--border);font-size:11.5px;color:var(--muted)}
 /* one page of a long ledger says which page it is, and offers the next one */

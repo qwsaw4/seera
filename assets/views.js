@@ -457,6 +457,18 @@
       </div>`;
   }
 
+  /* a refusal the person can see where they are looking: the message under the field it is about,
+     the field marked, and its text selected so the retype replaces the wrong number */
+  function refuse(el, errId, msg) {
+    toast(msg, true);
+    if (el) {
+      el.classList.add('bad');
+      try { el.focus(); el.select(); } catch (e) {}
+    }
+    const err = $('#' + errId);
+    if (err) { err.hidden = false; err.textContent = msg; }
+  }
+
   function payModal(memberId) {
     const d = db();
     const m = memberId ? d.members.find((x) => x.id === memberId) : null;
@@ -467,7 +479,7 @@
           <div style="text-align:end"><div class="cell-muted">${esc(tr('p_remaining'))}</div><div class="cell-strong num neg">${money(E.dueOf(m.id))}</div></div></div>`
       : `<div class="field"><label>${esc(tr('name'))}</label><select name="memberId">${d.members.map((x) => `<option value="${x.id}">${esc(x.name)} — ${esc(x.code || '')}</option>`).join('')}</select></div>`}
         <div class="grid-form">
-          <div class="field"><label>${esc(tr('pay_amount'))}</label><input name="amount" inputmode="numeric" value="${m ? E.dueOf(m.id) : ''}" /></div>
+          <div class="field"><label>${esc(tr('pay_amount'))}</label><input name="amount" inputmode="decimal" value="${m ? E.dueOf(m.id) : ''}" /><div class="field-err" id="perr" hidden></div></div>
           <div class="field"><label>${esc(tr('method'))}</label><select name="method">${METHODS.map((k) => `<option value="${k}">${esc(tr('m_' + k))}</option>`).join('')}</select></div>
         </div>
         <div class="field"><label>${esc(tr('notes'))}</label><input name="note" placeholder="${esc(tr('optional'))}" /></div>
@@ -478,7 +490,7 @@
     const f = $('#pform');
     const mid = memberId || f.memberId.value;
     const amount = E.parseMoney(f.amount.value);
-    if (isNaN(amount) || amount <= 0) { toast(tr('amount_positive'), true); return; }
+    if (isNaN(amount) || amount <= 0) { refuse(f.amount, 'perr', tr('amount_positive')); return; }
     const method = f.method.value;
     const note = f.note.value.trim() || tr('kindPayment');
     const due = E.dueOf(mid);
@@ -611,7 +623,7 @@
       <div class="modal-body"><form id="xform">
         <div class="grid-form">
           <div class="field"><label>${esc(tr('x_category'))}</label><select name="category">${CATS.map((c) => `<option value="${c}">${esc(tr('x_cat_' + c))}</option>`).join('')}</select></div>
-          <div class="field"><label>${esc(tr('amount'))}</label><input name="amount" inputmode="numeric" /></div>
+          <div class="field"><label>${esc(tr('amount'))}</label><input name="amount" inputmode="decimal" /><div class="field-err" id="xerr" hidden></div></div>
         </div>
         <div class="grid-form">
           <div class="field"><label>${esc(tr('date'))}</label>${dateField('date', iso(today()))}</div>
@@ -625,7 +637,7 @@
   function doExp() {
     const d = db(), f = $('#xform');
     const amount = E.parseMoney(f.amount.value);
-    if (isNaN(amount) || amount <= 0) { toast(tr('amount_positive'), true); return; }
+    if (isNaN(amount) || amount <= 0) { refuse(f.amount, 'xerr', tr('amount_positive')); return; }
     d.expenses.push({ id: 'e' + Date.now().toString().slice(-7), date: f.date.value || iso(today()), category: f.category.value, amount, method: f.method.value, note: f.note.value.trim() });
     E.log('expense', amount); E.save(); closeModal(); toast(tr('saved')); window.SEERA.go('expenses');
   }
