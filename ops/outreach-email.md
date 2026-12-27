@@ -131,3 +131,13 @@ Sent from abdelrahman086r@gmail.com, plain text, no attachment, one link each: h
 
 Before the first send: page loaded, img src values read out of the page, those six files pulled (100,733 / 108,653 / 404,530 / 210,676 / 91,364 / 202,099 bytes), all real captures, none blank or cut.
 After the fifth: 5 in the sent folder, 0 bounces, 0 Gmail warnings or limit notices, 0 replies.
+
+### Block two, 27 Dec — stopped at ten
+
+6. hello@aljawharadental.com — 09:00:29 — BOUNCED at 09:07: 550 5.1.1 user doesn't exist (hostinger). The business publishes this address on its own site and the mailbox does not exist. Marked do_not_contact in the master.
+7. info@lilacclinic.com — 09:02:15
+8. info@royal.dental — 09:04:00
+9. info@diamondaesthetics.com.eg — 09:06:11
+10. secretary@sadekclinics.com — 09:07:56
+
+The wave stopped at ten of twenty, per the standing rule: one bounce means stop and report. Messages 11-20 are written, checked and waiting; their wakes were deleted so nothing sends on its own.
