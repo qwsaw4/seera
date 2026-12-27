@@ -292,6 +292,9 @@ tbody tr:hover{background:var(--surface-2)}
   #navToggle{display:inline-flex}
   body .sidebar{overflow-y:auto;overscroll-behavior:contain;padding-bottom:calc(96px + env(safe-area-inset-bottom))}
   body.nav-open .sidebar{z-index:80}
+  /* the foot of the rail stays put while the items scroll: خروج must never be the thing that
+     needs a scroll to find on a phone */
+  body .sidebar .sidebar-foot{position:sticky;bottom:0;background:inherit;padding:10px 0 6px;margin-top:auto}
   body.nav-open::before{content:'';position:fixed;inset:0;background:rgba(15,23,42,.45);z-index:39}
 }
 @media print{
