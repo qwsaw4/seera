@@ -161,3 +161,12 @@ Nothing starts until the owner attaches the KHEET square and the bayad story; a 
 Description edit goes in the same pass, and «مقاس مربع + ستوري» stays as written.
 Aspect ratios measured on the live samples (owner's question, 01:44): Mazag 1080x1080 = 1:1; KHEET 1080x1350 = 4:5. The 4:5 one is the sample that contradicted the spec line; it comes off.
 Row check of the grid cover at 120 and 240 with the other six live covers (row-live-120-v2.png, row-live-240-v2.png): it holds. Four tiles give it more weight than the single phone did, and it reads as social posts rather than as a second menu or card ad.
+
+## Posts ad morning window — files all in hand (28 Dec 01:45)
+Verified on disk, dimensions read off the files:
+- cover-posts-600-grid-cb2fab26.jpg — 1200x1200, 133,947 B (grid cover)
+- post-kheet-square-5fb0527a.jpg — 1080x1080, 97,677 B (replaces the 4:5 sample, live id 195385690)
+- post-bayad-story-a80191ff.jpg — 1080x1920, 87,545 B (new story sample, exactly 9:16)
+- Mazag square 1080x1080 is already live as 195385689 and stays; do not re-upload it if the swap keeps it in place.
+Order to end with: grid cover, Mazag, KHEET square, bayad story. Description edit in the same pass; «مقاس مربع + ستوري» unchanged. One pass, one check after, and if it fails partway stop and report rather than retrying blind.
+Observation for the owner, not acted on: the KHEET square's own artwork carries the season label «شتاء ٢٠٢٦/٢٠٢٧» in Arabic-Indic digits. That is inside a fictional brand's artwork rather than a claim about us, so the Western-digits rule does not obviously reach it - but it is the only Arabic-Indic text left anywhere in the gallery, and it is his call whether the sample's label should match the rule.
