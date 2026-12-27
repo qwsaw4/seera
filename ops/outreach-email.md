@@ -104,3 +104,11 @@ Checked myself: 51 of the 132 were addresses already in the master from the firs
 `ops/make_shop_batch.py` builds the shop lane: it opens each shop's own page, and the second line of the email says what that shop sells in the words the page uses (مكاتب وكراسي، أثاث مكتبي، غرف نوم، مطابخ، إلكترونيات، أجهزة منزلية). Where the page says nothing specific, the line is just the business name. Rows whose "business" is a product listing rather than a company are dropped.
 
 store-6: 19 messages, 13 name the product. Gym lane closed at sixteen (Egyptian gyms publish a phone number, not an email).
+
+## Final prospecting file, 27 Dec (146 + 14 rows)
+
+- 129 of the rows were already in the master from the two earlier blocks; 3 are flagged parked_or_placeholder and dropped (Dr Bassant clinic, Train & Ride, Woodandmoreeg); 1 has no mail record on my check (info@elafdentalcenters.com); 14 are genuinely new. Master now 398 rows.
+- The `detail` column is filled on 114 rows but most of it is a page title or a footer ("Store Locations – Kian Furniture", "©2024 Hassan Abouseda Furniture", "اتصل بنا - مركز زكريا لطب الأسنان"). It is used as the second line only when it names a product; otherwise the line comes from reading the page body, and where neither gives a product the message carries only the business name.
+- catch_all_flag is ignored when choosing who to mail, per main: those domains do not bounce, so they prove nothing either way.
+- `ops/email-batch-store-6.md`: 19 messages, 15 of them say what that shop sells in its own words.
+- `/downloads/seera-queued-addresses.csv`: 255 addresses, 49 already sent and 206 queued, for the prospecting agent's ledger.

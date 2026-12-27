@@ -30,6 +30,19 @@ FOOTER = ('—\nعبدالرحمن — سيرة، خدمات برمجة وموا
 BAD_START = re.compile(r'^(contact|home|about|welcome|shop now|products|من نحن|اتصل|تواصل|الصفحة|الرئيسية)', re.I)
 
 
+def detail_phrase(detail):
+    """A product phrase the detail column itself supports, or None."""
+    d = (detail or '').lower()
+    if not d:
+        return None
+    best, best_n = None, 0
+    for label, words in shop.CATS:
+        n = sum(d.count(w.lower()) for w in words)
+        if n > best_n:
+            best, best_n = label, n
+    return best
+
+
 def clean(n):
     """A display name, or None if what we got is a bare domain or a fragment."""
     n = html.unescape(n or '').strip()
@@ -75,13 +88,15 @@ def main(csv_path, out_path, count=20):
         for line in open(f, encoding='utf-8'):
             if line.startswith('To: '):
                 batched.add(line[4:].strip().lower())
+    rows = [r for r in rows
+            if 'parked' not in (r.get('source_type', '') + r.get('catch_all_flag', '')).lower()]
     rows = [r for r in rows if r['email'].strip().lower() not in batched
             and not any(w in (r['business'] + ' ' + r['source_page']).lower() for w in shop.NOT_A_SHOP)]
     with concurrent.futures.ThreadPoolExecutor(10) as ex:
         texts = list(ex.map(lambda r: shop.page_text(r['source_page'].strip()), rows))
     picked = []
     for r, txt in zip(rows, texts):
-        ph = shop.phrase(txt, r['trade'].lower())
+        ph = detail_phrase(r.get('detail', '')) or shop.phrase(txt, r['trade'].lower())
         picked.append((r, ph))
     def override(row, ph):
         b = (row['business'] + ' ' + row['source_page']).lower()
