@@ -56,7 +56,8 @@
      "unit": "٤٠٠ جم",
      "price": 16
     }
-   ]
+   ],
+   "icon": "bread"
   },
   {
    "title": "ألبان وأجبان وبيض",
@@ -91,7 +92,8 @@
      "unit": "٢٥٠ جم",
      "price": 120
     }
-   ]
+   ],
+   "icon": "milk"
   },
   {
    "title": "مخبوزات",
@@ -116,7 +118,8 @@
      "unit": "قطعة",
      "price": 14
     }
-   ]
+   ],
+   "icon": "pastry"
   },
   {
    "title": "مشروبات",
@@ -146,7 +149,8 @@
      "unit": "١٠٠ جم",
      "price": 125
     }
-   ]
+   ],
+   "icon": "bottle"
   },
   {
    "title": "منظفات",
@@ -171,8 +175,31 @@
      "unit": "٢ بكرة",
      "price": 45
     }
-   ]
+   ],
+   "icon": "detergent"
   }
  ],
- "maps": ""
+ "maps": "",
+ "pattern": "awning",
+ "demoCta": {
+  "label": "اطلب على واتساب",
+  "note": "رقمك هنا"
+ },
+ "cards": [
+  {
+   "icon": "bread",
+   "name": "بقالة",
+   "note": "أرز وسكر وزيت"
+  },
+  {
+   "icon": "milk",
+   "name": "ألبان",
+   "note": "لبن وجبن وبيض"
+  },
+  {
+   "icon": "bottle",
+   "name": "مشروبات",
+   "note": "مياه وعصير"
+  }
+ ]
 }
