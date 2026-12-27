@@ -21,7 +21,17 @@ This is the thing behind that sentence.
 - Card: `menu/mazaj/card.png` / `card.jpg` (1200x1200), `card.pdf` (100x100mm, vector) and
   `card.svg` (vector source), all «امسح وشوف المنيو». The code's ink measures 42.25mm on the
   100mm card (the floor is 42mm), and the shipped card still decodes when the whole card is
-  shrunk to 300px wide, so there is margin under the floor, not on it. Drawn in the identity palette settled on
+  shrunk to 300px wide, so there is margin under the floor, not on it.
+  Camera simulation, both cards through the same harness (1080x1920 frame, perspective tilt,
+  defocus, dim light, sensor noise, JPEG recompression):
+    normal conditions, card at 30-55% of frame - 3.00cm code 37/40 (92%), 42.25mm code 40/40 (100%)
+    dim table, card at 22-38% of frame      - 3.00cm code  4/40 (10%), 42.25mm code 26/40 (65%)
+  The second row is why the code grew: the small code was not less forgiving, it was absent in
+  conditions a customer produces. Hand this table to delivery for the handover note - a client who
+  knows the card has to fill about a third of the phone's frame gets a scan; one who does not
+  blames the card.
+  Method note: two artefacts tested through one harness with a stated difference is what a
+  measurement looks like. Testing only the new thing and calling the number good proves nothing. Drawn in the identity palette settled on
   27 Dec 21:47: ink #1C1A17 type, cream #f5ecde ground, terracotta #BE552E for every layout
   accent (headline, step numerals, rules). Gold #E9A13B belongs to the cup mark only and never
   appears in layout. The QR is `qr.svg`, a vector
