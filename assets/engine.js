@@ -735,8 +735,8 @@
     const pays = db.payments.filter((p) => !p.void && afterOpen(p) && (p.by ? p.by === sh.userId : true))
       .concat((db.invoices || []).filter((i) => afterOpen(i)).map((i) => ({ amount: i.total, method: i.method, methodKey: i.method })));
     /* one bucket per method, whatever the row stored: a sale saved with the key "cash" and a seeded
-       row saved as "كاش" are the same money. Bucketing by the raw text put them in two rows and the
-       drawer counted only the first, so every sale made in the app went missing from the till. */
+       row saved as "كاش" are the same money. Bucketing by the raw text put them in two rows, and the
+       cash line took the first match - which in the gym was فودافون كاش. The till was wrong. */
     const by = {};
     pays.forEach((p) => { const k = methodKeyOf(p); by[k] = (by[k] || 0) + (Number(p.amount) || 0); });
     const cash = by.cash || 0;

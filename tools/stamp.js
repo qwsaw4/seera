@@ -16,14 +16,6 @@ fs.readdirSync(assets).sort().forEach((f) => {
   h.update(f + '\n');
   h.update(fs.readFileSync(path.join(assets, f)));
 });
-/* the workers are code too: a change there has to move the stamp, or a fixed worker would keep
-   the cache name of the broken one */
-['gym', 'clinic', 'store'].forEach((t) => {
-  const f = path.join(root, t, 'sw.js');
-  if (!fs.existsSync(f)) return;
-  h.update(t + '/sw.js\n');
-  h.update(fs.readFileSync(f).toString().replace(/seera-[a-z]+-[0-9A-Za-z_]{4,}/, 'seera-' + t + '-STAMP'));
-});
 const stamp = h.digest('hex').slice(0, 10);
 
 let pages = 0, tokens = 0;
@@ -32,15 +24,12 @@ function walk(dir) {
     if (e.name === 'node_modules' || e.name === '.git' || e.name === '_site') continue;
     const p = path.join(dir, e.name);
     if (e.isDirectory()) { walk(p); continue; }
-    if (!e.name.endsWith('.html') && e.name !== 'sw.js') continue;
+    if (!e.name.endsWith('.html')) continue;
     const t = fs.readFileSync(p, 'utf8');
-    /* the worker's cache name carries the stamp too, so an old cache can never outlive a build */
-    const out = e.name === 'sw.js'
-      ? t.replace(/seera-(gym|clinic|store)-[0-9A-Za-z_]{4,}/g, (m, k) => 'seera-' + k + '-' + stamp)
-      : t.replace(/\?v=[0-9a-f]{6,}/g, '?v=' + stamp);
-    if (out === t) continue;
-    const n = e.name === 'sw.js' ? 1 : (t.match(/\?v=[0-9a-f]{6,}/g) || []).length;
-    fs.writeFileSync(p, out); pages++; tokens += n;
+    const n = (t.match(/\?v=[0-9a-f]{6,}/g) || []).length;
+    if (!n) continue;
+    const out = t.replace(/\?v=[0-9a-f]{6,}/g, '?v=' + stamp);
+    if (out !== t) { fs.writeFileSync(p, out); pages++; tokens += n; }
   }
 }
 walk(root);

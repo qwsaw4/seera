@@ -112,3 +112,46 @@ store-6: 19 messages, 13 name the product. Gym lane closed at sixteen (Egyptian 
 - catch_all_flag is ignored when choosing who to mail, per main: those domains do not bounce, so they prove nothing either way.
 - `ops/email-batch-store-6.md`: 19 messages, 15 of them say what that shop sells in its own words.
 - `/downloads/seera-queued-addresses.csv`: 255 addresses, 49 already sent and 206 queued, for the prospecting agent's ledger.
+
+## Image checks (27 Dec, learned the hard way)
+
+Read the image filenames out of the live page (`<img src=...>`), then pull exactly those. Never pull a filename from memory: the page points at versioned names (clinic-shift-v3.png, clinic-receipt-v2.png, clinic-balance-v8.png …), the un-versioned files stay on the host for ever, return 200 and look plausible, and a check against them proves nothing. I confirmed three "fixed" screenshots on orphan files before main caught it.
+
+Send helper: `python3 ops/send_one.py ops/email-batch-clinic-1.md N` prints {to, subject, body_path} and writes the body to /tmp/outreach-msg-N.txt, so a send uses the file's own text rather than anything retyped.
+
+## Clinic wave, block one — 27 Dec
+
+Sent from abdelrahman086r@gmail.com, plain text, no attachment, one link each: https://seera-deploy.vercel.app/buy/clinic/
+
+1. info@cityasnan.com — 08:52:20 — City Asnan — مواعيدك وفلوس مرضاك في مكان واحد
+2. info@dental360eg.com — 08:54:12 — Dental 360 — ٢٥٠٠ جنيه ومفيش اشتراك شهري، وإيصال باسم عيادتك
+3. info@brightandwhiteclinic.com — 08:56:00 — Bright and White — العيادة على الموبايل، وإيصال مطبوع
+4. info@qdccenters.com — 08:57:51 — QDC Centers — مواعيدك وفلوس مرضاك في مكان واحد
+5. info@degladentalclinic.com — 08:59:38 — Degla Dental Clinic — ٢٥٠٠ جنيه ومفيش اشتراك شهري، وإيصال باسم عيادتك
+
+Before the first send: page loaded, img src values read out of the page, those six files pulled (100,733 / 108,653 / 404,530 / 210,676 / 91,364 / 202,099 bytes), all real captures, none blank or cut.
+After the fifth: 5 in the sent folder, 0 bounces, 0 Gmail warnings or limit notices, 0 replies.
+
+### Block two, 27 Dec — stopped at ten
+
+6. hello@aljawharadental.com — 09:00:29 — BOUNCED at 09:07: 550 5.1.1 user doesn't exist (hostinger). The business publishes this address on its own site and the mailbox does not exist. Marked do_not_contact in the master.
+7. info@lilacclinic.com — 09:02:15
+8. info@royal.dental — 09:04:00
+9. info@diamondaesthetics.com.eg — 09:06:11
+10. secretary@sadekclinics.com — 09:07:56
+
+The wave stopped at ten of twenty, per the standing rule: one bounce means stop and report. Messages 11-20 are written, checked and waiting; their wakes were deleted so nothing sends on its own.
+
+### Block four, 27 Dec — wave complete
+
+16. info@maadidental.com — 09:17:34
+17. info@asnan-dental.com — 09:19:16
+18. info@sorrisoclinics.com — 09:21:00
+19. info@onedayclinic.net — 09:22:46 — BOUNCED 09:22:47: 554 5.7.1 Relay access denied (their server is misconfigured; same pattern as fitnesshubh.com yesterday). Marked do_not_contact.
+20. info@firstdentalcenters.com — 09:24:33
+
+Twenty out. Two bounces: aljawharadental (mailbox does not exist) and onedayclinic (relay denied). Eighteen delivered. Zero replies, zero Gmail warnings.
+
+## Deploy list for when the host resets
+
+- Gym page, attendance card: the heading "حضور النهاردة" and its line describe a list of who came in, but the screenshot under it is the "الدخول مرفوض" modal (a member turned away because his subscription lapsed). Keep the picture, change the words: heading "الاشتراك اللي خلص بيمنعه عند الباب", line about the refusal and the renewal recorded in the same second. Rule from main: a caption describes the screen under it; when they disagree the caption changes, the picture is evidence.

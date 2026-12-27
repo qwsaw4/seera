@@ -97,26 +97,7 @@ Subject: Dentist Dr. Mohamed Emad — العيادة على الموبايل، �
 على الواتساب أو بالتليفون: 01030162567 — abdelrahman086r@gmail.com
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
-## 6. zakariadentalclinic.com (dental clinic, Heliopolis)
-
-To: support@zakariadentalclinic.com
-
-Subject: zakariadentalclinic.com — ٢٥٠٠ جنيه ومفيش اشتراك شهري، وإيصال باسم عيادتك
-
-```
-أهلاً، أنا عبدالرحمن من سيرا.
-شفت Zakaria.
-مواعيدك وفلوس مرضاك والإيصالات في مكان واحد على الموبايل اللي في جيبك، وإيصال مطبوع باسم عيادتك ورقمه، ومكتوب فيه السعر شامل الضريبة ولا لأ.
-السعر ٢٥٠٠ جنيه للعيادة دفعة واحدة، ومفيش اشتراك شهري ولا تجديد تلقائي، وبيانات مرضاك على جهازك مش على سيرفر حد تاني، ومعاها تدريب ساعة ودعم شهر، وملف مرضاك بتستورده من إكسل وبنمشي معاك في أول استيراد. لو حبيت دعم سنة تانية، ٢٥٪ من سعر البرنامج.
-دي صفحة فيها السعر والشاشات: [رابط الصفحة]
-لو مش مناسب ليكم رد بكلمة "إلغاء" ومش هبعت تاني.
-
-—
-عبدالرحمن — سيرة، خدمات برمجة ومواقع.
-على الواتساب أو بالتليفون: 01030162567 — abdelrahman086r@gmail.com
-الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
-```
-## 7. niledentalclinics.com (dental clinic, Egypt)
+## 6. niledentalclinics.com (dental clinic, Egypt)
 
 To: info@niledentalclinics.com
 
@@ -135,7 +116,7 @@ Subject: niledentalclinics.com — مواعيدك وفلوس مرضاك في م�
 على الواتساب أو بالتليفون: 01030162567 — abdelrahman086r@gmail.com
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
-## 8. cosmodigitaldentalsolutions.com (dental clinic, New Cairo)
+## 7. cosmodigitaldentalsolutions.com (dental clinic, New Cairo)
 
 To: info@cosmodigitaldentalsolutions.com
 
@@ -154,7 +135,7 @@ Subject: cosmodigitaldentalsolutions.com — العيادة على الموبا�
 على الواتساب أو بالتليفون: 01030162567 — abdelrahman086r@gmail.com
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
-## 9. Dao Derma Clinics (clinic, Alexandria)
+## 8. Dao Derma Clinics (clinic, Alexandria)
 
 To: info@dao-derma.com
 
@@ -173,7 +154,7 @@ Subject: Dao Derma Clinics — ٢٥٠٠ جنيه ومفيش اشتراك شهر�
 على الواتساب أو بالتليفون: 01030162567 — abdelrahman086r@gmail.com
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
-## 10. fairyclinics.com (clinic, Sheikh Zayed)
+## 9. fairyclinics.com (clinic, Sheikh Zayed)
 
 To: info@fairyclinics.com
 
@@ -192,7 +173,7 @@ Subject: fairyclinics.com — مواعيدك وفلوس مرضاك في مكان
 على الواتساب أو بالتليفون: 01030162567 — abdelrahman086r@gmail.com
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
-## 11. Q Skin Clinic (clinic, New Cairo)
+## 10. Q Skin Clinic (clinic, New Cairo)
 
 To: contactus@qskinclinics.com
 
@@ -211,7 +192,7 @@ Subject: Q Skin Clinic — العيادة على الموبايل، وإيصال
 على الواتساب أو بالتليفون: 01030162567 — abdelrahman086r@gmail.com
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
-## 12. drhatemeleishi.com (clinic, Maadi)
+## 11. drhatemeleishi.com (clinic, Maadi)
 
 To: info@drhatemeleishi.com
 
@@ -229,7 +210,7 @@ Subject: drhatemeleishi.com — ٢٥٠٠ جنيه ومفيش اشتراك شهر
 على الواتساب أو بالتليفون: 01030162567 — abdelrahman086r@gmail.com
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
-## 13. Evolve Clinics (clinic, Sheikh Zayed)
+## 12. Evolve Clinics (clinic, Sheikh Zayed)
 
 To: info@evolve-clinics.com
 
@@ -248,7 +229,7 @@ Subject: Evolve Clinics — مواعيدك وفلوس مرضاك في مكان �
 على الواتساب أو بالتليفون: 01030162567 — abdelrahman086r@gmail.com
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
-## 14. MediOne (clinic, Sheikh Zayed)
+## 13. MediOne (clinic, Sheikh Zayed)
 
 To: info@medioneclinic.com
 
@@ -267,7 +248,7 @@ Subject: MediOne — العيادة على الموبايل، وإيصال مط�
 على الواتساب أو بالتليفون: 01030162567 — abdelrahman086r@gmail.com
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
-## 15. zcliniceg.com (clinic, Sheikh Zayed)
+## 14. zcliniceg.com (clinic, Sheikh Zayed)
 
 To: info@zcliniceg.com
 
@@ -286,7 +267,7 @@ Subject: zcliniceg.com — ٢٥٠٠ جنيه ومفيش اشتراك شهري، 
 على الواتساب أو بالتليفون: 01030162567 — abdelrahman086r@gmail.com
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
-## 16. Shefaa Clinics (clinic, Sheikh Zayed)
+## 15. Shefaa Clinics (clinic, Sheikh Zayed)
 
 To: info@shefaaclinics.com
 
@@ -305,7 +286,7 @@ Subject: Shefaa Clinics — مواعيدك وفلوس مرضاك في مكان �
 على الواتساب أو بالتليفون: 01030162567 — abdelrahman086r@gmail.com
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
-## 17. Dr. Hedy Adel (clinic, Sheikh Zayed)
+## 16. Dr. Hedy Adel (clinic, Sheikh Zayed)
 
 To: info@drhedy.com
 
@@ -324,7 +305,7 @@ Subject: Dr. Hedy Adel — العيادة على الموبايل، وإيصال
 على الواتساب أو بالتليفون: 01030162567 — abdelrahman086r@gmail.com
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
-## 18. Nour Clinic, Prof. Ahmed Nour (clinic, Sheikh Zayed)
+## 17. Nour Clinic, Prof. Ahmed Nour (clinic, Sheikh Zayed)
 
 To: contact@nour-clinic.com
 
@@ -343,7 +324,7 @@ Subject: Nour Clinic, Prof. Ahmed Nour — ٢٥٠٠ جنيه ومفيش اشتر
 على الواتساب أو بالتليفون: 01030162567 — abdelrahman086r@gmail.com
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
-## 19. Dr Bassant clinic (clinic, Sheikh Zayed)
+## 18. Dr Bassant clinic (clinic, Sheikh Zayed)
 
 To: info@drbassant.com
 
@@ -362,7 +343,7 @@ Subject: Dr Bassant clinic — مواعيدك وفلوس مرضاك في مكا�
 على الواتساب أو بالتليفون: 01030162567 — abdelrahman086r@gmail.com
 الرسالة دي رسالة تسويقية لخدمة بنقدمها. لو مش عايز تستلم مننا تاني، رد بكلمة «إلغاء» وهنوقف فورًا ونهائيًا.
 ```
-## 20. DermaView Dr Huda Mekky (clinic, Giza)
+## 19. DermaView Dr Huda Mekky (clinic, Giza)
 
 To: info@drhudamekky.com
 

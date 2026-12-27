@@ -89,6 +89,7 @@ What the control actually is: a div.meta-single-select containing span > div.c3f
 State reached in that pass, none of it persisted because the wizard does not save a draft until the step validates: title "build a one page portfolio website in 24 hours" with "Just perfect!" underneath; category PROGRAMMING & TECH > WEBSITE DEVELOPMENT > CUSTOM WEBSITES (hidden inputs gig[category_id]=10, gig[sub_category_id]=514, gig[service_type_id]=2617).
 
 Hypothesis worth testing next time: the session reports fiverrmeta:is_known_crawler true, and a control that refuses to render its menu is what a bot check looks like. Next attempt should use a fresh config with no automation history on the site. If it still refuses, the fallback is a Fiverr support ticket rather than more attempts from the same browser.
+<<<<<<< HEAD
 
 ## 27 Dec 2026, 06:40 - deploy freeze, and what is live
 
@@ -226,3 +227,5 @@ no key -> trial, 14 days from first run; trial over -> read-only, with backup, r
 still free. There is no expiry inside a key - "issued" is carried but never enforced - so a key
 never expires. And the licensed name does not print on receipts: those print the name the owner
 typed in settings, which is deliberate but worth saying out loud.
+=======
+>>>>>>> main
