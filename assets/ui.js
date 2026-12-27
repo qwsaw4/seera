@@ -601,6 +601,19 @@
   /* ---------- boot ---------- */
   function boot() {
     const cur = E.AUTH.current();
+    /* the buyer's route is the link, not the button: ?demo=1 must repair a book that an older build
+       left wrecked, and a wrecked profile still holds a session, so "already signed in" is exactly
+       the case that used to skip the demo entry and land on an empty shop */
+    try {
+      const q = new URLSearchParams(location.search);
+      const d = db();
+      const wrecked = !d || !d.settings || !d.settings.sample
+        || !((d.invoices || []).length || (d.items || []).length || (d.members || []).length);
+      if (q.get('demo') === '1' && wrecked) {
+        E.AUTH.demo().then(() => { shell(); window.SEERA.go((location.hash || '#dashboard').slice(1)); });
+        return;
+      }
+    } catch (e) {}
     if (!cur) { loginScreen(E.AUTH.hasAdmin() ? 'login' : 'create'); return; }
     shell();
     /* licence state is checked after first paint so the app never waits on crypto */
