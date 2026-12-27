@@ -50,7 +50,7 @@ echo "== stamp check"
 bad=0
 for p in "${PATHS[@]}"; do
   toks=$(curl -s "$BASE$p" | grep -o '?v=[0-9a-f]*' | sort -u | tr '\n' ' ')
-  case "$toks" in *"$STAMP"*) ;; *) echo "  $p tokens: $toks";; esac
+  case "$toks" in *"$STAMP"*) ;; *) echo "  $p serves $toks, not $STAMP"; bad=1;; esac
   n=$(curl -s "$BASE$p" | grep -o '?v=[0-9a-f]*' | sort -u | wc -l)
   [ "$n" -le 1 ] || { echo "  $p has $n different tokens: $toks"; bad=1; }
 done

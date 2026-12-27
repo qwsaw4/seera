@@ -707,5 +707,6 @@
  "s_tax_no_hint": "Prints on the receipt under the business name.",
  "vat_amount": "VAT included",
  "i_subtotal": "Subtotal",
- "d_left": "Left"
+ "d_left": "Left",
+ "ends_today": "Ends today"
 }
