@@ -155,12 +155,12 @@ def clinic_appts(ar):
 AR_EXP = "[{daysAgo:4,category:'rent',amount:6000,note:'إيجار الشهر'},{daysAgo:3,category:'salary',amount:9500,note:'مرتبات الفريق'},{daysAgo:6,category:'util',amount:1350,note:'كهربا ومياه'},{daysAgo:9,category:'tools',amount:780,note:'أدوات ومستلزمات'},{daysAgo:12,category:'marketing',amount:600,note:'إعلان ممول'},{daysAgo:33,category:'rent',amount:6000,note:'إيجار الشهر اللي فات'},{daysAgo:35,category:'salary',amount:9500,note:'مرتبات'}]"
 EN_EXP = "[{daysAgo:4,category:'rent',amount:900,note:'Rent'},{daysAgo:3,category:'salary',amount:1400,note:'Team salaries'},{daysAgo:6,category:'util',amount:180,note:'Utilities'},{daysAgo:9,category:'tools',amount:120,note:'Supplies'},{daysAgo:12,category:'marketing',amount:90,note:'Paid ads'},{daysAgo:33,category:'rent',amount:900,note:'Rent'},{daysAgo:35,category:'salary',amount:1400,note:'Salaries'}]"
 
-AR_ITEMS = ("[{name:'أرز مصري ١ كجم',cost:22,price:30,stock:48,low:10,code:'A-101'},{name:'زيت عافية ١ لتر',cost:78,price:95,stock:26,low:8,code:'A-102'},"
- "{name:'سكر ١ كجم',cost:28,price:36,stock:60,low:12,code:'A-103'},{name:'شاي العروسة ٢٥٠ جم',cost:38,price:50,stock:34,low:10,code:'A-104'},"
- "{name:'لبن جهينة ١ لتر',cost:32,price:40,stock:18,low:12,code:'A-105'},{name:'مكرونة ٤٠٠ جم',cost:11,price:16,stock:80,low:20,code:'A-106'},"
- "{name:'صلصة ٣٢٠ جم',cost:14,price:20,stock:40,low:12,code:'A-107'},{name:'تونة ١٤٠ جم',cost:24,price:32,stock:22,low:10,code:'A-108'},"
- "{name:'مياه ١.٥ لتر',cost:4,price:7,stock:120,low:30,code:'A-109'},{name:'بيض طبق ٣٠',cost:135,price:160,stock:9,low:6,code:'A-110'},"
- "{name:'جبنة رومي ٢٥٠ جم',cost:70,price:90,stock:14,low:6,code:'A-111'},{name:'نسكافيه ١٠٠ جم',cost:95,price:120,stock:5,low:6,code:'A-112'}]")
+AR_ITEMS = ("[{name:'أرز مصري 1 كجم',cost:22,price:30,stock:48,low:10,code:'A-101'},{name:'زيت عافية 1 لتر',cost:78,price:95,stock:26,low:8,code:'A-102'},"
+ "{name:'سكر 1 كجم',cost:28,price:36,stock:60,low:12,code:'A-103'},{name:'شاي العروسة 250 جم',cost:38,price:50,stock:34,low:10,code:'A-104'},"
+ "{name:'لبن جهينة 1 لتر',cost:32,price:40,stock:18,low:12,code:'A-105'},{name:'مكرونة 400 جم',cost:11,price:16,stock:80,low:20,code:'A-106'},"
+ "{name:'صلصة 320 جم',cost:14,price:20,stock:40,low:12,code:'A-107'},{name:'تونة 140 جم',cost:24,price:32,stock:22,low:10,code:'A-108'},"
+ "{name:'مياه 1.5 لتر',cost:4,price:7,stock:120,low:30,code:'A-109'},{name:'بيض طبق 30',cost:135,price:160,stock:9,low:6,code:'A-110'},"
+ "{name:'جبنة رومي 250 جم',cost:70,price:90,stock:14,low:6,code:'A-111'},{name:'نسكافيه 100 جم',cost:95,price:120,stock:5,low:6,code:'A-112'}]")
 EN_ITEMS = ("[{name:'Rice 1kg',cost:2.2,price:3.5,stock:48,low:10,code:'A-101'},{name:'Olive oil 1L',cost:9.5,price:13,stock:26,low:8,code:'A-102'},"
  "{name:'Sugar 1kg',cost:1.6,price:2.4,stock:60,low:12,code:'A-103'},{name:'Tea 250g',cost:3.8,price:5.5,stock:34,low:10,code:'A-104'},"
  "{name:'Milk 1L',cost:1.9,price:2.8,stock:18,low:12,code:'A-105'},{name:'Pasta 400g',cost:0.9,price:1.6,stock:80,low:20,code:'A-106'},"
@@ -170,9 +170,9 @@ EN_ITEMS = ("[{name:'Rice 1kg',cost:2.2,price:3.5,stock:48,low:10,code:'A-101'},
 
 CFG = {
  'gym': dict(title='إدارة الجيم — سيرة', desc='برنامج إدارة جيم: أعضاء، اشتراكات، حضور، مدفوعات، حصص، مدربين، مصاريف وتقارير — نسخة تجريبية من سيرة.',
-   strip="'نسخة تجريبية ببيانات وهمية — برنامج إدارة الجيم <b>٢٥٠٠ ج.م</b> مرة واحدة، باسم جيمك وعلى بياناتك. <a href=\"https://wa.me/201030162567?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D9%88%D9%81%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A7%D9%84%D8%AC%D9%8A%D9%85\" target=\"_blank\" rel=\"noopener\" style=\"text-decoration:underline\">اطلبه على الواتس</a>'",
+   strip="'نسخة تجريبية ببيانات وهمية — برنامج إدارة الجيم <b>2500 ج.م</b> مرة واحدة، باسم جيمك وعلى بياناتك. <a href=\"https://wa.me/201030162567?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D9%88%D9%81%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A7%D9%84%D8%AC%D9%8A%D9%85\" target=\"_blank\" rel=\"noopener\" style=\"text-decoration:underline\">اطلبه على الواتس</a>'",
    body="""kind:'gym', lang:'ar-eg', codePrefix:'GM', user:'أحمد المصري', defaultName:'جيم النخبة',
-    phone:'01001234567', address:'٦ شارع التحرير، المنوفية', currency:'ج.م', currencyBefore:false,
+    phone:'01001234567', address:'6 شارع التحرير، المنوفية', currency:'ج.م', currencyBefore:false,
     plans: %s,
     seed: { names: %s, methods: ['كاش','فودافون كاش','انستاباي'], trainers: %s, classes: %s, expenses: %s,
       notes: ['إصابة قديمة في الركبة','هدف: نزول وزن','مبتدئ — برنامج تأهيل',''] }""" % (GYM_PLANS_AR, AR_GYM_NAMES, AR_TRAINERS, GYM_CLASSES, AR_EXP)),
@@ -184,9 +184,9 @@ CFG = {
     seed: { names: %s, methods: ['Cash','Card','InstaPay'], trainers: %s, classes: %s, expenses: %s,
       notes: ['Old knee injury','Goal: lose weight','Beginner - rehab plan',''] }""" % (GYM_PLANS_EN, EN_GYM_NAMES, EN_TRAINERS, GYM_CLASSES_EN, EN_EXP)),
  'clinic': dict(title='إدارة العيادة — سيرة', desc='برنامج إدارة عيادة: مرضى، مواعيد، خدمات، مدفوعات، مصاريف وتقارير — نسخة تجريبية من سيرة.',
-   strip="'نسخة تجريبية ببيانات وهمية — برنامج إدارة العيادة <b>٢٥٠٠ ج.م</b> مرة واحدة، باسم عيادتك وعلى بياناتك. <a href=\"https://wa.me/201030162567?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D9%88%D9%81%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9\" target=\"_blank\" rel=\"noopener\" style=\"text-decoration:underline\">اطلبه على الواتس</a>'",
+   strip="'نسخة تجريبية ببيانات وهمية — برنامج إدارة العيادة <b>2500 ج.م</b> مرة واحدة، باسم عيادتك وعلى بياناتك. <a href=\"https://wa.me/201030162567?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D9%88%D9%81%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9\" target=\"_blank\" rel=\"noopener\" style=\"text-decoration:underline\">اطلبه على الواتس</a>'",
    body="""kind:'clinic', lang:'ar-eg', codePrefix:'PT', user:'د. هالة منصور', defaultName:'عيادة د. هالة منصور',
-    phone:'01009876543', address:'٣ شارع الجيش، شبين الكوم', currency:'ج.م', currencyBefore:false,
+    phone:'01009876543', address:'3 شارع الجيش، شبين الكوم', currency:'ج.م', currencyBefore:false,
     plans: %s,
     seed: { names: %s, methods: ['كاش','فودافون كاش','انستاباي'], classes: %s, expenses: %s,
       notes: ['حساسية من البنسلين','متابعة ضغط',''] }""" % (CLINIC_PLANS_AR, AR_PATIENTS, clinic_appts(True), AR_EXP)),
@@ -198,9 +198,9 @@ CFG = {
     seed: { names: %s, methods: ['Cash','Card','InstaPay'], classes: %s, expenses: %s,
       notes: ['Penicillin allergy','Blood pressure follow-up',''] }""" % (CLINIC_PLANS_EN, EN_PATIENTS, clinic_appts(False), EN_EXP)),
  'store': dict(title='إدارة المحل — سيرة', desc='برنامج إدارة محل: أصناف، مخزون، بيع سريع، فواتير، مصاريف وتقارير — نسخة تجريبية من سيرة.',
-   strip="'نسخة تجريبية ببيانات وهمية — برنامج إدارة المحل <b>٢٥٠٠ ج.م</b> مرة واحدة، باسم محلك وعلى بياناتك. <a href=\"https://wa.me/201030162567?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D9%88%D9%81%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A7%D9%84%D9%85%D8%AD%D9%84\" target=\"_blank\" rel=\"noopener\" style=\"text-decoration:underline\">اطلبه على الواتس</a>'",
+   strip="'نسخة تجريبية ببيانات وهمية — برنامج إدارة المحل <b>2500 ج.م</b> مرة واحدة، باسم محلك وعلى بياناتك. <a href=\"https://wa.me/201030162567?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D9%88%D9%81%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A7%D9%84%D9%85%D8%AD%D9%84\" target=\"_blank\" rel=\"noopener\" style=\"text-decoration:underline\">اطلبه على الواتس</a>'",
    body="""kind:'store', lang:'ar-eg', codePrefix:'SKU', user:'الحاج سيد', defaultName:'سوبر ماركت النور',
-    phone:'01005556667', address:'١٢ شارع الجمهورية، أشمون', currency:'ج.م', currencyBefore:false,
+    phone:'01005556667', address:'12 شارع الجمهورية، أشمون', currency:'ج.م', currencyBefore:false,
     plans: [{id:'x',name:'بيع',days:30,price:0}],
     seed: { names: %s, methods: ['كاش','فودافون كاش','انستاباي'], items: %s, expenses: %s }""" % (AR_NAMES, AR_ITEMS, AR_EXP)),
  'store-en': dict(title='Shop Manager — Seera', desc='Shop management software: items, stock, point of sale, invoices, expenses and reports. Live demo by Seera.',

@@ -18,28 +18,28 @@
    "note": "أسعار الفرع كما هي على موقعه، بدون تقريب",
    "items": [
     {
-     "name": "لبنيتا جبن مثلثات طبيعى سنجل ٨ ق ١٥جم",
+     "name": "لبنيتا جبن مثلثات طبيعى سنجل 8 ق 15جم",
      "unit": "قطعة",
      "price": 54.99,
      "img": "01-labanita-triangles.jpg",
      "badge": null
     },
     {
-     "name": "رومانو لبن بودرة نباتى ٣٠٠جم",
+     "name": "رومانو لبن بودرة نباتى 300جم",
      "unit": "قطعة",
      "price": 94.99,
      "img": "02-romano-milk-powder.jpg",
      "badge": null
     },
     {
-     "name": "جرين لاند جبن اسطمبولى ٤٥٠جم بلاستيك",
+     "name": "جرين لاند جبن اسطمبولى 450جم بلاستيك",
      "unit": "قطعة",
      "price": 79.99,
      "img": null,
      "badge": null
     },
     {
-     "name": "دانو لبن مجفف ١٥٠٠جم",
+     "name": "دانو لبن مجفف 1500جم",
      "unit": "قطعة",
      "price": 1064.99,
      "img": "03-dano-milk.jpg",
@@ -53,42 +53,42 @@
      "badge": null
     },
     {
-     "name": "دومتى فيتا بلس صفراء ١٢٥جم",
+     "name": "دومتى فيتا بلس صفراء 125جم",
      "unit": "قطعة",
      "price": 14.99,
      "img": "04-domty-feta.jpg",
      "badge": null
     },
     {
-     "name": "جهينة زبادي يوناني بالتمر ١٨٠ جم",
+     "name": "جهينة زبادي يوناني بالتمر 180 جم",
      "unit": "قطعة",
      "price": 47.99,
      "img": "05-juhayna-greek-yogurt.jpg",
      "badge": null
     },
     {
-     "name": "الايطالية موزاريلا ازرق ١كجم",
+     "name": "الايطالية موزاريلا ازرق 1كجم",
      "unit": "قطعة",
      "price": 159.99,
      "img": "06-italiana-mozzarella.jpg",
      "badge": null
     },
     {
-     "name": "بريزيدن جبنة بيضاء لايت تتراباك ٥٠٠جم",
+     "name": "بريزيدن جبنة بيضاء لايت تتراباك 500جم",
      "unit": "قطعة",
      "price": 114.99,
      "img": "07-president-white-cheese.jpg",
      "badge": null
     },
     {
-     "name": "دومتى بلس جبن رومى ١كجم",
+     "name": "دومتى بلس جبن رومى 1كجم",
      "unit": "قطعة",
      "price": 104.99,
      "img": null,
      "badge": null
     },
     {
-     "name": "كايجو جبنة كيرى بسطرمة ١كجم",
+     "name": "كايجو جبنة كيرى بسطرمة 1كجم",
      "unit": "قطعة",
      "price": 95.99,
      "img": null,
@@ -109,7 +109,7 @@
      "badge": null
     },
     {
-     "name": "افانتي جبن طبيعي بالزيتون تابس ٤٥٠جم",
+     "name": "افانتي جبن طبيعي بالزيتون تابس 450جم",
      "unit": "قطعة",
      "price": 134.99,
      "img": null,
@@ -118,5 +118,5 @@
    ]
   }
  ],
- "source": "https://elmahalawystores.com/product-category/dairy-cheese-eggs/ — كتالوج الموقع، ٢٧ ديسمبر ٢٠٢٦"
+ "source": "https://elmahalawystores.com/product-category/dairy-cheese-eggs/ — كتالوج الموقع، 27 ديسمبر 2026"
 }
