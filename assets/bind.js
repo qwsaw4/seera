@@ -8,6 +8,7 @@
   const ACTIONS = [
     ['data-go', (v) => window.SEERA.go(v)],
     ['data-signout', () => { E.AUTH.logout(); location.reload(); }],
+    ['data-navclose', () => document.body.classList.remove('nav-open')],
     ['data-demo-exit', () => { const st = db().settings; st.demo = false; E.save(); E.AUTH.logout(); location.reload(); }],
     ['data-act', (v) => (v === 'add' ? M().memberModal(null) : v === 'sell' ? window.SEERA.go('sell') : null)],
     ['data-edit', (v) => M().memberModal(v)],
@@ -274,4 +275,12 @@
   }
 
   window.SEERA_BIND = function () { wireGlobal(); bindInputs(); };
+  /* the drawer closes on a tap outside the rail, and on Escape: a phone user must never be left
+     looking at a scrim with no way back */
+  document.addEventListener('click', (e) => {
+    if (!document.body.classList.contains('nav-open')) return;
+    if (e.target.closest('.sidebar') || e.target.closest('#navToggle')) return;
+    document.body.classList.remove('nav-open');
+  }, true);
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') document.body.classList.remove('nav-open'); });
 })();

@@ -287,6 +287,11 @@ tbody tr:hover{background:var(--surface-2)}
   .table-wrap table{min-width:640px}
   .toasts{inset-inline:12px;bottom:80px}
   .hide-sm{display:none}
+  /* the drawer: the menu button exists on a phone, the rail comes in over a scrim, and the foot
+     of the rail - where خروج lives - is reachable because the rail scrolls */
+  #navToggle{display:inline-flex}
+  .sidebar{overflow-y:auto;overscroll-behavior:contain;padding-bottom:calc(12px + env(safe-area-inset-bottom))}
+  body.nav-open::before{content:'';position:fixed;inset:0;background:rgba(15,23,42,.45);z-index:39}
 }
 @media print{
   .sidebar,.topbar,.mobile-bar,.no-print{display:none!important}
