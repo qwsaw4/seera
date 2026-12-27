@@ -12,7 +12,7 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 SITE="${SITE_DIR:-/workspace/seera-deploy}"
 BASE="https://seera-deploy.vercel.app"
-SITE_PARTS="index.html portfolio gym clinic store gym-en clinic-en store-en gym-sell demos sites assets img previews gig-img film business"
+SITE_PARTS="index.html portfolio buy gym clinic store gym-en clinic-en store-en gym-sell demos sites assets img previews gig-img film business"
 
 : "${VERCEL_TOKEN:?set VERCEL_TOKEN (vault entry: Vercel token (Seera))}"
 
@@ -32,7 +32,7 @@ cd "$SITE"
 npx --yes vercel@latest deploy --prod --yes --token "$VERCEL_TOKEN" 2>&1 | grep -E "Production|Aliased|Ready|Error" | tail -3
 
 if [ "$#" -gt 0 ]; then PATHS=("$@"); else
-  PATHS=(/ /gym/ /clinic/ /store/ /gym-en/ /clinic-en/ /store-en/ /portfolio/ /film/ /demos/demo-dev/)
+  PATHS=(/ /buy/clinic/ /buy/gym/ /buy/store/ /gym/ /clinic/ /store/ /gym-en/ /clinic-en/ /store-en/ /portfolio/ /film/ /demos/demo-dev/)
 fi
 
 echo "== verify"
