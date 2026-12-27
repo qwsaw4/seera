@@ -413,10 +413,14 @@
   /* ================= PAYMENTS ================= */
   function viewPayments() {
     const d = db(), st = S();
-    const tab = st.payTab || 'all';
+    /* THE CASHIER BOUNDARY, at the data: a staff session gets today's rows and nothing older.
+       No month picker, no export, no arrears list - a cashier's screen is her till, not the books. */
+    const staff = !E.AUTH.seesMoney();
+    const tab = staff ? 'all' : (st.payTab || 'all');
     let rows = d.payments.filter((p) => !p.void).slice().sort((a, b) => new Date(b.date) - new Date(a.date));
+    if (staff) rows = rows.filter((p) => String(p.date).slice(0, 10) === iso(today()));
     if (st.payMethod !== 'all') rows = rows.filter((p) => E.methodKeyOf(p) === st.payMethod);
-    if (st.payMonth !== 'all') rows = rows.filter((p) => String(p.date).slice(0, 7) === st.payMonth);
+    if (!staff && st.payMonth !== 'all') rows = rows.filter((p) => String(p.date).slice(0, 7) === st.payMonth);
     const total = rows.reduce((s, p) => s + p.amount, 0);
     const monthRev = E.revenueBetween(E.monthStart(today()), E.monthEnd(today()));
     const debtors = E.debtors();
@@ -425,19 +429,18 @@
       <div class="page-head"><div><h2 class="page-title">${esc(tr('p_title'))}</h2>
         <div class="page-sub">${esc(E.plural('payment', rows.length))}${E.AUTH.seesMoney() ? ` · ${esc(tr('total'))} ${money(total)}` : ''}</div></div>
         <div class="spacer"></div>
-        <button class="btn ghost" data-exportcsv="payments">${I.download}<span>${esc(tr('exportCsv'))}</span></button>
+        ${staff ? '' : `<button class="btn ghost" data-exportcsv="payments">${I.download}<span>${esc(tr('exportCsv'))}</span></button>`}
         <button class="btn" data-pay-add>${I.plus}<span>${esc(tr('p_add'))}</span></button></div>
       ${E.AUTH.seesMoney() ? `<div class="kpis k3">
         ${window.SEERA.kpi(tr('p_this_month'), money(monthRev), null, null, 'cash')}
         ${window.SEERA.kpi(tr('p_debt_total'), `<span class="num neg">${money(E.debtTotal())}</span>`, `${E.plural('debtor', debtors.length)}`, 'flat', 'wallet')}
         ${window.SEERA.kpi(tr('p_paid_total'), money(d.payments.filter((p) => !p.void).reduce((s, p) => s + p.amount, 0)), `${E.plural('payment', d.payments.filter((p) => !p.void).length)}`, 'flat', 'receipt')}
-      </div>` : `<div class="kpis k2">
-        ${window.SEERA.kpi(tr('nav_payments'), `<span class="num">${rows.length}</span>`, E.plural('payment', rows.length), 'flat', 'receipt')}
-        ${window.SEERA.kpi(tr('debtors_count'), `<span class="num">${debtors.length}</span>`, E.plural('debtor', debtors.length), 'flat', 'wallet')}
+      </div>` : `<div class="kpis k1">
+        ${window.SEERA.kpi(tr('today'), `<span class="num">${rows.length}</span>`, E.plural('payment', rows.length), 'flat', 'receipt')}
       </div>`}
       <div class="card">
         <div class="toolbar">
-          <div class="segmented">${[['all', tr('p_title')], ['debt', tr('p_debt')]].map(([k, v]) => `<button data-paytab="${k}" class="${tab === k ? 'on' : ''}">${esc(v)}</button>`).join('')}</div>
+          ${staff ? '' : `<div class="segmented">${[['all', tr('p_title')], ['debt', tr('p_debt')]].map(([k, v]) => `<button data-paytab="${k}" class="${tab === k ? 'on' : ''}">${esc(v)}</button>`).join('')}</div>`}
           <div class="segmented methods">${['all'].concat(METHODS).map((k) => `<button data-pay="${k}" class="${st.payMethod === k ? 'on' : ''}">${esc(k === 'all' ? tr('all') : tr('m_' + k))}</button>`).join('')}</div>
         </div>
         ${tab === 'debt' ? (debtors.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('name'))}</th><th>${esc(tr('phone'))}</th><th>${esc(tr('p_expected'))}</th><th>${esc(tr('p_paid'))}</th><th>${esc(tr('p_remaining'))}</th><th></th></tr></thead><tbody>

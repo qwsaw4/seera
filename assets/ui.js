@@ -237,6 +237,8 @@
     else if (fns[view]) host.innerHTML = fns[view]();
     else host.innerHTML = `<div class="empty"><h4>${esc(tr('noData'))}</h4></div>`;
     if (view === 'dashboard') drawCharts();
+    /* the cashier boundary, at the surface: no export control on any screen for a staff session */
+    if (window.SeeraEngine && !window.SeeraEngine.AUTH.seesMoney()) document.querySelectorAll('[data-exportcsv]').forEach((b) => b.remove());
     if (window.SEERA_BIND) window.SEERA_BIND(view);
   }
 

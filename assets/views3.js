@@ -141,7 +141,9 @@
      labelled with what it is, and a more control adds the next 20 */
   function viewInvoices() {
     const d = db(), st = S();
-    const list = (d.invoices || []).slice().sort((a, b) => (b.ts || 0) - (a.ts || 0));
+    /* cashier boundary: a staff session reads today's invoices, not the shop's history */
+    const staffInv = !E.AUTH.seesMoney();
+    const list = (d.invoices || []).filter((i) => !staffInv || String(i.date).slice(0, 10) === iso(today())).slice().sort((a, b) => (b.ts || 0) - (a.ts || 0));
     const total = list.reduce((s, i) => s + i.total, 0);
     const shown = Math.min(st.invShow || 20, list.length);
     const page = list.slice(0, shown);
@@ -149,7 +151,7 @@
     return `
       <div class="page-head"><div><h2 class="page-title">${esc(tr('i_invoices'))}</h2>
         <div class="page-sub">${E.plural('invoice', list.length)}${E.AUTH.seesMoney() ? ` · ${esc(tr('total'))} ${money(total)}` : ''}</div></div>
-        <div class="spacer"></div><button class="btn ghost" data-exportcsv="invoices">${I.download}<span>${esc(tr('exportCsv'))}</span></button></div>
+        <div class="spacer"></div>${staffInv ? '' : `<button class="btn ghost" data-exportcsv="invoices">${I.download}<span>${esc(tr('exportCsv'))}</span></button>`}</div>
       <div class="card">${list.length ? `<div class="list-label">${esc(tr('inv_latest').replace('{n}', String(shown)))}</div>
         <div class="table-wrap"><table><thead><tr><th>${esc(tr('i_invoice'))}</th><th>${esc(tr('date'))}</th><th>${esc(tr('i_customer'))}</th><th>${esc(tr('method'))}</th><th>${esc(tr('total'))}</th><th></th></tr></thead><tbody>
         ${page.map((i) => `<tr><td class="num cell-strong">${esc(i.no)}</td><td class="num">${esc(dtFull(i.date))}</td>
@@ -339,6 +341,8 @@
   }
 
   function exportCSV(kind) {
+    /* the export is the books: a staff session has no export at all, whatever asks for it */
+    if (!E.AUTH.seesMoney()) { toast(tr('b_closed'), true); return; }
     const d = db();
     let rows = [];
     if (kind === 'members') {
