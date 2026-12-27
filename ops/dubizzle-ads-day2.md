@@ -56,3 +56,19 @@ Title: منيو إلكتروني بكود QR لمطعمك أو كافيهك — 
 
 ## Delivery note for the QR product
 The ad promises a working code tested before handover, so the first order needs a real route: a hosted one-page menu (GitHub Pages under the existing account works) plus a generated QR pointing at it, tested on a phone before delivery. Settle that before the first order arrives, not after. The ad deliberately says «بنجرّبه بنفسنا قبل ما نسلمه» rather than claiming a tested code we do not have yet.
+
+## Standing rules for every ad from now on
+- Delivery time in days, stated in the ad. No competitor states one.
+- After-payment line, free-first-direction line, mockup disclaimer — all three on every ad.
+- Title opens with the exact words a buyer types; differentiator after the dash; no price in the title (the price field prints it).
+
+## Tuesday 29 Dec, 09:00 — بروفايل شركة (not كتالوج منتجات)
+Eight pages, emailable PDF, fixed page count, delivery stated. The angle is to SHOW the pages, not to say "we design a company profile": page count and delivery time in the first line. Market pays up to 2,500 for this and only one of eleven competing ads states a page count; price under the top without being the cheapest on the shelf.
+كتالوج منتجات is held until a sample exists — 1,500-2,500 shelf with three ads, and we do not advertise what we cannot show.
+
+## Contact buttons — checked 27 Dec 21:29 as a signed-out stranger
+All seven of our ads show إظهار الرقم, المحادثة and واتساب. None of ours is missing a contact route.
+The two ads with no chat button are other people's job ads (206319718 «مطلوب مصممين اعلانات سوشيال ميديا»: no phone, no chat, no WhatsApp; 209158573 «مطلوب Social Media Specialist»: phone reveal only, no chat). Contact options are the poster's choice per ad, not a category default we can influence.
+
+## Covers staged (checked 27 Dec 21:27)
+All eight covers plus the "what you get" panel are 1200x1200 JPEG, 100-134KB. The 103KB logo cover uploaded without complaint tonight, so the size class is fine — the earlier refusals were PNG, not size.
