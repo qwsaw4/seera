@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#b4552d">
+<title>مزاج — المنيو</title>
+<meta name="description" content="منيو مزاج: ساندويتشات، قهوة مختصة، وعصائر. المعادي، القاهرة.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b4552d'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23f4f1ea' font-family='sans-serif'%3Eم%3C/text%3E%3C/svg%3E">
+<style>
+:root{--c:#b4552d;--c2:#8f3f1f;--ink:#10201f;--cream:#f6f1e8;--card:#fffdf8;--muted:#6d6259;--line:#e6dccd}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:var(--cream);color:var(--ink);font:17px/1.45 "SF Arabic","Geeza Pro","Segoe UI",system-ui,-apple-system,"Noto Naskh Arabic",Tahoma,sans-serif;
+  -webkit-text-size-adjust:100%;text-size-adjust:100%}
+img{max-width:100%}
+.top{position:sticky;top:0;z-index:20;background:var(--c);color:var(--cream);
+  padding:calc(10px + env(safe-area-inset-top)) 16px 10px;display:flex;align-items:center;gap:10px;
+  box-shadow:0 1px 0 rgba(0,0,0,.12)}
+.mark{display:flex;align-items:center;gap:10px;min-width:0}
+.mark .badge{width:38px;height:38px;border-radius:11px;background:var(--cream);color:var(--c);
+  display:grid;place-items:center;font-weight:800;font-size:20px;flex:none}
+.mark h1{margin:0;font-size:19px;font-weight:800;letter-spacing:.2px}
+.mark p{margin:0;font-size:11.5px;opacity:.85}
+.open{margin-inline-start:auto;font-size:11.5px;background:rgba(255,255,255,.16);
+  border-radius:999px;padding:6px 10px;white-space:nowrap}
+.tabs{position:sticky;top:calc(58px + env(safe-area-inset-top));z-index:19;display:flex;gap:8px;
+  padding:10px 12px;background:var(--cream);border-bottom:1px solid var(--line);overflow-x:auto;
+  scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);
+  border-radius:999px;padding:11px 16px;font-size:15px;font-weight:700;min-height:44px;display:flex;align-items:center}
+.tabs a:active,.tabs a:focus{background:var(--c);color:var(--cream);border-color:var(--c)}
+main{padding:0 14px calc(28px + env(safe-area-inset-bottom));max-width:560px;margin:0 auto}
+section{scroll-margin-top:118px;padding-top:14px}
+h2{font-size:20px;margin:16px 0 8px;display:flex;align-items:center;gap:10px}
+h2:after{content:"";flex:1;height:1px;background:var(--line)}
+.list{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.row{display:flex;align-items:baseline;gap:12px;padding:14px 14px;min-height:56px;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row .n{font-weight:700;font-size:17px}
+.row .d{display:block;font-weight:400;font-size:13px;color:var(--muted);margin-top:3px;line-height:1.4}
+.row .p{margin-inline-start:auto;font-weight:800;font-size:18px;white-space:nowrap;color:var(--c2)}
+.row .p small{font-size:11.5px;font-weight:600;color:var(--muted);margin-inline-start:5px}
+.hint{margin:22px 0 0;padding:14px;border-radius:14px;background:#efe6d6;color:#5b4b3c;font-size:13.5px;line-height:1.6}
+footer{margin-top:26px;padding:20px 4px 10px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;line-height:1.8;text-align:center}
+footer b{color:var(--ink)}
+footer .seera{display:block;margin-top:10px;font-size:12px;color:#8b7d6e}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="mark">
+    <span class="badge">م</span>
+    <div>
+      <h1>مزاج</h1>
+      <p>قهوة مختصة · المعادي</p>
+    </div>
+  </div>
+  <span class="open">مفتوح لحد ١٢ بالليل</span>
+</header>
+
+<nav class="tabs" aria-label="أقسام المنيو">
+  <a href="#sandwiches">ساندويتشات</a>
+  <a href="#coffee">قهوة</a>
+  <a href="#juice">عصائر</a>
+</nav>
+
+<main>
+  <section id="sandwiches">
+    <h2>ساندويتشات</h2>
+    <div class="list">
+      <div class="row"><span class="n">كلوب ساندويتش<span class="d">فراخ مشوية، جبنة، بيض، خس وطماطم</span></span><span class="p">٩٥<small>ج.م</small></span></div>
+      <div class="row"><span class="n">فراخ مشوية<span class="d">صدر فراخ متبل، شيدر، صوص مزاج</span></span><span class="p">٧٥<small>ج.م</small></span></div>
+      <div class="row"><span class="n">حلوم مشوي<span class="d">جبنة حلوم، طماطم مشوية، زعتر</span></span><span class="p">٧٠<small>ج.م</small></span></div>
+      <div class="row"><span class="n">تونة<span class="d">تونة، مخلل، مايونيز، خس</span></span><span class="p">٦٥<small>ج.م</small></span></div>
+      <div class="row"><span class="n">بيض وجبنة<span class="d">بيض بلدي، جبنة رومي، عيش بلدي</span></span><span class="p">٥٥<small>ج.م</small></span></div>
+      <div class="row"><span class="n">نباتي<span class="d">حلوم، أفوكادو، خيار، جرجير</span></span><span class="p">٧٥<small>ج.م</small></span></div>
+    </div>
+  </section>
+
+  <section id="coffee">
+    <h2>قهوة</h2>
+    <div class="list">
+      <div class="row"><span class="n">إسبريسو سنجل</span><span class="p">٣٥<small>ج.م</small></span></div>
+      <div class="row"><span class="n">إسبريسو دبل</span><span class="p">٤٥<small>ج.م</small></span></div>
+      <div class="row"><span class="n">أمريكانو</span><span class="p">٥٠<small>ج.م</small></span></div>
+      <div class="row"><span class="n">لاتيه<span class="d">ساخن أو تلج</span></span><span class="p">٦٠<small>ج.م</small></span></div>
+      <div class="row"><span class="n">كابتشينو</span><span class="p">٦٠<small>ج.م</small></span></div>
+      <div class="row"><span class="n">فلات وايت</span><span class="p">٦٥<small>ج.م</small></span></div>
+      <div class="row"><span class="n">موكا</span><span class="p">٧٥<small>ج.م</small></span></div>
+      <div class="row"><span class="n">قهوة تركي</span><span class="p">٤٥<small>ج.م</small></span></div>
+      <div class="row"><span class="n">V60<span class="d">تحميص مزاج — إثيوبيا أو كولومبيا</span></span><span class="p">٧٥<small>ج.م</small></span></div>
+    </div>
+  </section>
+
+  <section id="juice">
+    <h2>عصائر</h2>
+    <div class="list">
+      <div class="row"><span class="n">برتقال فريش</span><span class="p">٥٥<small>ج.م</small></span></div>
+      <div class="row"><span class="n">مانجو</span><span class="p">٦٥<small>ج.م</small></span></div>
+      <div class="row"><span class="n">جوافة</span><span class="p">٥٠<small>ج.م</small></span></div>
+      <div class="row"><span class="n">ليمون بالنعناع</span><span class="p">٤٥<small>ج.م</small></span></div>
+      <div class="row"><span class="n">سموذي فراولة</span><span class="p">٧٥<small>ج.م</small></span></div>
+      <div class="row"><span class="n">مياه معدنية</span><span class="p">١٥<small>ج.م</small></span></div>
+    </div>
+  </section>
+
+  <p class="hint">الأسعار بالجنيه المصري. أي إضافة (جبنة زيادة، شوت إسبريسو) بتحسب على الكاشير قبل التحضير.</p>
+
+  <footer>
+    <b>مزاج</b> — قهوة مختصة<br>
+    ١٢ شارع ٩، المعادي، القاهرة · كل يوم من ٧ الصبح لـ ١٢ بالليل<br>
+    <span class="seera">صفحة نموذج من سيرة — «مزاج» براند متخيل، والأصناف والأسعار للعرض مش لبيع حقيقي.</span>
+  </footer>
+</main>
+</body>
+</html>
