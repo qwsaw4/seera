@@ -112,3 +112,9 @@ store-6: 19 messages, 13 name the product. Gym lane closed at sixteen (Egyptian 
 - catch_all_flag is ignored when choosing who to mail, per main: those domains do not bounce, so they prove nothing either way.
 - `ops/email-batch-store-6.md`: 19 messages, 15 of them say what that shop sells in its own words.
 - `/downloads/seera-queued-addresses.csv`: 255 addresses, 49 already sent and 206 queued, for the prospecting agent's ledger.
+
+## Image checks (27 Dec, learned the hard way)
+
+Read the image filenames out of the live page (`<img src=...>`), then pull exactly those. Never pull a filename from memory: the page points at versioned names (clinic-shift-v3.png, clinic-receipt-v2.png, clinic-balance-v8.png …), the un-versioned files stay on the host for ever, return 200 and look plausible, and a check against them proves nothing. I confirmed three "fixed" screenshots on orphan files before main caught it.
+
+Send helper: `python3 ops/send_one.py ops/email-batch-clinic-1.md N` prints {to, subject, body_path} and writes the body to /tmp/outreach-msg-N.txt, so a send uses the file's own text rather than anything retyped.
