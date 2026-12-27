@@ -278,6 +278,9 @@
         <button class="btn" data-act="sell">${I.cash}<span>${esc(tr('nav_sell'))}</span></button>`}
       </div>`;
 
+    /* a staff session gets a desk, not the owner's dashboard with the numbers cut out: who is
+       coming, who is here, and what the person in front of them owes */
+    if (!E.AUTH.seesMoney()) return staffDash();
     if (V === 'store') return head + storeDash(rev, exp, net, ms, me);
     if (V === 'clinic') return head + clinicDash(rev, exp, net, ms, me);
 
@@ -337,6 +340,87 @@
           <td class="cell-strong num">${money(p.amount)}</td>
           <td><div class="row-actions"><button class="btn ghost sm mini" data-print="${p.id}" aria-label="print">${I.print}</button></div></td></tr>`; }).join('')}
         </tbody></table></div>` : emptyBox(tr('p_none'), tr('p_none_sub')), `<button class="btn ghost sm" data-go="payments">${esc(tr('log'))}</button>`) : ''}`;
+  }
+
+  function staffDash() {
+    const d = db(), t = today();
+    const who = (((E.AUTH.current() || {}).name) || '').split(' ')[0];
+    const head = `
+      <div class="page-head">
+        <div><h2 class="page-title">${esc(tr('st_hello'))}${E.IS_AR ? '، ' : ', '}${esc(who)}</h2>
+          <div class="page-sub">${esc(dtFull(t))} · ${esc(tr('st_sub'))}</div></div>
+        <div class="spacer"></div>
+        ${V === 'store' ? `<button class="btn" data-act="sell">${I.cash}<span>${esc(tr('nav_sell'))}</span></button>`
+          : `<button class="btn" data-act="add">${I.plus}<span>${esc(tr('add'))} ${esc(V === 'clinic' ? tr('nav_patients') : tr('nav_members'))}</span></button>`}
+        ${V === 'clinic' ? `<button class="btn ghost" data-go="appointments">${I.cal}<span>${esc(tr('nav_day'))}</span></button>` : ''}
+        ${V === 'gym' ? `<button class="btn ghost" data-go="attendance">${I.check}<span>${esc(tr('a_checkin'))}</span></button>` : ''}
+        ${V === 'store' ? `<button class="btn ghost" data-go="items">${I.box}<span>${esc(tr('nav_items'))}</span></button>` : ''}
+      </div>`;
+
+    if (V === 'store') {
+      const low = lowStock();
+      const invToday = invoices().filter((i) => i.date === iso(t));
+      return head + `
+        <div class="kpis k3">
+          ${kpi(tr('i_sales_today'), `<span class="num">${invToday.length}</span>`, tr('st_invoices_today'), 'flat', 'receipt')}
+          ${kpi(tr('kpi_low'), `<span class="num">${low.length}</span>`, low.length ? tr('need_follow') : tr('all_good'), 'flat', 'box')}
+          ${kpi(tr('nav_items'), `<span class="num">${d.items.length}</span>`, tr('st_items'), 'flat', 'box')}
+        </div>
+        ${card(tr('tbl_low'), '', low.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('i_item'))}</th><th>${esc(tr('i_stock'))}</th><th>${esc(tr('i_low'))}</th></tr></thead><tbody>
+          ${low.slice(0, 10).map((i) => `<tr><td class="cell-strong">${esc(i.name)}</td><td class="num ${i.stock <= 0 ? 'neg' : ''}">${i.stock}</td><td class="num cell-muted">${i.low || 0}</td></tr>`).join('')}
+          </tbody></table></div>` : emptyBox(tr('all_good'), '', 'check'), `<button class="btn ghost sm" data-go="items">${esc(tr('viewAll'))}</button>`)}`;
+    }
+
+    if (V === 'clinic') {
+      const appts = (d.classes || []).filter((c) => c.date === iso(t)).slice()
+        .sort((a, b) => ((a.hour || 0) * 60 + (a.minute || 0)) - ((b.hour || 0) * 60 + (b.minute || 0)));
+      const here = appts.filter((a) => a.done);
+      const waiting = appts.filter((a) => !a.done);
+      const next = waiting[0];
+      const nextP = next ? d.members.find((m) => m.id === next.patientId) : null;
+      return head + `
+        <div class="kpis k3">
+          ${kpi(tr('kpi_appts'), `<span class="num">${appts.length}</span>`, tr('st_today'), 'flat', 'cal')}
+          ${kpi(tr('st_checkedin'), `<span class="num">${here.length}</span>`, tr('st_seen'), 'flat', 'check')}
+          ${kpi(tr('st_waiting'), `<span class="num">${waiting.length}</span>`, waiting.length ? tr('st_next_hint') : tr('all_good'), 'flat', 'clock')}
+        </div>
+        <div class="grid-2">
+          ${card(tr('st_next'), next ? `${String(next.hour).padStart(2, '0')}:${String(next.minute || 0).padStart(2, '0')}` : '',
+            next ? `<div class="mini-card" style="margin:0">${nextP ? person(nextP.name, nextP.phone, nextP.photo) : '—'}<div class="spacer"></div>
+              <div style="text-align:end"><div class="cell-muted">${esc(tr('st_balance'))}</div><div class="cell-strong num">${money(nextP ? E.dueOf(nextP.id) : 0)}</div></div></div>
+              <div class="row" style="display:flex;justify-content:space-between;padding:10px 0 0"><span class="cell-muted">${esc(tr('ap_service'))}</span><span class="cell-strong">${esc(next.name || '')}</span></div>
+              <div class="row-wrap" style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap">
+                ${nextP ? `<button class="btn" data-collect="${nextP.id}">${I.cash}<span>${esc(tr('p_collect'))}</span></button>` : ''}
+                ${nextP ? `<button class="btn ghost" data-apdone="${next.id}">${I.check}<span>${esc(tr('ap_done'))}</span></button>` : ''}
+              </div>` : emptyBox(tr('st_none_next'), '', 'check'))}
+          ${card(tr('tbl_appts'), tr('st_today'), appts.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('time'))}</th><th>${esc(tr('ap_patient'))}</th><th>${esc(tr('status'))}</th></tr></thead><tbody>
+            ${appts.map((a) => { const p = d.members.find((m) => m.id === a.patientId); return `<tr><td class="num">${String(a.hour).padStart(2, '0')}:${String(a.minute || 0).padStart(2, '0')}</td>
+              <td>${p ? person(p.name, p.phone, p.photo) : '—'}</td>
+              <td>${a.done ? `<span class="pill ok"><i></i>${esc(tr('status_done'))}</span>` : `<span class="pill warn"><i></i>${esc(tr('status_pending'))}</span>`}</td></tr>`; }).join('')}
+            </tbody></table></div>` : emptyBox(tr('ap_none'), '', 'cal'), `<button class="btn ghost sm" data-go="appointments">${esc(tr('viewAll'))}</button>`)}
+        </div>`;
+    }
+
+    /* gym */
+    const here = d.attendance.filter((a) => a.date === iso(t));
+    const expiring = d.members.filter((m) => E.statusOf(m) === 'expiring').slice().sort((a, b) => new Date(a.end) - new Date(b.end)).slice(0, 8);
+    return head + `
+      <div class="kpis k3">
+        ${kpi(tr('kpi_visits'), `<span class="num">${here.length}</span>`, tr('st_today'), 'flat', 'check')}
+        ${kpi(tr('kpi_active'), `<span class="num">${E.activeCount()}</span> <small>/ ${d.members.length}</small>`, tr('nav_members'), 'flat', 'users')}
+        ${kpi(tr('kpi_expiring'), `<span class="num">${E.expiringCount()}</span>`, E.expiringCount() ? tr('need_follow') : tr('all_good'), 'flat', 'alert')}
+      </div>
+      ${card(tr('st_here'), tr('st_today'), here.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('time'))}</th><th>${esc(tr('nav_members'))}</th><th></th></tr></thead><tbody>
+        ${here.slice(-12).reverse().map((a) => { const m = d.members.find((x) => x.id === a.memberId); return `<tr><td class="num">${esc(a.time || '')}</td>
+          <td>${m ? person(m.name, m.code, m.photo) : '—'}</td>
+          <td><div class="row-actions">${m && E.dueOf(m.id) > 0 ? `<button class="btn sm mini" data-collect="${m.id}">${esc(tr('p_collect'))}</button>` : ''}</div></td></tr>`; }).join('')}
+        </tbody></table></div>` : emptyBox(tr('a_no_today'), '', 'check'), `<button class="btn ghost sm" data-go="attendance">${esc(tr('viewAll'))}</button>`)}
+      ${card(tr('tbl_expiring'), tr('tbl_expiring_sub'), expiring.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('nav_members'))}</th><th>${esc(tr('e_col_end'))}</th><th>${esc(tr('st_balance'))}</th><th></th></tr></thead><tbody>
+        ${expiring.map((m) => `<tr><td>${person(m.name, m.code, m.photo)}</td>
+          <td class="num">${esc(dt(m.end))}<div class="cell-muted">${esc(E.plural('day', dayDiff(today(), new Date(m.end))))}</div></td>
+          <td class="num ${E.dueOf(m.id) ? 'cell-strong' : 'cell-muted'}">${money(E.dueOf(m.id))}</td>
+          <td><div class="row-actions"><button class="btn sm mini" data-renew="${m.id}">${esc(tr('e_renew'))}</button></div></td></tr>`).join('')}
+        </tbody></table></div>` : emptyBox(tr('all_good'), tr('tbl_expiring_sub'), 'check'))}`;
   }
 
   function clinicDash(rev, exp, net, ms, me) {
@@ -414,6 +498,9 @@
   /* ---------- charts ---------- */
   function drawCharts() {
     const d = db(), t = today();
+    /* a staff session must not receive the revenue series at all, not merely not paint it:
+       the staff desk renders no chart hosts, so nothing is computed or fetched for them */
+    if (!E.AUTH.seesMoney()) return;
     // revenue 12 months
     const months = [];
     for (let i = 11; i >= 0; i--) {

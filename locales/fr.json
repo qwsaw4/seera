@@ -685,5 +685,19 @@
  "amount_positive": "Le montant doit être supérieur à zéro.",
  "over_ask": "Le solde est {due} et vous enregistrez {amount}. Confirmer ?",
  "over_hint": "Le surplus est enregistré comme avance.",
- "p_save_anyway": "Enregistrer"
+ "p_save_anyway": "Enregistrer",
+ "st_hello": "Bonjour",
+ "st_sub": "Voici votre journée : qui vient, qui est là, et ce que doit la personne devant vous.",
+ "st_today": "aujourd'hui",
+ "st_checkedin": "Entrés aujourd'hui",
+ "st_seen": "vus",
+ "st_waiting": "en attente",
+ "st_next_hint": "prochain dans la file",
+ "st_next": "Devant vous",
+ "st_none_next": "Personne n'attend pour le moment",
+ "st_balance": "Son solde",
+ "st_here": "Présents aujourd'hui",
+ "st_invoices_today": "factures aujourd'hui",
+ "st_items": "articles en rayon",
+ "b_owes": "doit"
 }

@@ -605,7 +605,21 @@
   "amount_positive",
   "over_ask",
   "over_hint",
-  "p_save_anyway"
+  "p_save_anyway",
+  "st_hello",
+  "st_sub",
+  "st_today",
+  "st_checkedin",
+  "st_seen",
+  "st_waiting",
+  "st_next_hint",
+  "st_next",
+  "st_none_next",
+  "st_balance",
+  "st_here",
+  "st_invoices_today",
+  "st_items",
+  "b_owes"
  ],
  "internal-admin": [
   "exportCsv",

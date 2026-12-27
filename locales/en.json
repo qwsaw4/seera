@@ -685,5 +685,19 @@
  "amount_positive": "The amount has to be more than zero.",
  "over_ask": "The balance is {due} and you are recording {amount}. Sure?",
  "over_hint": "The extra is recorded as an advance.",
- "p_save_anyway": "Record it"
+ "p_save_anyway": "Record it",
+ "st_hello": "Hello",
+ "st_sub": "This is your day: who is coming, who is here, and what the person in front of you owes.",
+ "st_today": "today",
+ "st_checkedin": "Checked in today",
+ "st_seen": "seen",
+ "st_waiting": "waiting",
+ "st_next_hint": "next in the queue",
+ "st_next": "In front of you",
+ "st_none_next": "Nobody waiting right now",
+ "st_balance": "Their balance",
+ "st_here": "Here today",
+ "st_invoices_today": "invoices today",
+ "st_items": "items on the shelf",
+ "b_owes": "owes"
 }

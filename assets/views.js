@@ -130,10 +130,10 @@
             return `<tr>
               <td>${window.SEERA.person(m.name, m.phone, m.photo)}</td>
               <td class="num cell-muted">${esc(m.code || '')}</td>
-              <td><div class="cell-strong">${esc(E.planOf(m).name)}</div><div class="cell-muted num">${money(E.planOf(m).price)}</div></td>
+              <td><div class="cell-strong">${esc(E.planOf(m).name)}</div>${E.AUTH.seesMoney() ? `<div class="cell-muted num">${money(E.planOf(m).price)}</div>` : ''}</td>
               <td class="num">${esc(dt(m.end))}<div class="cell-muted">${left < 0 ? `${Math.abs(left)} ${esc(tr('late_days'))}` : `${left} ${esc(tr('left_days'))}`}</div></td>
               <td>${window.SEERA.pill(s)}</td>
-              <td class="num ${due ? (pastDue(m) ? 'neg cell-strong' : 'cell-strong') : 'cell-muted'}">${due ? money(due) + (pastDue(m) ? '' : ` <span class="cell-muted" style="font-weight:600">${esc(tr('unpaid_rest'))}</span>`) : '—'}</td>
+              <td class="num ${due ? (pastDue(m) ? 'neg cell-strong' : 'cell-strong') : 'cell-muted'}">${!E.AUTH.seesMoney() ? (due ? esc(tr('b_owes')) : '—') : (due ? money(due) + (pastDue(m) ? '' : ` <span class="cell-muted" style="font-weight:600">${esc(tr('unpaid_rest'))}</span>`) : '—')}</td>
               <td><div class="row-actions">
                 <button class="btn sm mini" data-renew="${m.id}">${esc(tr('e_renew'))}</button>
                 <button class="btn ghost sm mini" data-card="${m.id}" title="${esc(tr('e_card'))}">${I.card}</button>
@@ -423,15 +423,18 @@
     const months = Array.from(new Set(d.payments.map((p) => String(p.date).slice(0, 7)))).sort().reverse();
     return `
       <div class="page-head"><div><h2 class="page-title">${esc(tr('p_title'))}</h2>
-        <div class="page-sub">${esc(E.plural('payment', rows.length))} · ${esc(tr('total'))} ${money(total)}</div></div>
+        <div class="page-sub">${esc(E.plural('payment', rows.length))}${E.AUTH.seesMoney() ? ` · ${esc(tr('total'))} ${money(total)}` : ''}</div></div>
         <div class="spacer"></div>
         <button class="btn ghost" data-exportcsv="payments">${I.download}<span>${esc(tr('exportCsv'))}</span></button>
         <button class="btn" data-pay-add>${I.plus}<span>${esc(tr('p_add'))}</span></button></div>
-      <div class="kpis k3">
+      ${E.AUTH.seesMoney() ? `<div class="kpis k3">
         ${window.SEERA.kpi(tr('p_this_month'), money(monthRev), null, null, 'cash')}
         ${window.SEERA.kpi(tr('p_debt_total'), `<span class="num neg">${money(E.debtTotal())}</span>`, `${E.plural('debtor', debtors.length)}`, 'flat', 'wallet')}
         ${window.SEERA.kpi(tr('p_paid_total'), money(d.payments.filter((p) => !p.void).reduce((s, p) => s + p.amount, 0)), `${E.plural('payment', d.payments.filter((p) => !p.void).length)}`, 'flat', 'receipt')}
-      </div>
+      </div>` : `<div class="kpis k2">
+        ${window.SEERA.kpi(tr('nav_payments'), `<span class="num">${rows.length}</span>`, E.plural('payment', rows.length), 'flat', 'receipt')}
+        ${window.SEERA.kpi(tr('p_debt_total'), `<span class="num">${debtors.length}</span>`, E.plural('debtor', debtors.length), 'flat', 'wallet')}
+      </div>`}
       <div class="card">
         <div class="toolbar">
           <div class="segmented">${[['all', tr('p_title')], ['debt', tr('p_debt')]].map(([k, v]) => `<button data-paytab="${k}" class="${tab === k ? 'on' : ''}">${esc(v)}</button>`).join('')}</div>
@@ -449,8 +452,8 @@
             <td>${m ? window.SEERA.person(m.name, m.code, m.photo) : '—'}</td>
             <td class="cell-muted">${esc(p.kind || '')}</td>
             <td><span class="pill neutral">${esc(E.methodName(E.methodKeyOf(p)))}</span></td>
-            <td class="num cell-muted">${rest ? esc(tr('p_expected')) + ' ' + money(p.expected) : ''}</td>
-            <td class="cell-strong num">${money(p.amount)}${rest ? `<div class="cell-muted neg">${esc(tr('p_remaining'))} ${money(rest)}</div>` : ''}</td>
+            <td class="num cell-muted">${E.AUTH.seesMoney() && rest ? esc(tr('p_expected')) + ' ' + money(p.expected) : ''}</td>
+            <td class="cell-strong num">${E.AUTH.seesMoney() ? money(p.amount) + (rest ? `<div class="cell-muted neg">${esc(tr('p_remaining'))} ${money(rest)}</div>` : '') : '—'}</td>
             <td><div class="row-actions"><button class="btn ghost sm mini" data-print="${p.id}" title="${esc(tr('print'))}">${I.print}</button>
               <button class="btn ghost sm mini quiet" data-void="${p.id}" title="${esc(tr('p_void'))}">${I.x}</button></div></td></tr>`; }).join('')}
           </tbody></table></div>` : window.SEERA.emptyBox(tr('p_none'), tr('p_none_sub'), 'cash'))}
