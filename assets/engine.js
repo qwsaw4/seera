@@ -535,6 +535,9 @@
     fresh.users = (db.users || []).slice();
     db = fresh;
     save();
+    /* the banner goes with the sample: leaving it on screen after the first real sale would tell the
+       owner he is still looking at someone else's numbers */
+    try { const b = document.getElementById('sampleBanner'); if (b) b.remove(); } catch (e) {}
     log('sample-cleared', 'started with real data');
     return true;
   }
