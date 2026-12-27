@@ -58,6 +58,7 @@
         { id: 'items', label: 'nav_items', icon: 'box' },
         { id: 'invoices', label: 'nav_invoices', icon: 'receipt' }] },
       { group: 'nav_group_money', items: [
+        { id: 'shift', label: 'nav_shift', icon: 'wallet' },
         { id: 'expenses', label: 'nav_expenses', icon: 'wallet' }] },
       { group: 'nav_group_setup', items: [
         { id: 'reports', label: 'nav_reports', icon: 'chart' },
