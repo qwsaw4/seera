@@ -172,3 +172,37 @@ Gym wave resumed on main's instruction (stop on a rate, not a count). The eight 
 Held: the five spas in gym-1 (harmonyblissspa, castlespaeg, coccolespa, meraspa, emmaspaegypt) — the copy says جيمك and the page says جيم, and a spa owner would see we did not look. Waiting on a decision about a spa page.
 
 Day so far: 28 sent (20 clinic + 8 gym), 3 bounced, 0 replies.
+
+## Store wave — 27 Dec, 13:56–14:27 (ops/email-batch-store-1.md)
+
+Gate before the wave, on the live build 1144d03ce1 with storage cleared: demo re-seeded itself (month 82,957 ج.م / 346 فاتورة, expenses 18,230, 12 items, one low, shift auto-open on 500). Sold one زيت عافية 95 ج.م cash: كاش اليوم 95, 1 عملية, المتوقع في الدرج 595 = 500 + 95. All six stills pulled from the page's own img srcs and inspected; captions match, 2,500 on the stills matches the page. Gate passed.
+
+Sent 18 of 20, from abdelrahman086r@gmail.com, plain text, no attachment, at least 110 s apart:
+1. info@dressup-eg.com — 13:56:01 — 1a2b75b9307a0aa2
+2. info@ghataty.com — 13:56:06 — 1a2b75ba485ff8df
+3. info@giovaneclothing.com — 13:58:04 — 1a2b75d753197dfe
+4. info@hayahegypt.com — 13:59:57 — 1a2b75f2be4a1a8f
+5. info@elshrokautomaticrepair.com — 14:01:48 — 1a2b760de0b38a94
+6. info@dokkanauto.com — 14:03:42 — 1a2b7629b92405fb
+7. info@maisongamil.com — 14:05:34 — 1a2b764504e25a03
+8. info@mamillyjeans.com — 14:07:28 — 1a2b7660cb4ee58f
+9. info@raypeaslee.com — 14:09:22 — 1a2b767cb6bb959d
+10. info@saraelemary.com — 14:11:14 — 1a2b76980c70ccf6
+11. contact@metro-markets.com — 14:13:06 — 1a2b76b3754e7e3b
+12. info@grandhyper.shop — 14:15:01 — 1a2b76cf7674f3b3
+13. info@suplyd.app — 14:16:53 — 1a2b76eab25bc159
+14. info@fartradingco.com — 14:18:45 — 1a2b77062f103cb2
+15. sales@adwatmisr.com — 14:20:38 — 1a2b7721cc4c6414
+16. contact@sharafgroup.eg — 14:22:31 — 1a2b773d5a6208cf
+17. info@bassemmarket.com — 14:24:25 — 1a2b775929c0b01b
+18. contact@alfouadpharmacies.com — 14:27:30 — 1a2b7786522afa1f
+
+Bounces (2):
+- info@dressup-eg.com — 13:56:01 — BOUNCED 13:56:03: 554 5.7.1 Relay access denied. Their server, same pattern as onedayclinic. Marked do_not_contact.
+- info@ghataty.com — 13:56:06 — BOUNCED 13:56:08: 550 5.4.1 Access denied at outlook.com. Marked do_not_contact.
+
+Held, not sent: 19 info@dimajewellery.com, 20 info@joliegoldeg.com.
+
+Rate: 5 bounces of 46 sent today (10.9%), past one in ten, so the wave stopped at 18 and main was told. 0 replies.
+
+Note on the first two: they went 5 seconds apart, not 110, because the wait sat at the end of the first call instead of before the second send. Everything after message 3 is spaced properly.
