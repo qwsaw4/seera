@@ -6,6 +6,7 @@
   const E = window.SeeraEngine;
   const { esc, toast } = E;
   const T = (k) => E.tr(k);   /* every string here is a catalogue key, in all five locales */
+  const ENTK = () => (E.VERT === 'clinic' ? 'patient' : 'member');
 
   /* ---------------- text helpers ---------------- */
   const digits = (v) => String(v == null ? '' : v).replace(/[^\d]/g, '');
@@ -236,7 +237,7 @@
     const dataRows = state.rows.slice(state.headerRow + 1);
     const plan = analyse(dataRows, name, phone);
     const opts = (sel) => header.map((c, i) => `<option value="${i}" ${i === sel ? 'selected' : ''}>${esc(clean(c) || ('#' + (i + 1)))}</option>`).join('');
-    const sample = dataRows.slice(0, 4).map((r) => `<tr><td>${esc(clean(r[name]))}</td><td class="num">${esc(clean(r[phone]))}</td></tr>`).join('');
+    const sample = dataRows.slice(0, 4).map((r) => `<tr><td>${esc(clean(r[name]))}</td><td class="num">${esc(E.phoneLtr(clean(r[phone])))}</td></tr>`).join('');
     body.innerHTML = `
       <div class="grid-form" style="margin-top:10px">
         <div class="field"><label>${esc(T('imp_name_col'))}</label>
@@ -247,7 +248,7 @@
       <div class="alert ${phone < 0 || name < 0 ? 'bad' : ''}" style="margin:10px 0">${esc(
         phone < 0 || name < 0
           ? T('imp_need_cols')
-          : T('imp_read').replace('{rows}', plan.rows).replace('{add}', plan.add).replace('{dupe}', plan.dupe).replace('{bad}', plan.bad))}</div>
+          : T('imp_read').replace('{rows}', plan.rows).replace('{add}', plan.add).replace('{dupe}', plan.dupe).replace('{bad}', plan.bad).replace('{who}', E.plural(ENTK, plan.add)))}</div>
       <div class="table-wrap"><table><thead><tr><th>${esc(T('name'))}</th><th>${esc(T('phone'))}</th></tr></thead><tbody>${sample}</tbody></table></div>
       <div class="hint" style="margin-top:8px">${esc(T('imp_first4'))}</div>`;
     const sn = document.querySelector('#impName'), sp = document.querySelector('#impPhone');

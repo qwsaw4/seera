@@ -323,7 +323,7 @@
       <div class="modal-body">
         <div class="idcard" id="idcard">
           <div class="idc-top"><div class="idc-logo">${esc((d.settings.name || 'S').trim()[0])}</div>
-            <div><div class="idc-biz">${esc(d.settings.name)}</div><div class="idc-sub">${esc(d.settings.phone || '')}</div></div></div>
+            <div><div class="idc-biz">${esc(d.settings.name)}</div><div class="idc-sub">${esc(E.phoneLtr(d.settings.phone || ''))}</div></div></div>
           <div class="idc-mid">
             <div class="idc-photo">${m.photo ? `<img src="${m.photo}" alt="">` : esc(initials(m.name))}</div>
             <div class="idc-info"><div class="idc-name">${esc(m.name)}</div>
@@ -372,7 +372,7 @@
           }).join('') : window.SEERA.emptyBox(tr('a_none_today'), tr('a_none_today_sub'), 'check')}</div></div>
       </div>
       ${window.SEERA.card(tr('a_missed'), tr('a_missed_sub'), missed.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('name'))}</th><th>${esc(tr('phone'))}</th><th>${esc(tr('e_col_end'))}</th><th>${esc(tr('status'))}</th><th></th></tr></thead><tbody>
-        ${missed.slice(0, 12).map((m) => `<tr><td>${window.SEERA.person(m.name, m.code, m.photo)}</td><td class="num cell-muted">${esc(m.phone)}</td>
+        ${missed.slice(0, 12).map((m) => `<tr><td>${window.SEERA.person(m.name, m.code, m.photo)}</td><td class="num cell-muted">${esc(E.phoneLtr(m.phone))}</td>
           <td class="num">${esc(dt(m.end))}</td><td>${window.SEERA.pill(E.statusOf(m))}</td>
           <td><div class="row-actions"><button class="btn sm mini" data-checkin="${m.id}">${esc(tr('a_checkin'))}</button></div></td></tr>`).join('')}
         </tbody></table></div>` : window.SEERA.emptyBox(tr('all_good'), '', 'check'))}`;
@@ -455,7 +455,7 @@
             const open = d.payments.filter((p) => p.memberId === m.id && !p.void && (p.expected || 0) > p.amount);
             const billed = open.reduce((s, p) => s + (p.expected || 0), 0) || due;
             const paidOpen = open.reduce((s, p) => s + p.amount, 0);
-            return `<tr><td>${window.SEERA.person(m.name, m.code, m.photo)}</td><td class="num cell-muted">${esc(m.phone)}</td>
+            return `<tr><td>${window.SEERA.person(m.name, m.code, m.photo)}</td><td class="num cell-muted">${esc(E.phoneLtr(m.phone))}</td>
             <td class="num">${money(billed)}</td>
             <td class="num">${money(paidOpen)}</td><td class="cell-strong num neg">${money(due)}</td>
             <td><div class="row-actions"><button class="btn sm mini" data-collect="${m.id}">${esc(tr('p_collect'))}</button></div></td></tr>`; }).join('')}
@@ -587,7 +587,7 @@
     openModal(`
       ${mHead(tr('p_receipt'))}
       <div class="modal-body"><div class="receipt" id="receipt">
-        <div class="rc-head"><div><div class="rc-biz">${esc(d.settings.name)}</div><div class="muted">${esc(d.settings.address || '')} · ${esc(d.settings.phone || '')}</div>${d.settings.taxNo ? `<div class="muted rc-tax">${esc(tr('s_tax_no'))}: ${esc(d.settings.taxNo)}</div>` : ''}</div>
+        <div class="rc-head"><div><div class="rc-biz">${esc(d.settings.name)}</div><div class="muted">${esc(d.settings.address || '')} · ${esc(E.phoneLtr(d.settings.phone || ''))}</div>${d.settings.taxNo ? `<div class="muted rc-tax">${esc(tr('s_tax_no'))}: ${esc(d.settings.taxNo)}</div>` : ''}</div>
           <div class="rc-no num">${esc(tr('p_no'))} ${esc(p.id)}</div></div>
         <hr/>
         <div class="row"><span>${esc(tr('date'))}</span><span class="num">${esc(dtFull(p.date))}</span></div>

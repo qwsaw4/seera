@@ -126,6 +126,9 @@
   const monthStart = (d) => new Date(d.getFullYear(), d.getMonth(), 1);
   const monthEnd = (d) => new Date(d.getFullYear(), d.getMonth() + 1, 0);
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  /* a phone number, an id, a code: left-to-right by nature. Inside an Arabic line the digits get
+     regrouped right-to-left, so every one of them is wrapped in an isolate and renders as typed. */
+  const phoneLtr = (v) => '\u2066' + String(v == null ? '' : v) + '\u2069';
   const initials = (name) => String(name || '?').trim().split(/\s+/).slice(0, 2).map((w) => w[0]).join('');
   const clamp = (n, a, b) => Math.max(a, Math.min(b, n));
   const nf = new Intl.NumberFormat('en-US');
@@ -1165,7 +1168,7 @@
   window.SeeraEngine = {
     emptyDb, safeSeed,
     $, $$, uid, today, addDays, addMonths, planEnd, planDays, planLabel, dayDiff, iso, monthStart, monthEnd, num, money, pct, dt, dtFull, wd, wdLong, mon, hm, WEEK,
-    esc, initials, clamp, I, toast, tr, plural, IS_AR, T, LANG, VERT, pd, norm,
+    esc, initials, phoneLtr, clamp, I, toast, tr, plural, IS_AR, T, LANG, VERT, pd, norm,
     bars, line, heatmap, donut, download, csv, niceMax,
     get db() { return db; }, set db(v) { db = v; }, save: (s, opts) => save(s, opts), seed, migrate, log, can, ROLE,
     planOf, statusOf, STATUS, statusText, paidOf, dueOf, debtors, debtTotal, overdueTotal, unpaidUpcoming, priceFor, agingOf, atRisk,

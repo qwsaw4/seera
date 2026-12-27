@@ -268,7 +268,7 @@
     </div>`;
   const emptyBox = (title, sub, icon) => `<div class="empty"><div class="ico">${I[icon || 'empty']}</div><h4>${esc(title)}</h4><p>${esc(sub || '')}</p></div>`;
   const pill = (k) => `<span class="pill ${E.STATUS[k].cls}"><i></i>${esc(E.statusText(k))}</span>`;
-  const person = (name, sub, photo) => `<div class="person"><div class="avatar">${photo ? `<img src="${photo}" alt="">` : esc(initials(name))}</div><div style="min-width:0"><div class="cell-strong">${esc(name)}</div>${sub ? `<div class="cell-muted num">${esc(sub)}</div>` : ''}</div></div>`;
+  const person = (name, sub, photo) => `<div class="person"><div class="avatar">${photo ? `<img src="${photo}" alt="">` : esc(initials(name))}</div><div style="min-width:0"><div class="cell-strong">${esc(name)}</div>${sub ? `<div class="cell-muted num">${esc(E.phoneLtr(sub))}</div>` : ''}</div></div>`;
   const money0 = (v) => `<span class="num">${money(v)}</span>`;
   function lowStock() { return (db().items || []).filter((i) => i.stock <= (i.low || 0)); }
   function items() { return db().items || []; }

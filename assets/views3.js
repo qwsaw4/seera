@@ -194,7 +194,7 @@
     M.openModal(`
       ${M.mHead(tr('i_invoice'))}
       <div class="modal-body"><div class="receipt" id="receipt">
-        <div class="rc-head"><div><div class="rc-biz">${esc(d.settings.name)}</div><div class="muted">${esc(d.settings.address || '')} · ${esc(d.settings.phone || '')}</div>${d.settings.taxNo ? `<div class="muted rc-tax">${esc(tr('s_tax_no'))}: ${esc(d.settings.taxNo)}</div>` : ''}</div>
+        <div class="rc-head"><div><div class="rc-biz">${esc(d.settings.name)}</div><div class="muted">${esc(d.settings.address || '')} · ${esc(E.phoneLtr(d.settings.phone || ''))}</div>${d.settings.taxNo ? `<div class="muted rc-tax">${esc(tr('s_tax_no'))}: ${esc(d.settings.taxNo)}</div>` : ''}</div>
           <div class="rc-no num">${esc(i.no)}</div></div>
         <hr/><div class="row"><span>${esc(tr('date'))}</span><span class="num">${esc(dtFull(i.date))}</span></div>
         ${i.customer ? `<div class="row"><span>${esc(tr('i_customer'))}</span><span>${esc(i.customer)}</span></div>` : ''}

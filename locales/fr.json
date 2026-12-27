@@ -724,7 +724,7 @@
  "imp_pick": "— choisir —",
  "imp_none": "— aucun —",
  "imp_need_cols": "Choisissez la colonne du nom et celle du téléphone avant d'importer. Rien n'est écrit avant.",
- "imp_read": "Lu {rows} lignes. J'ajoute {add}, {dupe} déjà présents par téléphone, {bad} sans nom ou sans numéro valide — ignorés.",
+ "imp_read": "Lu {rows} lignes. J'ajoute {who}, {dupe} déjà présent, {bad} ignorés.",
  "imp_first4": "Les 4 premières lignes seulement. L'import prend toutes les lignes.",
  "imp_import_btn": "Importer",
  "imp_reading": "Lecture du fichier…",

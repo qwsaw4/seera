@@ -724,7 +724,7 @@
  "imp_pick": "— pick —",
  "imp_none": "— none —",
  "imp_need_cols": "Pick both a name column and a phone column first. Nothing is written until both are chosen.",
- "imp_read": "Read {rows} rows. Will add {add}, {dupe} already there by phone, {bad} with no name or no usable number - skipped.",
+ "imp_read": "Read {rows} rows. Adding {who}, {dupe} already there, {bad} skipped.",
  "imp_first4": "First 4 rows shown. The import takes every row.",
  "imp_import_btn": "Import",
  "imp_reading": "Reading the file…",
