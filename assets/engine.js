@@ -383,6 +383,18 @@
         }
       }
     }
+    /* three debtors, three scales: a treatment plan in the thousands, one in the low thousands,
+       one in the hundreds - a real ledger is spread like this, and three five-figure totals that
+       differ by a few hundred read as generated data, not as a clinic */
+    if (VERT === 'clinic' && members.length) {
+      const episodes = [[25000, 120, 'تقويم أسنان'], [3400, 340, 'علاج جذور'], [1300, 1150, 'تركيبات']];
+      episodes.forEach(([total, rest, kind], n) => {
+        const m = members[(n * 7 + 3) % members.length];
+        payments.filter((p) => p.memberId === m.id).forEach((p) => { p.expected = p.amount; });
+        payments.push({ id: 'pdx' + n, memberId: m.id, amount: total - rest, expected: total,
+          method: S.methods[n % 3], date: iso(addDays(t, -(5 + n * 6))), kind });
+      });
+    }
     /* ---- gym: the till over the last four months. A neighbourhood gym renews a few members a day
        and sells a new subscription most days, so the current month reads like a business that
        works - and every row is a real payment the reports, the shift and the debts count ---- */
