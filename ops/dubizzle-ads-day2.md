@@ -128,7 +128,13 @@ Not edited into the live ad tonight (owner's rule: no live-ad edits without his 
 
 What changed and why: the old text mentioned the sizes and the delivery in passing, and the captions were implied by «أنا أكتب الكلام العربي». Each of the four things the owner asked for now has its own line, in his order: sizes, captions, revisions, delivery. No number was invented — «تعديلات مجانية» is the promise already on the ad, so no count is stated. The phone line came out because Dubizzle strips it and swaps in its own button; the signature stays.
 
-## Tuesday 17:30 ad — copy rewritten 28 Dec 01:40, logo-led
+## Tuesday 17:30 ad — SETTLED 28 Dec 01:41: it is the profile at 690
+The owner settled both open points after reading the copy below.
+1. Tuesday is the profile's slot: eight pages, four days, 690 in the price field. It is not a logo ad and does not lead with 900. The logo-led copy below is kept as a note only - it must not be posted as Tuesday's ad.
+2. The logo ad's 1600 stays exactly as it is. «محتاج هوية كاملة؟ لوجو + ألوان + خط + كارت شخصي + صورة بروفايل = 1600 جنيه» is already the upsell step, sitting under a 900 logo and read by somebody who is already reading. The +700 arithmetic is what that same step costs when it is offered as a step rather than as a headline. Nothing to edit.
+3. No further edits to any live ad tonight. The seven edits at 01:32-01:34 were the last, and they cost seven review windows - that is recorded in ops/dubizzle-urls.md as the price of an edit, not as a site fault.
+
+## (note, not for Tuesday) Logo-led copy written 28 Dec 01:40
 Owner's instruction: lead with the logo at 900, never with an identity price. The full identity is a +700 step offered after the logo is delivered, to somebody who has already seen the work.
 Title (Western digits, 70-character field): تصميم لوجو وهوية بصرية لمشروعك — 3 مقترحات في 48 ساعة
 Copy:
@@ -142,4 +148,4 @@ Copy:
 ابعتلي اسم مشروعك ونشاطك، وأنا أعملك أول مقترح مجاني قبل أي دفع. مش عاجبك؟ مفيش حاجة عليك.
 سيرة
 
-Open question for the owner, and it decides the price field: does this ad carry 900 in the price field (logo-led, identity as the +700 step) or 690 (the بروفايل شركة ad as planned)? The copy above is written for 900. If the profile ad is still going at 690 on Tuesday, this copy is a different ad and needs its own slot.
+Answered by the owner at 01:41: Tuesday carries 690 and this copy is not Tuesday's. Kept only because a logo-led ad may be wanted later; it would need its own slot and its own price field if so.
