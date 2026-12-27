@@ -212,3 +212,8 @@ Third bounce, at 14:35, after I had already stopped: contact@alfouadpharmacies.c
 Two of the three store bounces are Microsoft tenants refusing with "Recipient address rejected: Access denied", from two different tenants (eurprd04 and eurprd03). That is either two recipients whose tenant blocks outside mail, or Exchange filtering the sender. I cannot tell which from here without a test send I do not have permission for, and I am not going to guess it into the log as list quality.
 
 One delay, at 18:19: info@raypeaslee.com (store message 9) - "the recipient server did not accept our requests to connect ... raypeaslee.com 141.95.157.4: timed out". Gmail keeps retrying for 67 hours, so that one is neither delivered nor bounced yet. Real state of the store wave tonight: 18 sent, 3 bounced, 1 still retrying, 14 delivered. Day: 46 sent, 6 bounced, 1 retrying, 39 delivered or pending.
+
+## Bounces logged 28 Dec 00:05 (channel is PAUSED — nothing sent, nothing to answer)
+Delivery failures seen in the inbox for the paused email wave, failed recipients as reported by the mailer-daemon:
+info@raypeaslee.com · contact@alfouadpharmacies.com · info@ghataty.com · info@dressup-eg.com · info@diamondaesthetics.com.eg · info@ignitegypt.com · info@onedayclinic.net · hello@aljawharadental.com
+No human reply in the inbox in the last two days — only these bounces plus LinkedIn and freelancer.com notifications.
