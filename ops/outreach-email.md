@@ -151,3 +151,7 @@ The wave stopped at ten of twenty, per the standing rule: one bounce means stop 
 20. info@firstdentalcenters.com — 09:24:33
 
 Twenty out. Two bounces: aljawharadental (mailbox does not exist) and onedayclinic (relay denied). Eighteen delivered. Zero replies, zero Gmail warnings.
+
+## Deploy list for when the host resets
+
+- Gym page, attendance card: the heading "حضور النهاردة" and its line describe a list of who came in, but the screenshot under it is the "الدخول مرفوض" modal (a member turned away because his subscription lapsed). Keep the picture, change the words: heading "الاشتراك اللي خلص بيمنعه عند الباب", line about the refusal and the renewal recorded in the same second. Rule from main: a caption describes the screen under it; when they disagree the caption changes, the picture is evidence.
