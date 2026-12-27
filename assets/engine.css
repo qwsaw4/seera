@@ -728,14 +728,20 @@ html[data-kind="clinic"] .kpi{border-color:var(--border);box-shadow:none}
      and its price follow, the end date and the balance share a line, and every action is on the
      card where a thumb can reach it. The table kept 777px of columns in a 334px card. */
   .table-wrap.memberstack thead{display:none}
-  .table-wrap.memberstack tbody tr{display:grid;grid-template-columns:1fr auto;gap:4px 10px;padding:12px 2px;border-bottom:1px solid var(--border)}
+  .table-wrap.memberstack tbody tr{display:grid;grid-template-columns:1fr auto;gap:4px 10px;padding:14px 2px;border-bottom:1px solid var(--border);align-items:start}
   .table-wrap.memberstack tbody td{border:0;padding:0;min-width:0}
-  .table-wrap.memberstack tbody td:nth-child(1){order:1;grid-column:1 / -1}
-  .table-wrap.memberstack tbody td:nth-child(5){order:2;grid-column:1 / -1;margin-top:2px}
-  .table-wrap.memberstack tbody td:nth-child(3){order:3}
-  .table-wrap.memberstack tbody td:nth-child(6){order:4;text-align:end;align-self:center}
-  .table-wrap.memberstack tbody td:nth-child(4){order:5;font-size:11.5px;color:var(--muted)}
-  .table-wrap.memberstack tbody td:nth-child(2){order:6;text-align:end;font-size:11px;color:var(--muted);align-self:center}
+  .table-wrap.memberstack tbody td:nth-child(1){order:1;grid-column:1;align-self:center}
+  .table-wrap.memberstack tbody td:nth-child(5){order:2;grid-column:2;justify-self:end;align-self:center}
+  .table-wrap.memberstack tbody td:nth-child(4){order:3;grid-column:1 / -1;font-size:12.5px;color:var(--muted);margin-top:2px}
+  .table-wrap.memberstack tbody td:nth-child(3){order:4;grid-column:1 / -1;font-size:13px}
+  .table-wrap.memberstack tbody td:nth-child(6){order:5;grid-column:1 / -1;text-align:start;font-size:13px}
+  .table-wrap.memberstack tbody td:nth-child(6):empty{display:none}
+  /* the card serial is small print: it stays on the desk, not on the phone card */
+  .table-wrap.memberstack tbody td:nth-child(2){display:none}
+  /* every number on the card says what it is - "باقي 0" next to a price read as money owed
+     when it meant days, which is a wrong number, not a cramped layout */
+  .mlbl{display:none}
+  .table-wrap.memberstack .mlbl{display:inline;color:var(--muted);font-weight:600;margin-inline-end:5px}
   /* appointments: a card per visit on a phone - six columns in 360 cut the patient and the action */
   .table-wrap.apstack{overflow:visible}
   .table-wrap.apstack thead{display:none}
