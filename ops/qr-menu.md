@@ -18,8 +18,19 @@ This is the thing behind that sentence.
   downscale, a blurred 7°-rotated copy, and the code as it sits inside the card all return the
   same string, and that string curled 200. `qr.jpg` is the same code as JPEG for Dubizzle,
   which refuses PNG uploads.
-- Card: `menu/mazaj/card.png` / `card.jpg`, 1200x1200, «امسح وشوف المنيو» — the ad image.
-  Its QR also decodes to the same URL.
+- Card: `menu/mazaj/card.png` / `card.jpg` (1200x1200), `card.pdf` (100x100mm, vector) and
+  `card.svg` (vector source), all «امسح وشوف المنيو». Drawn in the identity palette the owner
+  named on 27 Dec 21:43: ink #1C1A17, gold #E9A13B, cream #F3EADC. The QR is `qr.svg`, a vector
+  path, so the code stays crisp at sticker size. Verified by decoding the QR back out of the
+  1200 PNG, the 1200 JPEG, a 300dpi raster of the PDF and a render of the SVG - all four return
+  the live menu URL.
+  Palette note: sampling the eight pages of `06-mazag-profile-sample` finds terracotta #be552e
+  (32k px) and cream #f5ecde, and almost no gold (21 px across all pages). The card follows the
+  owner's named palette; the menu page still carries the PDF's terracotta until he decides.
+- Header at narrow widths: below 382px the Latin subline drops and the pill stays one line;
+  measured clearance to the edge is 16px at 320, 360 and 390, and document scrollWidth equals the
+  viewport at all three (it was 370 into 320 before). The tab strip fades its end edge so the
+  fourth tab is visibly not the last thing on the line.
 - Hosts: `menu` added to `tools/pages-build.js` PARTS (GitHub Pages) and to `tools/deploy.sh`
   SITE_PARTS (Vercel, rides the next deploy). The QR encodes the github.io URL because that host
   publishes on push and is not subject to the Vercel daily deploy cap; a QR must never point at
