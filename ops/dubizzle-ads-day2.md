@@ -149,3 +149,15 @@ Copy:
 سيرة
 
 Answered by the owner at 01:41: Tuesday carries 690 and this copy is not Tuesday's. Kept only because a logo-led ad may be wanted later; it would need its own slot and its own price field if so.
+
+## Posts ad, morning window plan (28 Dec 01:44) — not applied
+Owner's plan for the next edit window on 209859993. Do it in ONE pass, then check the public page once after, not during.
+Gallery order to end with:
+1. /downloads/cover-posts-600-grid-cb2fab26.jpg — new grid cover, 1200x1200, 133,947 bytes. In hand, verified. Four post designs on the walnut ground instead of the phone mockup.
+2. Mazag square 1080x1080 — already live (id 195385689), stays.
+3. KHEET square 1080x1080 — replaces the 4:5 one (id 195385690, 1080x1350). File not in hand yet.
+4. Bayad story 1080x1920 — new. File not in hand yet.
+Nothing starts until the owner attaches the KHEET square and the bayad story; a path named in a message is not a file on disk, which is exactly what happened to the QR card at 01:24 and to this grid cover at 01:44.
+Description edit goes in the same pass, and «مقاس مربع + ستوري» stays as written.
+Aspect ratios measured on the live samples (owner's question, 01:44): Mazag 1080x1080 = 1:1; KHEET 1080x1350 = 4:5. The 4:5 one is the sample that contradicted the spec line; it comes off.
+Row check of the grid cover at 120 and 240 with the other six live covers (row-live-120-v2.png, row-live-240-v2.png): it holds. Four tiles give it more weight than the single phone did, and it reads as social posts rather than as a second menu or card ad.
