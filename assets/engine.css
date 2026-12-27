@@ -459,7 +459,7 @@ textarea{width:100%;padding:10px 12px;border:1px solid var(--border);border-radi
 .segmented{flex-wrap:wrap;max-width:100%}
 .toolbar{flex-wrap:wrap;row-gap:10px}
 @media (max-width:600px){
-  .segmented{overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}
+  .segmented{overflow:visible;flex-wrap:wrap;padding-bottom:4px}
   .segmented button{flex:0 0 auto}
   .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
   .content{padding-inline:12px}
@@ -663,4 +663,9 @@ html[data-kind="clinic"] .kpi{border-color:var(--border);box-shadow:none}
   .table-wrap.stack tbody td[data-l]::before{content:attr(data-l) " · ";color:var(--muted);font-size:11px;font-weight:700}
   .table-wrap.stack tbody td:nth-child(3):empty,.table-wrap.stack tbody td:nth-child(3)[data-l]::before{content:attr(data-l) " · "}
   .table-wrap.stack tbody td:nth-child(3):empty{display:none}
+}
+@media (max-width:600px){
+  /* the amount is why this table exists: on a phone the notes column folds away, never the money */
+  .table-wrap.fit thead th:nth-child(3),.table-wrap.fit tbody td:nth-child(3){display:none}
+  .table-wrap.fit tbody td,.table-wrap.fit thead th{padding:8px 4px}
 }

@@ -85,5 +85,22 @@
   "doctor",
   "treatment"
  ],
- "_banned_rendered_note": "Words from another trade. The shared catalogue still carries the key, so these are checked on rendered screens only, never in the catalogue."
+ "_banned_rendered_note": "Words from another trade. The shared catalogue still carries the key, so these are checked on rendered screens only, never in the catalogue.",
+ "overrides": {
+  "ar-eg": {
+   "m_cash": "كاش",
+   "m_wallet": "فودافون كاش",
+   "m_instapay": "انستاباي"
+  },
+  "ar-iq": {
+   "m_cash": "كاش",
+   "m_wallet": "فودافون كاش",
+   "m_instapay": "انستاباي"
+  },
+  "ar": {
+   "m_cash": "كاش",
+   "m_wallet": "فودافون كاش",
+   "m_instapay": "انستاباي"
+  }
+ }
 }
