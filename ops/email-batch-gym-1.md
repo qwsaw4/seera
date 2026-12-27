@@ -1,3 +1,5 @@
+> **Record, not a template.** The signature in these messages is what actually went out on 27 Dec: "عبدالرحمن — سيرة، خدمات برمجة ومواقع." That name was wrong — the sender's name is Abdullah, and nobody ever agreed to sell under another one. From 28 Dec every message signs as "سيرة — خدمات برمجة ومواقع" and no personal name. Do not reuse these bodies as they are.
+
 # gym batch — copy from the buyer page /buy/gym/
 
 The link is a placeholder on purpose: no message goes out until the page is live with the corrected sentence and I have clicked it.

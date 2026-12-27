@@ -32,7 +32,7 @@ Then stop. No discount, no instalments, no "هشوفلك". If he still says the 
 
 ## E. "مين انتو؟" / "بتشتغلوا فين؟"
 
-> أنا عبدالرحمن، سيرة — بنعمل برمجة ومواقع. البرنامج ده معمول للعيادات في مصر، والسعر مكتوب على الصفحة من غير ما تسأل.
+> أنا من سيرة — بنعمل برمجة ومواقع. البرنامج ده معمول للعيادات في مصر، والسعر مكتوب على الصفحة من غير ما تسأل.
 > تحب أوريك الشاشات على تليفونك في مكالمة ١٠ دقايق؟
 
 ## F. Product questions — the true answers
@@ -95,3 +95,20 @@ Those 49 messages went out before the copy was corrected. One of them (B3yond, O
 > قبل أي حاجة: في رسالتي القديمة كتبت إن البرنامج شغال من غير نت. التصحيح: محتاج نت أول مرة بس عشان تفتحه وتثبته، وبعد كده بيفتح من غير نت وبياناتك على جهازك مش على سيرفر حد تاني.
 
 Then answer his actual question from A–G. Never email that list again.
+
+## J. He asks for عبدالرحمن, or asks who he is dealing with
+
+The 46 messages sent on 27 Dec were signed "عبدالرحمن — سيرة". That name was wrong. The person is Abdullah Mohamed, and the business is سيرة. Do not invent Abdelrahman, do not say "he is out", do not pass the question on. One sentence, no drama, then answer what he actually asked:
+
+> أيوه، أنا اللي كتبتلك. الاسم في التوقيع كان غلط — أنا عبدالله، والشركة سيرة. آسف على اللبس، وأي حاجة تحتاجها أنا اللي هرد عليها.
+
+If he asks who he is contracting with, or what name goes on the invoice:
+
+> سيرة — خدمات برمجة ومواقع، والفاتورة باسم سيرة. الرقم اللي بتكلمني عليه 01030162567، والإيميل ده بتاعي.
+
+From 28 Dec every outgoing message signs as:
+
+سيرة — خدمات برمجة ومواقع
+على الواتساب أو بالتليفون: 01030162567 — abdelrahman086r@gmail.com
+
+No personal name in the signature. The brand, his phone, his inbox — nothing invented.
