@@ -17,7 +17,19 @@ Opens with the words a buyer types, page count in the first line, delivery in da
 - State the fixed page count and the delivery time in days.
 - After-payment line, free-first-direction line, mockup disclaimer.
 - Do NOT build the ad around the free first direction: a competitor on this shelf already sends page one before payment, so it is a courtesy, not a differentiator. The differentiator is showing the finished pages.
-- Price: under the 2,500 top of the shelf without being the cheapest. Main decides the number; do not invent one.
+- Price: 690 جنيه, set by main. The best-built competitor charges 700 for six to eight pages; at 690 we are the same money with a fixed eight pages, a spread the buyer sees before messaging anyone, and a delivery time nobody else states. Not a discount play — the floor on that shelf is 120 and going near it tells a buyer we are the 120 option.
+- No invented urgency, no "first three customers" price. If the price is fair, saying so beats pretending it is temporary.
+
+## What the 690 includes (as a list in the ad)
+- ثمانية صفحات
+- ملف PDF جاهز للإرسال والطباعة
+- مراجعة تعديلات واحدة
+- التسليم في ٤ أيام من استلام المادة
+
+## What it does not include (state it)
+- تصوير
+- طباعة
+- موقع إلكتروني
 
 ## Shelf context
 2,500 competitor: a studio with its own domain and twenty live ads. 1,500 competitor: tighter spec than most studios. Both run one image. Only one of eleven states a page count.
