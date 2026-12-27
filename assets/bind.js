@@ -124,7 +124,9 @@
     ['data-savecur', () => {
       const st = db().settings, el = $('#cur-sym');
       const sym = (el && el.value.trim()) || E.CUR;
-      st.cur = Object.assign({}, st.cur, { symbol: sym });
+      /* the symbol belongs to the market it was typed in: change country and the new market's
+         currency takes over, because a pound sign on riyal amounts is worse than a default */
+      st.cur = Object.assign({}, st.cur, { symbol: sym, country: E.COUNTRY });
       E.save(); toast(tr('s_saved')); window.SEERA.go('settings');
     }],
     ['data-plan-add', () => {

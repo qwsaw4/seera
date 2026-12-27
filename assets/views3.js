@@ -271,7 +271,7 @@
       `)}
       ${window.SEERA.card(tr('s_currency'), tr('s_currency_hint'), `
         <div class="grid-form" style="grid-template-columns:repeat(3,minmax(0,1fr))">
-          <div class="field"><label>${esc(tr('s_cur_symbol'))}</label><input id="cur-sym" value="${esc((s.cur && s.cur.symbol) || E.CUR)}" style="max-width:160px" /></div>
+          <div class="field"><label>${esc(tr('s_cur_symbol'))}</label><input id="cur-sym" value="${esc(E.curCfg().symbol)}" style="max-width:160px" /></div>
           <div class="field"><label>${esc(tr('s_cur_side'))}</label><div class="segmented" id="cur-side">
             <button type="button" data-cur-side="after" class="${((s.cur && s.cur.before) ? false : true) ? 'on' : ''}">${esc(tr('s_cur_after'))}</button>
             <button type="button" data-cur-side="before" class="${(s.cur && s.cur.before) ? 'on' : ''}">${esc(tr('s_cur_before'))}</button>

@@ -143,9 +143,14 @@
       dec: (MARKET.decimals != null) ? Number(MARKET.decimals) : ((c.dec != null) ? Number(c.dec) : 0)
     };
   }
-  const money = (n) => (window.SEERA_MONEY
-    ? window.SEERA_MONEY.fmt(n, MARKET, LANG)
-    : String(Number(n || 0)));
+  /* every amount is printed through the shop's own currency settings, not the market's defaults:
+     the symbol the owner typed, the side he chose and the decimals he set are what the receipt shows */
+  const money = (n) => {
+    if (!window.SEERA_MONEY) return String(Number(n || 0));
+    const cfg = curCfg();
+    const mk = Object.assign({}, MARKET, { symbol_ar: cfg.symbol, symbol_fr: cfg.symbol, currency: cfg.symbol, side: cfg.before ? 'before' : 'after' });
+    return window.SEERA_MONEY.fmt(n, mk, LANG);
+  };
   /* ---- licence: 14 days full, then read-only; backup, restore and export stay free in every state ---- */
   const LIC = { state: 'unknown', left: 0, biz: '', reason: '' };
   const licenceCfg = () => { try { return (db().settings || {}).licence || {}; } catch (e) { return {}; } };
