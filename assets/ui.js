@@ -101,6 +101,16 @@
     const f = $('#authForm'), err = $('#authErr');
     const dbtn = $('#demoEnter');
     if (dbtn) dbtn.onclick = async () => { dbtn.disabled = true; await E.AUTH.demo(); boot(); };
+    /* a link from the buyer page lands inside the demo in one tap, banner on and the sample data
+       loaded - a stranger should not meet a login form on the way to seeing the product */
+    try {
+      const q = new URLSearchParams(location.search);
+      if (q.get('demo') === '1' && dbtn && !E.AUTH.current()) {
+        q.delete('demo');
+        history.replaceState(null, '', location.pathname + (q.toString() ? '?' + q.toString() : '') + location.hash);
+        dbtn.click();
+      }
+    } catch (e) {}
     f.onsubmit = async (e) => {
       e.preventDefault();
       err.textContent = '';
