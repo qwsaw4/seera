@@ -365,7 +365,9 @@
           const plan = plans[(d + k) % plans.length] || plans[0];
           const hour = hoursClinic[(d * 2 + k * 3) % hoursClinic.length];
           const minute = (k % 2) * 30;
-          const past = d > 0 || hour < now.getHours();
+          /* the desk has already taken money today, whatever hour the demo is opened: a cashier's
+             screen with no rows reads as a broken product, not a quiet morning */
+          const past = d > 0 || hour < now.getHours() || (d === 0 && k < 2);
           /* every visit is settled at the desk in the demo: the only money still owed is the
              part-paid plan, so متأخرات and متبقٍ داخل المدة are two slices of the same total */
           const paid = true;
