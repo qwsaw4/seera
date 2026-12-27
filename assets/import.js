@@ -248,7 +248,7 @@
       <div class="alert ${phone < 0 || name < 0 ? 'bad' : ''}" style="margin:10px 0">${esc(
         phone < 0 || name < 0
           ? T('imp_need_cols')
-          : T('imp_read').replace('{rows}', plan.rows).replace('{add}', plan.add).replace('{dupe}', plan.dupe).replace('{bad}', plan.bad).replace('{who}', E.plural(ENTK, plan.add)))}</div>
+          : T('imp_read').replace('{rows}', plan.rows).replace('{add}', plan.add).replace('{dupe}', plan.dupe).replace('{bad}', plan.bad).replace('{who}', E.plural(ENTK(), plan.add)))}</div>
       <div class="table-wrap"><table><thead><tr><th>${esc(T('name'))}</th><th>${esc(T('phone'))}</th></tr></thead><tbody>${sample}</tbody></table></div>
       <div class="hint" style="margin-top:8px">${esc(T('imp_first4'))}</div>`;
     const sn = document.querySelector('#impName'), sp = document.querySelector('#impPhone');
