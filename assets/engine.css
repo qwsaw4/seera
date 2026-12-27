@@ -387,7 +387,7 @@ tbody tr:hover{background:var(--surface-2)}
   /* a week of days on a phone: two short rows, every day whole - a strip that scrolls cuts a
      day name in half at the edge, and a half-word reads as a broken page */
   .daystrip{flex-wrap:wrap;overflow-x:visible;padding-bottom:0}
-  .daystrip button{flex:1 1 calc(25% - 6px);min-width:0;padding:7px 4px}
+  .daystrip button{flex:1 1 calc(14.28% - 6px);min-width:0;padding:7px 3px}
 }
 
 /* POS */
