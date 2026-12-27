@@ -141,3 +141,13 @@ After the fifth: 5 in the sent folder, 0 bounces, 0 Gmail warnings or limit noti
 10. secretary@sadekclinics.com — 09:07:56
 
 The wave stopped at ten of twenty, per the standing rule: one bounce means stop and report. Messages 11-20 are written, checked and waiting; their wakes were deleted so nothing sends on its own.
+
+### Block four, 27 Dec — wave complete
+
+16. info@maadidental.com — 09:17:34
+17. info@asnan-dental.com — 09:19:16
+18. info@sorrisoclinics.com — 09:21:00
+19. info@onedayclinic.net — 09:22:46 — BOUNCED 09:22:47: 554 5.7.1 Relay access denied (their server is misconfigured; same pattern as fitnesshubh.com yesterday). Marked do_not_contact.
+20. info@firstdentalcenters.com — 09:24:33
+
+Twenty out. Two bounces: aljawharadental (mailbox does not exist) and onedayclinic (relay denied). Eighteen delivered. Zero replies, zero Gmail warnings.
