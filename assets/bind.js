@@ -254,8 +254,11 @@
     const licBtn = $('[data-lic-activate]');
     if (licBtn) licBtn.onclick = async () => {
       const el = $('#licKey'); const key = el ? el.value.trim() : '';
-      const st = db().settings; st.licence = Object.assign({}, st.licence, { key });
-      E.save(null, { force: true });
+      /* verify first, store only on success: a key with one wrong character used to be written over
+         the good one, so a shop that mistyped a character dropped to read-only until it found the key
+         and typed it perfectly. The stored key is only ever replaced by one that verifies. */
+      const v = key && window.SEERA_LICENCE ? await window.SEERA_LICENCE.verify(key) : { ok: false, reason: 'format' };
+      if (v.ok) { const st = db().settings; st.licence = Object.assign({}, st.licence, { key }); E.save(null, { force: true }); }
       await E.loadLicence();
       /* the read-only banner answers to the licence state, not to the last page load */
       const roNow = document.getElementById('roBanner');
@@ -263,7 +266,9 @@
       else if (E.licenceReadOnly() && !roNow) window.SEERA_SHELL && window.SEERA_SHELL();
       /* a key that arrives by email gets line-wrapped, so "format" gets its own sentence: telling a
          paying customer to check his copy is the only useful thing on his worst day */
-      const why = E.LIC.state === 'licensed' ? 'ok' : (E.LIC.reason === 'format' ? 'format' : 'sig');
+      /* the sentence is about the key he just pasted, not about the licence that was already stored:
+         a refused key used to leave the old one working and still say "activated" */
+      const why = v.ok ? 'ok' : (v.reason === 'format' ? 'format' : 'sig');
       toast(why === 'ok' ? tr('s_licence_ok') : why === 'format' ? tr('s_licence_bad_format') : tr('s_licence_bad'));
       window.SEERA.go('settings');
     };
