@@ -168,7 +168,7 @@
       <div class="card">
         <div class="daystrip">${days.map((x) => `<button data-apday="${iso(x)}" class="${iso(x) === date ? 'on' : ''}">
           <span>${esc(wd(x))}</span><b class="num">${x.getDate()}</b></button>`).join('')}</div>
-        ${list.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('time'))}</th><th>${esc(tr('ap_patient'))}</th><th>${esc(tr('ap_service'))}</th><th>${esc(tr('status'))}</th><th></th></tr></thead><tbody>
+        ${list.length ? `<div class="table-wrap apstack"><table><thead><tr><th>${esc(tr('time'))}</th><th>${esc(tr('ap_patient'))}</th><th>${esc(tr('ap_service'))}</th><th>${esc(tr('status'))}</th><th></th></tr></thead><tbody>
           ${list.map((a) => { const p = d.members.find((m) => m.id === a.patientId); return `<tr>
             <td class="num cell-strong">${String(a.hour).padStart(2, '0')}:${String(a.minute || 0).padStart(2, '0')}</td>
             <td>${p ? window.SEERA.person(p.name, p.phone, p.photo) : '—'}</td>
