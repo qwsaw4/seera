@@ -191,8 +191,7 @@
             <div class="topbar-spacer"></div>
             <label class="search hide-sm">${I.search}<input id="globalSearch" placeholder="${esc(tr('search_ph'))}" /></label>
             <button class="icon-btn" id="themeBtn" aria-label="theme">${I.moon}</button>
-            <button class="icon-btn" id="bellBtn" aria-label="alerts" style="position:relative">${I.bell}
-              <span id="bellDot" class="dot-badge"></span>
+            <button class="icon-btn" id="bellBtn" aria-label="alerts" style="position:relative">${I.bell}${(() => { const n = (E.expiringCount ? E.expiringCount() : 0) + (E.debtors ? E.debtors().length : 0); return n > 0 && n !== Number(s.bellSeen || 0) ? '<span id="bellDot" class="dot-badge"></span>' : ''; })()}
             </button>
           </header>
           <main class="content" id="content"></main>
@@ -598,7 +597,7 @@
     if (!cur) { loginScreen(E.AUTH.hasAdmin() ? 'login' : 'create'); return; }
     shell();
     /* licence state is checked after first paint so the app never waits on crypto */
-    if (E.loadLicence) E.loadLicence().then(() => { shell(); window.SEERA.go((location.hash || '#dashboard').slice(1)); });
+    if (E.loadLicence) E.loadLicence().then(() => { shell(); wireTopbar(); window.SEERA.go((location.hash || '#dashboard').slice(1)); });
     /* live currency preview: delegated so it works on every render of the settings screen */
     document.addEventListener('input', (ev) => {
       const t = ev.target;
@@ -617,14 +616,14 @@
     init();
   }
 
-  function init() {
-    const qs = new URLSearchParams(location.search);
-    const s = db().settings;
-    if (qs.get('theme') === 'dark' || qs.get('theme') === 'light') s.theme = qs.get('theme');
-    document.documentElement.setAttribute('data-theme', s.theme || 'light');
+  /* the header's three controls, in one place: the shell is painted twice on a cold load (once to
+     show the app at once, once more when the licence state arrives), and a control wired only in the
+     first paint was dead in the second - the moon, the bell and the search all did nothing */
+  function wireTopbar() {
+    const s2 = db().settings;
     const tb = $('#themeBtn');
     if (tb) {
-      tb.innerHTML = s.theme === 'dark' ? I.sun : I.moon;
+      tb.innerHTML = s2.theme === 'dark' ? I.sun : I.moon;
       tb.onclick = () => {
         const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
         document.documentElement.setAttribute('data-theme', next); db().settings.theme = next; E.save();
@@ -632,12 +631,13 @@
         if (view === 'dashboard') drawCharts();
       };
     }
-    /* the toggle is wired in bind.js, which runs on every render: the topbar button does not
-       exist yet when the shell is first painted */
     const bb = $('#bellBtn');
     if (bb) bb.onclick = () => {
-      const n = E.expiringCount() + E.debtors().length;
-      toast(n ? `${E.expiringCount()} ${tr('kpi_expiring')} · ${E.plural('debtor', E.debtors().length)}` : tr('all_good'), !n);
+      const exp = E.expiringCount(), debt = E.debtors().length, n = exp + debt;
+      toast(n ? `${exp} ${tr('kpi_expiring')} · ${E.plural('debtor', debt)}` : tr('all_good'), !n);
+      /* the dot means "there is something you have not looked at": once she looks, it goes */
+      db().settings.bellSeen = n; E.save();
+      const dot = $('#bellDot'); if (dot) dot.remove();
     };
     const gs = $('#globalSearch');
     if (gs) {
@@ -647,6 +647,14 @@
         state.q = gs.value; state.itemQ = gs.value; state.page = 1; render();
       };
     }
+  }
+
+  function init() {
+    const qs = new URLSearchParams(location.search);
+    const s = db().settings;
+    if (qs.get('theme') === 'dark' || qs.get('theme') === 'light') s.theme = qs.get('theme');
+    document.documentElement.setAttribute('data-theme', s.theme || 'light');
+    wireTopbar();
     const h = (location.hash || '').slice(1);
     go(flatNav().some((r) => r.id === h) ? h : 'dashboard');
     let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (view === 'dashboard') drawCharts(); }, 180); });
