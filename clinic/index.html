@@ -7,7 +7,7 @@
 <meta name="description" content="برنامج إدارة عيادة: مرضى، مواعيد، خدمات، مدفوعات، مصاريف وتقارير — نسخة تجريبية من سيرة." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="../assets/engine.css?v=b3cb0f209e" />
+<link rel="stylesheet" href="../assets/engine.css?v=37dce5b1d2" />
 <style>
   
   .demo-strip{background:var(--accent-soft);color:var(--accent);font-size:12.5px;font-weight:700;padding:9px 16px;text-align:center;border-bottom:1px solid color-mix(in srgb,var(--accent) 20%,transparent)}
@@ -26,7 +26,7 @@
     <div class="sk" style="width:60%;height:14px"></div>
   </div></div>
 </div>
-<script src="../assets/i18n.js?v=b3cb0f209e"></script>
+<script src="../assets/i18n.js?v=37dce5b1d2"></script>
 <script>
 /* ---- app config (the only per-vertical difference) ---- */
 window.__errs = [];
@@ -35,30 +35,30 @@ window.addEventListener('error', function (e) { window.__errs.push((e.message ||
   const now = new Date();
   const iso = (x) => new Date(x.getTime() - x.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
   const d = (n) => { const x = new Date(now); x.setDate(x.getDate() + n); return iso(x); };
-  window.APP = { kind:'clinic', lang:'ar', codePrefix:'PT', user:'د. هالة منصور', defaultName:'عيادة د. هالة منصور',
+  window.APP = { kind:'clinic', lang:'ar-eg', codePrefix:'PT', user:'د. هالة منصور', defaultName:'عيادة د. هالة منصور',
     phone:'01009876543', address:'٣ شارع الجيش، شبين الكوم', currency:'ج.م', currencyBefore:false,
     plans: [{id:'c',name:'كشف',days:20,price:250},{id:'f',name:'متابعة',days:15,price:150},{id:'p',name:'جلسة علاج طبيعي',days:45,price:300}],
     seed: { names: ['مريم عبد الرحمن', 'خالد سليم', 'هدى فؤاد', 'إسلام رشاد', 'نهى كمال', 'سامح جمال', 'دعاء ماهر', 'أيمن صابر', 'شيماء عادل', 'عمرو لطفي', 'بسمة حمدي', 'طارق منير', 'ياسمين فتحي', 'رامي عزت'], methods: ['كاش','فودافون كاش','انستاباي'], classes: [{patientId:'m1000',name:'كشف',price:250,date:d(0),hour:10,minute:0,duration:20,done:true},{patientId:'m1001',name:'متابعة',price:150,date:d(0),hour:11,minute:30,duration:15,done:true},{patientId:'m1002',name:'جلسة علاج طبيعي',price:300,date:d(0),hour:13,minute:0,duration:45,done:false},{patientId:'m1003',name:'كشف',price:250,date:d(1),hour:9,minute:30,duration:20,done:false},{patientId:'m1004',name:'متابعة',price:150,date:d(1),hour:12,minute:0,duration:15,done:false},{patientId:'m1005',name:'جلسة علاج طبيعي',price:300,date:d(2),hour:10,minute:30,duration:45,done:false},{patientId:'m1006',name:'كشف',price:250,date:d(2),hour:16,minute:0,duration:20,done:false},{patientId:'m1007',name:'متابعة',price:150,date:d(3),hour:11,minute:0,duration:15,done:false}], expenses: [{daysAgo:4,category:'rent',amount:6000,note:'إيجار الشهر'},{daysAgo:3,category:'salary',amount:9500,note:'مرتبات الفريق'},{daysAgo:6,category:'util',amount:1350,note:'كهربا ومياه'},{daysAgo:9,category:'tools',amount:780,note:'أدوات ومستلزمات'},{daysAgo:12,category:'marketing',amount:600,note:'إعلان ممول'},{daysAgo:33,category:'rent',amount:6000,note:'إيجار الشهر اللي فات'},{daysAgo:35,category:'salary',amount:9500,note:'مرتبات'}],
       notes: ['حساسية من البنسلين','متابعة ضغط',''] } };
 })();
 </script>
-<script src="../assets/money.js?v=b3cb0f209e"></script>
-<script src="../assets/licence.pub.js?v=b3cb0f209e"></script>
-<script src="../assets/licence.js?v=b3cb0f209e"></script>
-<script src="../assets/engine.js?v=b3cb0f209e"></script>
-<script src="../assets/ui.js?v=b3cb0f209e"></script>
-<script src="../assets/views.js?v=b3cb0f209e"></script>
-<script src="../assets/views2.js?v=b3cb0f209e"></script>
-<script src="../assets/views3.js?v=b3cb0f209e"></script>
-<script src="../assets/views4.js?v=b3cb0f209e"></script>
-<script src="../assets/views5.js?v=b3cb0f209e"></script>
-<script src="../assets/views6.js?v=b3cb0f209e"></script>
-<script src="../assets/views7.js?v=b3cb0f209e"></script>
-<script src="../assets/views8.js?v=b3cb0f209e"></script>
-<script src="../assets/bind.js?v=b3cb0f209e"></script>
-<script src="../assets/vendor/qrcode.min.js?v=b3cb0f209e"></script>
-<script src="../assets/vendor/jsQR.js?v=b3cb0f209e"></script>
-<script src="../assets/qr.js?v=b3cb0f209e"></script>
+<script src="../assets/money.js?v=37dce5b1d2"></script>
+<script src="../assets/licence.pub.js?v=37dce5b1d2"></script>
+<script src="../assets/licence.js?v=37dce5b1d2"></script>
+<script src="../assets/engine.js?v=37dce5b1d2"></script>
+<script src="../assets/ui.js?v=37dce5b1d2"></script>
+<script src="../assets/views.js?v=37dce5b1d2"></script>
+<script src="../assets/views2.js?v=37dce5b1d2"></script>
+<script src="../assets/views3.js?v=37dce5b1d2"></script>
+<script src="../assets/views4.js?v=37dce5b1d2"></script>
+<script src="../assets/views5.js?v=37dce5b1d2"></script>
+<script src="../assets/views6.js?v=37dce5b1d2"></script>
+<script src="../assets/views7.js?v=37dce5b1d2"></script>
+<script src="../assets/views8.js?v=37dce5b1d2"></script>
+<script src="../assets/bind.js?v=37dce5b1d2"></script>
+<script src="../assets/vendor/qrcode.min.js?v=37dce5b1d2"></script>
+<script src="../assets/vendor/jsQR.js?v=37dce5b1d2"></script>
+<script src="../assets/qr.js?v=37dce5b1d2"></script>
 <script>
 (function () {
   window.SEERA_BOOT();

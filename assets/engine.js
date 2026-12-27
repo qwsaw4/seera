@@ -16,7 +16,10 @@
     if (/(^|[^a-z])fr([^a-z]|$)/.test(n)) return 'fr';
     return null;
   })();
-  const LANG_RAW = STORED_LANG || (/-en$/.test(KIND) ? 'en' : (DEVICE_LANG || 'ar'));
+  /* the build carries its market's Arabic: the gym/clinic/store demos are Egyptian (ar-eg), so an
+     owner whose phone is set to English does not get the newsreader Arabic by accident */
+  const BUILD_LANG = APP.lang || (/-en$/.test(KIND) ? 'en' : '');
+  const LANG_RAW = STORED_LANG || BUILD_LANG || DEVICE_LANG || 'ar';
   const I18N = window.SEERA_I18N || {};
   const META = window.SEERA_I18N_META || { default: 'ar-eg', fallbacks: {} };
   /* a code with no catalogue falls back to the default locale, never to another language */

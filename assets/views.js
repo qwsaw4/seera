@@ -501,7 +501,7 @@
       </div>
       <div class="modal-foot">
         <button class="btn ghost danger" data-void-do="${p.id}">${I.x}<span>${esc(tr('p_void'))}</span></button>
-        <button class="btn" data-close>${esc(tr('cancel'))}</button>
+        <button class="btn" data-close>${esc(tr('back'))}</button>
       </div>`);
   }
   function doVoid(pid) {
@@ -521,7 +521,7 @@
       </div>
       <div class="modal-foot">
         <button class="btn ghost danger" data-xdel-do="${x.id}">${I.trash}<span>${esc(tr('delete'))}</span></button>
-        <button class="btn" data-close>${esc(tr('cancel'))}</button>
+        <button class="btn" data-close>${esc(tr('back'))}</button>
       </div>`);
   }
   function doXdel(xid) {
