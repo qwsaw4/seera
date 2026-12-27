@@ -108,7 +108,7 @@
         <div class="spacer"></div>
         ${V === 'gym' ? `<button class="btn" data-go="scan">${I.card}<span>${esc(tr('sc_scan'))}</span></button>` : ''}
         <button class="btn ghost" data-exportcsv="members">${I.download}<span>${esc(tr('exportCsv'))}</span></button>
-        <button class="btn ghost" data-importrecords>${I.download}<span>${esc(tr('imp_btn', 'استيراد من ملف'))}</span></button>
+        ${V === 'store' ? '' : `<button class="btn ghost" data-importrecords>${I.download}<span>${esc(tr('imp_btn', 'استيراد من ملف'))}</span></button>`}
         <button class="btn" data-act="add">${I.plus}<span>${esc(tr('e_new'))} ${esc(ENT())}</span></button>
       </div>
       ${V === 'gym' ? `<div class="card" style="margin-bottom:14px"><div class="card-body" style="display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap">

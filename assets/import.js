@@ -1,14 +1,28 @@
-/* Seera - records import: bring the list a business already keeps (Excel, exported as CSV) into the
-   program. Preview first, match the columns, then land the rows in one write. Rows that cannot be
-   read are listed with their reason and skipped; a confirmed import either lands whole or not at all. */
+/* Seera - import a list the business already keeps, from an Excel file (.xlsx) or a CSV, in the
+   browser, on the buyer's own machine. Nothing is uploaded and nothing leaves the page.
+   The promise this keeps is narrow on purpose: names and phone numbers in, patients out.
+   Everything else is counted and skipped, and the counts stay on the screen afterwards. */
 (function () {
   const E = window.SeeraEngine;
-  const { esc, tr, toast, iso, today } = E;
-  const S = () => window.SEERA;
-  const T = (k, d) => tr(k, d);
-  const KIND = () => (window.SEERA_KIND || document.documentElement.dataset.kind || 'gym');
+  const { esc, toast } = E;
+  const T = (ar, en) => (E.IS_AR ? ar : en);
 
-  /* ---------- csv ---------- */
+  /* ---------------- text helpers ---------------- */
+  const digits = (v) => String(v == null ? '' : v).replace(/[^\d]/g, '');
+  /* one canonical phone for comparing, so 0100 123 4567, +20 100 123 4567 and 1001234567 are the
+     same person. The number is stored as the buyer typed it; only the comparison is normalised. */
+  function phoneKey(raw) {
+    let d = digits(raw);
+    if (!d) return '';
+    if (d.indexOf('0020') === 0) d = d.slice(4);
+    if (d.indexOf('20') === 0 && d.length >= 11) d = d.slice(2);
+    if (d.length === 9) d = '0' + d;
+    return d;
+  }
+  const phoneOk = (raw) => { const d = phoneKey(raw); return d.length >= 9 && d.length <= 13; };
+  const clean = (v) => String(v == null ? '' : v).replace(/\s+/g, ' ').trim();
+
+  /* ---------------- csv ---------------- */
   function parseCSV(text) {
     const s = String(text || '').replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n');
     const rows = []; let row = []; let cell = ''; let q = false;
@@ -23,155 +37,305 @@
       else cell += c;
     }
     if (cell !== '' || row.length) { row.push(cell); rows.push(row); }
-    return rows.filter((r) => r.some((x) => String(x).trim() !== ''));
+    return rows;
   }
 
-  /* ---------- what each trade wants ---------- */
-  function fieldsFor(kind) {
-    if (kind === 'store') return [
-      { k: 'name', label: T('imp_f_name', 'الصنف'), re: /اسم|صنف|name|item/i, need: true },
-      { k: 'code', label: T('imp_f_code', 'الكود'), re: /كود|باركود|code|sku/i },
-      { k: 'cost', label: T('imp_f_cost', 'سعر الشراء'), re: /شراء|تكلفة|cost|buy/i },
-      { k: 'price', label: T('imp_f_price', 'سعر البيع'), re: /بيع|سعر|price|sell/i, need: true },
-      { k: 'stock', label: T('imp_f_stock', 'الكمية'), re: /كمية|رصيد|stock|qty|quantity/i },
-      { k: 'low', label: T('imp_f_low', 'حد التنبيه'), re: /حد|تنبيه|low|min/i }
-    ];
-    const who = kind === 'clinic' ? T('imp_f_patient', 'المريض') : T('imp_f_member', 'العضو');
-    return [
-      { k: 'name', label: who, re: /اسم|عضو|مريض|name/i, need: true },
-      { k: 'phone', label: T('imp_f_phone', 'التليفون'), re: /تليفون|هاتف|موبايل|phone|mobile/i },
-      { k: 'plan', label: T('imp_f_plan', 'الاشتراك'), re: /اشتراك|خطة|باقة|plan/i },
-      { k: 'start', label: T('imp_f_start', 'البداية'), re: /بداية|تاريخ|start|date/i },
-      { k: 'paid', label: T('imp_f_paid', 'المدفوع'), re: /مدفوع|دفع|paid/i },
-      { k: 'code', label: T('imp_f_code2', 'الكارت'), re: /كارت|كود|code|card/i }
-    ];
+  /* ---------------- xlsx: a zip, read here, no library ----------------
+     An .xlsx is a zip of XML. Two things matter: an entry may be deflated or stored, and the text of
+     a cell lives either in sharedStrings.xml or inline in the sheet. Both are handled, and a file
+     that cannot be read is a sentence, never a stack trace and never a half import. */
+  async function unzip(buf) {
+    const u8 = new Uint8Array(buf);
+    const dv = new DataView(u8.buffer, u8.byteOffset, u8.byteLength);
+    /* end of central directory: scan back for its signature */
+    let eocd = -1;
+    for (let i = u8.length - 22; i >= 0 && i >= u8.length - 66000; i--) {
+      if (dv.getUint32(i, true) === 0x06054b50) { eocd = i; break; }
+    }
+    if (eocd < 0) throw new Error('not a zip');
+    const count = dv.getUint16(eocd + 10, true);
+    let off = dv.getUint32(eocd + 16, true);
+    const files = {};
+    for (let n = 0; n < count; n++) {
+      if (dv.getUint32(off, true) !== 0x02014b50) break;
+      const method = dv.getUint16(off + 10, true);
+      const csize = dv.getUint32(off + 20, true);
+      const usize = dv.getUint32(off + 24, true);
+      const nameLen = dv.getUint16(off + 28, true);
+      const extraLen = dv.getUint16(off + 30, true);
+      const cmtLen = dv.getUint16(off + 32, true);
+      const lho = dv.getUint32(off + 42, true);
+      const name = new TextDecoder('utf-8').decode(u8.subarray(off + 46, off + 46 + nameLen));
+      files[name] = { method, csize, usize, lho };
+      off += 46 + nameLen + extraLen + cmtLen;
+    }
+    const read = async (name) => {
+      const f = files[name];
+      if (!f) return null;
+      const lnameLen = dv.getUint16(f.lho + 26, true);
+      const lextraLen = dv.getUint16(f.lho + 28, true);
+      const start = f.lho + 30 + lnameLen + lextraLen;
+      const raw = u8.subarray(start, start + (f.csize || f.usize));
+      if (f.method === 0) return new TextDecoder('utf-8').decode(raw);
+      if (f.method === 8) {
+        if (typeof DecompressionStream !== 'function') throw new Error('no inflate');
+        const ds = new DecompressionStream('deflate-raw');
+        const stream = new Blob([raw]).stream().pipeThrough(ds);
+        const out = await new Response(stream).arrayBuffer();
+        return new TextDecoder('utf-8').decode(new Uint8Array(out));
+      }
+      throw new Error('unsupported compression ' + f.method);
+    };
+    return { names: Object.keys(files), read };
   }
 
-  const dateOf = (v) => {
-    const s = String(v || '').trim();
-    if (!s) return iso(today());
-    let m = s.match(/^(\d{4})[-/.](\d{1,2})[-/.](\d{1,2})/);
-    if (m) return m[1] + '-' + String(m[2]).padStart(2, '0') + '-' + String(m[3]).padStart(2, '0');
-    m = s.match(/^(\d{1,2})[-/.](\d{1,2})[-/.](\d{4})/);
-    if (m) return m[3] + '-' + String(m[2]).padStart(2, '0') + '-' + String(m[1]).padStart(2, '0');
-    return null;
+  const xmlText = (s) => String(s || '').replace(/<[^>]+>/g, (m) => (/^<\/(t|si)>/.test(m) ? '' : ''));
+  const decodeEnt = (s) => String(s || '')
+    .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"')
+    .replace(/&apos;/g, "'").replace(/&#(\d+);/g, (m, d) => String.fromCharCode(+d))
+    .replace(/&amp;/g, '&');
+
+  /* one cell's text, whether it points at the shared table or carries it inline */
+  function cellText(attrs, inner, shared) {
+    const t = (attrs.match(/\bt="([^"]+)"/) || [])[1] || '';
+    if (t === 'inlineStr') {
+      const m = inner.match(/<is>([\s\S]*?)<\/is>/);
+      const parts = m ? (m[1].match(/<t[^>]*>([\s\S]*?)<\/t>/g) || []) : [];
+      return decodeEnt(parts.map(xmlText).join(''));
+    }
+    const v = (inner.match(/<v>([\s\S]*?)<\/v>/) || [])[1];
+    if (v == null) {
+      const parts = (inner.match(/<t[^>]*>([\s\S]*?)<\/t>/g) || []);
+      return decodeEnt(parts.map(xmlText).join(''));
+    }
+    if (t === 's') return decodeEnt(shared[Number(v)] || '');
+    return decodeEnt(v);
+  }
+  const colIndex = (ref) => {
+    const letters = String(ref || '').replace(/[^A-Z]/gi, '').toUpperCase();
+    let n = 0;
+    for (let i = 0; i < letters.length; i++) n = n * 26 + (letters.charCodeAt(i) - 64);
+    return n - 1;
   };
 
-  /* ---------- state ---------- */
-  let parsed = null, mapping = null, kindNow = null;
+  function sheetRows(xml, shared) {
+    const rows = [];
+    const rowMatches = String(xml || '').match(/<row[\s\S]*?<\/row>/g) || [];
+    for (const r of rowMatches) {
+      const cells = [];
+      const cellMatches = r.match(/<c\b[^>]*\/>|<c\b[^>]*>[\s\S]*?<\/c>/g) || [];
+      for (const c of cellMatches) {
+        const open = (c.match(/^<c\b[^>]*>/) || [''])[0] || c;
+        const ref = (open.match(/\br="([A-Z]+\d+)"/i) || [])[1];
+        const idx = ref ? colIndex(ref) : cells.length;
+        cells[idx] = cellText(open, c, shared);
+      }
+      rows.push(cells.map((x) => (x == null ? '' : x)));
+    }
+    return rows;
+  }
 
-  function openImport() {
-    const kind = KIND();
-    kindNow = kind;
-    const fields = fieldsFor(kind);
-    mapping = {};
-    parsed = null;
+  async function readXlsx(buf) {
+    const zip = await unzip(buf);
+    const sharedXml = await zip.read('xl/sharedStrings.xml');
+    const shared = [];
+    if (sharedXml) {
+      const items = sharedXml.match(/<si>[\s\S]*?<\/si>/g) || [];
+      for (const si of items) {
+        const parts = si.match(/<t[^>]*>([\s\S]*?)<\/t>/g) || [];
+        shared.push(decodeEnt(parts.map(xmlText).join('')));
+      }
+    }
+    /* the first worksheet, in workbook order; a file whose sheet parts are split is walked in turn
+       until one of them actually holds rows */
+    const order = [];
+    const wb = await zip.read('xl/workbook.xml');
+    if (wb) {
+      const ids = (wb.match(/<sheet\b[^>]*>/g) || []).map((s) => (s.match(/\br:id="([^"]+)"/) || [])[1]).filter(Boolean);
+      const relsXml = await zip.read('xl/_rels/workbook.xml.rels');
+      const rels = {};
+      if (relsXml) {
+        (relsXml.match(/<Relationship\b[^>]*>/g) || []).forEach((r) => {
+          const id = (r.match(/\bId="([^"]+)"/) || [])[1];
+          const target = (r.match(/\bTarget="([^"]+)"/) || [])[1];
+          if (id && target) rels[id] = target.replace(/^\/?xl\//, '').replace(/^\//, '');
+        });
+      }
+      ids.forEach((id) => { if (rels[id]) order.push('xl/' + rels[id]); });
+    }
+    zip.names.filter((n) => /^xl\/worksheets\/sheet\d+\.xml$/.test(n)).sort().forEach((n) => { if (order.indexOf(n) < 0) order.push(n); });
+    for (const name of order) {
+      const xml = await zip.read(name);
+      if (!xml) continue;
+      const rows = sheetRows(xml, shared);
+      if (rows.some((r) => r.some((c) => String(c).trim() !== ''))) return rows;
+    }
+    return [];
+  }
+
+  async function readFile(file) {
+    const name = String(file.name || '').toLowerCase();
+    if (/\.xls$/.test(name)) throw new Error(T('ملف إكسل قديم (.xls). افتحه في إكسل واعمله Save As .xlsx أو CSV.', 'An old .xls file. Open it in Excel and save it as .xlsx or CSV.'));
+    if (/\.xlsx$/.test(name)) return readXlsx(await file.arrayBuffer());
+    if (/\.csv$|\.txt$/.test(name) || file.type.indexOf('text') === 0) return parseCSV(await file.text());
+    throw new Error(T('الملف ده مش إكسل ولا CSV.', 'That is not an Excel or CSV file.'));
+  }
+
+  /* ---------------- which columns are what ---------------- */
+  const NAME_RE = /اسم|الاسم|مريض|المريض|عميل|عضو|name|patient|client|member/i;
+  const PHONE_RE = /تليفون|هاتف|موبايل|جوال|رقم|phone|mobile|tel|cell|whats/i;
+
+  function guessHeader(rows) {
+    /* the header is rarely row one: a title, a date or an empty line comes first. Take the first row
+       within the first ten that looks like words rather than data, and that names a phone or a name */
+    for (let i = 0; i < Math.min(rows.length, 10); i++) {
+      const cells = (rows[i] || []).map(clean);
+      const hits = cells.filter((c) => NAME_RE.test(c) || PHONE_RE.test(c)).length;
+      if (hits >= 1) return i;
+    }
+    return 0;
+  }
+  function guessCols(header) {
+    const out = { name: -1, phone: -1 };
+    header.forEach((c, i) => {
+      const v = clean(c);
+      if (out.name < 0 && NAME_RE.test(v)) out.name = i;
+      if (out.phone < 0 && PHONE_RE.test(v)) out.phone = i;
+    });
+    return out;
+  }
+
+  /* ---------------- the screen ---------------- */
+  let state = { rows: [], headerRow: 0, cols: { name: -1, phone: -1 }, file: '' };
+
+  function open() {
+    state = { rows: [], headerRow: 0, cols: { name: -1, phone: -1 }, file: '' };
     const M = window.SEERA_MODALS;
     M.openModal(`
-      ${M.mHead(T('imp_title', 'استيراد من ملف'))}
+      ${M.mHead(T('استيراد من ملف', 'Import from a file'))}
       <div class="modal-body">
-        <div class="hint" style="margin-bottom:10px">${esc(T('imp_help', 'اختار ملف CSV (من إكسل: Save as CSV). هنعرض أول صفوف قبل أي حاجة تتحفظ.'))}</div>
-        <div class="field"><input type="file" id="impFile" accept=".csv,.txt,text/csv" /></div>
-        <div id="impPreview"></div>
+        <div class="hint" style="margin-bottom:10px">${esc(T(
+          'اختار ملف إكسل (.xlsx) أو CSV من جهازك. الملف بيتقرا هنا على جهازك — مش بيطلع على أي سيرفر. هنعرض لك اللي هنستورده قبل ما يتسجل أي حاجة.',
+          'Pick an Excel (.xlsx) or CSV file from your machine. It is read here, on your device - nothing is uploaded. You see what will be imported before anything is written.'))}</div>
+        <div class="field"><input type="file" id="impFile" accept=".xlsx,.csv,.txt,text/csv" /></div>
+        <div id="impBody"></div>
       </div>
-      ${M.mFoot('data-import-confirm', T('imp_confirm', 'استورد'))}`);
+      ${M.mFoot('data-import-confirm', T('استورد', 'Import'))}`);
     const f = document.querySelector('#impFile');
-    if (f) f.onchange = () => {
-      const file = f.files && f.files[0];
-      if (!file) return;
-      const rd = new FileReader();
-      rd.onload = () => { parsed = parseCSV(rd.result); mapping = guessMapping(parsed[0] || [], fields); renderPreview(fields); };
-      rd.readAsText(file, 'utf-8');
-    };
+    if (f) f.onchange = () => load(f.files && f.files[0]);
+    render();
   }
 
-  function guessMapping(header, fields) {
-    const m = {};
-    fields.forEach((fd) => {
-      const i = header.findIndex((h) => fd.re.test(String(h || '')));
-      if (i >= 0) m[fd.k] = i;
+  function render() {
+    const body = document.querySelector('#impBody');
+    const btn = document.querySelector('[data-import-confirm]');
+    if (!body) return;
+    if (!state.rows.length) { body.innerHTML = ''; if (btn) btn.disabled = true; return; }
+    const header = state.rows[state.headerRow] || [];
+    const { name, phone } = state.cols;
+    const dataRows = state.rows.slice(state.headerRow + 1);
+    const plan = analyse(dataRows, name, phone);
+    const opts = (sel) => header.map((c, i) => `<option value="${i}" ${i === sel ? 'selected' : ''}>${esc(clean(c) || ('#' + (i + 1)))}</option>`).join('');
+    const sample = dataRows.slice(0, 4).map((r) => `<tr><td>${esc(clean(r[name]))}</td><td class="num">${esc(clean(r[phone]))}</td></tr>`).join('');
+    body.innerHTML = `
+      <div class="grid-form" style="margin-top:10px">
+        <div class="field"><label>${esc(T('عمود الاسم', 'Name column'))}</label>
+          <select id="impName"><option value="-1">${esc(T('— اختار —', '— pick —'))}</option>${opts(name)}</select></div>
+        <div class="field"><label>${esc(T('عمود التليفون', 'Phone column'))}</label>
+          <select id="impPhone"><option value="-1">${esc(T('— مفيش —', '— none —'))}</option>${opts(phone)}</select></div>
+      </div>
+      <div class="alert ${phone < 0 || name < 0 ? 'bad' : ''}" style="margin:10px 0">${esc(
+        phone < 0 || name < 0
+          ? T('لازم تحدد عمود الاسم وعمود التليفون قبل الاستيراد. مفيش حاجة هتتسجل غير لما الاتنين يتحددوا.',
+              'Pick both a name column and a phone column first. Nothing is written until both are chosen.')
+          : T(`قرأت ${plan.rows} صف. هضيف ${plan.add}، ${plan.dupe} موجودين بالفعل بالتليفون، ${plan.bad} بدون اسم أو رقم صالح — هيتخطوا.`,
+              `Read ${plan.rows} rows. Will add ${plan.add}, ${plan.dupe} already there by phone, ${plan.bad} with no name or no usable number - skipped.`))}</div>
+      <div class="table-wrap"><table><thead><tr><th>${esc(T('الاسم', 'Name'))}</th><th>${esc(T('التليفون', 'Phone'))}</th></tr></thead><tbody>${sample}</tbody></table></div>
+      <div class="hint" style="margin-top:8px">${esc(T('أول 4 صفوف بس للعرض. الاستيراد بيمشي على كل الصفوف.', 'First 4 rows shown. The import takes every row.'))}</div>`;
+    const sn = document.querySelector('#impName'), sp = document.querySelector('#impPhone');
+    if (sn) sn.onchange = () => { state.cols.name = Number(sn.value); render(); };
+    if (sp) sp.onchange = () => { state.cols.phone = Number(sp.value); render(); };
+    if (btn) btn.disabled = !(name >= 0 && phone >= 0 && plan.add > 0);
+  }
+
+  function analyse(dataRows, name, phone) {
+    const seen = {};
+    (E.db.members || []).forEach((m) => { const k = phoneKey(m.phone); if (k) seen[k] = true; });
+    let add = 0, dupe = 0, bad = 0;
+    dataRows.forEach((r) => {
+      const nm = clean(r[name]);
+      const ph = clean(r[phone]);
+      if (!nm || nm.length < 2 || !phoneOk(ph)) { bad++; return; }
+      const k = phoneKey(ph);
+      if (seen[k]) { dupe++; return; }
+      seen[k] = true;
+      add++;
     });
-    return m;
+    return { rows: dataRows.length, add, dupe, bad };
   }
 
-  function rowsToObjects(fields) {
-    if (!parsed || parsed.length < 2) return { good: [], bad: [{ line: 0, why: T('imp_empty', 'الملف فاضي أو فيه سطر العناوين بس') }] };
-    const head = parsed[0];
-    const good = [], bad = [];
-    parsed.slice(1).forEach((r, idx) => {
-      const line = idx + 2;
-      const o = {};
-      fields.forEach((fd) => {
-        const i = mapping[fd.k];
-        o[fd.k] = i == null ? '' : String(r[i] == null ? '' : r[i]).trim();
-      });
-      if (!o.name) { bad.push({ line, why: T('imp_no_name', 'من غير اسم') }); return; }
-      if (fd_needs_price(fields) && !(E.parseMoney(o.price) > 0)) { bad.push({ line, why: T('imp_no_price', 'من غير سعر') }); return; }
-      if (fields.some((f2) => f2.k === 'start')) {
-        const d = dateOf(o.start);
-        if (!d) { bad.push({ line, why: T('imp_bad_date', 'التاريخ مش مفهوم') }); return; }
-        o.start = d;
-      }
-      ['cost', 'price', 'stock', 'low', 'paid'].forEach((k) => { if (o[k] !== undefined && o[k] !== '') o[k] = E.parseMoney(o[k]); });
-      if (o.phone) o.phone = String(o.phone).replace(/[^\d+ ]/g, '').trim();
-      good.push(o);
-    });
-    return { good, bad };
-  }
-  const fd_needs_price = (fields) => fields.some((f) => f.k === 'price');
-
-  function renderPreview(fields) {
-    const host = document.querySelector('#impPreview');
-    if (!host) return;
-    if (!parsed || !parsed.length) { host.innerHTML = `<div class="hint">${esc(T('imp_empty', 'الملف فاضي'))}</div>`; return; }
-    const head = parsed[0];
-    const cols = head.map((h, i) => `<th>${esc(String(h || '—'))}</th>`).join('');
-    const sample = parsed.slice(1, 6).map((r) => `<tr>${head.map((_, i) => `<td>${esc(String(r[i] == null ? '' : r[i]))}</td>`).join('')}</tr>`).join('');
-    const mapRows = fields.map((fd) => `<div class="field"><label>${esc(fd.label)}${fd.need ? ' *' : ''}</label>
-      <select data-map="${fd.k}"><option value="">${esc(T('imp_skip', 'مش موجود'))}</option>
-      ${head.map((h, i) => `<option value="${i}" ${mapping[fd.k] === i ? 'selected' : ''}>${esc(String(h || i + 1))}</option>`).join('')}</select></div>`).join('');
-    const res = rowsToObjects(fields);
-    host.innerHTML = `
-      <div class="hint" style="margin:12px 0 6px">${esc(T('imp_map', 'طابق الأعمدة'))}</div>
-      <div class="grid-form">${mapRows}</div>
-      <div class="hint" style="margin:12px 0 6px">${esc(T('imp_preview', 'أول صفوف'))}</div>
-      <div class="table-wrap"><table><thead><tr>${cols}</tr></thead><tbody>${sample}</tbody></table></div>
-      <div class="hint" style="margin-top:10px">${esc(String(res.good.length))} ${esc(T('imp_ready', 'صف جاهز'))} · ${esc(String(res.bad.length))} ${esc(T('imp_skipped', 'صف هيتخطى'))}</div>
-      ${res.bad.length ? `<ul class="hint">${res.bad.slice(0, 8).map((b) => `<li>${esc(T('imp_line', 'سطر'))} ${b.line}: ${esc(b.why)}</li>`).join('')}</ul>` : ''}`;
-    host.querySelectorAll('[data-map]').forEach((sel) => {
-      sel.onchange = () => { mapping[sel.getAttribute('data-map')] = sel.value === '' ? null : Number(sel.value); renderPreview(fields); };
-    });
-  }
-
-  function confirmImport() {
-    const fields = fieldsFor(kindNow || KIND());
-    const res = rowsToObjects(fields);
-    if (!res.good.length) { toast(T('imp_none', 'مفيش صفوف تتحفظ'), true); return; }
-    const db = E.db;
-    const plan = (db.plans && db.plans[0]) || { id: 'x', name: '—', price: 0 };
-    let landed = 0;
-    if (kindNow === 'store') {
-      const before = db.items.slice();
-      res.good.forEach((o, i) => {
-        db.items.push({ id: 'i' + Date.now().toString().slice(-6) + i, name: o.name, code: o.code || '', cost: Number(o.cost) || 0, price: Number(o.price) || 0, stock: Number(o.stock) || 0, low: Number(o.low) || 3 });
-        landed++;
-      });
-      if (!E.save()) { db.items = before; toast(T('imp_refused', 'التجربة خلصت — الاستيراد محتاج ترخيص'), true); return; }
-    } else {
-      const beforeM = db.members.slice(), beforeP = db.payments.slice();
-      res.good.forEach((o, i) => {
-        const planHit = (db.plans || []).find((p) => String(p.name).trim() === String(o.plan || '').trim()) || plan;
-        const id = 'm' + Date.now().toString().slice(-6) + i;
-        db.members.push({ id, name: o.name, phone: o.phone || '', planId: planHit.id, start: o.start || iso(today()), end: E.planEnd(o.start || iso(today()), planHit), active: true, frozen: [], notes: '', code: o.code || '', photo: '', discount: null, group: null, contract: { signed: false, at: '', sig: '' }, joinedFrom: 'import' });
-        if (Number(o.paid) > 0) db.payments.push({ id: 'p' + Date.now().toString().slice(-6) + i, memberId: id, amount: Number(o.paid), expected: planHit.price || Number(o.paid), method: 'cash', methodKey: 'cash', date: iso(today()), kind: tr('kindSub') + ' ' + planHit.name });
-        landed++;
-      });
-      if (!E.save()) { db.members = beforeM; db.payments = beforeP; toast(T('imp_refused', 'التجربة خلصت — الاستيراد محتاج ترخيص'), true); return; }
+  async function load(file) {
+    const body = document.querySelector('#impBody');
+    if (!file) return;
+    if (body) body.innerHTML = `<div class="hint">${esc(T('بقرا الملف…', 'Reading the file…'))}</div>`;
+    try {
+      const rows = await readFile(file);
+      const clean_rows = rows.filter((r) => r.some((c) => String(c).trim() !== ''));
+      if (!clean_rows.length) throw new Error(T('الملف فاضي — مفيش صفوف فيه.', 'The file is empty - no rows in it.'));
+      state.rows = clean_rows;
+      state.headerRow = guessHeader(clean_rows);
+      state.cols = guessCols(clean_rows[state.headerRow] || []);
+      state.file = file.name;
+      render();
+    } catch (err) {
+      if (body) body.innerHTML = `<div class="alert bad" style="margin-top:10px">${esc(T('مقدرتش أقرا الملف ده: ', 'Could not read that file: '))}${esc(err && err.message ? err.message : '')}</div>`;
+      const btn = document.querySelector('[data-import-confirm]'); if (btn) btn.disabled = true;
     }
-    window.SEERA_MODALS.closeModal();
-    toast(`${T('imp_done', 'تم استيراد')} ${landed} ${T('imp_rows', 'صف')}`);
-    S().go(kindNow === 'store' ? 'items' : 'members');
   }
 
-  window.SEERA_IMPORT = { open: openImport, confirm: confirmImport, parseCSV };
+  function confirm() {
+    const { name, phone } = state.cols;
+    if (name < 0 || phone < 0) return;
+    const dataRows = state.rows.slice(state.headerRow + 1);
+    const seen = {};
+    (E.db.members || []).forEach((m) => { const k = phoneKey(m.phone); if (k) seen[k] = true; });
+    const added = [];
+    let dupe = 0, bad = 0;
+    dataRows.forEach((r) => {
+      const nm = clean(r[name]);
+      const ph = clean(r[phone]);
+      if (!nm || nm.length < 2 || !phoneOk(ph)) { bad++; return; }
+      const k = phoneKey(ph);
+      if (seen[k]) { dupe++; return; }
+      seen[k] = true;
+      added.push({ name: nm, phone: ph });
+    });
+    if (!added.length) { toast(T('مفيش حاجة جديدة تتضاف', 'Nothing new to add'), true); return; }
+    if (E.db.settings && E.db.settings.sample) E.clearSample();
+    const d = E.db;
+    const plan = (d.plans || [])[0] || { id: 'x', name: '—', days: 30, price: 0 };
+    added.forEach((x, i) => {
+      d.members.push({
+        id: 'm' + String(Date.now()).slice(-7) + i, name: x.name, phone: x.phone, planId: plan.id,
+        start: E.iso(E.today()), end: E.iso(E.planEnd(E.today(), plan)), notes: '', code: '', photo: '', active: true, frozen: []
+      });
+    });
+    E.log('import', added.length + ' added, ' + dupe + ' existing, ' + bad + ' skipped');
+    E.save();
+    /* the counts stay on the screen: a man who imported 300 needs to read what happened, not watch a
+       toast disappear */
+    const M = window.SEERA_MODALS;
+    M.openModal(`
+      ${M.mHead(T('تم الاستيراد', 'Import finished'))}
+      <div class="modal-body">
+        <div class="alert" style="margin-bottom:10px">${esc(T(`أضفت ${added.length}، ${dupe} موجودين بالفعل، ${bad} اتجاهلوا.`,
+          `Added ${added.length}, ${dupe} already there, ${bad} skipped.`))}</div>
+        <div class="hint">${esc(T('اللي اتخطى: صف بدون اسم أو بدون رقم تليفون صالح، أو رقم موجود بالفعل. مفيش حاجة اتكتبت فوق حد.',
+          'Skipped rows had no name, no usable phone number, or a number already in the list. Nothing was overwritten.'))}</div>
+      </div>
+      ${M.mFoot('data-close', T('تمام', 'Done'))}`);
+    window.SEERA.go('members');
+  }
+
+  window.SEERA_IMPORT = { open, confirm, parseCSV, phoneKey };
 })();

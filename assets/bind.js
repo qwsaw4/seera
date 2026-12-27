@@ -130,6 +130,7 @@
       E.save(); toast(tr('s_saved')); window.SEERA.go('settings');
     }],
     ['data-importrecords', () => { if (window.SEERA_IMPORT) window.SEERA_IMPORT.open(); }],
+    ['data-import-backup', () => { const el = document.querySelector('#impFile'); if (el) el.click(); }],
     ['data-import-confirm', () => { if (window.SEERA_IMPORT) window.SEERA_IMPORT.confirm(); }],
     ['data-plan-add', () => {
       const n = $('#np-name'), pr = $('#np-price'), dy = $('#np-days');
