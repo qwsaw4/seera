@@ -175,7 +175,7 @@
           ${i.items.map((l) => `<tr><td>${esc(l.name)}</td><td class="num">${l.qty}</td><td class="num">${money(l.price * l.qty)}</td></tr>`).join('')}
         </tbody></table>
         <hr/>
-        <div class="row"><span>${esc(tr('total'))}</span><span class="num">${money(i.sub)}</span></div>
+        <div class="row"><span>${esc(tr('i_subtotal'))}</span><span class="num">${money(i.sub)}</span></div>
         ${i.discount ? `<div class="row"><span>${esc(tr('i_discount'))}</span><span class="num">−${money(i.discount)}</span></div>` : ''}
         <div class="row total"><span>${esc(tr('i_total'))}</span><span class="num">${money(i.total)}</span></div>
         <div class="row"><span>${esc(tr('method'))}</span><span>${esc(E.methodName(i.method || 'cash'))}</span></div>

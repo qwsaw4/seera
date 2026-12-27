@@ -43,6 +43,10 @@ h2.sec{font-size:clamp(20px,3.6vw,28px);margin:38px 0 6px}
 .demo b{font-size:16px}.demo span{display:block;font-size:13.5px;color:var(--muted)}
 .btn-ghost{background:#fff;color:var(--ink);border-color:var(--line);padding:12px 20px;font-size:15px}
 footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 40px;font-size:13.5px;color:var(--muted)}
+.before{font-size:15px;font-weight:800;color:var(--accent);margin:0 0 8px}
+.terms{font-size:14.5px;color:var(--muted);margin:10px 0 0}
+.accounts{font-size:14.5px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0 0;line-height:1.8}
+.answer{font-size:14.5px;color:var(--ink);background:var(--accent-soft);border-radius:12px;padding:12px 14px;margin:14px 0 0}
 </style>
 </head>
 <body>
@@ -51,7 +55,8 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 40px;font
 
   <div class="hero">
     <h1>عيادتك على الموبايل: المواعيد، فلوس المرضى، والإيصالات</h1>
-    <p>مواعيدك وفلوس مرضاك والإيصالات في مكان واحد على الموبايل اللي في جيبك، وإيصال مطبوع باسم عيادتك ورقمه، ومكتوب فيه السعر شامل الضريبة ولا لأ والنسبة اللي انت مسجلها.</p>
+    <p>مواعيدك وفلوس مرضاك والإيصالات في مكان واحد على الموبايل اللي في جيبك، وإيصال مطبوع باسم عيادتك ورقمه، ومكتوب فيه السعر شامل الضريبة ولا لأ والنسبة اللي انت مسجلها. ولو حطيت رقمك الضريبي، بيطبع على الإيصال، وقيمة الضريبة مكتوبة لوحدها.</p>
+    <p class="answer">ولو الموبايل ضاع؟ البرنامج بيطلعلك نسخة من كل حاجة، وترجعها على جهاز جديد في دقايق.</p>
     <div class="cta">
       <a class="btn" href="https://wa.me/201030162567?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D9%85%D9%86%20%D8%B3%D9%8A%D8%B1%D8%A9" target="_blank" rel="noopener">كلّمنا على واتساب</a>
       <div class="tel">أو اتصل: <a href="tel:+201030162567"><b>01030162567</b></a></div>
@@ -59,21 +64,22 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 40px;font
   </div>
 
   <div class="price">
-    <div class="num">2,500 <small>جنيه مرة واحدة</small></div>
-    <ul>
-      <li><b>فرع واحد</b> و<b>حسابين</b>: صاحب المكان والكاشير.</li>
-      <li>وبنجهزلك ملف بمرضاك تدخله بـ <b>استيراد نسخة</b>.</li>
-      <li><b>ساعة تدريب</b> وشهر متابعة.</li>
-    </ul>
-    <div class="more">فرع زيادة <b>+40%</b> · حساب زيادة <b>+10%</b> · دعم السنة التانية اختياري <b>25%</b>.</div>
+    <div class="before">بتشوفه شغال قدامك قبل ما تدفع أي حاجة.</div>
+    <div class="num">٢٥٠٠ جنيه <small>للفرع الأول، دفعة واحدة</small></div>
+    <p class="terms">فرع تاني <b>+٤٠٪</b>، حساب زيادة <b>+١٠٪</b>، ودعم السنة التانية <b>٢٥٪</b> من سعر البرنامج. مفيش اشتراك شهري ومفيش تجديد تلقائي.</p>
+    <div class="accounts">
+      <b>جهاز واحد في الاستقبال، وحسابين:</b> حسابك وحساب الكاشير. الكاشير بتدخل على نفس الجهاز بكلمة سرها، وبتشوف يومها بس — مايوصلهاش الإيراد ولا التقارير ولا الإعدادات. كل حساب بكلمة سر لوحده.
+    </div>
+    <p class="terms">بتاخد نسخة من ملفك إكسل وتستوردها، وبنمشي معاك في أول استيراد لحد ما الأسماء والتواريخ تطلع صح.</p>
+    <p class="terms">بنكلمك على واتساب، ونعمل معاك ساعة على جهازك، وبعدها شهر بنتابعك.</p>
   </div>
 
   <h2 class="sec">اللي بيعمله فعلاً</h2>
   <div class="feat">
           <div class="card"><div class="txt"><h3>المواعيد ومين مستني دلوقتي</h3><p>تشوف يومك بالترتيب: مين جاي الساعة كام، مين دخل، ومين لسه مستني — من غير ما تسأل حد.</p></div><img src="/buy/img/clinic-appointments.png" alt="المواعيد ومين مستني دلوقتي" loading="lazy" /></div>
-      <div class="card"><div class="txt"><h3>المتبقي على كل مريض</h3><p>كل مريض جنبه اللي عليه، ودفعة واحدة بتقفل الحساب وبتطلع إيصال.</p></div><img src="/buy/img/clinic-balance.png" alt="المتبقي على كل مريض" loading="lazy" /></div>
-      <div class="card"><div class="txt"><h3>إيصال مطبوع باسمك ورقمه</h3><p>اسم عيادتك ورقم الإيصال، والسعر شامل الضريبة ولا لأ، والنسبة اللي انت مسجلها — كلها على الورق.</p></div><img src="/buy/img/clinic-receipt.png" alt="إيصال مطبوع باسمك ورقمه" loading="lazy" /></div>
-      <div class="card"><div class="txt"><h3>الشفت والدرج</h3><p>تفتح الشفت بالكاش اللي في الدرج، وتقفله على العدّ الفعلي، والفرق يبان.</p></div><img src="/buy/img/clinic-shift.png" alt="الشفت والدرج" loading="lazy" /></div>
+      <div class="card"><div class="txt"><h3>المتبقي على كل مريض</h3><p>كل مريض جنبه اللي عليه، ودفعة واحدة بتقفل الحساب وبتطلع إيصال.</p></div><img src="/buy/img/clinic-balance-v2.png" alt="المتبقي على كل مريض" loading="lazy" /></div>
+      <div class="card"><div class="txt"><h3>إيصال مطبوع باسمك ورقمه</h3><p>اسم عيادتك ورقم الإيصال، والسعر شامل الضريبة ولا لأ، والنسبة اللي انت مسجلها — كلها على الورق.</p></div><img src="/buy/img/clinic-receipt-v2.png" alt="إيصال مطبوع باسمك ورقمه" loading="lazy" /></div>
+      <div class="card"><div class="txt"><h3>الشفت والدرج</h3><p>تفتح الشفت بالكاش اللي في الدرج، وتقفله على العدّ الفعلي، والفرق يبان.</p></div><img src="/buy/img/clinic-shift-v2.png" alt="الشفت والدرج" loading="lazy" /></div>
       <div class="card"><div class="txt"><h3>حساب للكاشير مايشوفش إيرادك</h3><p>الكاشير بيسجّل ويحصّل، وشاشته مافيهاش إيراد ولا صافي ولا تقارير.</p></div><img src="/buy/img/clinic-staff.png" alt="حساب للكاشير مايشوفش إيرادك" loading="lazy" /></div>
       <div class="card"><div class="txt"><h3>شغّال على الموبايل</h3><p>من غير ما تقعد على مكتب: تسجّل من الموبايل، والبيانات على جهازك مش على سيرفر حد تاني.</p></div><img src="/buy/img/clinic-phone.png" alt="شغّال على الموبايل" loading="lazy" /></div>
   </div>
@@ -84,7 +90,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 40px;font
   </div>
 
   <footer>
-    سيرة — برنامج إدارة العيادة على الموبايل. للتواصل: <a href="tel:+201030162567">01030162567</a> · <a href="mailto:abdelrahman086r@gmail.com">abdelrahman086r@gmail.com</a>
+    سيرة — القاهرة، مصر · <a href="tel:+201030162567">01030162567</a> · <a href="mailto:abdelrahman086r@gmail.com">abdelrahman086r@gmail.com</a>
   </footer>
 </div>
 </body>
