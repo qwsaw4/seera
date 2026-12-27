@@ -96,3 +96,11 @@ Four more were role inboxes my own filter was too narrow for and are back in: cu
 
 New batches, all mail-record checked and personalised: clinic-4 (20), clinic-5 (20), clinic-6 (1), gym-2 (3), store-4 (20), store-5 (6).
 Totals across every batch: clinic 96, gym 16, store 75. After today's 20/13/20 that leaves clinic 76, gym 3, store 55 for the next two days.
+
+## Second prospecting block, 27 Dec (132 rows)
+
+Checked myself: 51 of the 132 were addresses already in the master from the first block, 0 had a broken mail record (their new check holds), 81 new rows appended.
+
+`ops/make_shop_batch.py` builds the shop lane: it opens each shop's own page, and the second line of the email says what that shop sells in the words the page uses (مكاتب وكراسي، أثاث مكتبي، غرف نوم، مطابخ، إلكترونيات، أجهزة منزلية). Where the page says nothing specific, the line is just the business name. Rows whose "business" is a product listing rather than a company are dropped.
+
+store-6: 19 messages, 13 name the product. Gym lane closed at sixteen (Egyptian gyms publish a phone number, not an email).
