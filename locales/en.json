@@ -708,5 +708,6 @@
  "vat_amount": "VAT included",
  "i_subtotal": "Subtotal",
  "d_left": "Left",
- "ends_today": "Ends today"
+ "ends_today": "Ends today",
+ "auth_demo_staff": "Enter as the cashier"
 }

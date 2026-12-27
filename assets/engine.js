@@ -923,6 +923,16 @@
       db.settings.demo = true; save();
       return u;
     },
+    /* the other half of the demo: the cashier's own session. Same lock, real staff role, so what
+       the buyer sees on that screen is the product and not a picture of it */
+    async demoStaff() {
+      const NAME = VERT === 'clinic' ? 'كاشير الاستقبال' : VERT === 'store' ? 'كاشير المحل' : 'كاشير الجيم';
+      let u = AUTH.users().find((x) => x.name === NAME);
+      if (!u) u = await AUTH.addUser(NAME, 'demo-' + Math.random().toString(36).slice(2, 12), 'staff');
+      sessionStorage.setItem(SESSION_KEY, JSON.stringify({ id: u.id, at: Date.now() }));
+      db.settings.demo = true; save();
+      return u;
+    },
     isDemo() { try { return !!(db.settings && db.settings.demo); } catch (e) { return false; } },
     logout() { sessionStorage.removeItem(SESSION_KEY); },
     /* what a session is allowed to open at all */

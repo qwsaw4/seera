@@ -96,12 +96,15 @@
           <div class="auth-err" id="authErr"></div>
           <button class="btn wide" type="submit">${I.check}<span>${esc(creating ? tr('auth_create') : tr('auth_login'))}</span></button>
           <button class="btn ghost wide demo-btn" type="button" id="demoEnter">${I.card}<span>${esc(tr('auth_demo'))}</span></button>
+          <button class="btn ghost wide demo-btn" type="button" id="staffEnter">${I.users}<span>${esc(tr('auth_demo_staff'))}</span></button>
           <div class="auth-foot">${esc(tr('auth_demo_note'))}</div>
         </form>
       </div>`;
     const f = $('#authForm'), err = $('#authErr');
     const dbtn = $('#demoEnter');
     if (dbtn) dbtn.onclick = async () => { dbtn.disabled = true; await E.AUTH.demo(); boot(); };
+    const sbtn = $('#staffEnter');
+    if (sbtn) sbtn.onclick = async () => { sbtn.disabled = true; await E.AUTH.demoStaff(); boot(); };
     /* a link from the buyer page lands inside the demo in one tap, banner on and the sample data
        loaded - a stranger should not meet a login form on the way to seeing the product */
     try {
@@ -110,6 +113,10 @@
         q.delete('demo');
         history.replaceState(null, '', location.pathname + (q.toString() ? '?' + q.toString() : '') + location.hash);
         dbtn.click();
+      } else if (q.get('staff') === '1' && sbtn && !E.AUTH.current()) {
+        q.delete('staff');
+        history.replaceState(null, '', location.pathname + (q.toString() ? '?' + q.toString() : '') + location.hash);
+        sbtn.click();
       }
     } catch (e) {}
     f.onsubmit = async (e) => {

@@ -708,5 +708,6 @@
  "vat_amount": "dont TVA",
  "i_subtotal": "Sous-total",
  "d_left": "Reste",
- "ends_today": "Fin aujourd'hui"
+ "ends_today": "Fin aujourd'hui",
+ "auth_demo_staff": "Entrer comme caissier"
 }
