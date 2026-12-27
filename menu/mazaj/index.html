@@ -46,7 +46,7 @@ h2:after{content:"";flex:1;height:1px;background:var(--rule)}
 .notes{display:grid;gap:9px;margin-top:22px}
 .note{border:1px dashed var(--rule);border-radius:12px;padding:12px 13px;font-size:13px;color:var(--muted);line-height:1.65;background:rgba(255,255,255,.35)}
 .note b{color:var(--ink);font-weight:700}
-footer{margin-top:24px;padding:18px 4px 8px;border-top:1px solid var(--rule);color:var(--muted);font-size:12.5px;line-height:1.85;text-align:center}
+footer{margin-top:24px;padding:18px 4px calc(8px + var(--tail,0px));border-top:1px solid var(--rule);color:var(--muted);font-size:12.5px;line-height:1.85;text-align:center}
 footer b{color:var(--ink)}
 footer .seera{display:block;margin-top:9px;font-size:11.5px;color:#8a8378}
 @media (max-width:381px){
@@ -121,24 +121,40 @@ footer .seera{display:block;margin-top:9px;font-size:11.5px;color:#8a8378}
   </footer>
 </main>
 <script>
-/* current-section state for the tab bar; the page works unchanged without it */
+/* current-section state for the tab bar; the page works unchanged without it.
+   The current section is the one covering most of the screen below the tab bar, not the
+   last one to cross a fixed line: this menu is shorter than two screens, so a line rule
+   leaves the last sections unable to ever light while they are what you are looking at.
+   A short page also cannot scroll its last section up to the reading position, which is
+   what made tapping those tabs land on the wrong one, so the footer gives the page exactly
+   the room it is missing (--tail) instead of a guessed amount of empty space. */
 (function(){
   var tabs=[].slice.call(document.querySelectorAll('.tabs a'));
   var secs=tabs.map(function(a){return document.querySelector(a.getAttribute('href'))});
-  if(!window.IntersectionObserver||secs.some(function(s){return !s}))return;
-  var cur=0, tick=0;
+  if(!secs.length||secs.some(function(s){return !s}))return;
+  var bar=document.querySelector('.tabs'), root=document.documentElement, cur=-1, tick=0;
+  function edge(){return Math.max(0,Math.min(bar.getBoundingClientRect().bottom,window.innerHeight))}
   function paint(){tabs.forEach(function(a,i){var on=i===cur;a.classList.toggle('on',on);
     if(on){a.setAttribute('aria-current','true')}else{a.removeAttribute('aria-current')}})}
   function calc(){
-    var i=0;
-    if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4){i=secs.length-1}
-    else{secs.forEach(function(s,k){if(s.getBoundingClientRect().top<=130){i=k}})}
-    if(i!==cur){cur=i;paint()}
+    var vh=window.innerHeight, top=edge(), best=0, most=-1;
+    for(var k=0;k<secs.length;k++){
+      var r=secs[k].getBoundingClientRect();
+      var seen=Math.min(r.bottom,vh)-Math.max(r.top,top);
+      if(seen>most+0.5){most=seen;best=k}
+    }
+    if(best!==cur){cur=best;paint()}
   }
-  var io=new IntersectionObserver(calc,{rootMargin:'-130px 0px 0px 0px',threshold:0});
-  secs.forEach(function(s){io.observe(s)});
+  function fit(){
+    root.style.removeProperty('--tail');
+    var want=secs[secs.length-1].getBoundingClientRect().top+window.scrollY-edge()-56;
+    var have=root.scrollHeight-window.innerHeight, need=Math.ceil(want-have);
+    if(need>0)root.style.setProperty('--tail',need+'px');
+  }
   addEventListener('scroll',function(){if(!tick){tick=requestAnimationFrame(function(){tick=0;calc()})}},{passive:true});
-  paint();
+  addEventListener('resize',function(){fit();calc()});
+  addEventListener('load',function(){fit();calc()});
+  fit();calc();
 })();
 </script>
 </body>
