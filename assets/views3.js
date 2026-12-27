@@ -179,7 +179,7 @@
         ${i.discount ? `<div class="row"><span>${esc(tr('i_discount'))}</span><span class="num">−${money(i.discount)}</span></div>` : ''}
         <div class="row total"><span>${esc(tr('i_total'))}</span><span class="num">${money(i.total)}</span></div>
         <div class="row"><span>${esc(tr('method'))}</span><span>${esc(E.methodName(i.method || 'cash'))}</span></div>
-        <div class="row"><span>${esc(tr('s_vat'))}</span><span>${esc(E.vatLabel())}</span></div>
+        ${E.vatLabel() ? `<div class="row"><span>${esc(tr('s_vat'))}</span><span>${esc(E.vatLabel())}</span></div>` : ''}
         ${(() => { const v = E.vatAmount(i.total); return v ? `<div class="row"><span>${esc(tr('vat_amount'))} ${v.rate}%</span><span class="num">${money(v.amount)}</span></div>` : ''; })()}
         <div class="rc-foot muted">${esc(tr('powered'))}</div>
       </div></div>
@@ -282,7 +282,7 @@
         <div class="hint" style="margin:6px 0 12px">${esc(tr('s_cur_preview'))}: <b class="num" id="curPrev">${esc(money(1640))}</b></div>
         <div class="hr"></div>
         <div class="grid-form" style="grid-template-columns:repeat(3,minmax(0,1fr))">
-          <div class="field"><label>${esc(tr('s_vat'))}</label><div class="segmented" id="vat-on">
+          <div class="field vat-field"><label>${esc(tr('s_vat'))}</label><div class="segmented vat" id="vat-on">
             <button type="button" data-vat-on="1" class="${E.vatCfg().on ? 'on' : ''}">${esc(tr('s_vat_on'))}</button>
             <button type="button" data-vat-on="0" class="${E.vatCfg().on ? '' : 'on'}">${esc(tr('vat_excl'))}</button>
           </div></div>

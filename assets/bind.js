@@ -257,8 +257,20 @@
       toast(E.LIC.state === 'licensed' ? tr('s_licence_ok') : tr('s_licence_bad'));
       window.SEERA.go('settings');
     };
-    const vatRate = $('#vat-rate'); if (vatRate) vatRate.onchange = () => { const st = db().settings; st.vat = Object.assign({}, st.vat, { rate: Number(vatRate.value) || 0 }); E.save(); toast(tr('saved')); window.SEERA.go('settings'); };
-    const countrySel = $('#countrySel'); if (countrySel) countrySel.onchange = () => { try { localStorage.setItem('seera:country', countrySel.value); } catch (e) {} location.reload(); };
+    const vatRate = $('#vat-rate'); if (vatRate) vatRate.onchange = () => { const st = db().settings; st.vat = Object.assign({}, st.vat, { rate: Number(vatRate.value) || 0, rateSet: true }); E.save(); toast(tr('saved')); window.SEERA.go('settings'); };
+    const countrySel = $('#countrySel'); if (countrySel) countrySel.onchange = () => {
+      /* the market's default rate comes back with the market; a rate the owner typed stays his */
+      try {
+        const st = db().settings;
+        if (!(st.vat && st.vat.rateSet)) {
+          const m = (window.SEERA_COUNTRIES || {})[countrySel.value] || {};
+          st.vat = Object.assign({}, st.vat, { rate: Number(m.vatRate) || 0 });
+          E.save();
+        }
+        localStorage.setItem('seera:country', countrySel.value);
+      } catch (e) {}
+      location.reload();
+    };
   }
 
   window.SEERA_BIND = function () { wireGlobal(); bindInputs(); };

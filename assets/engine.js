@@ -237,7 +237,10 @@
   };
   const vatLabel = () => {
     const v = vatCfg();
-    return v.on ? tr('vat_incl', '').replace('{rate}', String(v.rate || 0)) : tr('vat_excl');
+    /* no rate, no tax line: "شامل ضريبة 0%" is a sentence that tells a customer nothing */
+    if (!v.on) return tr('vat_excl');
+    if (!Number(v.rate)) return '';
+    return tr('vat_incl', '').replace('{rate}', String(v.rate));
   };
   const pct = (n) => (n > 0 ? '+' : '') + Math.round(n) + '%';
   const fmtSafe = (d, opts) => {

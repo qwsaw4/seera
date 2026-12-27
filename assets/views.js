@@ -581,7 +581,7 @@
         <div class="row"><span>${esc(tr('notes'))}</span><span>${esc(p.kind || '')}</span></div>
         <div class="row"><span>${esc(tr('method'))}</span><span>${esc(E.methodName(E.methodKeyOf(p)))}</span></div>
         <hr/>
-        <div class="row"><span>${esc(tr('s_vat'))}</span><span>${esc(E.vatLabel())}</span></div>
+        ${E.vatLabel() ? `<div class="row"><span>${esc(tr('s_vat'))}</span><span>${esc(E.vatLabel())}</span></div>` : ''}
         ${(() => { const v = E.vatAmount(p.amount); return v ? `<div class="row"><span>${esc(tr('vat_amount'))} ${v.rate}%</span><span class="num">${money(v.amount)}</span></div>` : ''; })()}
         <div class="row total"><span>${esc(tr('amount'))}</span><span class="num">${money(p.amount)}</span></div>
         ${(p.expected || 0) > p.amount ? `<div class="row"><span>${esc(tr('p_remaining'))}</span><span class="num">${money(p.expected - p.amount)}</span></div>` : ''}

@@ -696,6 +696,13 @@ html[data-kind="clinic"] .kpi{border-color:var(--border);box-shadow:none}
   .segmented.methods>button{flex:0 0 auto}
 }
 @media (max-width:600px){
+  /* a tax setting an owner cannot read is worse than one he scrolls for: the control takes the
+     whole row, the rate field sits above it, and nothing overlaps */
+  .vat-field{grid-column:1 / -1}
+  .segmented.vat{flex-wrap:wrap;width:100%}
+  .segmented.vat>button{flex:1 1 46%;min-width:0;white-space:normal;line-height:1.35;padding:9px 8px;font-size:13px}
+}
+@media (max-width:600px){
   /* members: a card per person on a phone - the name leads, the status sits opposite it, the plan
      and its price follow, the end date and the balance share a line, and every action is on the
      card where a thumb can reach it. The table kept 777px of columns in a 334px card. */
