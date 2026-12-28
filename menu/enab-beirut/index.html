@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="robots" content="noindex">
+<title>عنب بيروت · القائمة</title>
+<meta name="description" content="عنب بيروت: ترويقة، بالفرن، سلطات، مقبلات باردة، مقبلات ساخنة، مشاوي، لحمة نية، تشكيلة، عصائر ومشروبات مميزة، مشروبات غازية، مشروبات ساخنة وقهوة، مثلج">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c1a17'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23f5ecde' font-family='sans-serif'%3E%D9%85%3C/text%3E%3C/svg%3E">
+<style>
+:root{--accent:#be552e;--paper:#f5ecde;--card:#faf3e6;--ink:#1c1a17;--muted:#67635c;--chip:#e5dece;--rule:#ded6c9}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);
+  font:17px/1.45 "SF Arabic","Geeza Pro","Segoe UI",system-ui,-apple-system,"Noto Naskh Arabic",Tahoma,sans-serif;
+  -webkit-text-size-adjust:100%;text-size-adjust:100%}
+.top{position:sticky;top:0;z-index:20;background:var(--paper);padding:calc(12px + env(safe-area-inset-top)) 16px 10px;
+  border-bottom:1px solid var(--rule);display:flex;align-items:center;gap:11px}
+.mark{width:40px;height:40px;border-radius:12px;background:var(--ink);color:var(--paper);display:grid;place-items:center;
+  font-weight:800;font-size:21px;flex:none}
+.hd h1{margin:0;font-size:20px;font-weight:800;letter-spacing:-.2px}
+.hd p{margin:1px 0 0;font-size:10.5px;color:var(--muted);letter-spacing:.3px;white-space:nowrap}
+.open{margin-inline-start:auto;flex:0 1 auto;min-width:0;font-size:11.5px;font-weight:700;color:var(--accent);
+  border:1px solid var(--accent);border-radius:999px;padding:6px 10px;line-height:1.25;text-align:center}
+.tabs{position:sticky;top:calc(63px + env(safe-area-inset-top));z-index:19;display:flex;gap:7px;padding:10px 12px;
+  background:var(--paper);border-bottom:1px solid var(--rule);overflow-x:auto;scrollbar-width:none}
+/* the fade only appears when the four tabs really do not fit; on a normal phone they fit and
+   a fade would eat the last label's edge for no reason */
+.tabs.scrolls{-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 26px),transparent 100%);
+  mask-image:linear-gradient(to left,#000 calc(100% - 26px),transparent 100%)}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;text-decoration:none;color:var(--ink);background:var(--chip);border-radius:999px;padding:11px 12px;
+  font-size:15px;font-weight:700;min-height:44px;display:flex;align-items:center}
+.tabs a:active,.tabs a:focus,.tabs a.on{background:var(--ink);color:var(--paper)}
+main{padding:0 14px calc(30px + env(safe-area-inset-bottom));max-width:560px;margin:0 auto}
+.intro{margin:16px 2px 4px;font-size:13.5px;color:var(--muted);line-height:1.65}
+section{scroll-margin-top:124px}
+h2{font-size:15px;margin:20px 0 9px;display:flex;align-items:center;gap:10px;color:var(--muted);font-weight:700;letter-spacing:.6px}
+h2 span{background:var(--chip);color:var(--ink);border-radius:8px;padding:4px 10px;font-size:13px}
+h2:after{content:"";flex:1;height:1px;background:var(--rule)}
+.list{background:var(--card);border:1px solid var(--rule);border-radius:16px;overflow:hidden}
+.row{display:flex;align-items:baseline;gap:12px;padding:16px 15px;min-height:60px;border-bottom:1px solid var(--rule)}
+.row:last-child{border-bottom:0}
+.row .n{font-weight:700;font-size:17.5px;line-height:1.3}
+.row .p{margin-inline-start:auto;font-weight:800;font-size:21px;white-space:nowrap;color:var(--accent);
+  font-variant-numeric:tabular-nums;letter-spacing:.5px}
+.row .p small{font-size:12px;font-weight:600;color:var(--muted);margin-inline-start:5px;letter-spacing:0;position:relative;top:-10px}
+.notes{display:grid;gap:9px;margin-top:22px}
+.note{border:1px dashed var(--rule);border-radius:12px;padding:12px 13px;font-size:13px;color:var(--muted);line-height:1.65;background:rgba(255,255,255,.35)}
+.note b{color:var(--ink);font-weight:700}
+footer{margin-top:24px;padding:18px 4px calc(8px + var(--tail,0px));border-top:1px solid var(--rule);color:var(--muted);font-size:12.5px;line-height:1.85;text-align:center}
+footer b{color:var(--ink)}
+footer .seera{display:block;margin-top:9px;font-size:11.5px;color:var(--muted)}
+@media (max-width:381px){
+  .hd p{display:none}
+  .open{font-size:11px;padding:6px 9px}
+}
+
+.tierh{display:flex;justify-content:flex-end;gap:14px;font-size:11px;color:var(--muted);font-weight:700;margin:-3px 0 6px}
+.tierh span{min-width:38px;text-align:center}
+.sample{background:var(--ink);color:var(--paper);font-size:11.5px;font-weight:700;text-align:center;padding:7px 12px;line-height:1.5}
+.cur{font-style:normal;font-size:11.5px;color:var(--muted);font-weight:700;letter-spacing:0}
+.row .d{display:block;font-size:11.5px;color:var(--muted);line-height:1.35}
+.row.tier{gap:10px}
+
+:root{--accent:#034EA2;--paper:#ffffff;--card:#eeeeee;--ink:#111111;--muted:#757575;--chip:#eeeeee;--rule:#e0e0e0}
+.top{border-bottom:2px solid #000}
+.mark{display:none}
+.wm{display:flex;flex-direction:column;gap:2px}
+.lg{display:block;width:132px;height:auto;background:#fff;flex:none}
+.wm b{font-size:22px;font-weight:800;letter-spacing:.42em;line-height:1}
+.wm i{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.34em;color:#034EA2}
+.hd p{white-space:normal;font-size:9.5px;line-height:1.35;letter-spacing:.02em}
+.hd{margin-inline-start:auto;text-align:end}
+h2 span{background:transparent;color:#111111;padding:0;font-weight:800;font-size:19px;letter-spacing:.04em}
+h2:after{background:var(--rulec,#E6A83D);height:2px;opacity:1}
+.list{background:transparent;border:0;border-radius:0}
+.row{padding:13px 2px;border-bottom:1px solid #e8e8e8;min-height:0}
+.row:last-child{border-bottom:0}
+.tabs{flex-wrap:wrap;overflow:visible;position:static;gap:6px;padding:10px 12px}
+.tabs a{padding:8px 11px;font-size:13.5px;min-height:36px}
+.curline{font-size:12px;font-weight:700;color:#595959;padding:8px 14px 2px;background:#fff}
+.idx{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;padding:6px 14px 4px;border-bottom:1px solid #000;background:#fff}
+.idx a{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid #ececec;color:#111111;text-decoration:none;font-weight:700;font-size:14px}
+.idx a i{font-style:normal;font-weight:600;font-size:12px;color:var(--muted)}
+.tabs.scrolls{-webkit-mask-image:none;mask-image:none}
+.row .p{font-size:17.5px;font-weight:600;letter-spacing:.2px}
+.row .n{font-size:17px}
+.tabs a.on{background:#272727}
+.top{position:static}
+section{scroll-margin-top:14px}
+footer{border-top:2px solid #000}
+@media (min-width:760px){html{background:#ececec}body{max-width:430px;margin:26px auto;border:1px solid #dcdcdc;border-radius:20px;overflow:hidden;box-shadow:0 12px 34px rgba(0,0,0,.10)}}.lg{width:108px}
+.top{padding:9px 14px 8px;gap:10px}
+.hd p{font-size:10px}
+.curline{font-size:11px;padding:5px 14px 0}
+.idx{gap:0 12px;padding:4px 10px 3px}
+.idx a{font-size:11.5px;padding:4px 0;min-height:31px;gap:6px}
+.idx a i{font-size:9.5px}
+@media (max-width:380px){.idx a{font-size:11px}.idx a span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}}
+.row .p{font-size:19px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:0}
+footer .tel{font-size:13.5px}:root{--accent:#435B56;--rulec:#435B56}</style>
+</head>
+<body>
+<header class="top">
+  <img class="lg" src="logo.png" alt="عنب بيروت" width="108" height="77" style="width:108px;height:auto">
+  <div class="hd">
+    <p>فيليج مول، الطريق الدائري</p>
+  </div>
+  
+</header>
+<p class="curline">الأسعار بالجنيه المصري</p>
+<nav class="idx" aria-label="أقسام القائمة">
+  <a href="#s1"><span>ترويقة</span><i>15</i></a>
+  <a href="#s2"><span>بالفرن</span><i>20</i></a>
+  <a href="#s3"><span>سلطات</span><i>9</i></a>
+  <a href="#s4"><span>مقبلات باردة</span><i>15</i></a>
+  <a href="#s5"><span>مقبلات ساخنة</span><i>32</i></a>
+  <a href="#s6"><span>مشاوي</span><i>24</i></a>
+  <a href="#s7"><span>لحمة نية</span><i>5</i></a>
+  <a href="#s8"><span>تشكيلة</span><i>15</i></a>
+  <a href="#s9"><span>عصائر ومشروبات مميزة</span><i>15</i></a>
+  <a href="#s10"><span>مشروبات غازية</span><i>6</i></a>
+  <a href="#s11"><span>مشروبات ساخنة وقهوة</span><i>18</i></a>
+  <a href="#s12"><span>مثلج</span><i>8</i></a>
+</nav>
+
+<main>
+
+  <section id="s1">
+    <h2><span>ترويقة</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">بيض مخفوق مع مكعبات البطاطا<span class="d">Scrambled Eggs with Potato Cubes</span></span><span class="p">125</span></div>
+      <div class="row"><span class="n">بيض مع نقانق لبنانية<span class="d">Eggs &amp; Lebanese Sausages</span></span><span class="p">135</span></div>
+      <div class="row"><span class="n">بيض مع سجق<span class="d">Eggs &amp; Soujok</span></span><span class="p">135</span></div>
+      <div class="row"><span class="n">بيض مع بسطرمة<span class="d">Eggs &amp; Basterma</span></span><span class="p">135</span></div>
+      <div class="row"><span class="n">بيض مع الفطر والثوم<span class="d">Eggs with Mushroom &amp; Garlic</span></span><span class="p">135</span></div>
+      <div class="row"><span class="n">جبنة فيتا مع الطماطم والزعتر<span class="d">Feta Cheese with Tomato &amp; Thyme</span></span><span class="p">135</span></div>
+      <div class="row"><span class="n">فول لبناني<span class="d">Lebanese Stewed Fava Beans</span></span><span class="p">95</span></div>
+      <div class="row"><span class="n">فلافل مع طرطور<span class="d">Falafel with Tarator</span></span><span class="p">85</span></div>
+      <div class="row"><span class="n">لبنة بزيت الزيتون<span class="d">Labneh with Olive Oil</span></span><span class="p">104</span></div>
+      <div class="row"><span class="n">لبنة مع خضار<span class="d">Labneh with Vegetables</span></span><span class="p">109</span></div>
+      <div class="row"><span class="n">حلومي مشوي<span class="d">Grilled Halloumi</span></span><span class="p">175</span></div>
+      <div class="row"><span class="n">منقوشة كفتة<span class="d">Manouche Kafta</span></span><span class="p">235</span></div>
+      <div class="row"><span class="n">ميني معجنات مشكلة<span class="d">Mix Mini Mouajanat</span></span><span class="p">205</span></div>
+      <div class="row"><span class="n">فتة حمص<span class="d">Fattet Hummos</span></span><span class="p">165</span></div>
+      <div class="row"><span class="n">فتة باذنجان<span class="d">Fattet Bazenjan</span></span><span class="p">155</span></div>
+    </div>
+  </section>
+
+  <section id="s2">
+    <h2><span>بالفرن</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">منقوشة زعتر</span><span class="p">135</span></div>
+      <div class="row"><span class="n">منقوشة زعتر بالبصل والطماطم</span><span class="p">125</span></div>
+      <div class="row"><span class="n">منقوشة جبنة عكاوي</span><span class="p">175</span></div>
+      <div class="row"><span class="n">منقوشة جبنة قشقوان</span><span class="p">175</span></div>
+      <div class="row"><span class="n">منقوشة جبن مشكل</span><span class="p">148</span></div>
+      <div class="row"><span class="n">منقوشة جبنة وزعتر</span><span class="p">138</span></div>
+      <div class="row"><span class="n">صفيحة سبانخ</span><span class="p">135</span></div>
+      <div class="row"><span class="n">منقوشة جبنة وسجق</span><span class="p">225</span></div>
+      <div class="row"><span class="n">لحم بعجين</span><span class="p">155</span></div>
+      <div class="row"><span class="n">منقوشة قشقوان مع بسطرمة</span><span class="p">225</span></div>
+      <div class="row"><span class="n">منقوشة جبنة مع خضار</span><span class="p">145</span></div>
+      <div class="row"><span class="n">منقوشة لبنة</span><span class="p">120</span></div>
+      <div class="row"><span class="n">خضار مشوية</span><span class="p">135</span></div>
+      <div class="row"><span class="n">بطاطا مشوية</span><span class="p">115</span></div>
+      <div class="row"><span class="n">فيتا بالفرن</span><span class="p">135</span></div>
+      <div class="row"><span class="n">أوزي بالعجين</span><span class="p">325</span></div>
+      <div class="row"><span class="n">منقوشة حلومي</span><span class="p">135</span></div>
+      <div class="row"><span class="n">منقوشة كفتة</span><span class="p">235</span></div>
+      <div class="row"><span class="n">ميني معجنات مشكلة</span><span class="p">205</span></div>
+      <div class="row"><span class="n">بيتزا لبنانية</span><span class="p">195</span></div>
+    </div>
+  </section>
+
+  <section id="s3">
+    <h2><span>سلطات</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">تبولة</span><span class="p">135</span></div>
+      <div class="row"><span class="n">تبولة عنب الخاصة</span><span class="p">140</span></div>
+      <div class="row"><span class="n">فتوش</span><span class="p">135</span></div>
+      <div class="row"><span class="n">فتوش مع جبنة حلومي</span><span class="p">225</span></div>
+      <div class="row"><span class="n">سلطة جبلية</span><span class="p">135</span></div>
+      <div class="row"><span class="n">سلطة الراهب</span><span class="p">115</span></div>
+      <div class="row"><span class="n">سلطة شمندر</span><span class="p">129</span></div>
+      <div class="row"><span class="n">سلطة باذنجان مع رمان</span><span class="p">130</span></div>
+      <div class="row"><span class="n">سلطة زيتون حارة</span><span class="p">145</span></div>
+    </div>
+  </section>
+
+  <section id="s4">
+    <h2><span>مقبلات باردة</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">حمص</span><span class="p">137</span></div>
+      <div class="row"><span class="n">حمص حار</span><span class="p">142</span></div>
+      <div class="row"><span class="n">حمص بيروتي</span><span class="p">137</span></div>
+      <div class="row"><span class="n">حمص بالريحان</span><span class="p">137</span></div>
+      <div class="row"><span class="n">حمص مع لحم</span><span class="p">205</span></div>
+      <div class="row"><span class="n">بابا غنوج</span><span class="p">125</span></div>
+      <div class="row"><span class="n">ورق عنب</span><span class="p">140</span></div>
+      <div class="row"><span class="n">لبنة مع خضار</span><span class="p">140</span></div>
+      <div class="row"><span class="n">لبنة</span><span class="p">104</span></div>
+      <div class="row"><span class="n">شنكليش</span><span class="p">105</span></div>
+      <div class="row"><span class="n">بطاطا مهروسة</span><span class="p">105</span></div>
+      <div class="row"><span class="n">محمرة</span><span class="p">149</span></div>
+      <div class="row"><span class="n">متبل شمندر</span><span class="p">137</span></div>
+      <div class="row"><span class="n">متبل باذنجان</span><span class="p">132</span></div>
+      <div class="row"><span class="n">مقبلات باردة مشكلة</span><span class="p">250</span></div>
+    </div>
+  </section>
+
+  <section id="s5">
+    <h2><span>مقبلات ساخنة</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">جوانح دجاج</span><span class="p">155</span></div>
+      <div class="row"><span class="n">لحمة رأس عصفور عنب</span><span class="p">235</span></div>
+      <div class="row"><span class="n">قطع دجاج</span><span class="p">148</span></div>
+      <div class="row"><span class="n">عصافير بالليمون</span><span class="p">325</span></div>
+      <div class="row"><span class="n">رقاقات جبنة - 5 قطع</span><span class="p">165</span></div>
+      <div class="row"><span class="n">رقاقات مشكلة - 5 قطع</span><span class="p">160</span></div>
+      <div class="row"><span class="n">نقانق لبنانية بالليمون</span><span class="p">245</span></div>
+      <div class="row"><span class="n">عثمانية دجاج</span><span class="p">185</span></div>
+      <div class="row"><span class="n">فتة كفتة</span><span class="p">245</span></div>
+      <div class="row"><span class="n">حلومي مع العسل والمكسرات</span><span class="p">235</span></div>
+      <div class="row"><span class="n">بيض مقلي مع سجق أو نقانق</span><span class="p">135</span></div>
+      <div class="row"><span class="n">بيض مع فطر وثوم</span><span class="p">135</span></div>
+      <div class="row"><span class="n">فتة باذنجان</span><span class="p">155</span></div>
+      <div class="row"><span class="n">فول لبناني</span><span class="p">95</span></div>
+      <div class="row"><span class="n">بطاطا بالكزبرة</span><span class="p">135</span></div>
+      <div class="row"><span class="n">طاجن سجق</span><span class="p">245</span></div>
+      <div class="row"><span class="n">كبة أقراص بالجبنة</span><span class="p">185</span></div>
+      <div class="row"><span class="n">قطع لحم</span><span class="p">225</span></div>
+      <div class="row"><span class="n">سودة دجاج</span><span class="p">175</span></div>
+      <div class="row"><span class="n">عصافير بدبس الرمان</span><span class="p">325</span></div>
+      <div class="row"><span class="n">رقاقات دجاج مع جزر</span><span class="p">155</span></div>
+      <div class="row"><span class="n">رقاقات مسخن</span><span class="p">165</span></div>
+      <div class="row"><span class="n">نقانق لبنانية بدبس الرمان</span><span class="p">245</span></div>
+      <div class="row"><span class="n">سمبوسك لحمة</span><span class="p">140</span></div>
+      <div class="row"><span class="n">حلومي مشوي</span><span class="p">175</span></div>
+      <div class="row"><span class="n">بيض مقلي مع بسطرمة</span><span class="p">135</span></div>
+      <div class="row"><span class="n">بيض مع بطاطا</span><span class="p">125</span></div>
+      <div class="row"><span class="n">فتة حمص</span><span class="p">165</span></div>
+      <div class="row"><span class="n">قرنبيط مقلي</span><span class="p">105</span></div>
+      <div class="row"><span class="n">فلافل مع طرطور</span><span class="p">85</span></div>
+      <div class="row"><span class="n">مكعبات بطاطا</span><span class="p">135</span></div>
+      <div class="row"><span class="n">كبة أقراص</span><span class="p">175</span></div>
+    </div>
+  </section>
+
+  <section id="s6">
+    <h2><span>مشاوي</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">مشاوي مشكلة صغيرة</span><span class="p">448</span></div>
+      <div class="row"><span class="n">مشاوي مشكلة كبيرة</span><span class="p">590</span></div>
+      <div class="row"><span class="n">لحمة مشوية</span><span class="p">505</span></div>
+      <div class="row"><span class="n">شيش طاووق</span><span class="p">310</span></div>
+      <div class="row"><span class="n">شيش طاووق حار</span><span class="p">315</span></div>
+      <div class="row"><span class="n">ريش غنم</span><span class="p">850</span></div>
+      <div class="row"><span class="n">صحن كباب حار</span><span class="p">330</span></div>
+      <div class="row"><span class="n">كفتة دجاج</span><span class="p">205</span></div>
+      <div class="row"><span class="n">أسياخ كفتة دجاج</span><span class="p">325</span></div>
+      <div class="row"><span class="n">جوانح دجاج مشوية</span><span class="p">225</span></div>
+      <div class="row"><span class="n">مشكل دجاج</span><span class="p">345</span></div>
+      <div class="row"><span class="n">دجاج مسحب مشوي</span><span class="p">340</span></div>
+      <div class="row"><span class="n">كفتة بالطحينة</span><span class="p">285</span></div>
+      <div class="row"><span class="n">صحن كفتة</span><span class="p">330</span></div>
+      <div class="row"><span class="n">كفتة بالفستق</span><span class="p">385</span></div>
+      <div class="row"><span class="n">كفتة أورفلي</span><span class="p">330</span></div>
+      <div class="row"><span class="n">كفتة بالجبنة</span><span class="p">335</span></div>
+      <div class="row"><span class="n">كفتة بالكرز</span><span class="p">365</span></div>
+      <div class="row"><span class="n">كفتة مشكلة</span><span class="p">375</span></div>
+      <div class="row"><span class="n">كفتة باللبن</span><span class="p">285</span></div>
+      <div class="row"><span class="n">عرايس كفتة</span><span class="p">215</span></div>
+      <div class="row"><span class="n">عرايس كفتة بالجبنة</span><span class="p">225</span></div>
+      <div class="row"><span class="n">عرايس سجق</span><span class="p">215</span></div>
+      <div class="row"><span class="n">عرايس سجق بالجبنة</span><span class="p">225</span></div>
+    </div>
+  </section>
+
+  <section id="s7">
+    <h2><span>لحمة نية</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">كبة نية<span class="d">Kebbeh Nayyeh</span></span><span class="p">285</span></div>
+      <div class="row"><span class="n">كبة نية بالفستق<span class="d">Kebbeh Nayyeh with Pistachio</span></span><span class="p">355</span></div>
+      <div class="row"><span class="n">فريكة جنوبية<span class="d">Frakeh Jnoubiyeh</span></span><span class="p">285</span></div>
+      <div class="row"><span class="n">هبرة<span class="d">Habra</span></span><span class="p">285</span></div>
+      <div class="row"><span class="n">تشكيلة لحمة نية<span class="d">Nayyeh Selection</span></span><span class="p">560</span></div>
+    </div>
+  </section>
+
+  <section id="s8">
+    <h2><span>تشكيلة</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">ميني شاورما دجاج<span class="d">Mini Chicken Shawerma</span></span><span class="p">225</span></div>
+      <div class="row"><span class="n">شيش برك<span class="d">Shish Barak</span></span><span class="p">235</span></div>
+      <div class="row"><span class="n">مكرونة جراتان<span class="d">Gratin Pasta</span></span><span class="p">225</span></div>
+      <div class="row"><span class="n">بيني بالكريمة<span class="d">Penne with Krima</span></span><span class="p">225</span></div>
+      <div class="row"><span class="n">مقلوبة باذنجان<span class="d">Makloubeh Batenjen</span></span><span class="p">335</span></div>
+      <div class="row"><span class="n">فتة دجاج<span class="d">Chicken Fatteh</span></span><span class="p">245</span></div>
+      <div class="row"><span class="n">فريكة بالدجاج<span class="d">Chicken Farik</span></span><span class="p">245</span></div>
+      <div class="row"><span class="n">ورق عنب وكوسا<span class="d">Warak Enab &amp; Koussa</span></span><span class="p">245</span></div>
+      <div class="row"><span class="n">ملفوف محشي<span class="d">Malfouf Mahshi</span></span><span class="p">169</span></div>
+      <div class="row"><span class="n">فريكة باللحم<span class="d">Meat Farik</span></span><span class="p">595</span></div>
+      <div class="row"><span class="n">كبة لبنية<span class="d">Kebbeh Labnieh</span></span><span class="p">245</span></div>
+      <div class="row"><span class="n">كوسا باللبن<span class="d">Koussa Bil Laban</span></span><span class="p">225</span></div>
+      <div class="row"><span class="n">بطاطا سوفليه<span class="d">Batata Souffle</span></span><span class="p">165</span></div>
+      <div class="row"><span class="n">داوود باشا<span class="d">Dawood Basha</span></span><span class="p">205</span></div>
+      <div class="row"><span class="n">بامية مع أرز بالشعرية<span class="d">Okra with Vermicelli Rice</span></span><span class="p">335</span></div>
+    </div>
+  </section>
+
+  <section id="s9">
+    <h2><span>عصائر ومشروبات مميزة</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">عصير برتقال طازج</span><span class="p">95</span></div>
+      <div class="row"><span class="n">عصير جزر طازج</span><span class="p">95</span></div>
+      <div class="row"><span class="n">عصير مانجو طازج</span><span class="p">105</span></div>
+      <div class="row"><span class="n">عصير تفاح طازج</span><span class="p">130</span></div>
+      <div class="row"><span class="n">ليمونادة لبنانية</span><span class="p">90</span></div>
+      <div class="row"><span class="n">ليمونادة بالنعناع</span><span class="p">95</span></div>
+      <div class="row"><span class="n">ليمونادة بالريحان</span><span class="p">95</span></div>
+      <div class="row"><span class="n">شراب الورد</span><span class="p">90</span></div>
+      <div class="row"><span class="n">توت لبناني</span><span class="p">90</span></div>
+      <div class="row"><span class="n">جلاب</span><span class="p">99</span></div>
+      <div class="row"><span class="n">شاي مثلج منزلي</span><span class="p">95</span></div>
+      <div class="row"><span class="n">عيران</span><span class="p">90</span></div>
+      <div class="row"><span class="n">موهيتو</span><span class="p">90</span></div>
+      <div class="row"><span class="n">أفوكادو مع قشطة وعسل</span><span class="p">145</span></div>
+      <div class="row"><span class="n">كوكتيل فواكه مع قشطة وعسل</span><span class="p">135</span></div>
+    </div>
+  </section>
+
+  <section id="s10">
+    <h2><span>مشروبات غازية</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">مشروبات غازية</span><span class="p">62</span></div>
+      <div class="row"><span class="n">مياه صغيرة</span><span class="p">32</span></div>
+      <div class="row"><span class="n">مياه كبيرة</span><span class="p">45</span></div>
+      <div class="row"><span class="n">مياه غازية صغيرة</span><span class="p">75</span></div>
+      <div class="row"><span class="n">بيريل في كوب مثلج</span><span class="p">65</span></div>
+      <div class="row"><span class="n">ريد بول</span><span class="p">99</span></div>
+    </div>
+  </section>
+
+  <section id="s11">
+    <h2><span>مشروبات ساخنة وقهوة</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">زهورات مشكلة</span><span class="p">65</span></div>
+      <div class="row"><span class="n">قهوة بيضاء</span><span class="p">59</span></div>
+      <div class="row"><span class="n">سحلب نوتيلا</span><span class="p">135</span></div>
+      <div class="row"><span class="n">حمص الشام</span><span class="p">125</span></div>
+      <div class="row"><span class="n">دبل إسبريسو</span><span class="p">85</span></div>
+      <div class="row"><span class="n">كافيه لاتيه</span><span class="p">95</span></div>
+      <div class="row"><span class="n">لافندر لاتيه</span><span class="p">95</span></div>
+      <div class="row"><span class="n">قهوة مفلترة</span><span class="p">85</span></div>
+      <div class="row"><span class="n">شوكولاتة ساخنة</span><span class="p">95</span></div>
+      <div class="row"><span class="n">سحلب</span><span class="p">105</span></div>
+      <div class="row"><span class="n">شاي</span><span class="p">62</span></div>
+      <div class="row"><span class="n">سيدر تفاح ساخن</span><span class="p">88</span></div>
+      <div class="row"><span class="n">إسبريسو</span><span class="p">70</span></div>
+      <div class="row"><span class="n">كابتشينو</span><span class="p">88</span></div>
+      <div class="row"><span class="n">قهوة بيضاء بالقرفة</span><span class="p">95</span></div>
+      <div class="row"><span class="n">لاتيه هيل وجوزة الطيب</span><span class="p">95</span></div>
+      <div class="row"><span class="n">قهوة لبنانية</span><span class="p">75</span></div>
+      <div class="row"><span class="n">نوتيلا لاتيه</span><span class="p">135</span></div>
+    </div>
+  </section>
+
+  <section id="s12">
+    <h2><span>مثلج</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">توت بري مع موز</span><span class="p">110</span></div>
+      <div class="row"><span class="n">مانجو</span><span class="p">110</span></div>
+      <div class="row"><span class="n">مانجو موز</span><span class="p">110</span></div>
+      <div class="row"><span class="n">توت أزرق مع تفاح</span><span class="p">110</span></div>
+      <div class="row"><span class="n">توت مشكل</span><span class="p">110</span></div>
+      <div class="row"><span class="n">مانجو كيوي</span><span class="p">125</span></div>
+      <div class="row"><span class="n">فراولة</span><span class="p">110</span></div>
+      <div class="row"><span class="n">فراولة مع ماء الورد</span><span class="p">110</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <b>عنب بيروت</b><br>
+    فيليج مول، الطريق الدائري، القاهرة<br><a class="tel" href="tel:+201228444424" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;font-weight:700;display:inline-block;padding:4px 2px">01228444424</a>
+    
+    
+  </footer>
+</main>
+
+<script>
+/* current-section state for the tab bar; the page works unchanged without it.
+   The current section is the one covering most of the screen below the tab bar, not the
+   last one to cross a fixed line: this menu is shorter than two screens, so a line rule
+   leaves the last sections unable to ever light while they are what you are looking at.
+   A short page also cannot scroll its last section up to the reading position, which is
+   what made tapping those tabs land on the wrong one, so the footer gives the page exactly
+   the room it is missing (--tail) instead of a guessed amount of empty space. */
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tabs a'));
+  var secs=tabs.map(function(a){return document.querySelector(a.getAttribute('href'))});
+  /* an index has no sticky bar to measure and nothing that has to reach the top: the page needs
+     breathing room under the footer, not a screen of it. 70vh left 633px of white on a 390x844
+     phone, the last thing the reader saw after the last price.
+     A last section has nothing under it, so it can never reach the top of the screen, and buying
+     that room with white only moves the same fault (426px on room art, 195px on beit ward). The
+     footer is the last thing on the page; the links that cannot reach the top stay where they are. */
+  if(!secs.length){document.documentElement.style.setProperty('--tail','42px');return}
+  var bar=document.querySelector('.tabs'), root=document.documentElement, root0=null, cur=-1, tick=0;
+  function edge(){return Math.max(0,Math.min(bar.getBoundingClientRect().bottom,window.innerHeight))}
+  function paint(){tabs.forEach(function(a,i){var on=i===cur;a.classList.toggle('on',on);
+    if(on){a.setAttribute('aria-current','true')}else{a.removeAttribute('aria-current')}})}
+  function calc(){
+    /* at the top of the page the section being read is the first one. The most-covered rule
+       lit Appetizers on load because it is taller than Breakfast, which told the reader he was
+       somewhere he was not. */
+    if(window.scrollY<=2){if(cur!==0){cur=0;paint()}return}
+    var vh=window.innerHeight, top=edge(), best=0, most=-1;
+    for(var k=0;k<secs.length;k++){
+      var r=secs[k].getBoundingClientRect();
+      var seen=Math.min(r.bottom,vh)-Math.max(r.top,top);
+      if(seen>most+0.5){most=seen;best=k}
+    }
+    if(best!==cur){cur=best;paint()}
+  }
+  function fit(){
+    root.style.removeProperty('--tail');
+    var want=secs[secs.length-1].getBoundingClientRect().top+window.scrollY-edge()-56;
+    var have=root.scrollHeight-window.innerHeight, need=Math.ceil(want-have);
+    if(need>0)root.style.setProperty('--tail',need+'px');
+    bar.classList.toggle('scrolls',bar.scrollWidth>bar.clientWidth+1);
+  }
+  addEventListener('scroll',function(){if(!tick){tick=requestAnimationFrame(function(){tick=0;calc()})}},{passive:true});
+  addEventListener('resize',function(){fit();calc()});
+  addEventListener('load',function(){fit();calc()});
+  fit();calc();
+})();
+</script>
+</body>
+</html>
