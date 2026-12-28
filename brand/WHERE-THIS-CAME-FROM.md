@@ -62,6 +62,15 @@ ink value was different when that build ran, or the claim was never true. It is 
 unresolved on purpose: it is worth knowing that a shipped commit says something the code does not
 do, and there is no evidence either way to settle which happened.
 
+## The fonts
+
+`fonts.css` sits at the root of this tree and every generator loads it as `../fonts.css` from the
+html directory. It carries the `@font-face` rules and points at `fonts/`. Both must travel with the
+tree: without them every family falls back silently, the artwork still renders, and the only visible
+symptom is a measurement that is about the machine rather than the design. `check_ratio.py` refuses
+to run in that state - it renders the same word in a real family and in an impossible one and exits
+2 if the two widths match.
+
 ## Build inputs
 
 Recorded because which route the ink takes depends on them:

@@ -121,7 +121,41 @@ def horizontal_ratio(k, suffix="-ar"):
     return (mh.max() - mh.min() + 1) / float(body_of(word))
 
 
+def fonts_loaded():
+    """Refuse to report a ratio measured in a substitute face.
+
+    The HTML asks for the brand fonts by name and loads them through fonts.css. If that file is
+    missing beside the html directory - which it was in the first tarball that crossed to the
+    delivery machine - every family silently falls back, and the check then measures the substitute
+    and reports drift that is not in the artwork. Identical ink widths for a real family and a
+    family that cannot exist is proof the browser resolved both to the same substitute.
+    """
+    probe = "\u062e\u064a\u0637"
+    widths = []
+    for fam in ("Amiri", "NoSuchFamily-9f3a"):
+        css = "html,body{margin:0;background:#ffffff}"
+        # 120px inside a 1400x300 board: a bigger probe overflows the board and both families then
+        # measure the same clipped width, which reads exactly like a fallback and is not one.
+        html = write("fontprobe", head(css) +
+                     '<div style="position:absolute;top:40px;left:40px;font-family:%r;'
+                     'font-size:120px;line-height:1;color:#000">%s</div></body></html>' % (fam, probe))
+        png = "/tmp/aud/fontprobe-%s.png" % fam.replace("/", "_")
+        render(html, png, w=1400, h=300, final=(1400, 300))
+        a = np.array(Image.open(png).convert("RGB")).astype(int)
+        ink = np.abs(a - 255).sum(2) > 60
+        xs = np.where(ink.any(0))[0]
+        widths.append(0 if not len(xs) else int(xs.max() - xs.min() + 1))
+    return widths, abs(widths[0] - widths[1]) > 1
+
+
 if __name__ == "__main__":
+    w, ok = fonts_loaded()
+    if not ok:
+        print("FONTS NOT LOADED: a real family and an impossible one render the same width (%d px "
+              "both). fonts.css is missing beside the html directory or fonts/ is not beside it, so "
+              "every measurement below would be about this machine's substitutes." % w[0])
+        sys.exit(2)
+    print("fonts loaded (probe widths %d / %d)" % (w[0], w[1]))
     bad = 0
     for k in ("mazag", "bayad", "kheet", "zero"):
         c = card_ratio(k)
