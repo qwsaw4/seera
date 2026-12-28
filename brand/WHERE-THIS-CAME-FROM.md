@@ -71,6 +71,12 @@ symptom is a measurement that is about the machine rather than the design. `chec
 to run in that state - it renders the same word in a real family and in an impossible one and exits
 2 if the two widths match.
 
+The first version of that guard was itself wrong, and the way it was wrong is the lesson: the probe
+was 230px on a 1400px board, the word ran off the left edge, both families measured the same clipped
+398px, and the guard declared a machine that has the fonts to be fontless. A clipped render reads
+exactly like a fallback. The note worth keeping is not "the probe is 120px now" - it is that a
+measurement which can be clipped will lie to you in the direction of the bug you are hunting.
+
 ## Build inputs
 
 Recorded because which route the ink takes depends on them:
@@ -135,7 +141,9 @@ and the rule has to stay in the pipeline because one of the two machines needs i
     sira_avatar.py   the profile picture
     appkit.py        mockup scaffolding shared by the board scripts
 
-Measuring and checking, not generating: `check_ratio.py` (the mark-to-wordmark ratio of every
+Measuring and checking, not generating: `check_assets.py` (no live text in any SVG, no loose
+font in any PDF - the two ways a file renders differently on the reader's machine),
+`check_ratio.py` (the mark-to-wordmark ratio of every
 card against its horizontal, exits non-zero on drift), `inkcheck.py` (inventory every ink in a print PDF),
 `verify_print.py` (vector text, CMYK, text on K alone), `measure_svg.py`, `proof2.py`,
 `proof_kheet.py`, `proof_stitch.py`, `test_marks.py`, `kc.py`, `pdftest.py`, `render.py`,

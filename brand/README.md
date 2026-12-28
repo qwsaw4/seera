@@ -150,7 +150,9 @@ against its card's 0.592 and looks a fifth light, and زيرو's reads 0.413 aga
 only, 0.596 against 0.590 and 0.544 against 0.542. `check_ratio.py` encodes that definition rather
 than describing it - the body is the largest contiguous ink row-block in the wordmark region, a dot
 is a smaller block separated from it - and exits non-zero if any brand's card and horizontal differ
-by more than 0.02. It is a rule that needs the definition in code, because which letters carry a
+by more than 0.03. The tolerance is that wide because the dot/body boundary is a threshold decision:
+the same card renders 0.590 on one run and 0.610 on the next, and a check that fails on its own
+anti-aliasing gets switched off within a week. A drift worth catching is 0.1 and up. It is a rule that needs the definition in code, because which letters carry a
 detached dot is not something a reader should have to know.
 
 The marks are not optically compensated one by one. They are sized to a common ABSOLUTE ink height.

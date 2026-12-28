@@ -29,7 +29,7 @@ import gen_logos
 from gen_logos import lockup, CREAM
 from render import render
 
-TOL = 0.02
+TOL = 0.03
 AR = 230
 RED = np.array([255, 0, 0])
 BLK = np.array([0, 0, 0])
@@ -51,7 +51,16 @@ def row_blocks(mask, min_h=4):
 
 
 def body_of(mask):
-    """The Arabic word's ink body: the largest contiguous row-block. Dots fall out as smaller ones."""
+    """The Arabic word's ink body: the largest contiguous row-block. Dots fall out as smaller ones.
+
+    Two rules were tried here. Row density - a row counts when it carries a quarter of the densest
+    row's ink - is stable but stops measuring the word's height and starts measuring its dense core,
+    which is a different number from the one in the README. Blocks measure the height the README
+    describes, but the dot/body boundary is a threshold decision and anti-aliasing can bridge it, so
+    the same card renders 0.590 one run and 0.610 the next. That noise is why TOL is 0.03 and not
+    0.005: a drift worth catching is 0.1 and up, and a check that fails on its own threshold gets
+    switched off.
+    """
     bl = row_blocks(mask)
     if not bl:
         return 0
@@ -149,7 +158,15 @@ def fonts_loaded():
 
 
 if __name__ == "__main__":
-    w, ok = fonts_loaded()
+    # Two attempts: a cold Chrome start can screenshot before the face has loaded, which measures
+    # the fallback in the first probe and the real face in the second, and the two then look
+    # identical. The guard refuses only when both attempts agree that the widths match.
+    for attempt in (1, 2):
+        w, ok = fonts_loaded()
+        if ok:
+            break
+        if attempt == 1:
+            print("font probe inconclusive on the first attempt, retrying")
     if not ok:
         print("FONTS NOT LOADED: a real family and an impossible one render the same width (%d px "
               "both). fonts.css is missing beside the html directory or fonts/ is not beside it, so "
