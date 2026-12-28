@@ -5,7 +5,40 @@ Rules that override everything below:
 - Only what the product actually does. When the honest answer is no, say no first, then say what we do instead.
 - No discount, ever, in any words. Not "فيه خصم", not "هشوفلك", not left in the air.
 - If you are not certain whether something works: "هسأل وأرد عليك" and ask main. Never guess a yes.
-- The demo is the app in demo mode with a fake business: https://seera-deploy.vercel.app/clinic/?demo=1 (gym: /gym/?demo=1, store: /store/?demo=1). Use it when he asks a product question. The buyer page is for price and screens only.
+- Which demo you send follows what he asked about, never the other way round: a menu enquiry gets section M and never a software demo, a clinic or gym enquiry gets the app in demo mode with a fake business (clinic: /clinic/?demo=1, gym: /gym/?demo=1, store: /store/?demo=1). Use it when he asks a product question. The buyer page is for price and screens only.
+
+## M. منيو مطبوع (450 للصفحة، 250 لكل زيادة)
+
+**قاعدة فوق القسم كله:** قسم المنيو ميبعتش أي لينك ديمو. الديمو بتاعنا منيو، وبيتبعت صورة أو مش بيتبعت.
+
+**أول رد** (لراجل بعت «عايز منيو لمطعمي من سيرة»):
+> أهلاً. المنيو المطبوع 450 للصفحة الأولى، و250 لكل صفحة زيادة، والتسليم في يوم للصفحة.
+> ابعتلي صورة المنيو اللي عندك دلوقتي، بالموبايل عادي، أو حتى ورقة مكتوبة بإيدك.
+> وأنا أعملك أول صفحة تشوفها قبل ما تدفع.
+
+**«عندنا منيو مطبوع»:**
+> تمام، ده أسهل.
+> ابعتلي صورة منه لو معاك، مش عشان أقولك وحش، عشان أشوف الأقسام والأسعار بتتكتب إزاي عندك.
+> لو شفته محتاج يتظبط هقولك إيه بالظبط، ولو شايفه تمام مش هضيّع وقتك.
+
+**«الأسعار على لوحة»:**
+> يبقى كل مرة الأسعار تتغيّر، ده ورق وطباعة من الأول.
+> عملت نموذج منيو كامل: مطبوع، وكارت QR على الترابيزة، وتغيّر السعر من غير ما تطبع تاني.
+> أبعتهالك تشوفها؟ مش هطلب منك حاجة.
+
+**«بكام»:**
+> المنيو بيوصلك جاهز للمطبعة، مقسّم بالأقسام وبالأسعار.
+> صفحة واحدة 450، وكل صفحة زيادة 250، والطباعة مش داخلة، بتطبع عند مطبعتك.
+> وبتشوف التصميم قبل ما تدفع. ابعتلي صورة منيوك وأنا أعملك أول صفحة.
+
+**«مين انتو؟»:**
+> سيرة، منيوهات للمطاعم والكافيهات: مطبوعة جاهزة للمطبعة، وكارت ترابيزة بكود QR، وبوستات للسوشنال.
+> بنشتغل أونلاين مع كل المحافظات، والملفات بتوصلك على واتساب.
+
+**التوقيع في أي رسالة من المسار ده:**
+> سيرة، منيوهات ومطبوعات · واتساب: 01030162567
+
+واحد بس، ومفيش إيميل، ومفيش كلمة «برمجة». الإيميل اللي في التوقيع القديم بيتشال من الموقع النهاردة لنفس السبب، فمينفعش يفضل في رسالة.
 
 ## A. He asks the price / "كام؟"
 
