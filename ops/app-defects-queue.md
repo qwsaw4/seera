@@ -31,3 +31,15 @@ handful of invoices and a couple of drawer operations, consistent with the month
 
 **5. صنف جديد reported itself obscured by `div.field` once and would not reproduce.** Do not chase it.
 Look only if already in that file, and note it if found.
+
+---
+
+**Where the till work starts** (09:04, next run): `assets/engine.js` `demoFloat()` at line ~988 opens
+the demo's drawer with 500 and back-dates `openedAt` to 08:00, and its own comment says "the demo's
+own sales are seeded from 09:00". Today's invoices are seeded somewhere else - find that before
+touching anything, because the day total and the month total must stay consistent: the tester saw
+83,989 over 351 with today at 0, and a 09:24 read of the same page showed 84,019 over 352 with one
+30 EGP ticket. The difference is exactly one ticket, so the seed is clock-dependent and the fix has to
+hold at both times.
+
+Report the month total and the day total before and after, rather than moving a KPI quietly.
