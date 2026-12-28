@@ -289,6 +289,34 @@ if (fs.existsSync(path.join(root, 'locales', 'vertical-clinic.json'))) {
   else ok.push('vertical vocabulary: clinic, store and gym each declare their own banned list and valid overrides');
 }
 
+/* ---------- em dashes: a sentence a buyer reads may not carry one ----------
+   The rule is the owner's, and it cost two deploys in one morning because the pass that
+   finds these ran after the deploy instead of before it. Visible text only: <title>,
+   <style>, <script> and attributes are stripped, so a dash used as a title separator
+   is not a failure while a dash in a sentence is. */
+{
+  const dashBad = [];
+  const dashFiles = [];
+  const collect = (p) => {
+    let st; try { st = fs.statSync(p); } catch (e) { return; }
+    if (st.isDirectory()) { for (const f of fs.readdirSync(p)) collect(path.join(p, f)); return; }
+    if (!/\.html$/.test(p)) return;
+    dashFiles.push(path.relative(root, p));
+  };
+  ['index.html', 'portfolio', 'designs', 'buy', 'gym-sell', 'film'].forEach((d) => collect(path.join(root, d)));
+  for (const f of dashFiles) {
+    let h = read(f);
+    h = h.replace(/<title>[\s\S]*?<\/title>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ').replace(/<script[\s\S]*?<\/script>/gi, ' ');
+    const text = h.replace(/<[^>]*>/g, ' ');
+    if (text.includes('\u2014')) {
+      const at = text.indexOf('\u2014');
+      dashBad.push(f + ': «' + text.slice(Math.max(0, at - 25), at + 25).replace(/\s+/g, ' ').trim() + '»');
+    }
+  }
+  if (dashBad.length) fail.push('em dash in visible text: ' + dashBad.slice(0, 8).join(' | '));
+  else ok.push('no em dash in the visible text of ' + dashFiles.length + ' served pages');
+}
+
 ok.forEach((l) => console.log('OK  ' + l));
 fail.forEach((l) => console.log('FAIL ' + l));
 console.log(fail.length ? 'GATE FAILED' : 'GATE PASSED');
