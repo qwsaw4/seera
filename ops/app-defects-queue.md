@@ -1,0 +1,29 @@
+# Five from the tester, queued (28 Dec 08:29)
+
+Behind the print re-run, in this order. Nothing here starts until the certificate check is reported:
+the print work has a deadline and this does not.
+
+**1. The clock rewind - the only one that is a defect rather than a fix.** Set the trial start five
+days into the future and the app sits in trial with no banner, because nothing records a last-seen
+date. Winding the clock back buys an unlimited trial. Fix: store a high-water mark, the latest date
+the app has ever seen, written on every launch and never decreased, and run the trial clock off the
+later of that and the trial start. The system clock alone must never be what grants entitlement.
+
+**2. The key tail.** Changing the last character of a base64url signature is accepted, because the
+final character carries padding bits and decodes to the same bytes. Not a forgery, but a tamper check
+that accepts a tampered string is not a tamper check. The app also stores a non-canonical key string.
+Fix: reject any key whose stored string is not byte-identical to its own canonical re-encoding. One
+line, and the check then means what it says.
+
+**3. The banner lies.** It reads «أول ما تبدأ تسجّل بياناتك الحقيقية، البرنامج يمسحها», but adding a real
+item does not wipe the sample - only the first real sale does. Do not change the behaviour: wiping a
+shop's demo because it added one product would be worse. Change the sentence to say what happens, the
+sample goes on the first real sale. A promise the code does not keep is the same fault as a price row
+for a product we do not sell.
+
+**4. The store demo has an empty till.** Month 83,989 over 351 invoices, and today is 0 with a shift
+open on 500. A shop that has traded for a year does not open the day the buyer looks. Seed today: a
+handful of invoices and a couple of drawer operations, consistent with the month total.
+
+**5. صنف جديد reported itself obscured by `div.field` once and would not reproduce.** Do not chase it.
+Look only if already in that file, and note it if found.
