@@ -61,6 +61,10 @@ LOOK_CSS = {
         ".row .n{font-size:17px}\n"
 
         ".tabs a.on{background:#272727}\n"
+        # a printed menu's header does not follow you down the page, and a 124px sticky bar is 15%
+        # of a phone screen that never moves. Their own site scrolls its header away too.
+        ".top{position:static}\n"
+        "section{scroll-margin-top:12px}\n"
         "footer{border-top:2px solid #000}\n"
         "@media (min-width:760px){html{background:#ececec}"
         "body{max-width:430px;margin:26px auto;border:1px solid #dcdcdc;border-radius:20px;overflow:hidden;"
