@@ -388,7 +388,7 @@ footer{border-top:2px solid #000}
 
   <footer>
     <b>Dancing Goat Coffee</b><br>
-    New Giza<br><a href="tel:+201155534499" style="color:inherit;text-decoration:none">01155534499</a>
+    New Giza<br><a class="tel" href="tel:+201155534499" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;font-weight:700;display:inline-block;padding:4px 2px">01155534499</a>
     
     
   </footer>
@@ -405,9 +405,10 @@ footer{border-top:2px solid #000}
 (function(){
   var tabs=[].slice.call(document.querySelectorAll('.tabs a'));
   var secs=tabs.map(function(a){return document.querySelector(a.getAttribute('href'))});
-  /* an index has no sticky bar to measure, but the last section still needs room to reach the top:
-     without it the final link lands mid-screen and looks broken. One screen of tail does it. */
-  if(!secs.length){root0=document.documentElement;root0.style.setProperty('--tail','70vh');return}
+  /* an index has no sticky bar to measure and nothing that has to reach the top: the page needs
+     breathing room under the footer, not a screen of it. 70vh left 633px of white on a 390x844
+     phone, the last thing the reader saw after the last price. */
+  if(!secs.length){document.documentElement.style.setProperty('--tail','42px');return}
   var bar=document.querySelector('.tabs'), root=document.documentElement, root0=null, cur=-1, tick=0;
   function edge(){return Math.max(0,Math.min(bar.getBoundingClientRect().bottom,window.innerHeight))}
   function paint(){tabs.forEach(function(a,i){var on=i===cur;a.classList.toggle('on',on);
