@@ -70,9 +70,9 @@ def card_svg(b, palette, qr_png_rel, px=1200):
 <text x="{cx}" y="258" text-anchor="middle" font-family="Segoe UI, Tahoma, sans-serif" font-size="30"
  letter-spacing="4" fill="{accent}">{lat}</text>
 <image x="{qx}" y="330" width="{qs}" height="{qs}" xlink:href="{qr}"/>
-<text x="{cx}" y="960" text-anchor="middle" font-family="Noto Naskh Arabic, Geeza Pro, Segoe UI, Tahoma, sans-serif"
+<text x="{cx}" y="1014" text-anchor="middle" font-family="Noto Naskh Arabic, Geeza Pro, Segoe UI, Tahoma, sans-serif"
  font-size="58" font-weight="700" fill="{ink}">{cap}</text>
-<text x="{cx}" y="1030" text-anchor="middle" font-family="Segoe UI, Tahoma, sans-serif" font-size="26"
+<text x="{cx}" y="1082" text-anchor="middle" font-family="Segoe UI, Tahoma, sans-serif" font-size="26"
  fill="{ink}" opacity="0.7">{url}</text>
 </svg>
 '''.format(px=px, card=palette['card'], accent=palette['accent'], ink=palette['ink'],
@@ -89,8 +89,8 @@ def main(brief_path, out):
     open(os.path.join(out, 'qr.svg'), 'w', encoding='utf-8').write(svg)
     # rasterise the same matrix, module for module
     from PIL import ImageDraw
-    n = len(m); scale = px // n; size = n * scale
-    im = Image.new('RGB', (size, size), 'white'); d = ImageDraw.Draw(im)
+    n = len(m); scale = px // n; qrpx = n * scale
+    im = Image.new('RGB', (qrpx, qrpx), 'white'); d = ImageDraw.Draw(im)
     for y, row in enumerate(m):
         for x, on in enumerate(row):
             if on: d.rectangle([x * scale, y * scale, (x + 1) * scale - 1, (y + 1) * scale - 1], fill='black')
@@ -106,23 +106,37 @@ def main(brief_path, out):
     open(tmp, 'w', encoding='utf-8').write('<!doctype html><meta charset="utf-8">'
         '<style>html,body{margin:0;padding:0}svg{display:block}</style>' + cs)
     png = os.path.join(out, 'card.png')
-    r = subprocess.run(['google-chrome', '--headless=new', '--disable-gpu', '--no-sandbox',
-                        '--hide-scrollbars', '--force-device-scale-factor=1', '--window-size=1200,1200',
+    def shot(w):
+        subprocess.run(['google-chrome', '--headless=new', '--disable-gpu', '--no-sandbox',
+                        '--hide-scrollbars', '--force-device-scale-factor=1',
+                        '--window-size=%d,%d' % (w, w),
                         '--user-data-dir=/tmp/card%d' % os.getpid(), '--screenshot=' + png,
                         'file://' + os.path.abspath(tmp)], capture_output=True, text=True)
+        if not os.path.exists(png):
+            raise SystemExit('card render failed: no file written')
+        return Image.open(png).size
+    # the headless window is not the SVG's size, so fit the window until the file is exactly px
+    cp = 1200
+    w = cp
+    size = (0, 0)
+    for _ in range(3):
+        size = shot(w)
+        if size == (cp, cp): break
+        w = max(200, int(round(w * cp / size[0])))
+    if size != (cp, cp):
+        raise SystemExit('card came out %s, wanted %s' % (size, (cp, cp)))
     os.remove(tmp)
-    if not os.path.exists(png):
-        raise SystemExit('card render failed: %s' % r.stderr[-300:])
     Image.open(png).convert('RGB').save(os.path.join(out, 'card.jpg'), quality=90, optimize=True, progressive=True)
     # the card has to survive being scanned as a card, not just as a code
     card = Image.open(png).convert('RGB')
     small = card.resize((300, 300), Image.LANCZOS)
     sp = os.path.join(out, '_card300.png'); small.save(sp)
     got2 = decode_back(sp, url); os.remove(sp)
-    print('qr version %d, %d modules, %dpx' % (ver, n, size))
+    print('qr version %d, %d modules, %dpx' % (ver, n, qrpx))
     print('qr.png decodes to   %s' % got)
     print('card at 300px wide  %s' % (got2 if got2 == url else 'FAILED TO DECODE'))
-    print('card.png %d bytes, card.jpg %d bytes' % (os.path.getsize(png), os.path.getsize(os.path.join(out, 'card.jpg'))))
+    print('card.png %d x %d, %d bytes; card.jpg %d bytes'
+          % (size[0], size[1], os.path.getsize(png), os.path.getsize(os.path.join(out, 'card.jpg'))))
     if got2 != url:
         raise SystemExit('the card does not decode at 300px')
 
