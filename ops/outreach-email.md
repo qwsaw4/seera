@@ -217,3 +217,8 @@ One delay, at 18:19: info@raypeaslee.com (store message 9) - "the recipient serv
 Delivery failures seen in the inbox for the paused email wave, failed recipients as reported by the mailer-daemon:
 info@raypeaslee.com · contact@alfouadpharmacies.com · info@ghataty.com · info@dressup-eg.com · info@diamondaesthetics.com.eg · info@ignitegypt.com · info@onedayclinic.net · hello@aljawharadental.com
 No human reply in the inbox in the last two days — only these bounces plus LinkedIn and freelancer.com notifications.
+
+## Inbox check 28 Dec 09:00 — bounces only, no human reply
+Nothing in the last two days from a person answering the Seera offer. New failed addresses seen that were not already in the log above:
+sales@wavegym-eg.com · info@apexfitness.om · info@forcafitnessbh.com
+All three are "Address not found". The rest of the failures in the inbox (alfouadpharmacies, ghataty, dressup-eg, ignitegypt, onedayclinic, aljawharadental) are already logged. Channel stays PAUSED; nothing sent, nothing to answer.
