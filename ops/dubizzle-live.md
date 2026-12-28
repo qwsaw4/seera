@@ -123,5 +123,6 @@ So the rule stands as measured: an edit does not cost position; it costs a revie
 New fact worth keeping: this review is much longer than the earlier ones (minutes at 21:15 and 01:32). Seven edits in one night may have slowed it, or review is simply slower at dawn. إعلاناتي at 06:47: عرض الكل (7), النشطة (6), تحت الإشراف (0), with the menu ad reading قيد المراجعة.
 Practical consequence: an edit after 06:00 may not clear before the morning traffic. Do not edit a live ad in the two hours before a slot unless the ad is broken.
 
-## Edit cutoff before a slot (owner, 28 Dec 06:48)
-An edit costs a review window and one ran over forty minutes tonight. So: no edits to a live ad before a slot. Nothing between 06:48 and the 09:30 flyer. Nothing on the QR ad after 15:30 for the 17:30 post. If a live ad needs a copy change, it happens well before the slot or after the ad has posted.
+## The cost of editing a live ad (settled 28 Dec 07:21)
+An edit does not cost position - the three ads measured before and after all returned to or held position 1. What it costs is the index: while the ad is in review it does not appear in search at all. On this account that window ran from minutes (21:15, 01:32) to over seventy minutes (209860040, edited 06:07, still قيد المراجعة at 07:20).
+So the rule is not a two-hour cutoff. It is: assume an edit can take an ad out of the index for a morning, and only edit a live ad when the copy is wrong enough to be worth a morning. A standing offer of unpaid work is worth a morning; a comma is not.
