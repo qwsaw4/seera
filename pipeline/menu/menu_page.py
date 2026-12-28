@@ -39,6 +39,7 @@ LOOK_CSS = {
         "h2:after{background:var(--rulec,#E6A83D);height:2px;opacity:1}\n"
         # a menu is rules on paper, not cards: 83 items in 83 boxes reads as a settings screen
         ".list{background:transparent;border:0;border-radius:0}\n"
+        ".blk{height:0;border-top:1px solid var(--rule);margin:11px 15px}\n"
         ".row{padding:13px 2px;border-bottom:1px solid #e8e8e8;min-height:0}\n"
         ".row:last-child{border-bottom:0}\n"
         # eleven tabs: wrap them, because the coffee sections must be visible without a swipe
@@ -149,6 +150,10 @@ def normalise(b):
             notes.append('section with no heading dropped'); continue
         rows, seen, prices = [], set(), []
         for it in sec.get('items') or []:
+            if it.get('divider'):
+                if rows and rows[-1].get('divider'):
+                    continue
+                rows.append({'divider': True}); continue
             n = (it.get('n') or '').strip()
             if not n:
                 notes.append('%s: item with no name dropped' % ar); continue
@@ -176,7 +181,7 @@ def normalise(b):
                 prices.append(pt); continue
             rows.append({'n': clean(n), 'd': clean(it.get('d') or ''), 'p': p, 'plist': plist, 'pt': None})
             prices.append(plist if plist is not None else p)
-        if not rows:
+        if not any(not r.get('divider') for r in rows):
             notes.append('%s: every item dropped, section dropped' % ar); continue
         lists = [x for x in prices if isinstance(x, list)]
         tiered, tiers = False, None
@@ -209,6 +214,8 @@ def from_price(s, pre='\u0645\u0646'):
     """
     vals = []
     for r in s['rows']:
+        if r.get('divider'):
+            continue
         if r['plist'] is not None:
             vals.extend(x for x in r['plist'] if x is not None)
         elif r['p'] is not None:
@@ -290,6 +297,8 @@ def render(b, secs):
                      ''.join('<span>%s</span>' % esc(t) for t in s['tiers']))
         o.append('    <div class="list">\n')
         for r in s['rows']:
+            if r.get('divider'):
+                o.append('      <div class="blk" role="separator"></div>\n'); continue
             dd = r['d'] or ''
             if dd.rstrip().endswith(('...', '\u2026')):
                 dd = ''      # a description the source cut is a stub, not a description
@@ -305,6 +314,8 @@ def render(b, secs):
             else:
                 o.append('      <div class="row"><span class="n">%s%s</span><span class="p">%s</span></div>\n'
                          % (esc(r['n']), d, money(r['p'])))
+        while o and o[-1].lstrip().startswith('<div class="blk"'):
+            o.pop()
         o.append('    </div>\n  </section>\n')
     addr = clean(foot.get('address') or '')
     addr2 = clean(foot.get('address2') or '')
@@ -395,11 +406,12 @@ def read_page(path):
 def check(brief_path, page_path):
     b = load(brief_path)
     secs, notes = normalise(b)
-    want = [{'ar': s['ar'], 'items': [r['n'] for r in s['rows']],
+    want = [{'ar': s['ar'],
+             'items': [r['n'] for r in s['rows'] if not r.get('divider')],
              'prices': ([] if s['tiered'] else
                         [r['pt'] if r.get('pt') else
                          (' / '.join(money(x) for x in r['plist']) if r['plist'] is not None else money(r['p']))
-                         for r in s['rows']])} for s in secs]
+                         for r in s['rows'] if not r.get('divider')])} for s in secs]
     got = read_page(page_path)
     ok = True
     if len(want) != len(got):
@@ -411,7 +423,8 @@ def check(brief_path, page_path):
             print('FAIL items in %s:\n  brief %s\n  page  %s' % (w['ar'], w['items'], g['items'])); ok = False
         if w['prices'] and w['prices'] != g['prices']:
             print('FAIL prices in %s:\n  brief %s\n  page  %s' % (w['ar'], w['prices'], g['prices'])); ok = False
-    n_items = sum(len(s['items']) for s in want)
+    n_items = sum(sum(1 for r in s['rows'] if not r.get('divider')) for s in secs)
+    n_items = n_items if secs else 0
     print('%s: %d sections, %d items, %d priced rows' %
           ('PASS' if ok else 'FAIL', len(want), n_items, sum(len(s['prices']) for s in want)))
     for n in notes: print('note: %s' % n)
@@ -425,5 +438,6 @@ if __name__ == '__main__':
     out = a[a.index('--out') + 1] if '--out' in a else '.'
     p, secs, notes = build(a[0], out)
     print('wrote %s  %d sections  %d items  %d bytes' %
-          (p, len(secs), sum(len(s['rows']) for s in secs), os.path.getsize(p)))
+          (p, len(secs), sum(sum(1 for r in s['rows'] if not r.get('divider')) for s in secs),
+           os.path.getsize(p)))
     for n in notes: print('note: %s' % n)
