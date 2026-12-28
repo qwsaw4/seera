@@ -31,10 +31,75 @@ Two reasons, and both are the same reason seen from different sides:
   archive. A pack that only exists in one agent's workspace dies with that workspace; a
   pack that is generated from `brand/` survives as long as the repository does.
 
-The recipe belongs here; the artefact does not. The patch script that turns the generated
-sheets into the delivered pack is `delivery/_tools/patch_print.py` — it lives with the
-delivery agent today and is not in this repository yet. When it lands, it lands there and
-nothing else changes.
+The recipe belongs here; the artefact does not. `delivery/_tools/patch_print.py` is that
+recipe: it takes the designer's print PDF and makes the two additive edits the pack needs
+(blanking the «الاسم» placeholder by painting the page's own cream over it, measured from
+the file rather than assumed), then renders the patched area at 300 dpi and refuses to
+write any output at all if one pixel of the placeholder survives or the edit introduces an
+RGB operator, an image or an embedded font. It needs `pymupdf` and `Pillow`.
+
+    python3 delivery/_tools/patch_print.py --in SRC.pdf --out DST.pdf --blank-name
 
 Handover is by hand, over WhatsApp, which is what both buy pages already say. No page
 links a pack, and no page should start to.
+
+## What is in the recipe
+
+| Path | What it is |
+|---|---|
+| `_tools/patch_print.py` | Blank-name patch for the certificate. Runs before the builder. |
+| `certificate-pack/_template/_src/build.py` | The certificate builder. |
+| `letterhead-pack/_template/_src/build.py` | The letterhead builder. |
+| `_assets/logo/` | The four logo files — svg and png, normal and reversed — that the builder copies into each pack's `03-editable/logo`. No script produces them, which is why they are here rather than generated. |
+| `_assets/fonts/` | Cairo and Inter as real TrueType plus their two OFL licences; the builder copies all seven files into each pack's `03-assets/fonts`. |
+| `*-pack/*/04-docs/` | The handover note and checklist each product ships. |
+
+The three documents each product ships (`README-ar.txt`, `handover-note-ar.txt`,
+`CHECKLIST.txt`) are not duplicated here: their masters sit in each pack's `_src/` and the
+builder copies them into `04-docs/`. The built packs, their previews and the zips are not
+here either, on purpose.
+
+The builder copies the designer's PDFs untouched, then checks page size, TrimBox, colour
+operators, raster images and embedded fonts, and writes the result to
+`_preview/check-report.txt`. It also fills the two asset folders it creates — four logo
+files into `03-editable/logo`, seven font files into `03-assets/fonts` — and a missing
+asset stops the build with the path it wanted rather than shipping an empty folder in a
+paid pack. The check report carries a PASS line for each. The patch script refuses to
+write output if one pixel of the placeholder survives.
+
+The builder takes `--assets` and defaults it to three directories up from its own location,
+which is `delivery/_assets` when the script sits in `_template/_src`. Copied into a pack
+directory that default points elsewhere, so pass `--assets` explicitly from a rebuilt pack;
+the dry run will confirm the exact form.
+
+### Rebuild a pack
+
+As the delivery agent wrote it, before the pack directory exists:
+
+    cd letterhead-pack/mazag-letterhead
+    python3 _src/build.py letterhead --out . \
+        --src-pdf _src/src-letterhead.pdf _src/src-envelope.pdf
+
+    cd certificate-pack/mazag-certificate
+    python3 ../../_tools/patch_print.py \
+        --in /path/to/print-certificate.pdf \
+        --out _src/src-certificate.pdf --blank-name
+    python3 _src/build.py certificate --out . --src-pdf _src/src-certificate.pdf
+
+Zip with the folder at the top of the archive, then hash:
+
+    zip -r -9 mazag-certificate.zip mazag-certificate
+    sha256sum mazag-certificate.zip
+
+**Unverified note (28 Dec, 05:45):** the builder lives here at
+`<product>-pack/_template/_src/build.py`, and the commands above assume a pack directory
+that already contains `_src/`. Nobody has yet run them from a clean tree containing only
+this recipe. The dry run that answers it runs after the 08:00 deploy; when it is done this
+note is replaced with the sequence that actually worked, or with the step that failed.
+
+The three print PDFs the recipe is supposed to reproduce, recorded from the packs a buyer
+received on 28 Dec, so a rebuild can be checked rather than admired:
+
+    letterhead-a4-print-cmyk.pdf             5f5a75e228b8fff634bb914137c57f19b24b7dba3b2f8f5d6dcde94174d227a5
+    envelope-dl-print-cmyk.pdf               c0bbd0b0e207dad2ec9d80c69d0364c5f0b4976967c529c27a09d8e7eec640fb
+    certificate-a4-landscape-print-cmyk.pdf  026b05920ffea70d530db3645c5664037d18a134a06c1559698bea16b2690573
