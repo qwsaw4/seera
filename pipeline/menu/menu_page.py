@@ -180,14 +180,18 @@ def render(b, secs):
     o.append('</nav>\n\n<main>\n')
     if not wm: o.append('  <p class="intro">%s</p>\n' % esc(tag))
     for i, s in enumerate(secs):
-        o.append('\n  <section id="s%d">\n    <h2><span>%s</span><em class="cur">%s</em></h2>\n'
-                 % (i + 1, esc(s['ar']), esc(cur)))
+        cur_html = '' if b.get('currency_note') else '<em class="cur">%s</em>' % esc(cur)
+        o.append('\n  <section id="s%d">\n    <h2><span>%s</span>%s</h2>\n'
+                 % (i + 1, esc(s['ar']), cur_html))
         if s['tiered']:
             o.append('    <div class="tierh">%s</div>\n' %
                      ''.join('<span>%s</span>' % esc(t) for t in s['tiers']))
         o.append('    <div class="list">\n')
         for r in s['rows']:
-            d = '<span class="d">%s</span>' % esc(r['d']) if r['d'] else ''
+            dd = r['d'] or ''
+            if dd.rstrip().endswith(('...', '\u2026')):
+                dd = ''      # a description the source cut is a stub, not a description
+            d = '<span class="d">%s</span>' % esc(dd) if dd else ''
             if s['tiered']:
                 o.append('      <div class="row tier"><span class="n">%s%s</span></div>\n' % (esc(r['n']), d))
             elif r['plist'] is not None:
@@ -211,9 +215,13 @@ def render(b, secs):
         for nline in notes:
             o.append('    <p class="note">%s</p>\n' % esc(nline))
         o.append('  </div>\n')
-    o.append('\n  <footer>\n    <b>%s</b> · %s<br>\n    %s\n    %s\n  </footer>\n</main>\n' %
+    cnote = clean(str(b.get('currency_note') or ''))
+    credit = clean(str(b.get('credit') or ''))
+    o.append('\n  <footer>\n    <b>%s</b> · %s<br>\n    %s\n    %s\n    %s\n  </footer>\n</main>\n' %
              (esc(name), esc(tag), line2 if phone else esc(line2),
-              '<span class="seera">%s</span>' % esc(fine) if fine else ''))
+              '<span class="seera">%s</span>' % esc(fine) if fine else '',
+              ('<span class="seera">%s</span>' % esc(cnote) if cnote else '')
+              + ('<span class="seera">%s</span>' % esc(credit) if credit else '')))
     return ''.join(o)
 
 def build(brief_path, out_dir):

@@ -501,5 +501,7 @@
   "phone": "+20 100 068 1543"
  },
  "qr": {},
- "noindex": true
+ "noindex": true,
+ "currency_note": "Prices in EGP",
+ "credit": "سيرة · seera"
 }
