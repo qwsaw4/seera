@@ -3,6 +3,18 @@
 One line per deploy. The reviewer takes the hash from here, not from a URL they remember: twice
 today a screenshot of an older build was read as the current page.
 
-| when | commit | sha256 (first 12) | pages |
-|---|---|---|---|
-| 28 Dec 16:01 | 60ebefc | c4faef93bf96 | /menu/roomart/ 6301px, /menu/beit-ward/ d921c5cd9c56, /menu/dancing-goat/ 629842155df1, /menu/mazaj/ 459628add793; bags+signage 301 |
+The fingerprint is the **md5 of the served HTML**, because that is the number a reviewer can compute
+from the URL in one command and compare with this file. A sha256 of the same bytes is fine for me and
+useless to anyone who cannot see my terminal.
+
+    curl -s https://seera-deploy.vercel.app/menu/roomart/ | md5sum
+
+| when | commit | page | md5 | bytes |
+|---|---|---|---|---|
+| 28 Dec 16:01 | 60ebefc | /menu/roomart/ | 6063161c | 20620 |
+| 28 Dec 16:01 | 60ebefc | /menu/beit-ward/ | 50c2df72 | 30552 |
+| 28 Dec 16:01 | 60ebefc | /menu/dancing-goat/ | 46be8a64 | 25647 |
+| 28 Dec 16:01 | 60ebefc | /menu/mazaj/ | 81bc4427 | 10618 |
+| 28 Dec 16:01 | 60ebefc | /buy/menu/ | 13b4aee8 | 10626 |
+
+Also live and unchanged: /buy/bags/ and /buy/signage/ answer 301 to /designs/.
