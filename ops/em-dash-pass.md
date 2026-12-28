@@ -81,7 +81,22 @@ Same method for both: one page at a time, each page re-verified straight after i
 edit, then one deploy and one list. If the second batch is bigger than an afternoon, do
 the twelve and stop, and say where it stands rather than rushing it.
 
+3. **`previews/` and the last few pages** (main, 06:41): 58 across ten preview pages, plus
+   `gym-sell`, the three `-en` verticals, `film` and `clients/demo-cafe`. These are the pages
+   sent to a named prospect, so they matter more than either batch above - but they are the
+   batch after, on a separate day or a separate quiet stretch, and they should be done
+   properly rather than done third and badly.
+
 **One rule for the second batch only:** some of those dashes sit inside sample data - a
 fake appointment, a fake invoice line, a fake patient note. That text belongs to a
-fictional client, not to us, and the content agent is separating it out and counting it.
-Apply only the rows it marks as our copy; leave the sample data alone.
+fictional client, not to us, and the content agent is separating it out and counting it:
+of 51 rows on 7 pages, 38 are our copy on 34 lines and 13 sit inside sample data on 11
+lines. Apply only the rows marked as our copy.
+
+Two rulings already made, so nobody has to judge them again:
+
+- The CV lines for نورهان ويوسف وعمر on the three demo pages **go in the main table**. Those
+  personas are people we invented, so the copy is ours.
+- The «السبت — الخميس» day range and the «3 شهور — عرض» price item **stay as they are**.
+
+The earlier "about 123" was the total of both batches, not the demo and sites share.
