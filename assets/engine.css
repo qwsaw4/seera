@@ -373,8 +373,10 @@ tbody tr:hover{background:var(--surface-2)}
 .legend i.sw.bad{background:var(--bad)}
 /* a KPI card that lists names instead of a number: three rows, name and days left */
 .kpi .exp-mini{display:flex;flex-direction:column;gap:7px;margin-top:4px;min-width:0}
-.kpi .exp-row{display:flex;align-items:baseline;justify-content:space-between;gap:8px;font-size:13px;line-height:1.2;min-width:0}
-.kpi .exp-row .exp-name{font-weight:700;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.kpi .exp-row{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;font-size:13px;line-height:1.2;min-width:0}
+/* the card is narrow, and one-line ellipsis cut a member's name down to the first word («كريم و...»).
+   Two lines fit a full Arabic name; the day count stays on one. */
+.kpi .exp-row .exp-name{font-weight:700;color:var(--ink);overflow:hidden;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.25}
 .kpi .exp-row .exp-days{font-weight:700;color:var(--warn);white-space:nowrap}
 .legend.wrap{flex-wrap:wrap;justify-content:center;margin-top:6px;gap:12px}
 .legend b{font-weight:700}

@@ -314,7 +314,7 @@
 
     /* gym */
     const expiring = d.members.filter((m) => E.statusOf(m) === 'expiring').slice().sort((a, b) => new Date(a.end) - new Date(b.end));
-    const recent = d.payments.filter((p) => !p.void).slice().sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 6);
+    const recent = d.payments.filter((p) => !p.void).slice().sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 5);
     /* the card is titled "largest overdue": the late ones lead it, and each row says whether the
        money is actually late or only becomes due when the paid period ends */
     const lateDebts = E.lateDebtors();
@@ -367,7 +367,7 @@
           <td>${m ? person(m.name, '', m.photo) : '—'}</td>
           <td class="cell-muted">${esc(p.kind || '')}</td>
           <td><span class="pill neutral">${esc(tr('m_' + E.methodKeyOf(p)))}</span></td>
-          <td class="cell-strong num">${money(p.amount)}</td>
+          <td class="cell-strong num">${money(p.amount)}${(p.expected || 0) > p.amount ? `<div class="cell-muted">${esc(tr('of'))} ${money(p.expected)}</div>` : ''}</td>
           <td><div class="row-actions"><button class="btn ghost sm mini" data-print="${p.id}" aria-label="print">${I.print}</button></div></td></tr>`; }).join('')}
         </tbody></table></div>` : emptyBox(tr('p_none'), tr('p_none_sub')), `<button class="btn ghost sm" data-go="payments">${esc(tr('log'))}</button>`) : ''}`;
   }
@@ -456,7 +456,7 @@
   function clinicDash(rev, exp, net, ms, me) {
     const d = db(), t = today();
     const appts = (d.classes || []).filter((c) => c.date === iso(t));
-    const recent = d.payments.filter((p) => !p.void).slice().sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 6);
+    const recent = d.payments.filter((p) => !p.void).slice().sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 5);
     return `
       <div class="kpis">
         ${kpi(tr('kpi_patients'), `<span class="num">${E.activeCount()}</span> <small>/ ${d.members.length}</small>`, `${E.newBetween(ms, me)} ${tr('new_month')}`, 'up', 'users')}
@@ -590,10 +590,22 @@
 
     // retention
     if ($('#chartRet')) {
+      /* a member's history starts at their first payment, not at the start of the period they are on
+         today: reading only m.start made every month before it look like nobody was a member yet, so
+         retention climbed in a straight line from nothing to everything */
+      const firstPaid = {};
+      d.payments.forEach((p) => {
+        if (p.void) return;
+        const when = new Date(p.date);
+        if (!firstPaid[p.memberId] || when < firstPaid[p.memberId]) firstPaid[p.memberId] = when;
+      });
       const ret = [];
       for (let i = 5; i >= 0; i--) {
         const ms2 = new Date(t.getFullYear(), t.getMonth() - i, 1), me2 = E.monthEnd(ms2);
-        const act = d.members.filter((m) => new Date(m.start) <= me2 && new Date(m.end) >= ms2).length;
+        const act = d.members.filter((m) => {
+          const joined = firstPaid[m.id] || new Date(m.start);
+          return joined <= me2 && new Date(m.end) >= ms2;
+        }).length;
         ret.push({ k: mon(ms2), v: d.members.length ? Math.round((act / d.members.length) * 100) : 0 });
       }
       E.line($('#chartRet'), ret, { height: 220, fmt: (v) => v + '%' });

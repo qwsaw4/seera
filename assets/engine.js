@@ -345,7 +345,7 @@
      was first opened shows last week's numbers to today's buyer: the donut read 32/32/32 for exactly
      that reason after the plan mix was changed to 41/22/33. Real data is never touched - only a book
      whose settings.sample is true reseeds. */
-  const SEED_REV = 3;
+  const SEED_REV = 4;
   function seed() {
     const S = APP.seed || {};
     const now = new Date();
@@ -371,7 +371,11 @@
       const started = addDays(t, -((i * 7 + 6) % 120));
       const end = planEnd(started, plan);
       const id = 'm' + (1000 + i);
+      /* a part-payer pays a different share each time: when every debtor owed exactly 40% of the
+         plan, the arrears card read as five copies of one number */
+      const PART = [0.55, 0.7, 0.35, 0.8, 0.45];
       const paidFull = i % 5 !== 0;
+      const partShare = PART[Math.floor(i / 5) % PART.length];
       members.push({
         /* masked, like the screenshots: a repeated-zero number says nobody typed it, a masked
            one says a real patient whose number is protected */
@@ -384,7 +388,7 @@
         joinedFrom: i % 5 === 0 ? 'lead' : ''
       });
       payments.push({
-        id: 'p' + (2000 + i), memberId: id, amount: paidFull ? plan.price : Math.round(plan.price * 0.6),
+        id: 'p' + (2000 + i), memberId: id, amount: paidFull ? plan.price : Math.round(plan.price * partShare),
         expected: plan.price, method: S.methods[i % 3], date: iso(started), kind: tr('kindSub') + ' ' + plan.name
       });
       if (i % 4 === 0) payments.push({
@@ -398,13 +402,15 @@
     if (VERT === 'gym' && members.length) {
       let settled = 0;
       members.forEach((m, i) => {
-        if (i % 5 !== 0 || settled >= 3) return;
+        if (i % 7 !== 1 || settled >= 3) return;
         const plan = plans.find((p) => p.id === m.planId) || plans[0] || { price: 0, name: '—' };
-        const rest = (plan.price || 0) - Math.round((plan.price || 0) * 0.6);
-        if (!rest) return;
+        if (!plan.price) return;
+        /* full renewals at the plan's own price. A remainder payment of 160 booked against a 400
+           plan read on screen as "one month for 160" - a price the gym does not charge - and left
+           the member owing 240 right after she had settled. */
         payments.push({
-          id: 'p' + (4100 + i), memberId: m.id, amount: rest, expected: plan.price || 0,
-          method: S.methods[(settled + 1) % 3], date: iso(t), kind: tr('kindSub') + ' ' + plan.name
+          id: 'p' + (4100 + i), memberId: m.id, amount: plan.price, expected: plan.price,
+          method: S.methods[(settled + 1) % 3], date: iso(t), kind: tr('kindRenew') + ' ' + plan.name
         });
         settled++;
       });
@@ -1138,7 +1144,9 @@
     opts = opts || {};
     if (!el) return;
     const W = Math.max(320, el.clientWidth || 640), H = opts.height || 260;
-    const pad = { t: 22, r: 14, b: 34, l: opts.padLeft || 58 };
+    /* a two-series chart carries one label above each group, so the plot needs headroom at the top
+       or the tallest month's label floats up into the axis area */
+    const pad = { t: series.length > 1 ? 32 : 22, r: 14, b: 34, l: opts.padLeft || 58 };
     const iw = W - pad.l - pad.r, ih = H - pad.t - pad.b;
     const groups = series[0].data.length;
     const max = niceMax(Math.max(1, ...series.map((s) => Math.max(...s.data.map((d) => d.v)))));
@@ -1161,14 +1169,27 @@
            two-series chart paints one colour */
         const col = s.color || '';
         svg += '<rect class="bar" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" width="' + bw.toFixed(1) + '" height="' + bh.toFixed(1) + '" rx="4" fill="' + (col || 'var(--accent)') + '"' + (col ? ' style="fill:' + col + '"' : '') + '><title>' + esc(d.k + ' — ' + fmt(d.v)) + '</title></rect>';
-        if (groups <= 8) svg += '<text class="ax val" x="' + (x + bw / 2).toFixed(1) + '" y="' + (y - 6).toFixed(1) + '" text-anchor="middle">' + shortNum(d.v) + '</text>';
+        /* one label per group when there are two series: a label centred on each bar is wider than
+           the bar itself, so «15.5k» ended up half-buried in the neighbouring bar. The group's label
+           goes above whichever bar is taller, which is the one a reader is looking at. */
+        if (series.length === 1 && groups <= 8) svg += '<text class="ax val" x="' + (x + bw / 2).toFixed(1) + '" y="' + (y - 6).toFixed(1) + '" text-anchor="middle">' + shortNum(d.v) + '</text>';
       });
     });
+    if (series.length > 1 && groups <= 8) {
+      series[0].data.forEach((d, i) => {
+        const vals = series.map((s2) => (s2.data[i] ? s2.data[i].v : 0));
+        const top = Math.min(...vals.map((v) => pad.t + ih - Math.max(v > 0 ? 3 : 0, (v / max) * ih)));
+        const cx = pad.l + gw * i + gw / 2;
+        svg += '<text class="ax val" x="' + cx.toFixed(1) + '" y="' + (top - 6).toFixed(1) + '" text-anchor="middle">' + shortNum(Math.max(...vals)) + '</text>';
+      });
+    }
     series[0].data.forEach((d, i) => {
       const cx = pad.l + gw * i + gw / 2;
       /* on a phone the month names are wider than their slot, so show only as many as fit */
+      /* 5.2px a character is what an 11px Arabic month name actually measures; the old 6.4 + 8
+         dropped every other label on a phone, so six months showed three names */
       const maxLen = Math.max(...series[0].data.map((x) => String(x.k).length));
-      const every = Math.max(1, Math.ceil((maxLen * 6.4 + 8) / gw));
+      const every = Math.max(1, Math.ceil((maxLen * 5.2) / gw));
       if (i % every) return;
       svg += '<text class="ax' + (opts.boldX ? ' strong' : '') + '" x="' + cx.toFixed(1) + '" y="' + (H - 12) + '" text-anchor="middle">' + esc(d.k) + '</text>';
     });
