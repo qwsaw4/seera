@@ -245,3 +245,12 @@ The rule the owner set: a title is a place a promise hides. Read every title off
 3. POSTS 600 — nothing contradicts, but the body sells a second package the other two surfaces hide: «600 للعشرة، أو 350 للخمسة», and it promises a written caption per post with review before design. The title and cover both say ten only. Not a false promise; a hidden cheaper door and a hidden strength.
 4. CARD 250, INVOICE 300, BAGS 600, SIGN 700 — title, cover and body agree on price and on the delivery number (card 48/48, invoice 48/48, bags 3/3, sign 3/3). Verified this run for bags and sign (bodies read in full) and for card and invoice at the level of the delivery line and the liabilities only; their full body text was not re-read today.
 5. Em dashes still in four live titles: sign, bags, menu, posts. The owner's rule is no em dashes anywhere. Each title change is another ~3-hour review window, so the fix is worth batching into one pass, not four dark windows today.
+
+## Logo body line, 28 Dec 09:04 — submitted, not yet read back
+Owner's line added to 209859943 by replacing the old bullet «• التسليم في يومين من يوم ما تختار» with «• بتوصلك 3 مقترحات في 48 ساعة، والتسليم في يومين بعد ما تختار», so delivery is stated once and the proposals' timing sits beside it. Body 827 to 854 characters. The form showed the line, the new title, service type, 900 and 1/20 before submit; the submit click returned clicked. The tab then hung and myads never rendered, so this is submitted and unverified. The 09:35 wake verifies it off the public page and re-applies from /downloads/logo-body-new.txt if it did not land.
+Method note: when a Dubizzle edit submits, the tab can go busy for a minute or more. Do not read status from myads straight after; read the edit form or the public page.
+
+## Queue, deliberately batched
+- Four live titles still carry em dashes (sign, bags, menu, posts). Owner's call 09:05: batch them into one pass tomorrow morning, not four review windows today.
+- Menu body still says «بعملها بنفس التصميم من غير زيادة» — bounded version agreed at 09:05, applied at the 09:35 wake.
+- Logo gallery: slide-logo-900-1200-e028c372.jpg goes behind the card once the ad is out of review. Last gallery change on this ad; if a future edit costs the strip again, the cover is swapped last, never first.
