@@ -133,6 +133,23 @@ A حلويات is not a café and does not have a menu — it has a price list, 
 - ديوان كافيه · Gando Fly · SKY9 · كافيه سِوار · واحة خطاب · 24K · ستريو · il Nilo — see the exclusions above, all designed PDFs or text menus.
 Third time today a plausible name dissolved on contact: the list is a hypothesis, contact is the test.
 
+
+## THE PRINTER RULE (owner, 28 Dec 13:18) — the most important exclusion on this page
+Four Egyptian printers, read rather than asked, all say the same thing: **the menu layout comes free with the print job** — «التصميم علينا، ابعت اللوجو ونجهزلك الشكل». So a café that already prints a proper menu is not a buyer: his printer designs it for nothing and our 450 competes with zero. Even if his menu is ugly, the free one wins the argument.
+
+What is a buyer:
+- **Prices on a board** → buyer. No print job, no printer relationship, so there is nothing to be free.
+- **Menu exists only as images** → buyer. Same reason, plus he cannot change a price without going back to whoever made the files.
+- **Menu inside a rented app (Bonbell, a delivery platform)** → buyer. He pays for it and does not own it.
+
+What is not a buyer:
+- **Already prints a proper menu a printer laid out** → dead lead. This is the exclusion that outranks every other one.
+
+**Which is why Room Art (menu inside Bonbell) and Dancing Goat (seven images behind a hamburger) are the right two** — neither has a printer to get a layout from. That is the profile.
+
+Classification question changes from «عنده منيو مطبوع؟» to **«منيو مطبوع من مطبعة، ولا منيو عامل نفسه؟»** — a printed menu a printer made is dead, a printed menu someone knocked up in Word and printed at a copy shop is alive.
+What does NOT change: the first message to a stranger. He does not know our buyer profile, and asking about his printer in the opening line is an interrogation. Ask «منيو مطبوع ولا الأسعار على لوحة» and use the answer to classify, not to pitch.
+
 ## The number decides actionability (owner, 28 Dec 12:34)
 A name is only actionable if it has a phone from an own source. A clean image-plus-good unlock sale with no phone is not a lead — it is a shop we would have to walk into. Those sit in their own bucket, «good target, no route», and do NOT count toward the twenty. A list of businesses we cannot contact is not a list.
 
