@@ -496,8 +496,14 @@
         ${kpi(tr('kpi_sales'), money0(rev), `${E.plural('invoice', inv.filter((i) => i.date.slice(0, 7) === iso(ms).slice(0, 7)).length)}`, 'up', 'cash')}
         ${kpi(tr('i_sales_today'), money0(todayTotal), E.plural('invoice', todayInv.length), 'flat', 'receipt')}
         ${kpi(tr('kpi_expenses'), money0(exp), '', 'flat', 'wallet')}
-        ${(() => { const dlt = E.deltaPct(rev, revOf(new Date(ms.getFullYear(), ms.getMonth() - 1, 1), new Date(ms.getFullYear(), ms.getMonth() - 1, t.getDate())));
-          return kpi(tr('kpi_net'), money0(net), `${E.pct(dlt)} ${tr('vs_prev')}`, net >= 0 ? 'up' : 'down', 'chart'); })()}
+        ${(() => {
+          /* the badge sits on the net card, so it has to be the change in net - it was the change in
+             revenue, coloured by the net's own sign, which put a green up-arrow beside a minus */
+          const pm = new Date(ms.getFullYear(), ms.getMonth() - 1, 1);
+          const pe = new Date(ms.getFullYear(), ms.getMonth() - 1, t.getDate());
+          const pNet = revOf(pm, pe) - E.expensesBetween(pm, pe);
+          const dlt = E.deltaPct(net, pNet);
+          return kpi(tr('kpi_net'), money0(net), `${E.pct(dlt)} ${tr('vs_prev')}`, dlt >= 0 ? 'up' : 'down', 'chart'); })()}
         ${kpi(tr('kpi_low'), `<span class="num">${low.length}</span>`, low.length ? tr('need_follow') : tr('all_good'), 'flat', 'box')}
       </div>
       <div class="grid-2">

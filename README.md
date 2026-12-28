@@ -105,6 +105,10 @@ Updated in [ops/metrics.md](ops/metrics.md). A sale is recorded only after the m
 - A buyer's site is never published publicly before they have paid for it; previews go as images.
 - No spending and no use of the owner's accounts without his explicit approval.
 
+## Gotchas in the app code
+
+- A chart colour set from code has to arrive as an inline style, not an SVG `fill` attribute: `engine.css` sets `.chart .bar{fill:var(--accent)}`, and a stylesheet rule beats a presentation attribute, so every two-series chart silently paints one colour until the colour moves into `style="fill:…"`.
+
 ## Known limits
 
 - No custom domain yet (free hosting only).
