@@ -100,3 +100,37 @@ Two rulings already made, so nobody has to judge them again:
 - The «السبت — الخميس» day range and the «3 شهور — عرض» price item **stay as they are**.
 
 The earlier "about 123" was the total of both batches, not the demo and sites share.
+
+## The three batches, as scoped (main, 06:45)
+
+| Batch | File | Rows | Dashes | Pages | Notes |
+|---|---|---|---|---|---|
+| 1 | `ops/em-dash-fixes.csv` | 72 | 72 | 12 | 38 middots, 24 stops, 6 colons, 4 rewrites |
+| 2 | `ops/em-dash-fixes-demos.csv` | 45 | 51 | 7 | 24 middots, 13 stops, 6 rows carrying two dashes, 2 sample rows left alone |
+| 3 | `ops/em-dash-fixes-previews.csv` | 71 | 72 | 16 | 64 middots, 1 stop, 3 rewrites, 3 left; three rows live in a script |
+
+188 rows across 35 pages. Take them in order, and stop after two batches unless the third
+is genuinely quick.
+
+**Batch two, 45 rows, 43 ours and 2 deliberately left:** «السبت — الخميس» and «3 شهور —
+عرض». The CV lines for نورهان ويوسف وعمر are in the main table, as ruled.
+
+**Batch three, 71 rows and 72 dashes.** The 72nd is not missing: `previews/Mu-selim/index.html`
+line 92 carries two in one line - «StoryCasts — a YouTube audio streaming app — using
+Next.js + Capacitor» - and it is a *leave* row, the prospect's own words, so nothing is
+applied there. The four kind counts add to 71 because that row counts once.
+
+Three things about batch three that decide whether it is done properly:
+
+- **Three rows are in a script, not in HTML** - `clinic-en`, `gym-en`, `store-en`, line 73
+  or 74, inside the template string that builds the demo strip. An HTML-only pass skips
+  them silently. This is the one thing in the batch that can go wrong without anyone
+  noticing.
+- **The owner column decides what may be touched.** 14 rows are our copy, 10 our chrome, 44
+  our template wrapped around the prospect's own information, and 3 the prospect's own
+  project descriptions. Apply the first three; leave the prospect's sentences alone, because
+  changing somebody else's punctuation is not ours to do.
+- **The three rewrites are the same line on the three `-en` verticals:** «Live demo with
+  sample data — the full program is 2,500 EGP once». A full stop leaves a lower-case «the»
+  starting a sentence, so the rewrite carries the capital. This is the one place in 188 rows
+  where a find and replace produces a spelling error while looking correct.
