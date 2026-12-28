@@ -35,3 +35,37 @@ where the copy wanted a pause.
 
 **Not to be touched:** the sent email batches. They carry 80 to 104 each and they are
 already out; an em dash in a delivered message is not worth an edit cycle.
+
+## The proposal (28 Dec 06:38, main)
+
+72 rows across the 12 customer-facing pages, scoped so the afternoon job is apply-and-verify
+rather than write-and-apply:
+
+| Kind | Rows | What it was doing |
+|---|---|---|
+| middot | 38 | joining two labels |
+| stop | 24 | carrying a pause |
+| colon | 6 | introducing a list |
+| rewrite | 4 | none of those worked |
+
+`ops/em-dash-fixes.csv` is the full untrimmed before and after for every row with page,
+line and kind; `ops/em-dash-fixes.md` is the same table readable. Checked on arrival: 72
+rows, six columns, and not one after value contains an em dash.
+
+The four rewrites are why this was a reading job: a footer that would have taken two
+middots in a row, a lede that would have taken two colons in one sentence, and a dash
+separating a condition from the thing it conditioned, which needed a comma.
+
+**How to apply it:** after the 17:30 post, from the CSV, one page at a time, re-verifying
+each page straight after its own edit rather than all twelve at the end. Twelve blind
+edits followed by one check is how a site ends up with a broken tag somewhere nobody
+looked. Then one deploy, and one list of the pages verified.
+
+**Out of scope, deliberately:**
+
+- The locale files. 328 more across 14 files, 164 of them in `assets/i18n.js`; those need
+  the app in front of you rather than a CSV, and they get their own pass.
+- The demo, preview and sites pages, which still carry about 123 between them. They are
+  outside the twelve by the owner's scoping, not because they are invisible: `/demos/` and
+  `/sites/` are what a prospect is shown.
+- The sent email batches. Counted, not touched.
