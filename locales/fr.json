@@ -711,7 +711,7 @@
  "ends_today": "Fin aujourd'hui",
  "auth_demo_staff": "Entrer comme caissier",
  "sample_badge": "Données d’exemple",
- "sample_note": "Ces chiffres servent à essayer le programme, pas vos données. Ils disparaissent dès que vous enregistrez votre premier membre ou votre première vente réelle, et le programme repart sur vos chiffres.",
+ "sample_note": "Ces chiffres servent à essayer le programme, pas vos données. Ils disparaissent dès que vous enregistrez votre première entrée réelle, et le programme repart sur vos chiffres.",
  "sample_start": "Effacer et commencer",
  "sample_cleared": "Données d’exemple effacées. Le programme est à vous.",
  "s_licence_bad_format": "La clé est incomplète - copiez-la entière depuis l’e-mail, sans retours à la ligne ni espaces",

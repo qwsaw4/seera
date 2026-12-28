@@ -711,7 +711,7 @@
  "ends_today": "Ends today",
  "auth_demo_staff": "Enter as the cashier",
  "sample_badge": "Sample data",
- "sample_note": "These numbers are for trying the program, not your business. They go the moment you record your first real member or sale, and it starts on your own numbers.",
+ "sample_note": "These numbers are for trying the program, not your business. They go the moment you record your first real entry, and it starts on your own numbers.",
  "sample_start": "Clear it and start mine",
  "sample_cleared": "Sample data cleared. The program is yours now.",
  "s_licence_bad_format": "The key is incomplete - copy the whole key from the email, with no line breaks or spaces",
