@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>سيرة، تصميم لوجو ومنيو ومطبوعات، وبرامج إدارة للمشاريع الصغيرة</title>
+<title>منيو مطبوع وكود QR · سيرة</title>
 <meta name="description" content="سيرة بتصمّم لوجو وهوية ومنيو وكارت وورق مطبوعات، بملفات جاهزة للمطبعة. وعندنا كمان برنامج إدارة للجيم والعيادة والمحل.">
 <meta property="og:title" content="سيرة، تصميم ومطبوعات">
 <meta property="og:description" content="لوجو، هوية، منيو، كارت، ومطبوعات، بملفات جاهزة للمطبعة. وبرامج إدارة للجيم والعيادة والمحل.">
@@ -149,7 +149,10 @@ footer a{color:var(--accent);font-weight:700}
 .steps .st h3{font-size:15.5px;margin:6px 0 6px}
 .steps .st p{margin:0;font-size:14.5px;color:var(--muted)}
 /* the price strip: three prices a phone reads without scrolling */
-.tiers.prices{grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 18px}
+.tiers.prices{grid-template-columns:1fr;gap:8px;margin:0 0 18px}
+.prices .t{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.prices .t b{font-size:24px}
+.prices .t span{margin-top:0}
 .prices .t{padding:11px 10px;border-radius:14px;text-decoration:none;color:inherit;display:block}
 .prices .t .eyebrow{font-size:10.5px;letter-spacing:.04em;margin:0 0 2px;text-transform:none}
 .prices .t b{font-size:19px;margin:0;line-height:1.2}
@@ -200,14 +203,11 @@ h1 em{white-space:normal}
 
 <section class="hero"><div class="wrap"><div class="hero-grid">
   <div class="hero-copy">
-    <div class="pill">تصميم ومطبوعات للمشاريع الصغيرة في مصر</div>
     <h1>منيو جاهز للطباعة وكود QR</h1>
-    <p class="lede">بنرتّب أصنافك وأسعارك ونطلع منيو جاهز للمطبعة، وكود QR بيفتح نسخة على الموبايل. واللوجو والبوستات والكارت كمان، والسعر مكتوب قبل ما نبدأ.</p>
+    <p class="lede">بنرتّب أصنافك وأسعارك ونطلع منيو جاهز للمطبعة، وكود QR بيفتح نسخة على الموبايل. السعر مكتوب قبل ما نبدأ.</p>
   </div>
   <div class="tiers prices">
-    <a class="t" href="buy/menu/"><span class="eyebrow">منيو مطبوع وكود QR</span><b>450 ج.م</b><span>لحد صفحتين · 250 لكل صفحة زيادة</span></a>
-    <a class="t" href="buy/posts/"><span class="eyebrow">10 بوستات</span><b>600 ج.م</b><span>مربع وستوري · يومين</span></a>
-    <a class="t" href="buy/logo/"><span class="eyebrow">لوجو</span><b>900 ج.م</b><span>3 مقترحات · 48 ساعة</span></a>
+    <a class="t" href="buy/menu/"><span class="eyebrow">المنيو</span><b>450 ج.م</b><span>لحد صفحتين · 250 لكل صفحة زيادة</span></a>
   </div>
   <div id="sample" class="hero-sample">
     <a class="shot" href="menu/mazaj/" aria-label="افتح منيو مزاج"><img src="designs/img/mazaj-menu-390.webp" width="794" height="1552" alt="منيو مزاج اللي عملناه: ثلاثة عشر صنف في أربع أقسام وأسعارهم" fetchpriority="high"></a>
@@ -232,24 +232,8 @@ h1 em{white-space:normal}
 
 
 
-<section id="work"><div class="wrap">
-  <div class="eyebrow">نماذج من شغلنا</div>
-  <h2>لوجوهات وهويات ومنيوهات لمشاريع زي مشروعك</h2>
-  <div class="work">
-    <a href="designs/"><figure><img src="designs/img/mazag-logo.webp" width="900" height="900" alt="لوجو مزاج، قهوة مختصة" loading="lazy"><figcaption><b>مزاج</b>قهوة مختصة</figcaption></figure></a>
-    <a href="designs/"><figure><img src="designs/img/bayad-shot.webp" width="1200" height="900" alt="بطاقة موعد لعيادة بياض" loading="lazy"><figcaption><b>بياض</b>عيادة أسنان</figcaption></figure></a>
-    <a href="designs/"><figure><img src="designs/img/kheet-shot.webp" width="1200" height="900" alt="بوست مجموعة خيط الشتوية" loading="lazy"><figcaption><b>خيط</b>أزياء نسائية</figcaption></figure></a>
-    <a href="designs/"><figure><img src="designs/img/zero-shot.webp" width="1200" height="900" alt="قائمة أسعار وفاتورة لزيرو" loading="lazy"><figcaption><b>زيرو</b>حلاقة رجالي</figcaption></figure></a>
-  </div>
-</div></section>
-
-<section id="software"><div class="wrap">
-  <div class="eyebrow">وعندنا كمان</div>
-  <h2>برنامج إدارة لمشروعك</h2>
-  <p class="sub">للجيم والعيادة والمحل: أعضاء واشتراكات، أو مواعيد ومرضى، أو مخزون وفواتير. تسليم في أيام، والسعر على صفحته.</p>
-  <div class="hero-cta" style="margin-top:18px">
-    <a class="btn btn-ghost" href="software/">اعرف أكتر وافتح تجربة</a>
-  </div>
+<section id="more"><div class="wrap">
+  <p class="cap" style="margin:6px 2px 0">وعندنا كمان <a href="designs/">لوجو وهوية وبوستات وكروت وورق مطبوعات</a>، و<a href="software/">برامج إدارة للجيم والعيادة والمحل</a>.</p>
 </div></section>
 
 <footer><div class="wrap">
