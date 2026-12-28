@@ -243,6 +243,8 @@ def render(b, secs):
     line2 = ' · '.join([x for x in (addr, addr2, hours) if x])
     if phone:
         digits = re.sub(r'[^0-9+]', '', phone)
+        # an Egyptian number written the way the shop writes it still has to dial from anywhere
+        if digits.startswith('0'): digits = '+20' + digits[1:]
         line2 += '<br><a href="tel:%s" style="color:inherit;text-decoration:none">%s</a>' % (digits, esc(phone))
     fine = clean(foot.get('fine') or '')
     notes = [clean(x) for x in (b.get('notes') or []) if str(x).strip()]

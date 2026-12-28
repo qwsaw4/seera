@@ -146,8 +146,10 @@ footer .seera{display:block;margin-top:9px;font-size:11.5px;color:var(--muted)}
 (function(){
   var tabs=[].slice.call(document.querySelectorAll('.tabs a'));
   var secs=tabs.map(function(a){return document.querySelector(a.getAttribute('href'))});
-  if(!secs.length||secs.some(function(s){return !s}))return;
-  var bar=document.querySelector('.tabs'), root=document.documentElement, cur=-1, tick=0;
+  /* an index has no sticky bar to measure, but the last section still needs room to reach the top:
+     without it the final link lands mid-screen and looks broken. One screen of tail does it. */
+  if(!secs.length){root0=document.documentElement;root0.style.setProperty('--tail','70vh');return}
+  var bar=document.querySelector('.tabs'), root=document.documentElement, root0=null, cur=-1, tick=0;
   function edge(){return Math.max(0,Math.min(bar.getBoundingClientRect().bottom,window.innerHeight))}
   function paint(){tabs.forEach(function(a,i){var on=i===cur;a.classList.toggle('on',on);
     if(on){a.setAttribute('aria-current','true')}else{a.removeAttribute('aria-current')}})}
