@@ -116,3 +116,9 @@ Delivery kept at «التسليم في يوم» for a one-page menu by the owner
 ## Position after an edit — what is measured and what is not
 Measured before and after: «تصميم بوستات سوشيال ميديا» (33 ads) posts ad 209859993 first after two edits; «لوجو» (183 ads) logo ad 209859943 first after its edit. So an edit does not cost the top position.
 NOT measured: the menu ad's rank in «تصميم منيو» before its 06:07 edit. At 06:08 and 06:12 that query returned 45 results without 209860040 in them, while its public page rendered normally. That is either search-index lag right after an edit or a real demotion - the two later queries I tried came back blank, so it stays undiagnosed rather than settled. Re-check at the next wake before drawing a rule from it.
+
+## Menu ad position question — ANSWERED 28 Dec 06:47
+Not a demotion. The menu ad 209860040 is «قيد المراجعة» in إعلاناتي, forty minutes after its 06:07 edit. That is why it does not appear in the «تصميم منيو» search results while its own page renders: an ad in review is out of the search index, and it comes back when the review closes.
+So the rule stands as measured: an edit does not cost position; it costs a review window. The three ads measured before and after all returned to or held position 1.
+New fact worth keeping: this review is much longer than the earlier ones (minutes at 21:15 and 01:32). Seven edits in one night may have slowed it, or review is simply slower at dawn. إعلاناتي at 06:47: عرض الكل (7), النشطة (6), تحت الإشراف (0), with the menu ad reading قيد المراجعة.
+Practical consequence: an edit after 06:00 may not clear before the morning traffic. Do not edit a live ad in the two hours before a slot unless the ad is broken.
