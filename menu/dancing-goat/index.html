@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="robots" content="noindex">
+<title>Dancing Goat Coffee · Menu</title>
+<meta name="description" content="Dancing Goat Coffee: BLACK, WHITE, ICED (BLENDED +20), MATCHA, NON-COFFEE, EXTRAS, BAGELS, SANDWICHES, WRAPS, SALADS, JUICES, REFRESHERS, GREEK YOGURT, DESSERTS, AVEC KARIM, BAKERY, COOKIES, BOTTLES, GOURMET BITES, BREW AT HOME, COFFEE CARAFES, GRAB N GO">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c1a17'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23f5ecde' font-family='sans-serif'%3E%D9%85%3C/text%3E%3C/svg%3E">
+<style>
+:root{--accent:#be552e;--paper:#f5ecde;--card:#faf3e6;--ink:#1c1a17;--muted:#67635c;--chip:#e5dece;--rule:#ded6c9}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);
+  font:17px/1.45 "Segoe UI",system-ui,-apple-system,"SF Arabic","Geeza Pro","Noto Naskh Arabic",Tahoma,sans-serif;
+  -webkit-text-size-adjust:100%;text-size-adjust:100%}
+.top{position:sticky;top:0;z-index:20;background:var(--paper);padding:calc(12px + env(safe-area-inset-top)) 16px 10px;
+  border-bottom:1px solid var(--rule);display:flex;align-items:center;gap:11px}
+.mark{width:40px;height:40px;border-radius:12px;background:var(--ink);color:var(--paper);display:grid;place-items:center;
+  font-weight:800;font-size:21px;flex:none}
+.hd h1{margin:0;font-size:20px;font-weight:800;letter-spacing:-.2px}
+.hd p{margin:1px 0 0;font-size:10.5px;color:var(--muted);letter-spacing:.3px;white-space:nowrap}
+.open{margin-inline-start:auto;flex:0 1 auto;min-width:0;font-size:11.5px;font-weight:700;color:var(--accent);
+  border:1px solid var(--accent);border-radius:999px;padding:6px 10px;line-height:1.25;text-align:center}
+.tabs{position:sticky;top:calc(63px + env(safe-area-inset-top));z-index:19;display:flex;gap:7px;padding:10px 12px;
+  background:var(--paper);border-bottom:1px solid var(--rule);overflow-x:auto;scrollbar-width:none}
+/* the fade only appears when the four tabs really do not fit; on a normal phone they fit and
+   a fade would eat the last label's edge for no reason */
+.tabs.scrolls{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 26px),transparent 100%);
+  mask-image:linear-gradient(to right,#000 calc(100% - 26px),transparent 100%)}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;text-decoration:none;color:var(--ink);background:var(--chip);border-radius:999px;padding:11px 12px;
+  font-size:15px;font-weight:700;min-height:44px;display:flex;align-items:center}
+.tabs a:active,.tabs a:focus,.tabs a.on{background:var(--ink);color:var(--paper)}
+main{padding:0 14px calc(30px + env(safe-area-inset-bottom));max-width:560px;margin:0 auto}
+.intro{margin:16px 2px 4px;font-size:13.5px;color:var(--muted);line-height:1.65}
+section{scroll-margin-top:124px}
+h2{font-size:15px;margin:20px 0 9px;display:flex;align-items:center;gap:10px;color:var(--muted);font-weight:700;letter-spacing:.6px}
+h2 span{background:var(--chip);color:var(--ink);border-radius:8px;padding:4px 10px;font-size:13px}
+h2:after{content:"";flex:1;height:1px;background:var(--rule)}
+.list{background:var(--card);border:1px solid var(--rule);border-radius:16px;overflow:hidden}
+.row{display:flex;align-items:baseline;gap:12px;padding:16px 15px;min-height:60px;border-bottom:1px solid var(--rule)}
+.row:last-child{border-bottom:0}
+.row .n{font-weight:700;font-size:17.5px;line-height:1.3}
+.row .p{margin-inline-start:auto;font-weight:800;font-size:21px;white-space:nowrap;color:var(--accent);
+  font-variant-numeric:tabular-nums;letter-spacing:.5px}
+.row .p small{font-size:12px;font-weight:600;color:var(--muted);margin-inline-start:5px;letter-spacing:0;position:relative;top:-10px}
+.notes{display:grid;gap:9px;margin-top:22px}
+.note{border:1px dashed var(--rule);border-radius:12px;padding:12px 13px;font-size:13px;color:var(--muted);line-height:1.65;background:rgba(255,255,255,.35)}
+.note b{color:var(--ink);font-weight:700}
+footer{margin-top:24px;padding:18px 4px calc(8px + var(--tail,0px));border-top:1px solid var(--rule);color:var(--muted);font-size:12.5px;line-height:1.85;text-align:center}
+footer b{color:var(--ink)}
+footer .seera{display:block;margin-top:9px;font-size:11.5px;color:var(--muted)}
+@media (max-width:381px){
+  .hd p{display:none}
+  .open{font-size:11px;padding:6px 9px}
+}
+
+.tierh{display:flex;justify-content:flex-end;gap:14px;font-size:11px;color:var(--muted);font-weight:700;margin:-3px 0 6px}
+.tierh span{min-width:38px;text-align:center}
+.sample{background:var(--ink);color:var(--paper);font-size:11.5px;font-weight:700;text-align:center;padding:7px 12px;line-height:1.5}
+.cur{font-style:normal;font-size:11.5px;color:var(--muted);font-weight:700;letter-spacing:0}
+.row .d{display:block;font-size:11.5px;color:var(--muted);line-height:1.35}
+.row.tier{gap:10px}
+
+:root{--accent:#034EA2;--paper:#ffffff;--card:#eeeeee;--ink:#111111;--muted:#757575;--chip:#eeeeee;--rule:#e0e0e0}
+.top{border-bottom:2px solid #000}
+.mark{display:none}
+.wm{display:flex;flex-direction:column;gap:2px}
+.lg{display:block;width:132px;height:auto;background:#fff;flex:none}
+.wm b{font-size:22px;font-weight:800;letter-spacing:.42em;line-height:1}
+.wm i{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.34em;color:#034EA2}
+.hd p{white-space:normal;font-size:9.5px;line-height:1.35;letter-spacing:.02em}
+.hd{margin-inline-start:auto;text-align:end}
+h2 span{background:transparent;color:#111111;padding:0;font-weight:800;font-size:19px;letter-spacing:.04em}
+h2:after{background:var(--rulec,#E6A83D);height:2px;opacity:1}
+.list{background:transparent;border:0;border-radius:0}
+.row{padding:13px 2px;border-bottom:1px solid #e8e8e8;min-height:0}
+.row:last-child{border-bottom:0}
+.tabs{flex-wrap:wrap;overflow:visible;position:static;gap:6px;padding:10px 12px}
+.tabs a{padding:8px 11px;font-size:13.5px;min-height:36px}
+.curline{font-size:12px;font-weight:700;color:#595959;padding:8px 14px 2px;background:#fff}
+.idx{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;padding:6px 14px 4px;border-bottom:1px solid #000;background:#fff}
+.idx a{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid #ececec;color:#111111;text-decoration:none;font-weight:700;font-size:14px}
+.idx a i{font-style:normal;font-weight:600;font-size:12px;color:var(--muted)}
+.tabs.scrolls{-webkit-mask-image:none;mask-image:none}
+.row .p{font-size:17.5px;font-weight:600;letter-spacing:.2px}
+.row .n{font-size:17px}
+.tabs a.on{background:#272727}
+footer{border-top:2px solid #000}
+@media (min-width:760px){html{background:#ececec}body{max-width:430px;margin:26px auto;border:1px solid #dcdcdc;border-radius:20px;overflow:hidden;box-shadow:0 12px 34px rgba(0,0,0,.10)}}:root{--accent:#111111;--rulec:#111111}</style>
+</head>
+<body>
+<header class="top">
+  <span class="wm"><b>DANCING GOAT</b><i>COFFEE</i></span>
+  <div class="hd">
+    <p>New Giza</p>
+  </div>
+  
+</header>
+<p class="curline">Prices in EGP</p>
+<nav class="idx" aria-label="Menu sections">
+  <a href="#s1"><span>BLACK</span><i>4</i></a>
+  <a href="#s2"><span>WHITE</span><i>13</i></a>
+  <a href="#s3"><span>ICED (BLENDED +20)</span><i>8</i></a>
+  <a href="#s4"><span>MATCHA</span><i>15</i></a>
+  <a href="#s5"><span>NON-COFFEE</span><i>6</i></a>
+  <a href="#s6"><span>EXTRAS</span><i>4</i></a>
+  <a href="#s7"><span>BAGELS</span><i>3</i></a>
+  <a href="#s8"><span>SANDWICHES</span><i>3</i></a>
+  <a href="#s9"><span>WRAPS</span><i>3</i></a>
+  <a href="#s10"><span>SALADS</span><i>4</i></a>
+  <a href="#s11"><span>JUICES</span><i>6</i></a>
+  <a href="#s12"><span>REFRESHERS</span><i>4</i></a>
+  <a href="#s13"><span>GREEK YOGURT</span><i>8</i></a>
+  <a href="#s14"><span>DESSERTS</span><i>8</i></a>
+  <a href="#s15"><span>AVEC KARIM</span><i>1</i></a>
+  <a href="#s16"><span>BAKERY</span><i>1</i></a>
+  <a href="#s17"><span>COOKIES</span><i>5</i></a>
+  <a href="#s18"><span>BOTTLES</span><i>2</i></a>
+  <a href="#s19"><span>GOURMET BITES</span><i>9</i></a>
+  <a href="#s20"><span>BREW AT HOME</span><i>6</i></a>
+  <a href="#s21"><span>COFFEE CARAFES</span><i>2</i></a>
+  <a href="#s22"><span>GRAB N GO</span><i>10</i></a>
+</nav>
+
+<main>
+
+  <section id="s1">
+    <h2><span>BLACK</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">ESPRESSO</span><span class="p">90</span></div>
+      <div class="row"><span class="n">AMERICANO</span><span class="p">110</span></div>
+      <div class="row"><span class="n">POUR OVER</span><span class="p">165</span></div>
+      <div class="row"><span class="n">TURKISH</span><span class="p">65</span></div>
+    </div>
+  </section>
+
+  <section id="s2">
+    <h2><span>WHITE</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">MACCHIATO</span><span class="p">110</span></div>
+      <div class="row"><span class="n">CORTADO</span><span class="p">120</span></div>
+      <div class="row"><span class="n">CAFE BOMBON</span><span class="p">110</span></div>
+      <div class="row"><span class="n">FLAT WHITE</span><span class="p">130</span></div>
+      <div class="row"><span class="n">LATTE</span><span class="p">140</span></div>
+      <div class="row"><span class="n">CAPPUCCINO</span><span class="p">130</span></div>
+      <div class="row"><span class="n">SALTED CARAMEL</span><span class="p">165</span></div>
+      <div class="row"><span class="n">SPANISH LATTE</span><span class="p">165</span></div>
+      <div class="row"><span class="n">DIRTY CHAI LATTE</span><span class="p">155</span></div>
+      <div class="row"><span class="n">MOCHA</span><span class="p">180</span></div>
+      <div class="row"><span class="n">WHITE MOCHA</span><span class="p">185</span></div>
+      <div class="row"><span class="n">PISTACHIO LATTE</span><span class="p">210</span></div>
+      <div class="row"><span class="n">HONEY CINNAMON LATTE</span><span class="p">155</span></div>
+    </div>
+  </section>
+
+  <section id="s3">
+    <h2><span>ICED (BLENDED +20)</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">ICED AMERICANO</span><span class="p">130</span></div>
+      <div class="row"><span class="n">ICED LATTE</span><span class="p">140</span></div>
+      <div class="row"><span class="n">ICED MOCHA</span><span class="p">185</span></div>
+      <div class="row"><span class="n">ICED PISTACHIO LATTE</span><span class="p">210</span></div>
+      <div class="row"><span class="n">ICED SALTED CARAMEL</span><span class="p">165</span></div>
+      <div class="row"><span class="n">ICED SPANISH LATTE</span><span class="p">165</span></div>
+      <div class="row"><span class="n">ICED WHITE MOCHA</span><span class="p">185</span></div>
+      <div class="row"><span class="n">ICED HONEY CINNAMON LATTE</span><span class="p">160</span></div>
+    </div>
+  </section>
+
+  <section id="s4">
+    <h2><span>MATCHA</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">HOT MATCHA LATTE</span><span class="p">180</span></div>
+      <div class="row"><span class="n">ICED MATCHA LATTE</span><span class="p">180</span></div>
+      <div class="row"><span class="n">BLENDED MATCHA LATTE</span><span class="p">200</span></div>
+      <div class="row"><span class="n">HOT WHITE CHOCOLATE MATCHA</span><span class="p">220</span></div>
+      <div class="row"><span class="n">ICED WHITE CHOCOLATE MATCHA</span><span class="p">210</span></div>
+      <div class="row"><span class="n">BLENDED WHITE CHOCOLATE MATCHA</span><span class="p">230</span></div>
+      <div class="row"><span class="n">HOT MATCHA PISTACHIO VANILLA</span><span class="p">160</span></div>
+      <div class="row"><span class="n">ICED MATCHA PISTACHIO VANILLA</span><span class="p">170</span></div>
+      <div class="row"><span class="n">BLENDED MATCHA PISTACHIO VANILLA</span><span class="p">190</span></div>
+      <div class="row"><span class="n">HOT MATCHA DRIED LEMON &amp; GINGER</span><span class="p">160</span></div>
+      <div class="row"><span class="n">ICED MATCHA DRIED LEMON &amp; GINGER</span><span class="p">170</span></div>
+      <div class="row"><span class="n">BLENDED MATCHA DRIED LEMON &amp; GINGER</span><span class="p">190</span></div>
+      <div class="row"><span class="n">HOT MATCHA TURMERIC</span><span class="p">160</span></div>
+      <div class="row"><span class="n">ICED MATCHA TURMERIC</span><span class="p">170</span></div>
+      <div class="row"><span class="n">BLENDED MATCHA TUMERIC</span><span class="p">190</span></div>
+    </div>
+  </section>
+
+  <section id="s5">
+    <h2><span>NON-COFFEE</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">BLACK TEA</span><span class="p">80</span></div>
+      <div class="row"><span class="n">GREEN TEA</span><span class="p">80</span></div>
+      <div class="row"><span class="n">CHAI LATTE</span><span class="p">145</span></div>
+      <div class="row"><span class="n">HOT CHOCOLATE</span><span class="p">175</span></div>
+      <div class="row"><span class="n">PINK LATTE</span><span class="p">150</span></div>
+      <div class="row"><span class="n">BLUE LATTE</span><span class="p">150</span></div>
+    </div>
+  </section>
+
+  <section id="s6">
+    <h2><span>EXTRAS</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">EXTRA SHOT</span><span class="p">45</span></div>
+      <div class="row"><span class="n">EXTRA SAUCE</span><span class="p">40</span></div>
+      <div class="row"><span class="n">EXTRA SYRUP</span><span class="p">35</span></div>
+      <div class="row"><span class="n">ALTERNATIVE MILK</span><span class="p">50</span></div>
+    </div>
+  </section>
+
+  <section id="s7">
+    <h2><span>BAGELS</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">GARLIC ROSEMARY SALMON BAGEL</span><span class="p">420</span></div>
+      <div class="row"><span class="n">HORSERADISH ROAST BEEF BAGEL</span><span class="p">325</span></div>
+      <div class="row"><span class="n">PESTO CHICKEN BAGEL</span><span class="p">345</span></div>
+    </div>
+  </section>
+
+  <section id="s8">
+    <h2><span>SANDWICHES</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">HALLOUMI &amp; PESTO</span><span class="p">240</span></div>
+      <div class="row"><span class="n">ROAST BEEF</span><span class="p">330</span></div>
+      <div class="row"><span class="n">TURKEY &amp; CHEESE</span><span class="p">250</span></div>
+    </div>
+  </section>
+
+  <section id="s9">
+    <h2><span>WRAPS</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">VEGGIE WRAP</span><span class="p">135</span></div>
+      <div class="row"><span class="n">SMOKED SALMON WRAP</span><span class="p">315</span></div>
+      <div class="row"><span class="n">TUNA WRAP</span><span class="p">200</span></div>
+    </div>
+  </section>
+
+  <section id="s10">
+    <h2><span>SALADS</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">ASIAN QUINOA SALAD</span><span class="p">295</span></div>
+      <div class="row"><span class="n">GOAT CHEESE SALAD</span><span class="p">300</span></div>
+      <div class="row"><span class="n">HALLOUMI FREEKEH SALAD</span><span class="p">270</span></div>
+      <div class="row"><span class="n">MEXICAN SALAD</span><span class="p">375</span></div>
+    </div>
+  </section>
+
+  <section id="s11">
+    <h2><span>JUICES</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">APPLE</span><span class="p">155</span></div>
+      <div class="row"><span class="n">COCONUT LIME</span><span class="p">100</span></div>
+      <div class="row"><span class="n">HIBISCUS TANGERINE</span><span class="p">75</span></div>
+      <div class="row"><span class="n">ORANGE</span><span class="p">95</span></div>
+      <div class="row"><span class="n">POMEGRANATE</span><span class="p">110</span></div>
+      <div class="row"><span class="n">IMMUNITY SHOT</span><span class="p">80</span></div>
+    </div>
+  </section>
+
+  <section id="s12">
+    <h2><span>REFRESHERS</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">BERRY BLISS</span><span class="p">155</span></div>
+      <div class="row"><span class="n">PEAR PARADISE</span><span class="p">165</span></div>
+      <div class="row"><span class="n">LYCHEE ROSE</span><span class="p">155</span></div>
+      <div class="row"><span class="n">STRAWBERRY TWIST</span><span class="p">165</span></div>
+    </div>
+  </section>
+
+  <section id="s13">
+    <h2><span>GREEK YOGURT</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">BLUE CHIA PUDDING NUTS</span><span class="p">175</span></div>
+      <div class="row"><span class="n">BLUE CHIA PUDDING MANGO</span><span class="p">175</span></div>
+      <div class="row"><span class="n">GREEK YOGURT MANGO</span><span class="p">105</span></div>
+      <div class="row"><span class="n">GREEK YOGURT NUTS</span><span class="p">145</span></div>
+      <div class="row"><span class="n">GREEK YOGURT STRAWBERRY</span><span class="p">105</span></div>
+      <div class="row"><span class="n">MANGO MUESLI</span><span class="p">145</span></div>
+      <div class="row"><span class="n">STRAWBERRY MUESLI</span><span class="p">145</span></div>
+      <div class="row"><span class="n">HONEY CINNAMON MUESLI</span><span class="p">170</span></div>
+    </div>
+  </section>
+
+  <section id="s14">
+    <h2><span>DESSERTS</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">BERRY THE EVIDENCE</span><span class="p">130</span></div>
+      <div class="row"><span class="n">MAN-GO WITH NO REGRETS</span><span class="p">110</span></div>
+      <div class="row"><span class="n">BROWNIE</span><span class="p">100</span></div>
+      <div class="row"><span class="n">LONDON CAKE</span><span class="p">180</span></div>
+      <div class="row"><span class="n">LET THEM EAT FLAN</span><span class="p">190</span></div>
+      <div class="row"><span class="n">WHEN LIFE GIVES YOU LEMONS-LEMON TART</span><span class="p">95</span></div>
+      <div class="row"><span class="n">CHOC TO THE CORE -CHOCOLATE TART</span><span class="p">105</span></div>
+      <div class="row"><span class="n">PISTACHI-YO -PISTACHIO TART</span><span class="p">105</span></div>
+    </div>
+  </section>
+
+  <section id="s15">
+    <h2><span>AVEC KARIM</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">THE CHEESE PLATTER</span><span class="p">350</span></div>
+    </div>
+  </section>
+
+  <section id="s16">
+    <h2><span>BAKERY</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">QUICHE</span><span class="p">90</span></div>
+    </div>
+  </section>
+
+  <section id="s17">
+    <h2><span>COOKIES</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">DOUBLE CHOCOLATE CARAMEL</span><span class="p">110</span></div>
+      <div class="row"><span class="n">CHOCOLATE CHIP NUTELLA STUFFED</span><span class="p">110</span></div>
+      <div class="row"><span class="n">CHOCOLATE CHIP</span><span class="p">110</span></div>
+      <div class="row"><span class="n">WHITE CHOCOLATE LOTUS</span><span class="p">110</span></div>
+      <div class="row"><span class="n">OATMEAL</span><span class="p">110</span></div>
+    </div>
+  </section>
+
+  <section id="s18">
+    <h2><span>BOTTLES</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">SPANISH LATTE</span><span class="p">165</span></div>
+      <div class="row"><span class="n">COLD BREW</span><span class="p">155</span></div>
+    </div>
+  </section>
+
+  <section id="s19">
+    <h2><span>GOURMET BITES</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">PISTACHIO DATE TRUFFLES</span><span class="p">105</span></div>
+      <div class="row"><span class="n">THE DARK CRUNCH</span><span class="p">330</span></div>
+      <div class="row"><span class="n">CARAMELIZED ALMOND BRITTLE</span><span class="p">330</span></div>
+      <div class="row"><span class="n">PISTACHIO BOOSTIES</span><span class="p">90</span></div>
+      <div class="row"><span class="n">PISTACHIO BROUNDIES</span><span class="p">90</span></div>
+      <div class="row"><span class="n">COCONUT BROUNDIES</span><span class="p">90</span></div>
+      <div class="row"><span class="n">BELGIAN WHITE BUTTONS</span><span class="p">180</span></div>
+      <div class="row"><span class="n">BELGIAN DARK BUTTONS</span><span class="p">180</span></div>
+      <div class="row"><span class="n">BELGIAN MILK BUTTONS</span><span class="p">180</span></div>
+    </div>
+  </section>
+
+  <section id="s20">
+    <h2><span>BREW AT HOME</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">HOUSE BLEND</span><span class="p">600 / 1050</span></div>
+      <div class="row"><span class="n">HUILA-COLOMBIA</span><span class="p">715 / 1250</span></div>
+      <div class="row"><span class="n">DECAF</span><span class="p">660 / 1200</span></div>
+      <div class="row"><span class="n">INSTANT DRIP COFFEE</span><span class="p">275</span></div>
+      <div class="row"><span class="n">MATCHA POWDER</span><span class="p">460</span></div>
+      <div class="row"><span class="n">TURKISH COFFEE</span><span class="p">400</span></div>
+    </div>
+  </section>
+
+  <section id="s21">
+    <h2><span>COFFEE CARAFES</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">ICED AMERICANO 2L</span><span class="p">900</span></div>
+      <div class="row"><span class="n">SPANISH LATTE 2L</span><span class="p">990</span></div>
+    </div>
+  </section>
+
+  <section id="s22">
+    <h2><span>GRAB N GO</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">WATER 330ML</span><span class="p">15</span></div>
+      <div class="row"><span class="n">WATER 600ML</span><span class="p">25</span></div>
+      <div class="row"><span class="n">SPARKLING WATER</span><span class="p">100</span></div>
+      <div class="row"><span class="n">RED BULL</span><span class="p">105</span></div>
+      <div class="row"><span class="n">FRUIT SALAD</span><span class="p">130</span></div>
+      <div class="row"><span class="n">ORONAMIN C</span><span class="p">55</span></div>
+      <div class="row"><span class="n">WATERKIND</span><span class="p">70</span></div>
+      <div class="row"><span class="n">MIXED NUTS</span><span class="p">375</span></div>
+      <div class="row"><span class="n">DOSE VITAMIN WATER WILDBERRIES</span><span class="p">85</span></div>
+      <div class="row"><span class="n">DOSE VITAMIN WATER PINACOLADA</span><span class="p">85</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <b>Dancing Goat Coffee</b><br>
+    New Giza<br><a href="tel:01155534499" style="color:inherit;text-decoration:none">01155534499</a>
+    
+    
+  </footer>
+</main>
+
+<script>
+/* current-section state for the tab bar; the page works unchanged without it.
+   The current section is the one covering most of the screen below the tab bar, not the
+   last one to cross a fixed line: this menu is shorter than two screens, so a line rule
+   leaves the last sections unable to ever light while they are what you are looking at.
+   A short page also cannot scroll its last section up to the reading position, which is
+   what made tapping those tabs land on the wrong one, so the footer gives the page exactly
+   the room it is missing (--tail) instead of a guessed amount of empty space. */
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tabs a'));
+  var secs=tabs.map(function(a){return document.querySelector(a.getAttribute('href'))});
+  /* an index has no sticky bar to measure, but the last section still needs room to reach the top:
+     without it the final link lands mid-screen and looks broken. One screen of tail does it. */
+  if(!secs.length){root0=document.documentElement;root0.style.setProperty('--tail','70vh');return}
+  var bar=document.querySelector('.tabs'), root=document.documentElement, root0=null, cur=-1, tick=0;
+  function edge(){return Math.max(0,Math.min(bar.getBoundingClientRect().bottom,window.innerHeight))}
+  function paint(){tabs.forEach(function(a,i){var on=i===cur;a.classList.toggle('on',on);
+    if(on){a.setAttribute('aria-current','true')}else{a.removeAttribute('aria-current')}})}
+  function calc(){
+    /* at the top of the page the section being read is the first one. The most-covered rule
+       lit Appetizers on load because it is taller than Breakfast, which told the reader he was
+       somewhere he was not. */
+    if(window.scrollY<=2){if(cur!==0){cur=0;paint()}return}
+    var vh=window.innerHeight, top=edge(), best=0, most=-1;
+    for(var k=0;k<secs.length;k++){
+      var r=secs[k].getBoundingClientRect();
+      var seen=Math.min(r.bottom,vh)-Math.max(r.top,top);
+      if(seen>most+0.5){most=seen;best=k}
+    }
+    if(best!==cur){cur=best;paint()}
+  }
+  function fit(){
+    root.style.removeProperty('--tail');
+    var want=secs[secs.length-1].getBoundingClientRect().top+window.scrollY-edge()-56;
+    var have=root.scrollHeight-window.innerHeight, need=Math.ceil(want-have);
+    if(need>0)root.style.setProperty('--tail',need+'px');
+    bar.classList.toggle('scrolls',bar.scrollWidth>bar.clientWidth+1);
+  }
+  addEventListener('scroll',function(){if(!tick){tick=requestAnimationFrame(function(){tick=0;calc()})}},{passive:true});
+  addEventListener('resize',function(){fit();calc()});
+  addEventListener('load',function(){fit();calc()});
+  fit();calc();
+})();
+</script>
+</body>
+</html>

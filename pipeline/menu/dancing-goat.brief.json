@@ -1,0 +1,660 @@
+{
+ "schema": "seera.menu/1",
+ "_source": "the researcher's transcription of dancinggoat.coffee/pages/menu (DGC_Menu.jpg, 2480x3507), 28 Dec 2026",
+ "_mess": [
+  "125 items, 22 sections, no price missing and none guessed",
+  "HOUSE BLEND, HUILA-COLOMBIA and DECAF print two numbers and the page does not say what they mean: printed as two numbers, not interpreted",
+  "SPANISH LATTE appears twice, hot and bottle: two products, not a duplicate",
+  "EXTRAS has no heading printed on the page; the section name is the transcription's, not theirs"
+ ],
+ "brand": {
+  "name_ar": "Dancing Goat Coffee",
+  "tag_ar": "New Giza",
+  "name_lat": "",
+  "est": "",
+  "slug": "dancing-goat",
+  "logo_svg": null,
+  "accent": "#111111",
+  "rule": "#111111",
+  "wordmark": "DANCING GOAT",
+  "wordmark_sub": "COFFEE"
+ },
+ "lang": "en",
+ "dir": "ltr",
+ "look": "ra",
+ "noindex": true,
+ "tabs": false,
+ "currency": "EGP",
+ "currency_note": "Prices in EGP",
+ "sections": [
+  {
+   "ar": "BLACK",
+   "items": [
+    {
+     "n": "ESPRESSO",
+     "p": 90
+    },
+    {
+     "n": "AMERICANO",
+     "p": 110
+    },
+    {
+     "n": "POUR OVER",
+     "p": 165
+    },
+    {
+     "n": "TURKISH",
+     "p": 65
+    }
+   ]
+  },
+  {
+   "ar": "WHITE",
+   "items": [
+    {
+     "n": "MACCHIATO",
+     "p": 110
+    },
+    {
+     "n": "CORTADO",
+     "p": 120
+    },
+    {
+     "n": "CAFE BOMBON",
+     "p": 110
+    },
+    {
+     "n": "FLAT WHITE",
+     "p": 130
+    },
+    {
+     "n": "LATTE",
+     "p": 140
+    },
+    {
+     "n": "CAPPUCCINO",
+     "p": 130
+    },
+    {
+     "n": "SALTED CARAMEL",
+     "p": 165
+    },
+    {
+     "n": "SPANISH LATTE",
+     "p": 165
+    },
+    {
+     "n": "DIRTY CHAI LATTE",
+     "p": 155
+    },
+    {
+     "n": "MOCHA",
+     "p": 180
+    },
+    {
+     "n": "WHITE MOCHA",
+     "p": 185
+    },
+    {
+     "n": "PISTACHIO LATTE",
+     "p": 210
+    },
+    {
+     "n": "HONEY CINNAMON LATTE",
+     "p": 155
+    }
+   ]
+  },
+  {
+   "ar": "ICED (BLENDED +20)",
+   "items": [
+    {
+     "n": "ICED AMERICANO",
+     "p": 130
+    },
+    {
+     "n": "ICED LATTE",
+     "p": 140
+    },
+    {
+     "n": "ICED MOCHA",
+     "p": 185
+    },
+    {
+     "n": "ICED PISTACHIO LATTE",
+     "p": 210
+    },
+    {
+     "n": "ICED SALTED CARAMEL",
+     "p": 165
+    },
+    {
+     "n": "ICED SPANISH LATTE",
+     "p": 165
+    },
+    {
+     "n": "ICED WHITE MOCHA",
+     "p": 185
+    },
+    {
+     "n": "ICED HONEY CINNAMON LATTE",
+     "p": 160
+    }
+   ]
+  },
+  {
+   "ar": "MATCHA",
+   "items": [
+    {
+     "n": "HOT MATCHA LATTE",
+     "p": 180
+    },
+    {
+     "n": "ICED MATCHA LATTE",
+     "p": 180
+    },
+    {
+     "n": "BLENDED MATCHA LATTE",
+     "p": 200
+    },
+    {
+     "n": "HOT WHITE CHOCOLATE MATCHA",
+     "p": 220
+    },
+    {
+     "n": "ICED WHITE CHOCOLATE MATCHA",
+     "p": 210
+    },
+    {
+     "n": "BLENDED WHITE CHOCOLATE MATCHA",
+     "p": 230
+    },
+    {
+     "n": "HOT MATCHA PISTACHIO VANILLA",
+     "p": 160
+    },
+    {
+     "n": "ICED MATCHA PISTACHIO VANILLA",
+     "p": 170
+    },
+    {
+     "n": "BLENDED MATCHA PISTACHIO VANILLA",
+     "p": 190
+    },
+    {
+     "n": "HOT MATCHA DRIED LEMON & GINGER",
+     "p": 160
+    },
+    {
+     "n": "ICED MATCHA DRIED LEMON & GINGER",
+     "p": 170
+    },
+    {
+     "n": "BLENDED MATCHA DRIED LEMON & GINGER",
+     "p": 190
+    },
+    {
+     "n": "HOT MATCHA TURMERIC",
+     "p": 160
+    },
+    {
+     "n": "ICED MATCHA TURMERIC",
+     "p": 170
+    },
+    {
+     "n": "BLENDED MATCHA TUMERIC",
+     "p": 190
+    }
+   ]
+  },
+  {
+   "ar": "NON-COFFEE",
+   "items": [
+    {
+     "n": "BLACK TEA",
+     "p": 80
+    },
+    {
+     "n": "GREEN TEA",
+     "p": 80
+    },
+    {
+     "n": "CHAI LATTE",
+     "p": 145
+    },
+    {
+     "n": "HOT CHOCOLATE",
+     "p": 175
+    },
+    {
+     "n": "PINK LATTE",
+     "p": 150
+    },
+    {
+     "n": "BLUE LATTE",
+     "p": 150
+    }
+   ]
+  },
+  {
+   "ar": "EXTRAS",
+   "items": [
+    {
+     "n": "EXTRA SHOT",
+     "p": 45
+    },
+    {
+     "n": "EXTRA SAUCE",
+     "p": 40
+    },
+    {
+     "n": "EXTRA SYRUP",
+     "p": 35
+    },
+    {
+     "n": "ALTERNATIVE MILK",
+     "p": 50
+    }
+   ]
+  },
+  {
+   "ar": "BAGELS",
+   "items": [
+    {
+     "n": "GARLIC ROSEMARY SALMON BAGEL",
+     "p": 420
+    },
+    {
+     "n": "HORSERADISH ROAST BEEF BAGEL",
+     "p": 325
+    },
+    {
+     "n": "PESTO CHICKEN BAGEL",
+     "p": 345
+    }
+   ]
+  },
+  {
+   "ar": "SANDWICHES",
+   "items": [
+    {
+     "n": "HALLOUMI & PESTO",
+     "p": 240
+    },
+    {
+     "n": "ROAST BEEF",
+     "p": 330
+    },
+    {
+     "n": "TURKEY & CHEESE",
+     "p": 250
+    }
+   ]
+  },
+  {
+   "ar": "WRAPS",
+   "items": [
+    {
+     "n": "VEGGIE WRAP",
+     "p": 135
+    },
+    {
+     "n": "SMOKED SALMON WRAP",
+     "p": 315
+    },
+    {
+     "n": "TUNA WRAP",
+     "p": 200
+    }
+   ]
+  },
+  {
+   "ar": "SALADS",
+   "items": [
+    {
+     "n": "ASIAN QUINOA SALAD",
+     "p": 295
+    },
+    {
+     "n": "GOAT CHEESE SALAD",
+     "p": 300
+    },
+    {
+     "n": "HALLOUMI FREEKEH SALAD",
+     "p": 270
+    },
+    {
+     "n": "MEXICAN SALAD",
+     "p": 375
+    }
+   ]
+  },
+  {
+   "ar": "JUICES",
+   "items": [
+    {
+     "n": "APPLE",
+     "p": 155
+    },
+    {
+     "n": "COCONUT LIME",
+     "p": 100
+    },
+    {
+     "n": "HIBISCUS TANGERINE",
+     "p": 75
+    },
+    {
+     "n": "ORANGE",
+     "p": 95
+    },
+    {
+     "n": "POMEGRANATE",
+     "p": 110
+    },
+    {
+     "n": "IMMUNITY SHOT",
+     "p": 80
+    }
+   ]
+  },
+  {
+   "ar": "REFRESHERS",
+   "items": [
+    {
+     "n": "BERRY BLISS",
+     "p": 155
+    },
+    {
+     "n": "PEAR PARADISE",
+     "p": 165
+    },
+    {
+     "n": "LYCHEE ROSE",
+     "p": 155
+    },
+    {
+     "n": "STRAWBERRY TWIST",
+     "p": 165
+    }
+   ]
+  },
+  {
+   "ar": "GREEK YOGURT",
+   "items": [
+    {
+     "n": "BLUE CHIA PUDDING NUTS",
+     "p": 175
+    },
+    {
+     "n": "BLUE CHIA PUDDING MANGO",
+     "p": 175
+    },
+    {
+     "n": "GREEK YOGURT MANGO",
+     "p": 105
+    },
+    {
+     "n": "GREEK YOGURT NUTS",
+     "p": 145
+    },
+    {
+     "n": "GREEK YOGURT STRAWBERRY",
+     "p": 105
+    },
+    {
+     "n": "MANGO MUESLI",
+     "p": 145
+    },
+    {
+     "n": "STRAWBERRY MUESLI",
+     "p": 145
+    },
+    {
+     "n": "HONEY CINNAMON MUESLI",
+     "p": 170
+    }
+   ]
+  },
+  {
+   "ar": "DESSERTS",
+   "items": [
+    {
+     "n": "BERRY THE EVIDENCE",
+     "p": 130
+    },
+    {
+     "n": "MAN-GO WITH NO REGRETS",
+     "p": 110
+    },
+    {
+     "n": "BROWNIE",
+     "p": 100
+    },
+    {
+     "n": "LONDON CAKE",
+     "p": 180
+    },
+    {
+     "n": "LET THEM EAT FLAN",
+     "p": 190
+    },
+    {
+     "n": "WHEN LIFE GIVES YOU LEMONS-LEMON TART",
+     "p": 95
+    },
+    {
+     "n": "CHOC TO THE CORE -CHOCOLATE TART",
+     "p": 105
+    },
+    {
+     "n": "PISTACHI-YO -PISTACHIO TART",
+     "p": 105
+    }
+   ]
+  },
+  {
+   "ar": "AVEC KARIM",
+   "items": [
+    {
+     "n": "THE CHEESE PLATTER",
+     "p": 350
+    }
+   ]
+  },
+  {
+   "ar": "BAKERY",
+   "items": [
+    {
+     "n": "QUICHE",
+     "p": 90
+    }
+   ]
+  },
+  {
+   "ar": "COOKIES",
+   "items": [
+    {
+     "n": "DOUBLE CHOCOLATE CARAMEL",
+     "p": 110
+    },
+    {
+     "n": "CHOCOLATE CHIP NUTELLA STUFFED",
+     "p": 110
+    },
+    {
+     "n": "CHOCOLATE CHIP",
+     "p": 110
+    },
+    {
+     "n": "WHITE CHOCOLATE LOTUS",
+     "p": 110
+    },
+    {
+     "n": "OATMEAL",
+     "p": 110
+    }
+   ]
+  },
+  {
+   "ar": "BOTTLES",
+   "items": [
+    {
+     "n": "SPANISH LATTE",
+     "p": 165
+    },
+    {
+     "n": "COLD BREW",
+     "p": 155
+    }
+   ]
+  },
+  {
+   "ar": "GOURMET BITES",
+   "items": [
+    {
+     "n": "PISTACHIO DATE TRUFFLES",
+     "p": 105
+    },
+    {
+     "n": "THE DARK CRUNCH",
+     "p": 330
+    },
+    {
+     "n": "CARAMELIZED ALMOND BRITTLE",
+     "p": 330
+    },
+    {
+     "n": "PISTACHIO BOOSTIES",
+     "p": 90
+    },
+    {
+     "n": "PISTACHIO BROUNDIES",
+     "p": 90
+    },
+    {
+     "n": "COCONUT BROUNDIES",
+     "p": 90
+    },
+    {
+     "n": "BELGIAN WHITE BUTTONS",
+     "p": 180
+    },
+    {
+     "n": "BELGIAN DARK BUTTONS",
+     "p": 180
+    },
+    {
+     "n": "BELGIAN MILK BUTTONS",
+     "p": 180
+    }
+   ]
+  },
+  {
+   "ar": "BREW AT HOME",
+   "items": [
+    {
+     "n": "HOUSE BLEND",
+     "p": [
+      600,
+      1050
+     ],
+     "d": ""
+    },
+    {
+     "n": "HUILA-COLOMBIA",
+     "p": [
+      715,
+      1250
+     ],
+     "d": ""
+    },
+    {
+     "n": "DECAF",
+     "p": [
+      660,
+      1200
+     ],
+     "d": ""
+    },
+    {
+     "n": "INSTANT DRIP COFFEE",
+     "p": 275
+    },
+    {
+     "n": "MATCHA POWDER",
+     "p": 460
+    },
+    {
+     "n": "TURKISH COFFEE",
+     "p": 400
+    }
+   ]
+  },
+  {
+   "ar": "COFFEE CARAFES",
+   "items": [
+    {
+     "n": "ICED AMERICANO 2L",
+     "p": 900
+    },
+    {
+     "n": "SPANISH LATTE 2L",
+     "p": 990
+    }
+   ]
+  },
+  {
+   "ar": "GRAB N GO",
+   "items": [
+    {
+     "n": "WATER 330ML",
+     "p": 15
+    },
+    {
+     "n": "WATER 600ML",
+     "p": 25
+    },
+    {
+     "n": "SPARKLING WATER",
+     "p": 100
+    },
+    {
+     "n": "RED BULL",
+     "p": 105
+    },
+    {
+     "n": "FRUIT SALAD",
+     "p": 130
+    },
+    {
+     "n": "ORONAMIN C",
+     "p": 55
+    },
+    {
+     "n": "WATERKIND",
+     "p": 70
+    },
+    {
+     "n": "MIXED NUTS",
+     "p": 375
+    },
+    {
+     "n": "DOSE VITAMIN WATER WILDBERRIES",
+     "p": 85
+    },
+    {
+     "n": "DOSE VITAMIN WATER PINACOLADA",
+     "p": 85
+    }
+   ]
+  }
+ ],
+ "notes": [],
+ "footer": {
+  "address": "New Giza",
+  "phone": "01155534499",
+  "tag": false,
+  "fine": ""
+ }
+}

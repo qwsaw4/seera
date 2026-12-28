@@ -36,7 +36,7 @@ LOOK_CSS = {
         # amber on white is 2.09:1, and a section heading is the navigation itself: the words go
         # dark, the amber stays as the rule under them, which is where their identity puts it
         "h2 span{background:transparent;color:#111111;padding:0;font-weight:800;font-size:19px;letter-spacing:.04em}\n"
-        "h2:after{background:#E6A83D;height:2px;opacity:1}\n"
+        "h2:after{background:var(--rulec,#E6A83D);height:2px;opacity:1}\n"
         # a menu is rules on paper, not cards: 83 items in 83 boxes reads as a settings screen
         ".list{background:transparent;border:0;border-radius:0}\n"
         ".row{padding:13px 2px;border-bottom:1px solid #e8e8e8;min-height:0}\n"
@@ -278,6 +278,15 @@ def build(brief_path, out_dir):
     robots = '<meta name="robots" content="noindex">' if b.get('noindex') else ''
     look = (b.get('look') or 'a').strip()
     if look in LOOK_CSS: tmpl = tmpl.replace('</style>', LOOK_CSS[look] + '</style>', 1)
+    # a client page wears the client's colour: the accent is the brief's, never borrowed from the
+    # last client whose page used the same look
+    accent = (b['brand'].get('accent') or '').strip()
+    if accent:
+        if not re.match(r'^#[0-9a-fA-F]{6}$', accent): raise BriefError('brand.accent is not a hex colour: %r' % accent)
+        rulec = (b['brand'].get('rule') or '').strip()
+        if rulec and not re.match(r'^#[0-9a-fA-F]{6}$', rulec): raise BriefError('brand.rule is not a hex colour: %r' % rulec)
+        tmpl = tmpl.replace('</style>', ':root{--accent:%s%s}</style>'
+                            % (accent, ';--rulec:' + rulec if rulec else ''), 1)
     html = (tmpl.replace('{{TITLE}}', esc(title)).replace('{{DESC}}', esc(desc)).replace('{{ROBOTS}}', robots)
                 .replace('{{THEME}}', LOOKS.get(look, LOOKS['a'])['theme'])
                 .replace('{{BODY}}', render(b, secs)))
