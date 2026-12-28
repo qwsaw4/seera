@@ -62,6 +62,25 @@ ink value was different when that build ran, or the claim was never true. It is 
 unresolved on purpose: it is worth knowing that a shipped commit says something the code does not
 do, and there is no evidence either way to settle which happened.
 
+## Build inputs
+
+Recorded because which route the ink takes depends on them:
+
+    Google Chrome 159.0.8154.58
+      --headless=new --disable-gpu --no-sandbox --no-pdf-header-footer --print-to-pdf
+    Ghostscript 9.55.0
+      -sDEVICE=pdfwrite -dCompatibilityLevel=1.4 -dNOTRANSPARENCY
+      -sColorConversionStrategy=CMYK -dProcessColorModel=/DeviceCMYK -dNoOutputFonts
+      -dAutoRotatePages=/None -dDownsampleColorImages=false
+    PyMuPDF 1.28.2 on Python 3.10.12
+
+On this machine the ink arrives from Ghostscript as `0.678/0.659/0.686/0.784` and `kfix` converts
+82 operators on the letterhead, 87 on the envelope and 91 on the certificate. The delivery machine
+reports the same Chrome 159.0.8154.58 and the same Ghostscript 9.55.0, and there the same ink
+arrives already on `0/0/0/1` with nothing for `kfix` to convert. So the version numbers alone do not
+explain the difference and it should not be assumed away; both routes end at the same 197% ceiling,
+and the rule has to stay in the pipeline because one of the two machines needs it.
+
 ## What regenerates what
 
     gen_common.py    shared: palette, Arabic/Latin text helpers, page head, output paths
