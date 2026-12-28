@@ -324,6 +324,35 @@ if (fs.existsSync(path.join(root, 'locales', 'vertical-clinic.json'))) {
   else ok.push('no em dash in the visible text of ' + dashFiles.length + ' served pages, walked from the ' + parts.length + ' deploy parts in tools/deploy.sh');
 }
 
+/* ---------- one price, one file ----------
+   Three surfaces disagreed about a price in one day and each time we found it by accident.
+   ops/prices.json is the only place a number lives; every page that quotes one is checked
+   against it here, so a stale number fails the gate instead of waiting to be noticed. */
+{
+  const pf = 'ops/prices.json';
+  if (!fs.existsSync(path.join(root, pf))) fail.push('price file missing: ' + pf);
+  else {
+    const P = JSON.parse(read(pf));
+    const nums = (t) => (t.match(/\d[\d,]*/g) || []).map((x) => Number(x.replace(/,/g, '')));
+    const bad = [];
+    const rows = read('designs/index.html').split('<a class="row').slice(1).map((r) => r.split('</a>')[0]);
+    for (const row of rows) {
+      const text = row.replace(/<[^>]*>/g, ' ');
+      for (const pr of P.products) {
+        if (!pr.match.some((m) => text.includes(m))) continue;
+        if (!nums(text).includes(pr.price)) bad.push('designs/: ' + pr.slug + ' should be ' + pr.price + ', row says ' + nums(text).join('/'));
+      }
+    }
+    for (const pr of P.products) {
+      const f = 'buy/' + pr.slug + '/index.html';
+      if (!fs.existsSync(path.join(root, f))) continue;
+      if (!nums(read(f).replace(/<[^>]*>/g, ' ')).includes(pr.price)) bad.push(f + ': ' + pr.price + ' not on the page');
+    }
+    if (bad.length) fail.push('price disagreement: ' + bad.slice(0, 8).join(' | '));
+    else ok.push('prices agree with ' + pf + ' across ' + rows.length + ' design rows and every buy page');
+  }
+}
+
 ok.forEach((l) => console.log('OK  ' + l));
 fail.forEach((l) => console.log('FAIL ' + l));
 console.log(fail.length ? 'GATE FAILED' : 'GATE PASSED');

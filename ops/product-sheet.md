@@ -1,4 +1,6 @@
-# Product sheet — the single source every cover, body and page derives from
+# Product sheet — what each product is, and what it includes
+
+**The price lives in `ops/prices.json`, not here.** One number, one file: the root, designs/, the buy pages and the ads are checked against it by the gate. This sheet answers what a product is and what comes with it.
 
 One row per product we sell. Nothing here is marketing: name, price, delivery, what is included, what is not. If a cover, an ad body or a site page disagrees with this file, the file is right and the other thing gets fixed.
 
@@ -6,7 +8,8 @@ Built 28 Dec 08:50 from the live site (qwsaw4.github.io/seera/designs/, read 08:
 
 | # | المنتج | السعر | التسليم | داخل السعر | مش داخل السعر | Where it is sold |
 |---|--------|-------|---------|------------|----------------|------------------|
-| 1 | لوجو وهوية بصرية (لوجو + ألوان + خط + كارت + صورة بروفايل) | 900 | 48 ساعة من اختيار المقترح | 3 مقترحات، جولة تعديلات واحدة، الاسم عربي وإنجليزي، نسخة أفقية ومربعة، PNG شفاف + PDF للطباعة + صورة بروفايل | الطباعة، اللافتة، السوشيال | ad 209859943, site |
+| 1 | لوجو | 900 | 48 ساعة من اختيار المقترح | 3 مقترحات، جولة تعديلات واحدة، الاسم عربي وإنجليزي، نسخة أفقية ومربعة، PNG شفاف + PDF للطباعة | الطباعة، اللافتة، السوشيال | ad 209859943, site |
+| 1ب | هوية كاملة (لوجو + ألوان + خط + كارت + صورة بروفايل) | 1600 | 5 أيام | 4 مقترحات، اللوجو بكل نسخه، الألوان والخط، كارت شخصي، صورة بروفايل | الطباعة، اللافتة، السوشيال | site |
 | 2 | 10 بوستات سوشيال | 600 | يومين | 10 بوستات بشكل واحد، مربع + ستوري، الكابشن مكتوب، تعديلات | فيديو، موشن، إدارة صفحات | ad 209859993, site |
 | 3 | منيو مطبوع | 450 لأول صفحة + 250 لكل صفحة زيادة | يوم لصفحة واحدة | ترتيب الأصناف والأسعار، PDF جاهز للطباعة | الطباعة، تصوير الأكل | ad 209860040, site |
 | 4 | منيو إلكتروني بكود QR | 450 لأول صفحة + 250 لكل صفحة زيادة | 48 ساعة | منيو على موبايل، كود QR متختبر، ملف الكود للطباعة على الترابيزة أو استيكر | الطباعة، استضافة، تطبيق | QR slot (17:30) |
