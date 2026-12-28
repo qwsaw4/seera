@@ -1,0 +1,78 @@
+<!doctype html><html dir="rtl" lang="ar"><head><meta charset="utf-8"><link rel="stylesheet" href="../fonts.css"><style>
+*{box-sizing:border-box;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+html,body{margin:0;padding:0;background:#000}
+.board{position:relative;width:1600px;height:1200px;overflow:hidden;isolation:isolate}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>");mix-blend-mode:multiply;z-index:60}
+.vig{position:absolute;inset:0;pointer-events:none;z-index:59;
+  background:radial-gradient(125% 95% at 50% 42%,rgba(0,0,0,0) 52%,rgba(0,0,0,.10) 100%)}
+.lat{font-feature-settings:"kern" 1;unicode-bidi:isolate}
+
+    .pw{position:absolute;left:50%;top:120px;margin-left:-250px;transform:rotate(-1.2deg)}
+    .glow{position:absolute;left:50%;top:50%;width:1300px;height:1300px;margin:-650px 0 0 -650px;border-radius:50%;
+      background:radial-gradient(45% 45% at 50% 50%,rgba(181,52,42,.18),rgba(181,52,42,0) 70%)}
+    </style></head><body>
+<div class="board" style="background:#0C0B0A">
+  <div class="glow"></div>
+  <div class="pw"><div style="position:relative;width:500px;height:1000px;border-radius:58px;background:#2A2622;padding:11px;box-shadow:0 50px 100px rgba(0,0,0,.34),0 10px 26px rgba(0,0,0,.22),inset 0 0 0 2px rgba(255,255,255,.12);transform:rotate(0deg)"><div style="position:relative;width:100%;height:100%;border-radius:47px;overflow:hidden;background:#131110">
+<div style="position:absolute;left:50%;top:14px;transform:translateX(-50%);width:112px;height:26px;background:#000;border-radius:14px;z-index:9"></div>
+<div style="height:46px;display:flex;justify-content:space-between;align-items:flex-end;padding:0 30px 6px;direction:ltr"><div style="font-family:Inter;font-weight:600;font-size:16px;color:#EFEBE3">9:41</div><div style="display:flex;gap:7px;align-items:flex-end"><div style="display:flex;gap:2.5px;align-items:flex-end"><i style="display:block;width:4px;height:5px;background:#EFEBE3;border-radius:1px"></i><i style="display:block;width:4px;height:8px;background:#EFEBE3;border-radius:1px"></i><i style="display:block;width:4px;height:11px;background:#EFEBE3;border-radius:1px"></i><i style="display:block;width:4px;height:14px;background:#EFEBE3;border-radius:1px"></i></div><div style="width:21px;height:10px;border:1.5px solid #EFEBE3;border-radius:3px;opacity:.85"></div></div></div>
+<div style="display:flex;align-items:center;justify-content:space-between;padding:10px 28px 6px">
+  <div style="display:flex;align-items:center;gap:12px"><div style="width:30.0px"><div style="height:6.3px;background:#EFEBE3;border-radius:2.2px 2.2px 0 0"></div><div style="display:flex;gap:3.6px"><i style="display:block;width:3.1px;height:12.3px;background:#EFEBE3"></i><i style="display:block;width:3.1px;height:12.3px;background:#EFEBE3"></i><i style="display:block;width:3.1px;height:12.3px;background:#EFEBE3"></i><i style="display:block;width:3.1px;height:12.3px;background:#EFEBE3"></i><i style="display:block;width:3.1px;height:12.3px;background:#EFEBE3"></i></div></div><div style="font-family:'Tajawal';font-weight:900;font-size:32px;color:#EFEBE3;line-height:1.3;line-height:1">زيرو</div></div>
+  <div dir="ltr" style="font-family:'Bebas Neue';font-weight:400;font-size:13px;letter-spacing:3.9px;color:rgba(239,235,227,.5);margin-right:-3.9px;line-height:1;">ZERO</div>
+</div>
+<div style="padding:0 28px">
+  <div style="font-family:'Tajawal';font-weight:400;font-size:21px;color:rgba(239,235,227,.55);line-height:1.3;margin:14px 0 16px">اختار ميعادك</div>
+  <div style="display:flex;gap:10px"><div style="flex:1;height:96px;border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;
+      background:#B5342A;border:1px solid #B5342A">
+      <div style="font-family:'Tajawal';font-size:14px;color:#EFEBE3">الخميس</div>
+      <div style="font-family:'Tajawal';font-weight:700;font-size:24px;color:#EFEBE3">28</div></div><div style="flex:1;height:96px;border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;
+      background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10)">
+      <div style="font-family:'Tajawal';font-size:14px;color:rgba(239,235,227,.6)">الجمعة</div>
+      <div style="font-family:'Tajawal';font-weight:700;font-size:24px;color:rgba(239,235,227,.85)">29</div></div><div style="flex:1;height:96px;border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;
+      background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10)">
+      <div style="font-family:'Tajawal';font-size:14px;color:rgba(239,235,227,.6)">السبت</div>
+      <div style="font-family:'Tajawal';font-weight:700;font-size:24px;color:rgba(239,235,227,.85)">30</div></div><div style="flex:1;height:96px;border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;
+      background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10)">
+      <div style="font-family:'Tajawal';font-size:14px;color:rgba(239,235,227,.6)">الأحد</div>
+      <div style="font-family:'Tajawal';font-weight:700;font-size:24px;color:rgba(239,235,227,.85)">31</div></div></div>
+  <div style="margin-top:30px"><div style="font-family:'Tajawal';font-weight:400;font-size:18px;color:rgba(239,235,227,.55);line-height:1.3;">المواعيد المتاحة</div></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:9px;margin-top:14px"><div style="height:56px;border-radius:15px;display:flex;align-items:center;justify-content:center;
+      background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10);
+      font-family:'Tajawal';font-weight:700;font-size:17px;color:rgba(239,235,227,.8)">4:00</div><div style="height:56px;border-radius:15px;display:flex;align-items:center;justify-content:center;
+      background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10);
+      font-family:'Tajawal';font-weight:700;font-size:17px;color:rgba(239,235,227,.8)">4:30</div><div style="height:56px;border-radius:15px;display:flex;align-items:center;justify-content:center;
+      background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10);
+      font-family:'Tajawal';font-weight:700;font-size:17px;color:rgba(239,235,227,.8)">5:00</div><div style="height:56px;border-radius:15px;display:flex;align-items:center;justify-content:center;
+      background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10);
+      font-family:'Tajawal';font-weight:700;font-size:17px;color:rgba(239,235,227,.8)">5:30</div><div style="height:56px;border-radius:15px;display:flex;align-items:center;justify-content:center;
+      background:#B5342A;border:1px solid #B5342A;
+      font-family:'Tajawal';font-weight:700;font-size:17px;color:#EFEBE3">6:00</div><div style="height:56px;border-radius:15px;display:flex;align-items:center;justify-content:center;
+      background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10);
+      font-family:'Tajawal';font-weight:700;font-size:17px;color:rgba(239,235,227,.8)">6:30</div><div style="height:56px;border-radius:15px;display:flex;align-items:center;justify-content:center;
+      background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10);
+      font-family:'Tajawal';font-weight:700;font-size:17px;color:rgba(239,235,227,.8)">7:00</div><div style="height:56px;border-radius:15px;display:flex;align-items:center;justify-content:center;
+      background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10);
+      font-family:'Tajawal';font-weight:700;font-size:17px;color:rgba(239,235,227,.8)">7:30</div></div>
+  <div style="margin-top:28px"><div style="font-family:'Tajawal';font-weight:400;font-size:18px;color:rgba(239,235,227,.55);line-height:1.3;">الحلاق</div></div>
+  <div style="margin-top:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:20px;padding:16px 18px;display:flex;align-items:center;gap:14px">
+    <div style="width:48px;height:48px;border-radius:50%;background:rgba(181,52,42,.22);border:1px solid rgba(181,52,42,.5);display:flex;align-items:center;justify-content:center">
+      <div style="font-family:'Tajawal';font-weight:700;font-size:17px;color:#EFEBE3">ك</div></div>
+    <div>
+      <div style="font-family:'Tajawal';font-weight:700;font-size:18px;color:#EFEBE3">كريم — حلاق أول</div>
+      <div style="font-family:'Tajawal';font-size:14px;color:rgba(239,235,227,.5);margin-top:4px">متاح 6:00 م</div>
+    </div>
+  </div>
+  <div style="margin-top:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:20px;padding:16px 18px;display:flex;align-items:center;justify-content:space-between">
+    <div style="font-family:'Tajawal';font-weight:700;font-size:18px;color:#EFEBE3">قصة + دقن</div>
+    <div style="font-family:'Tajawal';font-weight:700;font-size:18px;color:rgba(239,235,227,.75)">160 ج.م</div>
+  </div>
+  <div style="margin-top:16px;display:flex;align-items:center;justify-content:center;gap:10px">
+    <div style="width:6px;height:6px;border-radius:50%;background:rgba(239,235,227,.35)"></div>
+    <div style="font-family:'Tajawal';font-size:14px;color:rgba(239,235,227,.45)">المدة المتوقعة ٤٥ دقيقة · الدفع في الفرع</div></div>
+  <div style="margin-top:26px;height:62px;border-radius:20px;background:#B5342A;display:flex;align-items:center;justify-content:center">
+    <div style="font-family:'Tajawal';font-weight:700;font-size:20px;color:#EFEBE3">تأكيد الحجز</div></div>
+  <div style="display:flex;justify-content:center;margin-top:22px">
+    <div style="width:150px;height:5px;border-radius:3px;background:rgba(239,235,227,.28)"></div></div>
+</div></div></div></div>
+  <div class="grain"></div><div class="vig"></div>
+</div>

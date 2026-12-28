@@ -1,0 +1,54 @@
+<!doctype html><html dir="rtl" lang="ar"><head><meta charset="utf-8"><link rel="stylesheet" href="../fonts.css"><style>
+*{box-sizing:border-box;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+html,body{margin:0;padding:0;background:#000}
+.board{position:relative;width:1600px;height:1200px;overflow:hidden;isolation:isolate}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>");mix-blend-mode:multiply;z-index:60}
+.vig{position:absolute;inset:0;pointer-events:none;z-index:59;
+  background:radial-gradient(125% 95% at 50% 42%,rgba(0,0,0,0) 52%,rgba(0,0,0,.10) 100%)}
+.lat{font-feature-settings:"kern" 1;unicode-bidi:isolate}
+body{margin:0;background:#fff}
+.board{width:1200px;height:1200px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:24px;padding:24px;box-sizing:border-box;background:#fff}
+.cell{display:flex;flex-direction:column;gap:8px;overflow:hidden}
+.card{width:472px;height:472px;display:block;margin:0 auto}
+.row{display:flex;align-items:center;gap:11px;padding:0 4px}
+.s60{width:60px;height:60px;display:block;outline:1px solid #e2e2e2}
+.s32{width:32px;height:32px;display:block;outline:1px solid #e2e2e2}
+.lab{font:10px Inter;color:#8a8a8a;letter-spacing:.1em}
+.name{margin-left:auto;font:11px Inter;color:#8a8a8a;letter-spacing:.18em;text-transform:uppercase}
+</style></head><body><div class="board"><div class="cell">
+      <img src="file:///downloads/seera-brand/gb-mazag.png" class="card">
+      <div class="row">
+        <img src="file:///downloads/seera-brand/gb-mazag-symbol-60.png" class="s60">
+        <div class="lab">60 px</div>
+        <img src="file:///downloads/seera-brand/gb-mazag-symbol-32.png" class="s32">
+        <div class="lab">32 px</div>
+        <div class="name">mazag</div>
+      </div>
+    </div><div class="cell">
+      <img src="file:///downloads/seera-brand/gb-bayad.png" class="card">
+      <div class="row">
+        <img src="file:///downloads/seera-brand/gb-bayad-symbol-60.png" class="s60">
+        <div class="lab">60 px</div>
+        <img src="file:///downloads/seera-brand/gb-bayad-symbol-32.png" class="s32">
+        <div class="lab">32 px</div>
+        <div class="name">bayad</div>
+      </div>
+    </div><div class="cell">
+      <img src="file:///downloads/seera-brand/gb-kheet.png" class="card">
+      <div class="row">
+        <img src="file:///downloads/seera-brand/gb-kheet-symbol-60.png" class="s60">
+        <div class="lab">60 px</div>
+        <img src="file:///downloads/seera-brand/gb-kheet-symbol-32.png" class="s32">
+        <div class="lab">32 px</div>
+        <div class="name">kheet</div>
+      </div>
+    </div><div class="cell">
+      <img src="file:///downloads/seera-brand/gb-zero.png" class="card">
+      <div class="row">
+        <img src="file:///downloads/seera-brand/gb-zero-symbol-60.png" class="s60">
+        <div class="lab">60 px</div>
+        <img src="file:///downloads/seera-brand/gb-zero-symbol-32.png" class="s32">
+        <div class="lab">32 px</div>
+        <div class="name">zero</div>
+      </div>
+    </div></div></body></html>

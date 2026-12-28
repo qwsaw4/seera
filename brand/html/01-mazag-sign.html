@@ -1,0 +1,76 @@
+<!doctype html><html dir="rtl" lang="ar"><head><meta charset="utf-8"><link rel="stylesheet" href="../fonts.css"><style>
+*{box-sizing:border-box;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+html,body{margin:0;padding:0;background:#000}
+.board{position:relative;width:1600px;height:1200px;overflow:hidden;isolation:isolate}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>");mix-blend-mode:multiply;z-index:60}
+.vig{position:absolute;inset:0;pointer-events:none;z-index:59;
+  background:radial-gradient(125% 95% at 50% 42%,rgba(0,0,0,0) 52%,rgba(0,0,0,.10) 100%)}
+.lat{font-feature-settings:"kern" 1;unicode-bidi:isolate}
+
+    .wall{position:absolute;inset:0;background:linear-gradient(180deg,#F2E9DA,#E7DBC8)}
+    .band{position:absolute;left:80px;right:80px;top:176px;height:214px;background:#C0562F;
+      box-shadow:0 24px 50px rgba(70,35,18,.26)}
+    .band .in{position:absolute;inset:13px;border:1.5px solid rgba(245,236,222,.38)}
+    .reveal{position:absolute;left:80px;right:80px;top:390px;height:20px;
+      background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,0))}
+    .glass{position:absolute;left:80px;right:80px;top:410px;height:566px;overflow:hidden;background:#15171a}
+    .interior{position:absolute;inset:0;background:
+        radial-gradient(58% 44% at 30% 26%, rgba(233,161,59,.38), rgba(233,161,59,0) 72%),
+        radial-gradient(42% 34% at 72% 52%, rgba(233,161,59,.20), rgba(233,161,59,0) 72%),
+        linear-gradient(180deg,#1d1e22,#101113)}
+    .counter{position:absolute;left:0;right:0;bottom:0;height:132px;background:#0c0d0f;
+      box-shadow:inset 0 1px 0 rgba(233,161,59,.22)}
+    .refl{position:absolute;inset:0;background:linear-gradient(104deg,rgba(255,255,255,.11) 0 13%,rgba(255,255,255,0) 13% 33%,rgba(255,255,255,.05) 33% 42%,rgba(255,255,255,0) 42%)}
+    .mull{position:absolute;top:0;bottom:0;width:9px;background:#24272c}
+    .door{position:absolute;right:190px;top:410px;width:300px;height:566px;background:#1a1c20;
+      border-left:9px solid #24272c;border-right:9px solid #24272c;border-top:9px solid #24272c}
+    .door .g{position:absolute;inset:0;background:linear-gradient(155deg,rgba(255,255,255,.12),rgba(255,255,255,0) 58%)}
+    .handle{position:absolute;right:36px;top:250px;width:7px;height:180px;background:#C7B496;border-radius:6px;
+      box-shadow:0 4px 10px rgba(0,0,0,.4)}
+    .kick{position:absolute;left:80px;right:80px;top:976px;height:34px;background:#292b2f}
+    .walk{position:absolute;left:0;right:0;top:1010px;height:190px;background:linear-gradient(180deg,#D6CEBF,#C7BEAD)}
+    .wallshadow{position:absolute;left:80px;right:80px;top:1010px;height:30px;
+      background:linear-gradient(180deg,rgba(50,30,15,.38),rgba(50,30,15,0))}
+    .pave{position:absolute;left:0;right:0;height:1.5px;background:rgba(0,0,0,.06)}
+    .chalk{position:absolute;left:132px;top:96px;width:158px;height:230px;background:#1e2024;
+      border:4px solid #C7B496;box-shadow:0 18px 34px rgba(0,0,0,.45)}
+    </style></head><body>
+<div class="board" style="background:#F5ECDE">
+  <div class="wall"></div>
+  <div class="band"><div class="in"></div>
+    <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center">
+      <div style="font-family:'Cairo';font-weight:900;font-size:96px;color:#F5ECDE;line-height:1.3;line-height:1">مزاج</div>
+      <div style="display:flex;align-items:center;gap:16px;margin-top:14px">
+        <div style="font-family:'Cairo';font-weight:400;font-size:21px;color:rgba(245,236,222,.92);line-height:1.3;">عصير وقهوة</div>
+        <div style="width:52px;height:1.5px;background:rgba(245,236,222,.5)"></div>
+        <div dir="ltr" style="font-family:'Inter';font-weight:600;font-size:15px;letter-spacing:6.0px;color:rgba(245,236,222,.92);margin-right:-6.0px;line-height:1;">MAZAG</div>
+      </div>
+    </div>
+  </div>
+  <div class="reveal"></div>
+  <div class="glass">
+    <div class="interior"></div>
+    <div style="position:absolute;left:24%;top:0;width:2px;height:150px;background:rgba(255,255,255,.14)"></div>
+    <div style="position:absolute;left:calc(24% - 12px);top:146px;width:26px;height:26px;border-radius:50%;background:rgba(233,161,59,.9);box-shadow:0 0 40px 14px rgba(233,161,59,.30)"></div>
+    <div style="position:absolute;left:58%;top:0;width:2px;height:120px;background:rgba(255,255,255,.12)"></div>
+    <div style="position:absolute;left:calc(58% - 10px);top:116px;width:22px;height:22px;border-radius:50%;background:rgba(233,161,59,.8);box-shadow:0 0 34px 12px rgba(233,161,59,.24)"></div>
+    <div class="counter"></div>
+    <div class="refl"></div>
+    <div class="mull" style="left:31%"></div>
+    <div class="mull" style="left:64%"></div>
+    <div class="chalk">
+      <div style="padding:14px 12px;display:flex;flex-direction:column;gap:9px">
+        <div style="font-family:'Cairo';font-weight:700;font-size:15px;color:#E9A13B;text-align:center">النهاردة</div>
+        <div style="height:1px;background:rgba(199,180,150,.35)"></div>
+        <div style="display:flex;justify-content:space-between"><div style="font-family:Cairo;font-size:12px;color:rgba(245,236,222,.8)">برتقال</div><div style="font-family:Cairo;font-size:12px;color:rgba(245,236,222,.55)">35</div></div><div style="display:flex;justify-content:space-between"><div style="font-family:Cairo;font-size:12px;color:rgba(245,236,222,.8)">مانجو</div><div style="font-family:Cairo;font-size:12px;color:rgba(245,236,222,.55)">40</div></div><div style="display:flex;justify-content:space-between"><div style="font-family:Cairo;font-size:12px;color:rgba(245,236,222,.8)">قهوة</div><div style="font-family:Cairo;font-size:12px;color:rgba(245,236,222,.55)">30</div></div><div style="display:flex;justify-content:space-between"><div style="font-family:Cairo;font-size:12px;color:rgba(245,236,222,.8)">لاتيه</div><div style="font-family:Cairo;font-size:12px;color:rgba(245,236,222,.55)">45</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="door"><div class="g"></div><div class="handle"></div></div>
+  <div class="kick"></div>
+  <div class="walk">
+    <div class="pave" style="top:52px"></div><div class="pave" style="top:112px"></div>
+  </div>
+  <div class="wallshadow"></div>
+  <div class="grain"></div><div class="vig"></div>
+</div>
