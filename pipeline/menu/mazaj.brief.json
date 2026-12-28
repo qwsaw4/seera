@@ -2,7 +2,9 @@
  "schema": "seera.menu/1",
  "_source": "the shipped sample page menu/mazaj/index.html, read back item by item",
  "_mess": [
-  "a sample, not a client order: the shop is made up"
+  "a sample, not a client order: the shop is made up",
+  "the coffee section had no single espresso: the base item of a section is the one thing that must never be missing",
+  "the desserts section held one item, which reads as an unfinished menu: it now holds three"
  ],
  "brand": {
   "name_ar": "مزاج",
@@ -46,6 +48,11 @@
    "en": "COFFEE",
    "items": [
     {
+     "n": "إسبريسو سنجل",
+     "d": "",
+     "p": 20
+    },
+    {
      "n": "إسبريسو مزدوج",
      "d": "",
      "p": 30
@@ -86,6 +93,16 @@
      "n": "كوكيز شوكولاتة",
      "d": "",
      "p": 30
+    },
+    {
+     "n": "تشيز كيك",
+     "d": "",
+     "p": 45
+    },
+    {
+     "n": "براوني شوكولاتة",
+     "d": "",
+     "p": 40
     }
    ]
   }
