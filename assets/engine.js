@@ -510,13 +510,20 @@
           }
           const sub = lines.reduce((a, l) => a + l.price * l.qty, 0);
           const hour = d2 === 0 ? 9 + (k % 10) : 9 + (k % 12);
-          /* today up to this hour: a morning's worth, so the fourteen-day chart does not fall off a
-             cliff on the day the buyer is looking at */
-          if (d2 === 0 && k >= Math.max(4, Math.round(n * Math.min(1, (now.getHours() - 8) / 11)))) continue;
-          /* nothing seeded is dated in the future: a ticket stamped 18:03 at ten in the morning sat
-             in a shift that had just opened and told the owner his drawer held money he never took */
-          if (d2 === 0 && (hour > now.getHours() || (hour === now.getHours() && (k * 7 % 60) > now.getMinutes()))) continue;
-          invoices.push({ id: 'v' + (9000 + invoices.length), no: 'INV-' + (1000 + invoices.length), date: iso(date), ts: date.getTime() + hour * 3600000 + (k * 7 % 60) * 60000, items: lines, sub, discount: 0, total: sub, method: S.methods[(d2 + k) % 3] || 'cash', methodKey: (S.methodKeys && S.methodKeys[(d2 + k) % 3]) || undefined, customer: '', paid: sub, change: 0 });
+          /* Today is a morning that has already happened. The shop opens at 07:30 and the first
+             tickets are rung up before most buyers look: a shop that has traded for a year does not
+             open the day somebody visits the demo, and an empty till under a year of history reads
+             as a broken program rather than a quiet morning. Only tickets whose time has passed are
+             seeded, so nothing is ever stamped in the future and the drawer never holds money the
+             owner has not taken. */
+          const TODAY_MIN = [465, 485, 502, 527, 545, 573, 602, 641, 675, 725];
+          let ts = date.getTime() + hour * 3600000 + (k * 7 % 60) * 60000;
+          if (d2 === 0) {
+            const m = TODAY_MIN[k % TODAY_MIN.length];
+            if (m > now.getHours() * 60 + now.getMinutes()) continue;
+            ts = new Date(date.getFullYear(), date.getMonth(), date.getDate(), Math.floor(m / 60), m % 60, 0, 0).getTime();
+          }
+          invoices.push({ id: 'v' + (9000 + invoices.length), no: 'INV-' + (1000 + invoices.length), date: iso(date), ts: ts, items: lines, sub, discount: 0, total: sub, method: S.methods[(d2 + k) % 3] || 'cash', methodKey: (S.methodKeys && S.methodKeys[(d2 + k) % 3]) || undefined, customer: '', paid: sub, change: 0 });
         }
       }
     }
@@ -993,11 +1000,11 @@
       const open = (db.shifts || []).find((x) => x.date === day && !x.closedAt);
       if (open) return;
       const r = shiftCreate(500, u || { id: 'demo', name: 'demo' });
-      /* the demo's own sales are seeded from 09:00. A drawer opened at 10:58 sits beside them, and
-         the dashboard and the shift then disagree about the buyer's own day. */
+      /* the demo's own sales start at 07:45. The drawer opens at 07:30 so every one of them sits
+         inside the shift, and the dashboard and the shift agree about the buyer's own day. */
       try {
         const sh = (r && r.shift) || (db.shifts || []).filter((x) => x.date === day).slice(-1)[0];
-        if (sh && !sh.closedAt) { const t0 = new Date(); t0.setHours(8, 0, 0, 0); sh.openedAt = t0.toISOString(); sh.ts = t0.getTime(); save(); }
+        if (sh && !sh.closedAt) { const t0 = new Date(); t0.setHours(7, 30, 0, 0); sh.openedAt = t0.toISOString(); sh.ts = t0.getTime(); save(); }
       } catch (e) {}
     } catch (e) {}
   }
