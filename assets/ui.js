@@ -292,7 +292,7 @@
     const visits = E.attendOn(t), yVisits = E.attendOn(addDays(t, -1));
     const head = `
       <div class="page-head">
-        <div><h2 class="page-title">${esc(tr('d_welcome'))}${E.IS_AR ? '، ' : ', '}${esc((((E.AUTH.current() || {}).name) || '').split(' ')[0])}</h2>
+        <div><h2 class="page-title">${esc(tr('d_welcome'))}${E.IS_AR ? '، ' : ', '}${esc((E.AUTH.current() || {}).greet || (((E.AUTH.current() || {}).name) || '').split(' ')[0])}</h2>
           <div class="page-sub">${esc(dtFull(t))} · ${esc(tr('d_sub'))} ${esc(d.settings.name)}</div></div>
         <div class="spacer"></div>
         ${V === 'gym' ? `<button class="btn" data-go="scan">${I.card}<span>${esc(tr('sc_scan'))}</span></button>
@@ -321,10 +321,9 @@
         ${E.AUTH.seesMoney() ? kpi(tr('kpi_rev'), money0(rev), `${E.pct(E.deltaPct(rev, prevRev))} ${tr('vs_prev')}`, E.deltaPct(rev, prevRev) >= 0 ? 'up' : 'down', 'cash') : ''}
         ${E.AUTH.seesMoney() ? kpi(tr('b_overdue'), money0(E.overdueTotal()), `${tr('unpaid_rest')}: ${money(E.unpaidUpcoming())}`, 'flat', 'wallet') : ''}
         ${kpi(tr('kpi_visits'), `<span class="num">${visits}</span>`, `${E.pct(E.deltaPct(visits, yVisits))} ${tr('vs_yest')}`, E.deltaPct(visits, yVisits) >= 0 ? 'up' : 'down', 'check')}
-        <div class="kpi" data-go="risk" style="cursor:pointer" role="link" tabindex="0" title="${esc(tr('risk_kpi_card_hint'))}">
-          <div class="kpi-top"><span class="kpi-label">${esc(tr('risk_kpi_card'))}</span><span class="kpi-ico">${I.alert}</span></div>
-          <div class="kpi-val num">${(() => { const rm = E.riskModel(); return rm.samples ? String(E.riskCount(60)) : '—'; })()}</div>
-          <span class="delta flat">${esc(E.riskModel().samples ? tr('risk_kpi_card_hint') : tr('risk_no_data'))}</span>
+        <div class="kpi" data-go="members" style="cursor:pointer" role="link" tabindex="0" title="${esc(tr('tbl_expiring_sub'))}">
+          <div class="kpi-top"><span class="kpi-label">${esc(tr('tbl_expiring'))}</span><span class="kpi-ico">${I.alert}</span></div>
+          <div class="exp-mini">${expiring.slice(0, 3).map((m) => { const dd = dayDiff(today(), new Date(m.end)); return `<div class="exp-row"><span class="exp-name">${esc(m.name)}</span><span class="exp-days num">${dd <= 0 ? esc(tr('ends_today')) : esc(E.plural('day', dd))}</span></div>`; }).join('') || `<div class="exp-row"><span class="exp-name">${esc(tr('all_good'))}</span></div>`}</div>
         </div>
       </div>
       <div class="grid-2"${E.AUTH.seesMoney() ? '' : ' style="grid-template-columns:1fr"'}>
@@ -370,7 +369,7 @@
 
   function staffDash() {
     const d = db(), t = today();
-    const who = (((E.AUTH.current() || {}).name) || '').split(' ')[0];
+    const who = (E.AUTH.current() || {}).greet || ((((E.AUTH.current() || {}).name) || '').split(' ')[0]);
     const head = `
       <div class="page-head">
         <div><h2 class="page-title">${esc(tr('st_hello'))}${E.IS_AR ? '، ' : ', '}${esc(who)}</h2>
@@ -471,11 +470,11 @@
       <div class="grid-3">
         ${card(tr('chart_mix'), tr('chart_mix_sub'), `<div id="chartMix"></div><div class="legend wrap" id="mixLegend"></div>`)}
         ${card(tr('chart_peak'), tr('chart_peak_sub'), `<div id="chartPeak"></div>`)}
-        ${card(tr('chart_exp'), tr('chart_exp_sub'), `<div id="chartExp"></div>`)}
+        ${card(tr('chart_exp'), tr('chart_exp_sub'), `<div id="chartExp"></div>`, `<div class="legend"><span><i class="sw acc"></i>${esc(tr('legend_rev'))}</span><span><i class="sw bad"></i>${esc(tr('legend_exp'))}</span></div>`)}
       </div>
       <div class="grid-2">
         ${card(tr('tbl_appts'), tr('tbl_appts_sub'), appts.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('time'))}</th><th>${esc(tr('ap_patient'))}</th><th>${esc(tr('ap_service'))}</th><th>${esc(tr('status'))}</th></tr></thead><tbody>
-          ${appts.slice().sort((a, b) => (a.hour || 0) - (b.hour || 0)).map((a) => { const p = d.members.find((m) => m.id === a.patientId); return `<tr><td class="num">${String(a.hour).padStart(2, '0')}:${String(a.minute || 0).padStart(2, '0')}</td>
+          ${appts.slice().sort((a, b) => ((a.hour || 0) * 60 + (a.minute || 0)) - ((b.hour || 0) * 60 + (b.minute || 0))).map((a) => { const p = d.members.find((m) => m.id === a.patientId); return `<tr><td class="num">${String(a.hour).padStart(2, '0')}:${String(a.minute || 0).padStart(2, '0')}</td>
             <td>${p ? person(p.name, p.phone, p.photo) : '—'}</td><td>${esc(a.name || '')}</td>
             <td>${a.done ? `<span class="pill ok"><i></i>${esc(tr('status_done'))}</span>` : `<span class="pill warn"><i></i>${esc(tr('status_pending'))}</span>`}</td></tr>`; }).join('')}
           </tbody></table></div>` : emptyBox(tr('ap_none'), '', 'cal'), `<button class="btn ghost sm" data-go="appointments">${esc(tr('viewAll'))}</button>`)}
@@ -508,7 +507,7 @@
       <div class="grid-3">
         ${card(tr('s_mix_by_item'), tr('s_mix_by_item_sub'), `<div id="chartMix"></div><div class="legend wrap" id="mixLegend"></div>`)}
         ${card(tr('chart_peak'), tr('chart_peak_sub'), `<div id="chartPeak"></div>`)}
-        ${card(tr('chart_exp'), tr('chart_exp_sub'), `<div id="chartExp"></div>`)}
+        ${card(tr('chart_exp'), tr('chart_exp_sub'), `<div id="chartExp"></div>`, `<div class="legend"><span><i class="sw acc"></i>${esc(tr('legend_rev'))}</span><span><i class="sw bad"></i>${esc(tr('legend_exp'))}</span></div>`)}
       </div>
       <div class="grid-2">
         ${card(tr('tbl_low'), '', low.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(tr('i_item'))}</th><th>${esc(tr('i_stock'))}</th><th>${esc(tr('i_low'))}</th></tr></thead><tbody>
@@ -591,10 +590,17 @@
       const a = [], b = [];
       for (let i = 5; i >= 0; i--) {
         const ms2 = new Date(t.getFullYear(), t.getMonth() - i, 1), me2 = E.monthEnd(ms2);
-        a.push({ k: mon(ms2), v: E.revenueBetween(ms2, addDays(me2, 1)) });
+        /* the shop's money is invoices, not plan payments: E.revenueBetween read an empty payments
+           list there and drew six months of zero revenue under a KPI that showed a real month */
+        a.push({ k: mon(ms2), v: revOf(ms2, addDays(me2, 1)) });
         b.push({ k: mon(ms2), v: E.expensesBetween(ms2, addDays(me2, 1)) });
       }
-      E.bars($('#chartExp'), [{ data: a, color: 'var(--accent)' }, { data: b, color: 'var(--bad)' }], { height: 220, padLeft: 44 });
+      /* var() inside an SVG presentation attribute does not resolve everywhere, and when it fails
+         both series paint the same colour. Read the theme's own values once and pass hex. */
+      const cs = getComputedStyle(document.documentElement);
+      const colRev = (cs.getPropertyValue('--accent') || '').trim() || '#0f766e';
+      const colExp = (cs.getPropertyValue('--bad') || '').trim() || '#b91c1c';
+      E.bars($('#chartExp'), [{ data: a, color: colRev }, { data: b, color: colExp }], { height: 220, padLeft: 44 });
     }
   }
 

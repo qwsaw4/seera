@@ -331,10 +331,23 @@
     const now = new Date();
     const t = today();
     const plans = (APP.plans || []).map((p) => Object.assign({}, p));
+    /* a real book is never split evenly across plans, and an exactly even donut reads as filler.
+       The seed gives a weight per plan; the counts still add up to the member list. */
+    let planMix = null;
+    if (Array.isArray(S.planWeights) && S.planWeights.length === plans.length && (S.names || []).length) {
+      const tot = S.planWeights.reduce((a, b) => a + b, 0) || 1;
+      planMix = [];
+      let acc = 0;
+      for (let k = 0; k < S.planWeights.length; k++) {
+        acc += S.planWeights[k];
+        const upto = Math.round((acc / tot) * S.names.length);
+        while (planMix.length < upto) planMix.push(k);
+      }
+    }
     const members = [], payments = [], attendance = [], expenses = [], classes = [], trainers = [], leads = [], messages = [];
     const names = S.names || [];
     names.forEach((name, i) => {
-      const plan = plans[i % plans.length] || { id: 'x', name: '—', days: 30, price: 0 };
+      const plan = plans[planMix && planMix[i] != null ? planMix[i] : (i % plans.length)] || { id: 'x', name: '—', days: 30, price: 0 };
       const started = addDays(t, -((i * 7 + 6) % 120));
       const end = planEnd(started, plan);
       const id = 'm' + (1000 + i);
@@ -982,7 +995,7 @@
       const s = AUTH.session();
       if (!s) return null;
       const u = AUTH.users().find((x) => x.id === s.id);
-      return u ? { id: u.id, name: u.name, role: u.role } : null;
+      return u ? { id: u.id, name: u.name, role: u.role, greet: u.greet || '' } : null;
     },
     async digest(pw, salt) {
       const enc = new TextEncoder();
@@ -995,10 +1008,10 @@
       let h = 5381; for (let i = 0; i < data.length; i++) h = ((h << 5) + h + data[i]) | 0;
       return 'w' + (h >>> 0).toString(16);
     },
-    async addUser(name, pw, role) {
+    async addUser(name, pw, role, greet) {
       const salt = Math.random().toString(36).slice(2, 12);
       const hash = await AUTH.digest(pw, salt);
-      const u = { id: 'u' + Date.now().toString(36), name: String(name || '').trim(), role: role === 'admin' ? 'admin' : 'staff', salt, hash, created: iso(today()) };
+      const u = { id: 'u' + Date.now().toString(36), name: String(name || '').trim(), role: role === 'admin' ? 'admin' : 'staff', greet: String(greet || '').trim(), salt, hash, created: iso(today()) };
       db.users = AUTH.users(); db.users.push(u); save();
       return u;
     },
@@ -1016,10 +1029,16 @@
       /* the demo session's name is read in the greeting and on the avatar: in an English build an
          Arabic word there is the first thing a stranger sees, so it is a name in his own language */
       const NAME = IS_AR
-        ? (VERT === 'clinic' ? 'زيارة تجريبية' : VERT === 'store' ? 'تجربة المتجر' : 'تجربة الجيم')
+        ? (VERT === 'clinic' ? 'د. هالة منصور' : VERT === 'store' ? 'أحمد صابر' : 'أحمد المصري')
         : (VERT === 'clinic' ? 'Sara' : VERT === 'store' ? 'Ahmed' : 'Karim');
+      /* what the greeting says: a title plus a first name, never a placeholder word. The account
+         keeps its full name for the staff list, so the two do not have to be the same string. */
+      const GREET = IS_AR
+        ? (VERT === 'clinic' ? 'د. هالة' : VERT === 'store' ? 'أحمد' : 'كابتن')
+        : NAME.split(' ')[0];
       let u = AUTH.users().find((x) => x.name === NAME);
-      if (!u) u = await AUTH.addUser(NAME, 'demo-' + Math.random().toString(36).slice(2, 12), 'admin');
+      if (!u) u = await AUTH.addUser(NAME, 'demo-' + Math.random().toString(36).slice(2, 12), 'admin', GREET);
+      else if (u.greet !== GREET) { u.greet = GREET; save(); }
       sessionStorage.setItem(SESSION_KEY, JSON.stringify({ id: u.id, at: Date.now() }));
       db.settings.demo = true; save();
       demoReseed();
@@ -1110,7 +1129,11 @@
         const bh = Math.max(d.v > 0 ? 3 : 0, (d.v / max) * ih);
         const x = pad.l + gw * i + gw * 0.19 + si * bw;
         const y = pad.t + ih - bh;
-        svg += '<rect class="bar" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" width="' + bw.toFixed(1) + '" height="' + bh.toFixed(1) + '" rx="4" fill="' + (s.color || 'var(--accent)') + '"><title>' + esc(d.k + ' — ' + fmt(d.v)) + '</title></rect>';
+        /* the sheet sets .chart .bar{fill:var(--accent)}, and a stylesheet rule beats a
+           presentation attribute - so a series colour has to arrive as an inline style or every
+           two-series chart paints one colour */
+        const col = s.color || '';
+        svg += '<rect class="bar" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" width="' + bw.toFixed(1) + '" height="' + bh.toFixed(1) + '" rx="4" fill="' + (col || 'var(--accent)') + '"' + (col ? ' style="fill:' + col + '"' : '') + '><title>' + esc(d.k + ' — ' + fmt(d.v)) + '</title></rect>';
         if (groups <= 8) svg += '<text class="ax val" x="' + (x + bw / 2).toFixed(1) + '" y="' + (y - 6).toFixed(1) + '" text-anchor="middle">' + shortNum(d.v) + '</text>';
       });
     });
