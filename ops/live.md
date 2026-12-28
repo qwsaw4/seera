@@ -28,3 +28,4 @@ Also live and unchanged: /buy/bags/ and /buy/signage/ answer 301 to /designs/.
 | 28 Dec 19:50 | a074fd4 | /menu/roomart/ (logo crop, tail 42px, tel link) | bf704299 | 20804 |
 | 28 Dec 19:54 | 37eb9a4 | /menu/dancing-goat/ (tail 42px, tel link) | a6ab0805 | 25800 |
 | 28 Dec 19:56 | dcf7fab | /menu/beit-ward/ (tail 42px) | ecb7738b | 30603 |
+| 28 Dec 20:56 | b2514fa | roomart ad09fdc, beit-ward 17763b9, dancing-goat c95efe1 (index tail from the last section, scroll-margin 14px) | all links land 13.5-14.5px at 390x844 | 3 pages |
