@@ -166,3 +166,15 @@ Put the cover's claims and the body's claims side by side and confirm they say t
 Why it exists: the approved 09:30 flyer cover carries a pill «٣ مقترحات تختار منها» that appears nowhere in the body, and the owner himself removed that line from the flyer copy at 02:05 because the three proposals belong to the logo. The post was held at 08:40 on that finding. Suggested replacement pill: «ملف PDF جاهز للطباعة», which is what the body actually promises.
 Checked the same way at 08:40: the 17:30 QR cover passes. Its claims (منيو إلكتروني بكود QR, 450 ج.م للصفحة, تسليم 48 ساعة, كل صفحة زيادة 250) all appear in the body, and the body promises nothing the cover omits.
 Site scope, recorded because it came up: /designs/ lists three services only (لوجو 900, منيو 450, 10 بوستات 600). It does not list the flyer, card, invoice, bags, signage or profile, four of which are live ads and one of which is Tuesday's slot. So the page is a subset of what we sell, not a catalogue of it.
+
+## Seven-ad cover-versus-body audit, 28 Dec 08:45 (worst first)
+Read every cover at 800px and every body off live text.
+1. LOGO 209859943 — price claim. Cover: «لوجو وهوية بصرية كاملة» + «شعار بكل نسخة · ألوان · خطوط · ملفات جاهزة للطباعة» at 900. Body: logo 900, full identity 1600. The cover gives the 1600 product at the 900 price. Most-read ad (7 of 15 views). Fix is a designer job on the image, not a copy job.
+2. CARD 209860048 — cover pill «تسليم 48 ساعة»; body «تسليم في يوم، وتعديل واحد مجاني» plus a trailing «التسليم خلال 48 ساعة». Two delivery times in one ad.
+3. INVOICE 209860061 — identical fault, identical words.
+4. BAGS 209860106 — cover and body agree on 3 days. Body carries «التعديلات مجانية», «أول مقترح مجاني قبل أي دفع», «وأرد عليك في نفس اليوم».
+5. SIGN 209860124 — agrees on 3 days; same three liabilities; also promises «نسخة للعرض على السوشيال», a deliverable the owner cut from the flyer as not built.
+6. MENU 209860040 — clean; cover pills match the body and the cover makes no delivery claim.
+7. POSTS 209859993 — clean.
+QR (not live) — passes.
+Standing exposure: card, invoice, bags and sign all carry «التعديلات مجانية» and «أول مقترح مجاني قبل أي دفع» in public.
