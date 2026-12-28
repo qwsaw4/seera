@@ -36,7 +36,7 @@ No estimates. A number appears here only when there is a message or a reply behi
 
 ## The second conversation (only after they have seen the page)
 
-The first message sells one thing: a one-page site or QR menu, 500 EGP, seen working on their own phone before they pay, delivered in 24 hours. The 2,500 program is never in the same message.
+The first message sells one thing: a one-page site at 499 EGP delivered in 24 hours, or a QR menu at 450 EGP for the first page and 250 for each extra page delivered in 48 hours - either way seen working on their own phone before they pay. The 2,500 program is never in the same message.
 
 When the page is delivered and they like it, the line is: "دي صفحتك على النت، ونفس الناس دي تقدر تحط النظام كله على جهازك." Then the close is a call, not a date and not a visit: "تحب نكلمك نص ساعة نظبطها؟" The setup is arranged with a real person afterwards.
 
@@ -46,7 +46,7 @@ The hosted film link for their trade, then one line with the local price:
 
 - Gym: https://seera-deploy.vercel.app/film/gym.mp4 (verified 200 video/mp4 at 23:51) - 2,500 EGP in Egypt, SAR 3,900 in Saudi, AED 5,500 in the UAE, and so on per ops/pricing-by-country.md
 - Clinic: https://seera-deploy.vercel.app/film/clinic.mp4 - 2,500 EGP
-- Cafe, bakery or shop: https://seera-deploy.vercel.app/film/store.mp4 - 750 EGP for the menu, 900 for the inventory work
+- Cafe, bakery or shop: https://seera-deploy.vercel.app/film/store.mp4 - 450 EGP for the menu's first page (250 for each extra page), 900 for the inventory work
 
 Never attach the file. The link is the whole point of hosting it.
 

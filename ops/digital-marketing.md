@@ -2,7 +2,7 @@
 
 Working document. Every claim about cost or reach that is not measured by us is marked as an assumption. No budget is spent without the owner's approval.
 
-Product: software for small businesses. Prices: 499 / 750 / 900 / 2,500 EGP.
+Product: software for small businesses. Prices: 450 / 499 / 900 / 2,500 EGP. The QR menu is 450 for the first page and 250 for each extra page, delivered in 48 hours; 499 is the one-page site.
 Who buys: one owner, one decision, often the person who answers the phone.
 
 ## 1. Channels, ranked by cost and speed in Egypt

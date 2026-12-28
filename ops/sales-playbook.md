@@ -1,7 +1,7 @@
 # Seera sales playbook
 
 Internal. Every message we send and every reply we give comes from this file, not from improvisation.
-Prices are fixed: one-page site 499 EGP · business management program 2,500 EGP · cafe/restaurant menu + QR page 750 EGP · stock/Excel cleanup 900 EGP.
+Prices are fixed: one-page site 499 EGP · business management program 2,500 EGP · cafe/restaurant menu + QR page 450 EGP for the first page and 250 for each extra page · stock/Excel cleanup 900 EGP.
 Nothing is discounted without main's approval. Nothing is promised that we cannot deliver the same day.
 
 ## 1. Who buys, and who decides
@@ -39,7 +39,7 @@ Then one line of consequence in their language, then the offer. No preamble, no 
 One offer per message. Never a price list.
 
 - Gym / clinic / shop: the management program, 2,500 EGP. Includes entering their existing member or patient list, an hour of training, and a month of support. They do nothing except send one file of names (Excel, photo of the notebook, or a WhatsApp export).
-- Cafe / restaurant: the menu + QR page, 750 EGP, delivered in 24 hours. They send the menu; we build it, they get a QR to print.
+- Cafe / restaurant: the menu + QR page, 450 EGP for the first page and 250 for each extra page, delivered in 48 hours. They send the menu; we build it, they get a QR to print.
 - Anyone who only needs a presence: the one-page site, 499 EGP, 24 hours, from their own content.
 - Anyone drowning in spreadsheets: stock/Excel cleanup, 900 EGP.
 
@@ -56,7 +56,7 @@ One offer per message. Never a price list.
 Compare with what they already lose, never with other software:
 - "2500ج أقل من شهر مرتب موظف استقبال، والبرنامج مش بياخد أجازة ومش بينسى مين دفع."
 - "عضو واحد بيمشي من غير تجديد = 300-600ج في الشهر. البرنامج بيمسكهم قبل ما يمشوا."
-- "750ج مرة واحدة، وأقل من تكلفة طباعة منيو جديد كل شهرين."
+- "450ج للصفحة الأولى و250 لكل صفحة زيادة، مرة واحدة، وأقل من تكلفة طباعة منيو جديد كل شهرين."
 Do not compare with competitors by name. Do not say "أرخص من غيرنا".
 
 ## 7. The five objections, and honest answers
