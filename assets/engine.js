@@ -165,11 +165,26 @@
     if (!t) { t = String(Date.now()); try { localStorage.setItem('seera:firstrun:' + KIND, t); } catch (e) {} }
     return Number(t);
   }
+  /* The latest moment this app has ever seen. Written on every load, never decreased: the system clock
+     alone must never grant entitlement, and without this a rewind buys back trial days. */
+  function highWater() {
+    const k = 'seera:hwm:' + KIND;
+    const now = Date.now();
+    let h = 0;
+    try { h = Number(localStorage.getItem(k)) || 0; } catch (e) {}
+    if (now > h) { h = now; try { localStorage.setItem(k, String(now)); } catch (e) {} }
+    return h || now;
+  }
+  /* runs at script load, so the mark is written on every app load and not only where the trial is read */
+  const HWM_AT_LOAD = highWater();
   /* only a trial we have actually evaluated can lock writes: before that the app must behave normally */
   const licenceReadOnly = () => LIC.state !== 'unknown' && LIC.state !== 'licensed' && LIC.left <= 0;
   async function loadLicence() {
     const key = licenceCfg().key;
-    const t = window.SEERA_LICENCE ? window.SEERA_LICENCE.trialState(firstRun()) : { left: 0 };
+    /* the trial start is clamped to the first moment this app was ever seen, so a start dated in the
+       future cannot buy days either, and the clock is the later of now and the high-water mark */
+    const start = Math.min(firstRun(), HWM_AT_LOAD);
+    const t = window.SEERA_LICENCE ? window.SEERA_LICENCE.trialState(start, Math.max(highWater(), Date.now())) : { left: 0 };
     if (!key) { LIC.state = 'trial'; LIC.left = t.left; LIC.biz = ''; LIC.reason = ''; return LIC; }
     const r = window.SEERA_LICENCE ? await window.SEERA_LICENCE.verify(key) : { ok: false, reason: 'unsupported' };
     if (r.ok) { LIC.state = 'licensed'; LIC.left = 0; LIC.biz = (r.payload && r.payload.biz) || ''; LIC.reason = ''; }
