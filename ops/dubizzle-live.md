@@ -219,3 +219,11 @@ Three gates before the submit click, all of them pass-or-hold:
 2. The cover is 1200x1200, not the 400 preview.
 3. The small dark bar inside the mock has been read at full size and promises nothing the body does not sell.
 Route: post through the normal publish flow, then read the public page back signed out and signed in for the number and the description.
+
+## What a buyer actually sees, 28 Dec 08:57 (ashmon listing, signed in)
+https://www.dubizzle.com.eg/services/business-services/ashmon/ — the whole category for our town is three ads, and all three are ours: menu 450, posts 600, logo 900, all «منذ 12–13 ساعات».
+Two things follow.
+1. Visibility is not the problem in أشمون: we are the entire category there. The constraint is traffic, not rank, and that is why 19 views over 30 hours has to be read as «the town does not browse this category», not «we are buried».
+2. An ad in review disappears from the listing. With four ads in review, four of our seven were invisible to buyers. Batching four edits cost us the majority of our shop window for about three hours. From now on: one live ad at a time, and never four in a morning.
+Nearby towns carry the competition, shown under «إعلانات مشابهة خارج أشمون»: منيو جاهز للطباعة + QR at 600 (طوخ), شيت مخزون Excel at 600 (طوخ), ظبط واتساب بيزنس at 1,500 (طوخ), تصميم مواقع at 10,000 (السادات). Our QR menu at 450 per page and our printed menu at 450 undercut the only direct competitor on price.
+Not evidence: competitor cards show «مكالمة / المحادثة» buttons and ours do not. That is probably because we are signed in as the owner, since a seller does not get call buttons on their own ad. Unverified; check signed out before treating it as a funnel defect.
