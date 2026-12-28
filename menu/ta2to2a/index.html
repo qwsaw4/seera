@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="robots" content="noindex">
+<title>كافية طأطوؤه · القائمة</title>
+<meta name="description" content="كافية طأطوؤه: المشروبات ساخنة، المشروبات الباردة، الشيشة، فطير طقطوقة، مكرونة طقطوقة، بيتزا طقطوقة، مشلتت طقطوقة، كريب حادق طقطوقة، حواوشي اسكندراني طقطوقة، رول حادق من طقطوقة، حلو طقطوقة، مقبلات طقطوقة، اضافات طقطوقة">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c1a17'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23f5ecde' font-family='sans-serif'%3E%D9%85%3C/text%3E%3C/svg%3E">
+<style>
+:root{--accent:#be552e;--paper:#f5ecde;--card:#faf3e6;--ink:#1c1a17;--muted:#67635c;--chip:#e5dece;--rule:#ded6c9}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);
+  font:17px/1.45 "SF Arabic","Geeza Pro","Segoe UI",system-ui,-apple-system,"Noto Naskh Arabic",Tahoma,sans-serif;
+  -webkit-text-size-adjust:100%;text-size-adjust:100%}
+.top{position:sticky;top:0;z-index:20;background:var(--paper);padding:calc(12px + env(safe-area-inset-top)) 16px 10px;
+  border-bottom:1px solid var(--rule);display:flex;align-items:center;gap:11px}
+.mark{width:40px;height:40px;border-radius:12px;background:var(--ink);color:var(--paper);display:grid;place-items:center;
+  font-weight:800;font-size:21px;flex:none}
+.hd h1{margin:0;font-size:20px;font-weight:800;letter-spacing:-.2px}
+.hd p{margin:1px 0 0;font-size:10.5px;color:var(--muted);letter-spacing:.3px;white-space:nowrap}
+.open{margin-inline-start:auto;flex:0 1 auto;min-width:0;font-size:11.5px;font-weight:700;color:var(--accent);
+  border:1px solid var(--accent);border-radius:999px;padding:6px 10px;line-height:1.25;text-align:center}
+.tabs{position:sticky;top:calc(63px + env(safe-area-inset-top));z-index:19;display:flex;gap:7px;padding:10px 12px;
+  background:var(--paper);border-bottom:1px solid var(--rule);overflow-x:auto;scrollbar-width:none}
+/* the fade only appears when the four tabs really do not fit; on a normal phone they fit and
+   a fade would eat the last label's edge for no reason */
+.tabs.scrolls{-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 26px),transparent 100%);
+  mask-image:linear-gradient(to left,#000 calc(100% - 26px),transparent 100%)}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;text-decoration:none;color:var(--ink);background:var(--chip);border-radius:999px;padding:11px 12px;
+  font-size:15px;font-weight:700;min-height:44px;display:flex;align-items:center}
+.tabs a:active,.tabs a:focus,.tabs a.on{background:var(--ink);color:var(--paper)}
+main{padding:0 14px calc(30px + env(safe-area-inset-bottom));max-width:560px;margin:0 auto}
+.intro{margin:16px 2px 4px;font-size:13.5px;color:var(--muted);line-height:1.65}
+section{scroll-margin-top:124px}
+h2{font-size:15px;margin:20px 0 9px;display:flex;align-items:center;gap:10px;color:var(--muted);font-weight:700;letter-spacing:.6px}
+h2 span{background:var(--chip);color:var(--ink);border-radius:8px;padding:4px 10px;font-size:13px}
+h2:after{content:"";flex:1;height:1px;background:var(--rule)}
+.list{background:var(--card);border:1px solid var(--rule);border-radius:16px;overflow:hidden}
+.row{display:flex;align-items:baseline;gap:12px;padding:16px 15px;min-height:60px;border-bottom:1px solid var(--rule)}
+.row:last-child{border-bottom:0}
+.row .n{font-weight:700;font-size:17.5px;line-height:1.3}
+.row .p{margin-inline-start:auto;font-weight:800;font-size:21px;white-space:nowrap;color:var(--accent);
+  font-variant-numeric:tabular-nums;letter-spacing:.5px}
+.row .p small{font-size:12px;font-weight:600;color:var(--muted);margin-inline-start:5px;letter-spacing:0;position:relative;top:-10px}
+.notes{display:grid;gap:9px;margin-top:22px}
+.note{border:1px dashed var(--rule);border-radius:12px;padding:12px 13px;font-size:13px;color:var(--muted);line-height:1.65;background:rgba(255,255,255,.35)}
+.note b{color:var(--ink);font-weight:700}
+footer{margin-top:24px;padding:18px 4px calc(8px + var(--tail,0px));border-top:1px solid var(--rule);color:var(--muted);font-size:12.5px;line-height:1.85;text-align:center}
+footer b{color:var(--ink)}
+footer .seera{display:block;margin-top:9px;font-size:11.5px;color:var(--muted)}
+@media (max-width:381px){
+  .hd p{display:none}
+  .open{font-size:11px;padding:6px 9px}
+}
+
+.tierh{display:flex;justify-content:flex-end;gap:14px;font-size:11px;color:var(--muted);font-weight:700;margin:-3px 0 6px}
+.tierh span{min-width:38px;text-align:center}
+.sample{background:var(--ink);color:var(--paper);font-size:11.5px;font-weight:700;text-align:center;padding:7px 12px;line-height:1.5}
+.cur{font-style:normal;font-size:11.5px;color:var(--muted);font-weight:700;letter-spacing:0}
+.row .d{display:block;font-size:11.5px;color:var(--muted);line-height:1.35}
+.row.tier{gap:10px}
+
+:root{--accent:#034EA2;--paper:#ffffff;--card:#eeeeee;--ink:#111111;--muted:#757575;--chip:#eeeeee;--rule:#e0e0e0}
+.top{border-bottom:2px solid #000}
+.mark{display:none}
+.wm{display:flex;flex-direction:column;gap:2px}
+.lg{display:block;width:132px;height:auto;background:#fff;flex:none}
+.wm b{font-size:22px;font-weight:800;letter-spacing:.42em;line-height:1}
+.wm i{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.34em;color:#034EA2}
+.hd p{white-space:normal;font-size:9.5px;line-height:1.35;letter-spacing:.02em}
+.hd{margin-inline-start:auto;text-align:end}
+h2 span{background:transparent;color:#111111;padding:0;font-weight:800;font-size:19px;letter-spacing:.04em}
+h2:after{background:var(--rulec,#E6A83D);height:2px;opacity:1}
+.list{background:transparent;border:0;border-radius:0}
+.row{padding:13px 2px;border-bottom:1px solid #e8e8e8;min-height:0}
+.row:last-child{border-bottom:0}
+.tabs{flex-wrap:wrap;overflow:visible;position:static;gap:6px;padding:10px 12px}
+.tabs a{padding:8px 11px;font-size:13.5px;min-height:36px}
+.curline{font-size:12px;font-weight:700;color:#595959;padding:8px 14px 2px;background:#fff}
+.idx{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;padding:6px 14px 4px;border-bottom:1px solid #000;background:#fff}
+.idx a{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid #ececec;color:#111111;text-decoration:none;font-weight:700;font-size:14px}
+.idx a i{font-style:normal;font-weight:600;font-size:12px;color:var(--muted)}
+.tabs.scrolls{-webkit-mask-image:none;mask-image:none}
+.row .p{font-size:17.5px;font-weight:600;letter-spacing:.2px}
+.row .n{font-size:17px}
+.tabs a.on{background:#272727}
+.top{position:static}
+section{scroll-margin-top:12px}
+footer{border-top:2px solid #000}
+@media (min-width:760px){html{background:#ececec}body{max-width:430px;margin:26px auto;border:1px solid #dcdcdc;border-radius:20px;overflow:hidden;box-shadow:0 12px 34px rgba(0,0,0,.10)}}:root{--accent:#111111;--rulec:#E00F1D}</style>
+</head>
+<body>
+<header class="top">
+  <img class="lg" src="logo.png" alt="كافية طأطوؤه" width="132" height="132" style="width:132px;height:auto">
+  <div class="hd">
+    <p>الأباجية، المقطم</p>
+  </div>
+  
+</header>
+<p class="curline">الأسعار بالجنيه المصري</p>
+<nav class="idx" aria-label="أقسام القائمة">
+  <a href="#s1"><span>المشروبات ساخنة</span><i>28</i></a>
+  <a href="#s2"><span>المشروبات الباردة</span><i>36</i></a>
+  <a href="#s3"><span>الشيشة</span><i>2</i></a>
+  <a href="#s4"><span>فطير طقطوقة</span><i>9</i></a>
+  <a href="#s5"><span>مكرونة طقطوقة</span><i>7</i></a>
+  <a href="#s6"><span>بيتزا طقطوقة</span><i>11</i></a>
+  <a href="#s7"><span>مشلتت طقطوقة</span><i>2</i></a>
+  <a href="#s8"><span>كريب حادق طقطوقة</span><i>7</i></a>
+  <a href="#s9"><span>حواوشي اسكندراني طقطوقة</span><i>3</i></a>
+  <a href="#s10"><span>رول حادق من طقطوقة</span><i>8</i></a>
+  <a href="#s11"><span>حلو طقطوقة</span><i>10</i></a>
+  <a href="#s12"><span>مقبلات طقطوقة</span><i>4</i></a>
+  <a href="#s13"><span>اضافات طقطوقة</span><i>4</i></a>
+</nav>
+
+<main>
+
+  <section id="s1">
+    <h2><span>المشروبات ساخنة</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">شاي</span><span class="p">14</span></div>
+      <div class="row"><span class="n">شاي براد<span class="d">يمكنك اختيار الحجم</span></span><span class="p">17</span></div>
+      <div class="row"><span class="n">شاي بحليب</span><span class="p">27</span></div>
+      <div class="row"><span class="n">شاي أخضر</span><span class="p">15</span></div>
+      <div class="row"><span class="n">قهوة تركي<span class="d">يمكنك اختيار الحجم</span></span><span class="p">18</span></div>
+      <div class="row"><span class="n">قهوة مرساوي<span class="d">يمكنك اختيار الحجم</span></span><span class="p">33</span></div>
+      <div class="row"><span class="n">قهوة بندق<span class="d">يمكنك اختيار الحجم</span></span><span class="p">22</span></div>
+      <div class="row"><span class="n">قهوة اسبريسو<span class="d">يمكنك اختيار الحجم</span></span><span class="p">19</span></div>
+      <div class="row"><span class="n">قهوة ميكاتو<span class="d">يمكنك اختيار الحجم</span></span><span class="p">22</span></div>
+      <div class="row"><span class="n">فلات وايت</span><span class="p">29</span></div>
+      <div class="row"><span class="n">هوت موكا</span><span class="p">30</span></div>
+      <div class="row"><span class="n">لاتيه</span><span class="p">27</span></div>
+      <div class="row"><span class="n">كابتشينو اسبريسو</span><span class="p">27</span></div>
+      <div class="row"><span class="n">أمريكان اسبريسو</span><span class="p">22</span></div>
+      <div class="row"><span class="n">نسكافية بلاك</span><span class="p">22</span></div>
+      <div class="row"><span class="n">نسكافية بحليب</span><span class="p">16</span></div>
+      <div class="row"><span class="n">كابتشينو</span><span class="p">27</span></div>
+      <div class="row"><span class="n">هوت سيدر</span><span class="p">26</span></div>
+      <div class="row"><span class="n">هوت شوكليت</span><span class="p">26</span></div>
+      <div class="row"><span class="n">قرفة</span><span class="p">22</span></div>
+      <div class="row"><span class="n">سحلب</span><span class="p">22</span></div>
+      <div class="row"><span class="n">ينسون</span><span class="p">18</span></div>
+      <div class="row"><span class="n">كركدية</span><span class="p">18</span></div>
+      <div class="row"><span class="n">حلبه</span><span class="p">18</span></div>
+      <div class="row"><span class="n">نعناع باكيت</span><span class="p">10</span></div>
+      <div class="row"><span class="n">مغلي الشام</span><span class="p">11</span></div>
+      <div class="row"><span class="n">شيلة بالمكسرات</span><span class="p">32</span></div>
+      <div class="row"><span class="n">أمريكان بالحليب</span><span class="p">36</span></div>
+    </div>
+  </section>
+
+  <section id="s2">
+    <h2><span>المشروبات الباردة</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">أوريو مادنس</span><span class="p">50</span></div>
+      <div class="row"><span class="n">عصائر</span><span class="p">38</span></div>
+      <div class="row"><span class="n">آيس كريم</span><span class="p">40</span></div>
+      <div class="row"><span class="n">جوج برقوق</span><span class="p">42</span></div>
+      <div class="row"><span class="n">تي شوكي</span><span class="p">30</span></div>
+      <div class="row"><span class="n">ليمون</span><span class="p">22</span></div>
+      <div class="row"><span class="n">مانجو ناشون</span><span class="p">42</span></div>
+      <div class="row"><span class="n">جوج ناشون</span><span class="p">42</span></div>
+      <div class="row"><span class="n">مانجو جوج</span><span class="p">42</span></div>
+      <div class="row"><span class="n">مانجو كيوي</span><span class="p">42</span></div>
+      <div class="row"><span class="n">فلوريرا</span><span class="p">42</span></div>
+      <div class="row"><span class="n">سوبر طعموتة</span><span class="p">45</span></div>
+      <div class="row"><span class="n">بيانا بنس</span><span class="p">42</span></div>
+      <div class="row"><span class="n">فيتامين سي</span><span class="p">40</span></div>
+      <div class="row"><span class="n">برتقال بالجزر</span><span class="p">39</span></div>
+      <div class="row"><span class="n">أفوكادو</span><span class="p">45</span></div>
+      <div class="row"><span class="n">آيس مانجو</span><span class="p">42</span></div>
+      <div class="row"><span class="n">آيس كانتلوب</span><span class="p">42</span></div>
+      <div class="row"><span class="n">زبادي بالعسل</span><span class="p">30</span></div>
+      <div class="row"><span class="n">زبادي بالفواكه</span><span class="p">47</span></div>
+      <div class="row"><span class="n">زبادي فواكه</span><span class="p">42</span></div>
+      <div class="row"><span class="n">آيس كريم 3 بولة</span><span class="p">45</span></div>
+      <div class="row"><span class="n">فراولة</span><span class="p">42</span></div>
+      <div class="row"><span class="n">آيس شوكلت</span><span class="p">40</span></div>
+      <div class="row"><span class="n">آيس كوفي</span><span class="p">40</span></div>
+      <div class="row"><span class="n">أوريو</span><span class="p">42</span></div>
+      <div class="row"><span class="n">آيس كريم هوهوز</span><span class="p">42</span></div>
+      <div class="row"><span class="n">تويكز</span><span class="p">42</span></div>
+      <div class="row"><span class="n">سفن شابي</span><span class="p">11</span></div>
+      <div class="row"><span class="n">موهيتو</span><span class="p">22</span></div>
+      <div class="row"><span class="n">سموزي</span><span class="p">28</span></div>
+      <div class="row"><span class="n">سكويش منت</span><span class="p">22</span></div>
+      <div class="row"><span class="n">ريدبول</span><span class="p">48</span></div>
+      <div class="row"><span class="n">مشروبات غازية</span><span class="p">22</span></div>
+      <div class="row"><span class="n">مياه فوارة</span><span class="p">14</span></div>
+      <div class="row"><span class="n">مياه معدنية</span><span class="p">8</span></div>
+    </div>
+  </section>
+
+  <section id="s3">
+    <h2><span>الشيشة</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">شيشة معسل</span><span class="p">10</span></div>
+      <div class="row"><span class="n">شيشة فواكة</span><span class="p">58</span></div>
+    </div>
+  </section>
+
+  <section id="s4">
+    <h2><span>فطير طقطوقة</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">فطيرة سجق مشكل</span><span class="p">95</span></div>
+      <div class="row"><span class="n">فطيرة تشيكن شينوس</span><span class="p">125</span></div>
+      <div class="row"><span class="n">فطيرة سجق كيري</span><span class="p">85</span></div>
+      <div class="row"><span class="n">فطيرة تشيكن</span><span class="p">85</span></div>
+      <div class="row"><span class="n">فطيرة ميكس جبن</span><span class="p">90</span></div>
+      <div class="row"><span class="n">فطيرة ميكس لحوم</span><span class="p">85</span></div>
+      <div class="row"><span class="n">فطيرة كيري بسطرمة</span><span class="p">85</span></div>
+      <div class="row"><span class="n">فطيرة تونة ابولي</span><span class="p">75</span></div>
+      <div class="row"><span class="n">فطيرة طقطوقة لحوم مدخنة</span><span class="p">105</span></div>
+    </div>
+  </section>
+
+  <section id="s5">
+    <h2><span>مكرونة طقطوقة</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">باستا الفريدو</span><span class="p">55</span></div>
+      <div class="row"><span class="n">بيستو باستا</span><span class="p">75</span></div>
+      <div class="row"><span class="n">باستا تركي</span><span class="p">65</span></div>
+      <div class="row"><span class="n">نبريسكو</span><span class="p">75</span></div>
+      <div class="row"><span class="n">باستا ميكس لحوم</span><span class="p">80</span></div>
+      <div class="row"><span class="n">باستا تونه</span><span class="p">70</span></div>
+      <div class="row"><span class="n">باستا رويال استريس</span><span class="p">70</span></div>
+    </div>
+  </section>
+
+  <section id="s6">
+    <h2><span>بيتزا طقطوقة</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">إضافة ستانت كراست طقطوقة</span><span class="p">20</span></div>
+      <div class="row"><span class="n">بيتزا ميكس تشيز</span><span class="p">100</span></div>
+      <div class="row"><span class="n">بيتزا تشيكن رانش</span><span class="p">105</span></div>
+      <div class="row"><span class="n">بيتزا تشيكن باربيكيو</span><span class="p">110</span></div>
+      <div class="row"><span class="n">بيتزا ببروني</span><span class="p">105</span></div>
+      <div class="row"><span class="n">بيتزا اي جي بامبو</span><span class="p">90</span></div>
+      <div class="row"><span class="n">بيتزا تونة</span><span class="p">90</span></div>
+      <div class="row"><span class="n">بيتزا سجق</span><span class="p">110</span></div>
+      <div class="row"><span class="n">بيتزا ميكس لحوم</span><span class="p">120</span></div>
+      <div class="row"><span class="n">بيتزا تشيكن سبايسي</span><span class="p">125</span></div>
+      <div class="row"><span class="n">بيتزا مارجريتا</span><span class="p">85</span></div>
+    </div>
+  </section>
+
+  <section id="s7">
+    <h2><span>مشلتت طقطوقة</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">مشلتت طقطوقة</span><span class="p">150</span></div>
+      <div class="row"><span class="n">نص مشلتت</span><span class="p">65</span></div>
+    </div>
+  </section>
+
+  <section id="s8">
+    <h2><span>كريب حادق طقطوقة</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">كريب لعة مارشا</span><span class="p">65</span></div>
+      <div class="row"><span class="n">كريب ميكس فراخ</span><span class="p">65</span></div>
+      <div class="row"><span class="n">كريب ميكس لحوم</span><span class="p">65</span></div>
+      <div class="row"><span class="n">كريب فاهيتا فراخ</span><span class="p">55</span></div>
+      <div class="row"><span class="n">كريب مكسيكو تشيكن</span><span class="p">65</span></div>
+      <div class="row"><span class="n">كريب طقطوقة</span><span class="p">70</span></div>
+      <div class="row"><span class="n">كريب القفاص</span><span class="p">70</span></div>
+    </div>
+  </section>
+
+  <section id="s9">
+    <h2><span>حواوشي اسكندراني طقطوقة</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">حواوشي اسكندراني فطير باللحمة</span><span class="p">70</span></div>
+      <div class="row"><span class="n">حواوشي اسكندراني بالسجق</span><span class="p">70</span></div>
+      <div class="row"><span class="n">حواوشي اسكندراني فراخ</span><span class="p">75</span></div>
+    </div>
+  </section>
+
+  <section id="s10">
+    <h2><span>رول حادق من طقطوقة</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">رول سجق</span><span class="p">60</span></div>
+      <div class="row"><span class="n">رول هوت دوج</span><span class="p">60</span></div>
+      <div class="row"><span class="n">رول بسطرمة</span><span class="p">70</span></div>
+      <div class="row"><span class="n">رول ميكس لحوم</span><span class="p">75</span></div>
+      <div class="row"><span class="n">رول مكس فراخ</span><span class="p">75</span></div>
+      <div class="row"><span class="n">رول فراخ</span><span class="p">65</span></div>
+      <div class="row"><span class="n">رول ميكس جبن</span><span class="p">50</span></div>
+      <div class="row"><span class="n">رول لحوم مدخنة</span><span class="p">65</span></div>
+    </div>
+  </section>
+
+  <section id="s11">
+    <h2><span>حلو طقطوقة</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">فطيرة أوريو</span><span class="p">80</span></div>
+      <div class="row"><span class="n">فطيرة ببطاطة</span><span class="p">40</span></div>
+      <div class="row"><span class="n">فطيرة نوتيلا بالموز</span><span class="p">80</span></div>
+      <div class="row"><span class="n">فطيرة لوتس</span><span class="p">85</span></div>
+      <div class="row"><span class="n">فطيرة مشلتت - نوتيلا</span><span class="p">85</span></div>
+      <div class="row"><span class="n">فطيرة لوتس - نوتيلا</span><span class="p">85</span></div>
+      <div class="row"><span class="n">فطيرة سكر ولبن</span><span class="p">45</span></div>
+      <div class="row"><span class="n">فطيرة كاستر</span><span class="p">45</span></div>
+      <div class="row"><span class="n">فطيرة قشطة و عسل</span><span class="p">65</span></div>
+      <div class="row"><span class="n">كريب فراولة بالنوتيلا</span><span class="p">60</span></div>
+    </div>
+  </section>
+
+  <section id="s12">
+    <h2><span>مقبلات طقطوقة</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">فرايز</span><span class="p">20</span></div>
+      <div class="row"><span class="n">فرايز شيدر</span><span class="p">30</span></div>
+      <div class="row"><span class="n">فرايز تشكن استربس ديناميت</span><span class="p">65</span></div>
+      <div class="row"><span class="n">فرايز بيفردي رانش</span><span class="p">50</span></div>
+    </div>
+  </section>
+
+  <section id="s13">
+    <h2><span>اضافات طقطوقة</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">اضافة جبن</span><span class="p">15</span></div>
+      <div class="row"><span class="n">اضافة صوص</span><span class="p">15</span></div>
+      <div class="row"><span class="n">اضافة لحوم</span><span class="p">22</span></div>
+      <div class="row"><span class="n">اضافة فراخ</span><span class="p">25</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <b>كافية طأطوؤه</b><br>
+    شارع 17، الأباجية، المقطم، القاهرة<br><a href="tel:+201018112111" style="color:inherit;text-decoration:none">01018112111</a>
+    
+    
+  </footer>
+</main>
+
+<script>
+/* current-section state for the tab bar; the page works unchanged without it.
+   The current section is the one covering most of the screen below the tab bar, not the
+   last one to cross a fixed line: this menu is shorter than two screens, so a line rule
+   leaves the last sections unable to ever light while they are what you are looking at.
+   A short page also cannot scroll its last section up to the reading position, which is
+   what made tapping those tabs land on the wrong one, so the footer gives the page exactly
+   the room it is missing (--tail) instead of a guessed amount of empty space. */
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tabs a'));
+  var secs=tabs.map(function(a){return document.querySelector(a.getAttribute('href'))});
+  /* an index has no sticky bar to measure, but the last section still needs room to reach the top:
+     without it the final link lands mid-screen and looks broken. One screen of tail does it. */
+  if(!secs.length){root0=document.documentElement;root0.style.setProperty('--tail','70vh');return}
+  var bar=document.querySelector('.tabs'), root=document.documentElement, root0=null, cur=-1, tick=0;
+  function edge(){return Math.max(0,Math.min(bar.getBoundingClientRect().bottom,window.innerHeight))}
+  function paint(){tabs.forEach(function(a,i){var on=i===cur;a.classList.toggle('on',on);
+    if(on){a.setAttribute('aria-current','true')}else{a.removeAttribute('aria-current')}})}
+  function calc(){
+    /* at the top of the page the section being read is the first one. The most-covered rule
+       lit Appetizers on load because it is taller than Breakfast, which told the reader he was
+       somewhere he was not. */
+    if(window.scrollY<=2){if(cur!==0){cur=0;paint()}return}
+    var vh=window.innerHeight, top=edge(), best=0, most=-1;
+    for(var k=0;k<secs.length;k++){
+      var r=secs[k].getBoundingClientRect();
+      var seen=Math.min(r.bottom,vh)-Math.max(r.top,top);
+      if(seen>most+0.5){most=seen;best=k}
+    }
+    if(best!==cur){cur=best;paint()}
+  }
+  function fit(){
+    root.style.removeProperty('--tail');
+    var want=secs[secs.length-1].getBoundingClientRect().top+window.scrollY-edge()-56;
+    var have=root.scrollHeight-window.innerHeight, need=Math.ceil(want-have);
+    if(need>0)root.style.setProperty('--tail',need+'px');
+    bar.classList.toggle('scrolls',bar.scrollWidth>bar.clientWidth+1);
+  }
+  addEventListener('scroll',function(){if(!tick){tick=requestAnimationFrame(function(){tick=0;calc()})}},{passive:true});
+  addEventListener('resize',function(){fit();calc()});
+  addEventListener('load',function(){fit();calc()});
+  fit();calc();
+})();
+</script>
+</body>
+</html>
