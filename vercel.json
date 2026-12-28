@@ -1,7 +1,35 @@
 {
   "cleanUrls": false,
   "redirects": [
-    { "source": "/buy/qr-menu", "destination": "/buy/menu/", "statusCode": 301 },
-    { "source": "/buy/qr-menu/", "destination": "/buy/menu/", "statusCode": 301 }
+    {
+      "source": "/buy/qr-menu",
+      "destination": "/buy/menu/",
+      "statusCode": 301
+    },
+    {
+      "source": "/buy/qr-menu/",
+      "destination": "/buy/menu/",
+      "statusCode": 301
+    },
+    {
+      "source": "/buy/bags",
+      "destination": "/designs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/buy/bags/",
+      "destination": "/designs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/buy/signage",
+      "destination": "/designs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/buy/signage/",
+      "destination": "/designs/",
+      "statusCode": 301
+    }
   ]
 }

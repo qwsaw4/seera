@@ -62,24 +62,6 @@
    "delivery": "48 ساعة"
   },
   {
-   "slug": "bags",
-   "name_ar": "أكياس وتغليف",
-   "match": [
-    "أكياس"
-   ],
-   "price": 600,
-   "delivery": "3 أيام"
-  },
-  {
-   "slug": "signage",
-   "name_ar": "لافتة محل",
-   "match": [
-    "لافتة"
-   ],
-   "price": 700,
-   "delivery": "3 أيام"
-  },
-  {
    "slug": "flyer",
    "name_ar": "فلاير",
    "match": [

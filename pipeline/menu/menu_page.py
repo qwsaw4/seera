@@ -197,8 +197,10 @@ def render(b, secs):
     logo = (br.get('logo') or '').strip()
     wm = '' if logo else (br.get('wordmark') or '').strip()
     if logo:
-        lead = ('<img class="lg" src="%s" alt="%s" width="132" height="%d">'
-                % (esc(logo), esc(name), int(round(132 * 456 / 600))))
+        lw = int(br.get('logo_w') or 132)
+        lh = int(br.get('logo_h') or round(lw * 456 / 600))
+        lead = ('<img class="lg" src="%s" alt="%s" width="%d" height="%d" style="width:%dpx;height:auto">'
+                % (esc(logo), esc(name), lw, lh, lw))
     elif wm:
         lead = '<span class="wm"><b>%s</b><i>%s</i></span>' % (esc(clean(wm)), esc(clean(br.get('wordmark_sub') or '')))
     else:

@@ -15,7 +15,11 @@
   "slug": "beit-ward",
   "logo_svg": null,
   "accent": "#1c1a17",
-  "rule": "#1c1a17"
+  "rule": "#1c1a17",
+  "logo": "logo.png",
+  "wordmark_sub": "",
+  "logo_w": 200,
+  "logo_h": 68
  },
  "lang": "ar",
  "dir": "rtl",
@@ -797,7 +801,7 @@
  "notes": [],
  "footer": {
   "address": "2 سليمان اباظة، الدقي، الجيزة",
-  "phone": "01062222132",
+  "phone": "",
   "tag": false,
   "fine": ""
  }
