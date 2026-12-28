@@ -341,6 +341,11 @@
   };
 
   /* ---------- seed ---------- */
+  /* Bump this whenever the seeded data changes. A demo that keeps the book it seeded on the day it
+     was first opened shows last week's numbers to today's buyer: the donut read 32/32/32 for exactly
+     that reason after the plan mix was changed to 41/22/33. Real data is never touched - only a book
+     whose settings.sample is true reseeds. */
+  const SEED_REV = 3;
   function seed() {
     const S = APP.seed || {};
     const now = new Date();
@@ -531,7 +536,7 @@
       id: 'l' + (70 + i), stage: 'new', source: 'walk-in', note: '', followUp: iso(addDays(t, 1 + (i % 5))), created: iso(addDays(t, -(i * 2 + 1)))
     }, l)));
     return {
-      meta: { version: 2, kind: KIND, createdAt: iso(t) },
+      meta: { version: 2, seedRev: SEED_REV, kind: KIND, createdAt: iso(t) },
       settings: { name: APP.defaultName || 'Seera', phone: APP.phone || '', address: APP.address || '', theme: 'light', role: 'owner', accent: APP.accent || '', sample: true },
       plans, members, payments, attendance, expenses, trainers, classes,
       staff: APP.staff || [{ id: 's1', name: APP.user || '', role: 'owner', phone: '' }],
@@ -558,7 +563,7 @@
 
   let db = null;
   function emptyDb() {
-    return { meta: { version: 2, kind: KIND, createdAt: iso(new Date()) },
+    return { meta: { version: 2, seedRev: SEED_REV, kind: KIND, createdAt: iso(new Date()) },
       settings: { name: APP.defaultName || 'Seera', phone: '', address: '', theme: 'light', role: 'owner', accent: '' },
       plans: (APP.plans || [{ id: 'm', name: 'شهر واحد', months: 1, price: 0 }]).map((x) => Object.assign({}, x)),
       members: [], payments: [], attendance: [], expenses: [], trainers: [], classes: [],
@@ -1272,6 +1277,10 @@
   }
 
   db = load();
+  /* a sample book seeded by an older build reseeds; a real one never does */
+  if (db && db.settings && db.settings.sample && (!db.meta || db.meta.seedRev !== SEED_REV)) {
+    try { db = seed(); save(); } catch (e) { console.warn('reseed failed', e); }
+  }
 
   window.SeeraEngine = {
     emptyDb, safeSeed,
