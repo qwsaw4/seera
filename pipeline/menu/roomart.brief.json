@@ -497,11 +497,12 @@
  "footer": {
   "address": "10 Etehaad Al Mohamin Al Arab St., Garden City",
   "hours": "",
-  "fine": "Menu as published 28 December 2026",
-  "phone": "+20 100 068 1543"
+  "fine": "",
+  "phone": "+20 100 068 1543",
+  "tag": false
  },
  "qr": {},
  "noindex": true,
  "currency_note": "Prices in EGP",
- "credit": "سيرة · seera"
+ "tabs": false
 }

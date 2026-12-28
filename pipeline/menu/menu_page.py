@@ -25,14 +25,31 @@ LOOK_CSS = {
         ".wm i{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.34em;color:#034EA2}\n"
         # the address is long and the bar is short: let it wrap instead of running off the edge
         ".hd p{white-space:normal;font-size:9.5px;line-height:1.35;letter-spacing:.02em}\n"
-        "h2 span{background:transparent;color:#E6A83D;padding:0;font-weight:800;letter-spacing:.08em}\n"
+        # amber on white is 2.09:1, and a section heading is the navigation itself: the words go
+        # dark, the amber stays as the rule under them, which is where their identity puts it
+        "h2 span{background:transparent;color:#111111;padding:0;font-weight:800;letter-spacing:.06em}\n"
+        "h2:after{background:#E6A83D;height:2px;opacity:1}\n"
+        # a menu is rules on paper, not cards: 83 items in 83 boxes reads as a settings screen
+        ".list{background:transparent;border:0;border-radius:0}\n"
+        ".row{padding:13px 2px;border-bottom:1px solid #e8e8e8;min-height:0}\n"
+        ".row:last-child{border-bottom:0}\n"
+        # eleven tabs: wrap them, because the coffee sections must be visible without a swipe
+        # wrapped tabs are the whole menu at a glance, but four sticky rows would eat half the
+        # screen while reading: they scroll away with the page instead
+        ".tabs{flex-wrap:wrap;overflow:visible;position:static;gap:6px;padding:10px 12px}\n"
+        ".tabs a{padding:8px 11px;font-size:13.5px;min-height:36px}\n"
+        # the index: two columns, a rule under each line, the item count on the right
+        ".idx{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;padding:12px 14px 4px;"
+        "border-bottom:1px solid #000;background:#fff}\n"
+        ".idx a{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:9px 0;"
+        "border-bottom:1px solid #ececec;color:#111111;text-decoration:none;font-weight:700;font-size:14px}\n"
+        ".idx a i{font-style:normal;font-weight:600;font-size:12px;color:#777777}\n"
+        ".tabs.scrolls{-webkit-mask-image:none;mask-image:none}\n"
         "h2:after{background:#E6A83D;height:1px;opacity:.55}\n"
         # the price is the second thing read, not the first: smaller and lighter than the name
         ".row .p{font-size:17.5px;font-weight:600;letter-spacing:.2px}\n"
         ".row .n{font-size:17px}\n"
-        # eleven tabs never fit a phone: say so at the edge instead of hiding it
-        ".tabs.scrolls{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 44px),transparent 100%);"
-        "mask-image:linear-gradient(to right,#000 calc(100% - 44px),transparent 100%)}\n"
+
         ".tabs a.on{background:#272727}\n"
         "footer{border-top:2px solid #000}\n"
         "@media (min-width:760px){html{background:#ececec}"
@@ -172,11 +189,18 @@ def render(b, secs):
     o.append('<header class="top">\n  %s\n  <div class="hd">\n    %s<p>%s</p>\n  </div>\n  %s\n</header>\n' %
              (lead, h1, esc(tag if (wm or logo) else latin),
               '<span class="open">%s</span>' % esc(hours) if hours else ''))
-    o.append('<nav class="tabs" aria-label="%s">\n' %
-             ('Menu sections' if (b.get('dir') or '').strip() == 'ltr' else 'أقسام القائمة'))
-    for i, s in enumerate(secs):
-        o.append('  <a href="#s%d">%s</a>\n' % (i + 1, esc(s['ar'])))
-    # the tagline is in the header when there is a wordmark; a second copy under the tabs is noise
+    lbl = 'Menu sections' if (b.get('dir') or '').strip() == 'ltr' else 'أقسام القائمة'
+    if b.get('tabs') is False:
+        # a sticky bar of eleven tabs on a phone is a third of the screen doing nothing while you
+        # read, and it hides the coffee. An index at the top is what a printed menu does instead:
+        # it shows the whole shape of the menu once, then scrolls away.
+        o.append('<nav class="idx" aria-label="%s">\n' % lbl)
+        for i, s in enumerate(secs):
+            o.append('  <a href="#s%d"><span>%s</span><i>%d</i></a>\n' % (i + 1, esc(s['ar']), len(s['rows'])))
+    else:
+        o.append('<nav class="tabs" aria-label="%s">\n' % lbl)
+        for i, s in enumerate(secs):
+            o.append('  <a href="#s%d">%s</a>\n' % (i + 1, esc(s['ar'])))
     o.append('</nav>\n\n<main>\n')
     if not (wm or logo): o.append('  <p class="intro">%s</p>\n' % esc(tag))
     for i, s in enumerate(secs):
@@ -207,7 +231,7 @@ def render(b, secs):
     line2 = ' · '.join([x for x in (addr, addr2, hours) if x])
     if phone:
         digits = re.sub(r'[^0-9+]', '', phone)
-        line2 += '<br><a href="tel:%s" style="color:inherit;text-decoration:none">%s</a>' % (digits, esc(phone))
+        line2 += '<br><a href="tel:%s" style="color:#034EA2;text-decoration:underline;text-underline-offset:2px;font-weight:700">%s</a>' % (digits, esc(phone))
     fine = clean(foot.get('fine') or '')
     notes = [clean(x) for x in (b.get('notes') or []) if str(x).strip()]
     if notes:
@@ -217,8 +241,9 @@ def render(b, secs):
         o.append('  </div>\n')
     cnote = clean(str(b.get('currency_note') or ''))
     credit = clean(str(b.get('credit') or ''))
-    o.append('\n  <footer>\n    <b>%s</b> · %s<br>\n    %s\n    %s\n    %s\n  </footer>\n</main>\n' %
-             (esc(name), esc(tag), line2 if phone else esc(line2),
+    head_line = esc(name) if (foot.get('tag') is False) else '%s · %s' % (esc(name), esc(tag))
+    o.append('\n  <footer>\n    <b>%s</b><br>\n    %s\n    %s\n    %s\n  </footer>\n</main>\n' %
+             (head_line, line2 if phone else esc(line2),
               '<span class="seera">%s</span>' % esc(fine) if fine else '',
               ('<span class="seera">%s</span>' % esc(cnote) if cnote else '')
               + ('<span class="seera">%s</span>' % esc(credit) if credit else '')))

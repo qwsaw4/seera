@@ -72,11 +72,20 @@ footer .seera{display:block;margin-top:9px;font-size:11.5px;color:#8a8378}
 .wm b{font-size:22px;font-weight:800;letter-spacing:.42em;line-height:1}
 .wm i{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.34em;color:#034EA2}
 .hd p{white-space:normal;font-size:9.5px;line-height:1.35;letter-spacing:.02em}
-h2 span{background:transparent;color:#E6A83D;padding:0;font-weight:800;letter-spacing:.08em}
+h2 span{background:transparent;color:#111111;padding:0;font-weight:800;letter-spacing:.06em}
+h2:after{background:#E6A83D;height:2px;opacity:1}
+.list{background:transparent;border:0;border-radius:0}
+.row{padding:13px 2px;border-bottom:1px solid #e8e8e8;min-height:0}
+.row:last-child{border-bottom:0}
+.tabs{flex-wrap:wrap;overflow:visible;position:static;gap:6px;padding:10px 12px}
+.tabs a{padding:8px 11px;font-size:13.5px;min-height:36px}
+.idx{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;padding:12px 14px 4px;border-bottom:1px solid #000;background:#fff}
+.idx a{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid #ececec;color:#111111;text-decoration:none;font-weight:700;font-size:14px}
+.idx a i{font-style:normal;font-weight:600;font-size:12px;color:#777777}
+.tabs.scrolls{-webkit-mask-image:none;mask-image:none}
 h2:after{background:#E6A83D;height:1px;opacity:.55}
 .row .p{font-size:17.5px;font-weight:600;letter-spacing:.2px}
 .row .n{font-size:17px}
-.tabs.scrolls{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 44px),transparent 100%);mask-image:linear-gradient(to right,#000 calc(100% - 44px),transparent 100%)}
 .tabs a.on{background:#272727}
 footer{border-top:2px solid #000}
 @media (min-width:760px){html{background:#ececec}body{max-width:430px;margin:26px auto;border:1px solid #dcdcdc;border-radius:20px;overflow:hidden;box-shadow:0 12px 34px rgba(0,0,0,.10)}}</style>
@@ -89,18 +98,18 @@ footer{border-top:2px solid #000}
   </div>
   
 </header>
-<nav class="tabs" aria-label="Menu sections">
-  <a href="#s1">Breakfast</a>
-  <a href="#s2">Appetizers</a>
-  <a href="#s3">Extra</a>
-  <a href="#s4">Fresh Smoothies</a>
-  <a href="#s5">Milkshakes</a>
-  <a href="#s6">Hot Coffee</a>
-  <a href="#s7">Iced Coffee</a>
-  <a href="#s8">Hot Drinks</a>
-  <a href="#s9">Cold Drinks</a>
-  <a href="#s10">Mojito</a>
-  <a href="#s11">Exter</a>
+<nav class="idx" aria-label="Menu sections">
+  <a href="#s1"><span>Breakfast</span><i>3</i></a>
+  <a href="#s2"><span>Appetizers</span><i>8</i></a>
+  <a href="#s3"><span>Extra</span><i>5</i></a>
+  <a href="#s4"><span>Fresh Smoothies</span><i>5</i></a>
+  <a href="#s5"><span>Milkshakes</span><i>10</i></a>
+  <a href="#s6"><span>Hot Coffee</span><i>13</i></a>
+  <a href="#s7"><span>Iced Coffee</span><i>7</i></a>
+  <a href="#s8"><span>Hot Drinks</span><i>9</i></a>
+  <a href="#s9"><span>Cold Drinks</span><i>14</i></a>
+  <a href="#s10"><span>Mojito</span><i>5</i></a>
+  <a href="#s11"><span>Exter</span><i>4</i></a>
 </nav>
 
 <main>
@@ -255,10 +264,10 @@ footer{border-top:2px solid #000}
   </section>
 
   <footer>
-    <b>Room Art Space</b> · Garden City<br>
-    10 Etehaad Al Mohamin Al Arab St., Garden City<br><a href="tel:+201000681543" style="color:inherit;text-decoration:none">+20 100 068 1543</a>
-    <span class="seera">Menu as published 28 December 2026</span>
-    <span class="seera">Prices in EGP</span><span class="seera">سيرة · seera</span>
+    <b>Room Art Space</b><br>
+    10 Etehaad Al Mohamin Al Arab St., Garden City<br><a href="tel:+201000681543" style="color:#034EA2;text-decoration:underline;text-underline-offset:2px;font-weight:700">+20 100 068 1543</a>
+    
+    <span class="seera">Prices in EGP</span>
   </footer>
 </main>
 
