@@ -15,6 +15,7 @@ DROP_DASH = str.maketrans({'\u2014': '\u00b7', '\u2013': '-'})   # em dash never
 TIER_CSS = ("\n.tierh{display:flex;justify-content:flex-end;gap:14px;font-size:11px;color:var(--muted);"
             "font-weight:700;margin:-3px 0 6px}\n"
             ".tierh span{min-width:38px;text-align:center}\n"
+            ".cur{font-style:normal;font-size:11.5px;color:var(--muted);font-weight:700;letter-spacing:0}\n"
             ".row .d{display:block;font-size:11.5px;color:var(--muted);line-height:1.35}\n"
             ".row.tier{gap:10px}\n")
 
@@ -120,7 +121,8 @@ def render(b, secs):
         o.append('  <a href="#s%d">%s</a>\n' % (i + 1, esc(s['ar'])))
     o.append('</nav>\n\n<main>\n  <p class="intro">%s</p>\n' % esc(tag))
     for i, s in enumerate(secs):
-        o.append('\n  <section id="s%d">\n    <h2><span>%s</span></h2>\n' % (i + 1, esc(s['ar'])))
+        o.append('\n  <section id="s%d">\n    <h2><span>%s</span><em class="cur">%s</em></h2>\n'
+                 % (i + 1, esc(s['ar']), esc(cur)))
         if s['tiered']:
             o.append('    <div class="tierh">%s</div>\n' %
                      ''.join('<span>%s</span>' % esc(t) for t in s['tiers']))
@@ -130,11 +132,11 @@ def render(b, secs):
             if s['tiered']:
                 o.append('      <div class="row tier"><span class="n">%s%s</span></div>\n' % (esc(r['n']), d))
             elif r['plist'] is not None:
-                o.append('      <div class="row"><span class="n">%s%s</span><span class="p">%s<small>%s</small></span></div>\n'
-                         % (esc(r['n']), d, ' / '.join(str(x) for x in r['plist']), esc(cur)))
+                o.append('      <div class="row"><span class="n">%s%s</span><span class="p">%s</span></div>\n'
+                         % (esc(r['n']), d, ' / '.join(str(x) for x in r['plist'])))
             else:
-                o.append('      <div class="row"><span class="n">%s%s</span><span class="p">%d<small>%s</small></span></div>\n'
-                         % (esc(r['n']), d, r['p'], esc(cur)))
+                o.append('      <div class="row"><span class="n">%s%s</span><span class="p">%d</span></div>\n'
+                         % (esc(r['n']), d, r['p']))
         o.append('    </div>\n  </section>\n')
     addr = clean(foot.get('address') or '')
     addr2 = clean(foot.get('address2') or '')
@@ -173,7 +175,7 @@ def read_page(path):
     s = open(path, encoding='utf-8').read()
     out = []
     for body in re.findall(r'<section id="[^"]*">(.*?)</section>', s, re.S):
-        head = re.search(r'<h2><span>(.*?)</span></h2>', body, re.S)
+        head = re.search(r'<h2><span>(.*?)</span>', body, re.S)
         items = re.findall(r'<span class="n">(.*?)(?:</span>)', body, re.S)
         items = [re.sub(r'<[^>]+>', ' ', x).strip() for x in items]
         prices = [re.sub(r'<small>.*?</small>', '', x, flags=re.S).strip()
