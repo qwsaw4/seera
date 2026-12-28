@@ -19,6 +19,8 @@ LOOK_CSS = {
         ".top{border-bottom:2px solid #000}\n"
         ".mark{display:none}\n"
         ".wm{display:flex;flex-direction:column;gap:2px}\n"
+        # their logo is a raster of black on white: give it white behind it, never a tinted bar
+        ".lg{display:block;width:132px;height:auto;background:#fff;flex:none}\n"
         ".wm b{font-size:22px;font-weight:800;letter-spacing:.42em;line-height:1}\n"
         ".wm i{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.34em;color:#034EA2}\n"
         # the address is long and the bar is short: let it wrap instead of running off the edge
@@ -154,13 +156,21 @@ def render(b, secs):
     sample = (b.get('sample') or {}).get('line')
     if sample:
         o.append('<div class="sample">%s</div>\n' % esc(clean(sample)))
-    wm = (br.get('wordmark') or '').strip()
-    lead = ('<span class="wm"><b>%s</b><i>%s</i></span>' % (esc(clean(wm)), esc(clean(br.get('wordmark_sub') or '')))
-            if wm else '<span class="mark">%s</span>' % esc(mark))
+    # a client's own logo beats any mark we can make for them: ours would be a copy, and a copy is
+    # the one thing a shop owner recognises instantly as not his
+    logo = (br.get('logo') or '').strip()
+    wm = '' if logo else (br.get('wordmark') or '').strip()
+    if logo:
+        lead = ('<img class="lg" src="%s" alt="%s" width="132" height="%d">'
+                % (esc(logo), esc(name), int(round(132 * 456 / 600))))
+    elif wm:
+        lead = '<span class="wm"><b>%s</b><i>%s</i></span>' % (esc(clean(wm)), esc(clean(br.get('wordmark_sub') or '')))
+    else:
+        lead = '<span class="mark">%s</span>' % esc(mark)
     # a wordmark already says the name: printing it twice in the same bar reads as a mistake
-    h1 = '' if wm else '<h1>%s</h1>\n    ' % esc(name)
+    h1 = '' if (wm or logo) else '<h1>%s</h1>\n    ' % esc(name)
     o.append('<header class="top">\n  %s\n  <div class="hd">\n    %s<p>%s</p>\n  </div>\n  %s\n</header>\n' %
-             (lead, h1, esc(tag if wm else latin),
+             (lead, h1, esc(tag if (wm or logo) else latin),
               '<span class="open">%s</span>' % esc(hours) if hours else ''))
     o.append('<nav class="tabs" aria-label="%s">\n' %
              ('Menu sections' if (b.get('dir') or '').strip() == 'ltr' else 'أقسام القائمة'))
