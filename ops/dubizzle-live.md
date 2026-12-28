@@ -281,3 +281,11 @@ Draft files built to remove the line were deleted at 10:06: flyer-body-v2.txt, l
 ## Card ad, 28 Dec 10:56: volume-discount promise removed
 The live wording was «ولو محتاج كروت لفريق أو فرع تاني، سعر الكارت بيقل.» — the owner quoted it as «سعر أقل للكميات», which is the same promise in different words. Replaced with his alternative, verbatim: «لو محتاج كمية، كلّمنا.» Body 459 to 431 characters. Everything else untouched: 250, وجه وضهر, 48 ساعة, تعديل واحد مجاني, the preview line, the number. Submitted 10:56 and read back off the public page: the old promise is gone and the new line is there.
 Rule this settles: a price that "goes down for quantity" is a number nobody has set. If a buyer asks how much, the only person who can answer is the owner, so the ad asks the question instead of answering it.
+
+## Relocation to Cairo and Giza, 28 Dec 12:06 onward (one edit per 15 minutes)
+Owner's decision 12:11: المنوفية has no demand side, so the market moves, not the words. Same titles, same prices, same bodies; only the location changes.
+- 209860040 منيو → القاهرة الجديدة، القاهرة — read back off the public page 12:06.
+- 209859993 بوستات → الدقى، الجيزة — submitted 12:07.
+- 209860061 فاتورة → الدقى، الجيزة — read back off the public page 12:28 («الجيزة / خدمات شركات»، «الدقى»).
+Remaining, one per wake: 209860106 أكياس → الدقى؛ 209859943 لوجو، 209860124 لافتة، 209860048 كارت → القاهرة الجديدة.
+Method that works: governorate first (it clears the city), options clicked by coordinates because the dropdown items carry no refs, and never Enter in those fields because Enter submits the whole form.
