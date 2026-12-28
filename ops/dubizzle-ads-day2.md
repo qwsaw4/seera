@@ -200,3 +200,10 @@ FALLBACK DRAFT, only if the locked file is still missing at 09:30 and the owner 
 ابعتلي اسم مشروعك ونشاطك والعرض اللي عايز توصله.
 بتشوف الشغل قبل ما تدفع، والملفات النضيفة بعد الدفع. التسليم على واتساب أو إيميل.
 سيرة
+
+## Posts ad gallery rebuilt — DONE 28 Dec 02:22
+Moved from the 07:30 window to 02:22 on the owner's call: the dark window is cheapest between 02:20 and 07:20, and the ad's position was recency, not rank.
+One edit, nothing else in it. Gallery emptied (all three old images removed), then uploaded in order, submitted once.
+Live result, verified on the public page at 02:23: 1 / 4 images, order 195387310 (grid cover, 800x800), 195387311 (Mazag square, 800x800), 195387312 (KHEET square, 800x800), 195387313 (bayad story, 800x1422 = 9:16). Exactly the order asked for.
+Public page rendered on the first check, no 404 window observed this time. إعلاناتي at 02:22: عرض الكل (7), النشطة (7), تحت الإشراف (0) — the earlier zeros were not repeated.
+Description left untouched: the rewritten text exists but the owner had not seen the exact words, and his rule was not to write new copy at 02:30 to save a review window. It still waits in this file for a window he names.
