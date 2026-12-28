@@ -43,3 +43,20 @@ touching anything, because the day total and the month total must stay consisten
 hold at both times.
 
 Report the month total and the day total before and after, rather than moving a KPI quietly.
+
+---
+
+**Done, 28 Dec 09:11** - all five, plus the four /designs/ strings, deployed once at stamp `cabcec4a11`.
+
+1. clock rewind, `34ca3d9` - high-water mark written on every app load and the start clamped to first sight
+2. key tail, `cedfbe3` - canonical re-encoding check
+3. banner sentence, `724c513` + `921171e` - the first version named «عضو» and the clinic gate rejected it
+4. till, `9b4e9aa` - the shop opens at 07:30 and today follows a fixed morning
+5. صنف جديد - noted, not chased
+
+**The till finding was true for three hours of the morning and false for the rest of the day**, because
+the seed counted up from nine. A demo defect that only exists before nine is the kind that never
+reproduces for whoever looks at it in the afternoon.
+
+Still open from the re-walk: the sample badge's rendered sentence. It was verified as served text, not
+as a screen, because the note renders through `ui.js` on a view this run never reached.
