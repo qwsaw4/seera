@@ -35,7 +35,7 @@
    "s_add_plan": "إضافة صنف",
    "r_new": "عملاء جدد",
    "r_attendance": "حركة البيع",
-   "s_users_hint": "المسؤول بيشوف كل حاجة. الموظف بيبيع وياخد الدفعات ويضيف أصناف بس — مش بيفتح تقارير ولا إعدادات ولا بيشوف الإيراد.",
+   "s_users_hint": "المسؤول بيشوف كل حاجة. الموظف بيبيع وياخد الدفعات ويضيف أصناف بس، مش بيفتح تقارير ولا إعدادات ولا بيشوف الإيراد.",
    "m_cash": "كاش",
    "m_wallet": "فودافون كاش",
    "m_instapay": "انستاباي"
@@ -45,7 +45,7 @@
    "s_add_plan": "إضافة صنف",
    "r_new": "عملاء جدد",
    "r_attendance": "حركة البيع",
-   "s_users_hint": "المسؤول يشوف كل شي. الموظف يبيع وياخذ الدفعات ويضيف أصناف بس — ما يفتح تقارير ولا إعدادات ولا يشوف الإيراد.",
+   "s_users_hint": "المسؤول يشوف كل شي. الموظف يبيع وياخذ الدفعات ويضيف أصناف بس، ما يفتح تقارير ولا إعدادات ولا يشوف الإيراد.",
    "m_cash": "كاش",
    "m_wallet": "فودافون كاش",
    "m_instapay": "انستاباي"
@@ -55,7 +55,7 @@
    "s_add_plan": "إضافة صنف",
    "r_new": "عملاء جدد",
    "r_attendance": "حركة البيع",
-   "s_users_hint": "المسؤول يرى كل شيء. الموظف يبيع ويقبض الدفعات ويضيف أصنافًا فقط — لا يفتح التقارير ولا الإعدادات ولا يرى الإيراد.",
+   "s_users_hint": "المسؤول يرى كل شيء. الموظف يبيع ويقبض الدفعات ويضيف أصنافًا فقط، لا يفتح التقارير ولا الإعدادات ولا يرى الإيراد.",
    "m_cash": "كاش",
    "m_wallet": "فودافون كاش",
    "m_instapay": "انستاباي"
@@ -65,14 +65,14 @@
    "s_add_plan": "Ajouter un article",
    "r_new": "Nouveaux clients",
    "r_attendance": "Ventes enregistrées",
-   "s_users_hint": "Le responsable voit tout. L'employé vend, encaisse les paiements et ajoute des articles uniquement — il n'ouvre ni les rapports ni les réglages et ne voit pas le chiffre d'affaires."
+   "s_users_hint": "Le responsable voit tout. L'employé vend, encaisse les paiements et ajoute des articles uniquement: il n'ouvre ni les rapports ni les réglages et ne voit pas le chiffre d'affaires."
   },
   "en": {
    "s_plans": "Prices and items",
    "s_add_plan": "Add an item",
    "r_new": "New customers",
    "r_attendance": "Sales recorded",
-   "s_users_hint": "The owner sees everything. Staff sell, take payments and add items only — they cannot open reports or settings and do not see revenue."
+   "s_users_hint": "The owner sees everything. Staff sell, take payments and add items only: they cannot open reports or settings and do not see revenue."
   }
  },
  "banned_rendered": [

@@ -417,6 +417,30 @@ if (fs.existsSync(path.join(root, 'locales', 'vertical-clinic.json'))) {
   else ok.push('every tel: link on the site carries +20');
 }
 
+
+/* ---------- the strings the app renders at runtime ----------
+   The dash gate above reads HTML, and the app's HTML carries no strings: they arrive from
+   locales/*.json through assets/i18n.js at runtime. 44 keys carried an em dash in every shipped
+   language and no static gate could see one of them; a buyer switching language did. The data is
+   checked here, and the rendered check in tools/probe-vertical.mjs checks it where it lands. */
+{
+  const dir = path.join(root, 'locales');
+  const cfg = JSON.parse(fs.readFileSync(path.join(dir, 'locales.json'), 'utf8'));
+  const bad = [];
+  for (const code of cfg.ship) {
+    const f = path.join(dir, code + '.json');
+    if (!fs.existsSync(f)) continue;
+    const d = JSON.parse(fs.readFileSync(f, 'utf8'));
+    const walk = (o, p) => {
+      if (o && typeof o === 'object') { for (const k of Object.keys(o)) walk(o[k], p + '/' + k); return; }
+      if (typeof o === 'string' && o.includes('\u2014')) bad.push(code + ' ' + p);
+    };
+    walk(d, '');
+  }
+  if (bad.length) fail.push('em dash in a shipped locale string: ' + bad.slice(0, 6).join(' | '));
+  else ok.push('no em dash in any of the ' + cfg.ship.length + ' shipped locales (' + cfg.ship.join(', ') + ')');
+}
+
 ok.forEach((l) => console.log('OK  ' + l));
 fail.forEach((l) => console.log('FAIL ' + l));
 console.log(fail.length ? 'GATE FAILED' : 'GATE PASSED');
