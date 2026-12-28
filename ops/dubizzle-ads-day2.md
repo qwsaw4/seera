@@ -223,3 +223,19 @@ v1 above promised unlimited revisions («تعديلات مجانية»), which i
 سيرة
 
 What v2 removed: the unlimited-revisions promise, the free-first-proposal line, and any reply-time promise. The spec line is now exactly «مقاس مربع + ستوري», which the gallery proves with two squares and a 9:16 story. The payment line is the settled policy: preview before payment, clean files after.
+
+## Posts description — APPLIED 28 Dec 02:26 (owner said yes at 02:25, with two changes)
+Live text on 209859993, verified on the public page at 02:26:
+10 بوستات متصممين على شكل واحد، بلون وهوية تناسب مشروعك، وجاهزين للنشر.
+- 600 جنيه للعشرة، أو 350 للخمسة.
+- مقاس مربع + ستوري مع كل بوست.
+- الكابشن مكتوب مع كل بوست: تبعتلي عرضك، وأنا أصيغ الكلام العربي وأبعتهولك تراجعه قبل التصميم.
+- التسليم في يومين.
+الصور اللي في الإعلان نماذج تصميم من شغلنا.
+بتشوف الشغل قبل ما تدفع، والملفات النضيفة بعد الدفع.
+شغل أونلاين مع كل المحافظات. التسليم على واتساب أو إيميل.
+ابعتلي اسم مشروعك ونشاطك والعرض اللي عايز توصله.
+سيرة
+
+Owner's two changes from my draft: «بلون وهوية تناسب مشروعك» instead of «مشروعك» alone, because most businesses scrolling that category have no identity yet and the old wording told them the product was not for them; and «نماذج تصميم من شغلنا» instead of «عملناها بنفسنا، مش شغل عميل», because saying nobody has paid us argues against the work and the rule is to say it is ours, not to volunteer that no client has bought.
+Verified live: the new lines present, «التعديلات مجانية» gone, «مربع للفيد والفيد ستوري» gone, gallery still 1/4 with ids 195387310, 195387311, 195387312, 195387313. No revisions count was put back in, and none goes in later.
