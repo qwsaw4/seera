@@ -25,9 +25,10 @@ LOOK_CSS = {
         ".wm i{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.34em;color:#034EA2}\n"
         # the address is long and the bar is short: let it wrap instead of running off the edge
         ".hd p{white-space:normal;font-size:9.5px;line-height:1.35;letter-spacing:.02em}\n"
+        ".hd{margin-inline-start:auto;text-align:end}\n"
         # amber on white is 2.09:1, and a section heading is the navigation itself: the words go
         # dark, the amber stays as the rule under them, which is where their identity puts it
-        "h2 span{background:transparent;color:#111111;padding:0;font-weight:800;letter-spacing:.06em}\n"
+        "h2 span{background:transparent;color:#111111;padding:0;font-weight:800;font-size:19px;letter-spacing:.04em}\n"
         "h2:after{background:#E6A83D;height:2px;opacity:1}\n"
         # a menu is rules on paper, not cards: 83 items in 83 boxes reads as a settings screen
         ".list{background:transparent;border:0;border-radius:0}\n"
@@ -39,13 +40,15 @@ LOOK_CSS = {
         ".tabs{flex-wrap:wrap;overflow:visible;position:static;gap:6px;padding:10px 12px}\n"
         ".tabs a{padding:8px 11px;font-size:13.5px;min-height:36px}\n"
         # the index: two columns, a rule under each line, the item count on the right
-        ".idx{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;padding:12px 14px 4px;"
+        ".curline{font-size:12px;font-weight:700;color:#595959;padding:8px 14px 2px;background:#fff}\n"
+        ".idx{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;padding:6px 14px 4px;"
         "border-bottom:1px solid #000;background:#fff}\n"
         ".idx a{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:9px 0;"
         "border-bottom:1px solid #ececec;color:#111111;text-decoration:none;font-weight:700;font-size:14px}\n"
-        ".idx a i{font-style:normal;font-weight:600;font-size:12px;color:#777777}\n"
+        ".idx a i{font-style:normal;font-weight:600;font-size:12px;color:#757575}\n"
+        ".idx a:last-child{grid-column:1 / -1}\n"
         ".tabs.scrolls{-webkit-mask-image:none;mask-image:none}\n"
-        "h2:after{background:#E6A83D;height:1px;opacity:.55}\n"
+
         # the price is the second thing read, not the first: smaller and lighter than the name
         ".row .p{font-size:17.5px;font-weight:600;letter-spacing:.2px}\n"
         ".row .n{font-size:17px}\n"
@@ -189,6 +192,8 @@ def render(b, secs):
     o.append('<header class="top">\n  %s\n  <div class="hd">\n    %s<p>%s</p>\n  </div>\n  %s\n</header>\n' %
              (lead, h1, esc(tag if (wm or logo) else latin),
               '<span class="open">%s</span>' % esc(hours) if hours else ''))
+    cnote = clean(str(b.get('currency_note') or ''))
+    if cnote: o.append('<p class="curline">%s</p>\n' % esc(cnote))
     lbl = 'Menu sections' if (b.get('dir') or '').strip() == 'ltr' else 'أقسام القائمة'
     if b.get('tabs') is False:
         # a sticky bar of eleven tabs on a phone is a third of the screen doing nothing while you
@@ -239,14 +244,12 @@ def render(b, secs):
         for nline in notes:
             o.append('    <p class="note">%s</p>\n' % esc(nline))
         o.append('  </div>\n')
-    cnote = clean(str(b.get('currency_note') or ''))
     credit = clean(str(b.get('credit') or ''))
     head_line = esc(name) if (foot.get('tag') is False) else '%s · %s' % (esc(name), esc(tag))
     o.append('\n  <footer>\n    <b>%s</b><br>\n    %s\n    %s\n    %s\n  </footer>\n</main>\n' %
              (head_line, line2 if phone else esc(line2),
               '<span class="seera">%s</span>' % esc(fine) if fine else '',
-              ('<span class="seera">%s</span>' % esc(cnote) if cnote else '')
-              + ('<span class="seera">%s</span>' % esc(credit) if credit else '')))
+              '<span class="seera">%s</span>' % esc(credit) if credit else ''))
     return ''.join(o)
 
 def build(brief_path, out_dir):
