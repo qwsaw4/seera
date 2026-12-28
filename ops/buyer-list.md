@@ -36,6 +36,47 @@ Facebook is not read for a menu or a phone — closed to us by policy, and a lis
 Never start from a menu search: «منيو كافيه <area>» returns aggregators that bury the shop's own site.
 
 
+
+## The honest funnel, 28 Dec 12:42
+Six names, not twenty, and only three of them can receive a message today. That is the state of the list and it is worth more than twenty names we cannot contact. The owner's twenty was his number; the real number is however many are reachable.
+- **Reachable by a message (3):** الساقية, Ruby's, Dancing Goat Coffee.
+- **Form only (1):** Room Art Space.
+- **On foot (2):** Cairo View & Elsobky, لاليك زايد — addresses kept below so an afternoon in Cairo does not need another search.
+Phone corrections from the scout: Room Art's 01000681539 and Elsobky's +201105643707 are **not on their sites any more**. Do not message either on a number nobody can verify.
+
+
+## Routes — what counts and what never does
+A route is how we reach a human without walking in. Acceptable sources, in order: the business's own site (a `tel:` link
+or a number printed in its text), its own store or policy pages on that same domain, its own contact form, its own
+Instagram. An aggregator number is never a route and is never written down, however plausible it looks — two of ten
+Maps numbers this morning were not on WhatsApp, and aggregator numbers fail the same way. A precise address is recorded
+as a walk-in route and marked as such.
+
+| business | route | how found |
+|---|---|---|
+| الساقية Al Saqia | phone +201153381675; email contact@alsaqiacafe.com; contact form; Instagram @alsaqia.cafe | number in the site's own text; email and form on alsaqiacafe.com; IG link in the page |
+| Ruby's | phone 01233391871 (`tel:` link); contact form | `tel:` link in the page on rubys.cafe; form element present |
+| Dancing Goat Coffee | email support@dancinggoat.coffee; phone 01155534499 | both on their own Shopify policy page /policies/contact-information on dancinggoat.coffee. 25+ branch addresses on /pages/locations |
+| Room Art Space & Cafe | contact form; Instagram @roomartspaceofficial | form element on roomart.space; IG link in the page. No phone on the site |
+| Cairo View & Elsobky | WALK-IN ONLY | two addresses printed on elsobkygroup.com. No phone, no email, no form, no IG on the site |
+| لاليك زايد | WALK-IN ONLY | no own-source number anywhere; menu lives in a vendor app (Finantr LTD). Address from public listings |
+
+## Walk-in plan — two Cairo addresses
+**Cairo View & Elsobky, المقطم** — two branches, both printed on their own site:
+- 13 Al-Nafoura Square, Al-Muqattam. Al-Nafoura is the square itself, so the address is the landmark: ask for the café on
+  the square, not a street number.
+- 650 Al-Ahram Street, Old Mokattam Corniche. On the corniche road, 650 is a plot number along it.
+Both sell the same two-menu problem: the food side of their site still says "Coming soon", so the menu they show is the
+drinks side only.
+
+**لاليك زايد, البستان، الشيخ زايد** — Arabic Mall, El-Bostan, First Al Sheikh Zayed, Giza Governorate 12588. It is inside
+Arabic Mall, which is the landmark; open 08:00 to 03:00 every day. Their menu exists only inside their own iOS app
+(App Store id 6802363646), so nothing can be printed, scanned at the table, or changed without the developer.
+
+## Corrections to the verified table
+- Room Art: 01000681539 is no longer visible on the site. Route is the form and Instagram.
+- Cairo View & Elsobky: +201105643707 is no longer visible on the site. Route is the two addresses.
+
 ## The rule that decides everything (owner, 28 Dec 12:24, after the researcher opened the pages)
 Exclude a shop only if its menu is **text on a page** or a **designed PDF**. A **designed flat image stays a target**, because what we sell is not better taste — it is the unlock: a QR at the table, a file a printer can use, and a price change that does not need a designer.
 Every entry carries one more field: is the existing design **good**, **poor**, or **absent**? It matters more than the material. Ruby's menu is genuinely well designed — that man does not need a designer, he needs his menu unlocked. Elsobky's Soda page is clip art and rainbow gradients on a pink gradient — that man needs a designer, and an unlock pitch would insult him. Same file format, opposite sale.
@@ -63,9 +104,9 @@ Every new name carries three words: format (image / text / PDF / absent), qualit
 | الساقية Al Saqia | Cairo | TARGET — four designed flat images, teal, bilingual, legible prices | good | https://alsaqiacafe.com/menu | +201153381675 | own site |
 | Ruby's | Cairo | TARGET — ten menu JPGs on their own site | good | https://rubys.cafe | 01233391871 | own site (tel:) |
 | لاليك زايد | البستان، الشيخ زايد | TARGET — menu lives in their own iOS app, **app only**: it exists for people who already installed it, cannot be printed, scanned at the table or changed without the developer | good | App Store listing `Lalique` (app id 6802363646) | no phone from an own source yet — find one | own-site number not found 28 Dec 12:32 |
-| Dancing Goat Coffee | نيو جيزة (New Giza) | TARGET — the whole menu is a JPG file on their own Shopify page (`DGC_Menu.jpg`, 2480x3507) | good — branded cover, clean type, own illustration | https://www.dancinggoat.coffee/pages/menu · image: https://cdn.shopify.com/s/files/1/0659/0608/2018/files/DGC_Menu.jpg | no phone — **no route** (does not count toward the twenty) | no number anywhere on the site, checked home, menu and locations pages 28 Dec 12:32 |
-| Room Art Space & Cafe | جاردن سيتي، القاهرة | TARGET — the site has no menu page at all (`/menu` 404, nothing on the home page) | absent | http://www.roomart.space/ | 01000681539 | own site |
-| Cairo View & Elsobky | المقطم | TARGET — menu is images inside the site; food side says «Coming soon!» | poor (clip art, rainbow gradients) | https://www.elsobkygroup.com/ | +201105643707 | own site |
+| Dancing Goat Coffee | نيو جيزة (New Giza) | TARGET — the whole menu is a JPG file on their own Shopify page (`DGC_Menu.jpg`, 2480x3507) | good — branded cover, clean type, own illustration | https://www.dancinggoat.coffee/pages/menu · image: https://cdn.shopify.com/s/files/1/0659/0608/2018/files/DGC_Menu.jpg | support@dancinggoat.coffee · 01155534499 (on their own /policies/contact-information page) | own site, policy page |
+| Room Art Space & Cafe | جاردن سيتي، القاهرة | TARGET — the site has no menu page at all (`/menu` 404, nothing on the home page) | absent | http://www.roomart.space/ | **no phone** — form + Instagram only (01000681539 no longer on the site, do not use) | — |
+| Cairo View & Elsobky | المقطم | TARGET — menu is images inside the site; food side says «Coming soon!» | poor (clip art, rainbow gradients) | https://www.elsobkygroup.com/ | **no phone** — WALK-IN ONLY (two addresses below; +201105643707 no longer on the site, do not use) | — |
 
 ## Excluded, with the reason (six now)
 - ديوان كافيه — designed PDF menu.
