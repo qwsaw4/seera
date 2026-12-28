@@ -103,6 +103,9 @@ Both listings have **no website link** (Maps offers «إضافة الموقع ا
 | business | area | address (Maps) | phone (Maps-grade) | other presence | menu board photo? |
 |---|---|---|---|---|---|
 | بلاك مود Black Mood | الدقي | 40 عمان، الدقي، قسم الدقي، الجيزة 3751211 | 01009055597 | Instagram linked from the listing; rating 4.3 (176) | not checked yet — 45 photos in the listing |
+
+| بيت ورد Beit Ward | الدقي | 2 سليمان اباظه، الدقي، الجيزة 3751403 | 01062222132 (Maps-grade) | facebook.com linked; no website; «الطلب على الإنترنت» present, so the menu lives on a rented delivery platform | menu question not sent yet — buyer profile on the printer rule (rented app) | 4.1 from 5,705; 2,731 photos |
+| ماستر روف توب Master Roof Top | نزلة السمان، الهرم | ٥ ترعة المنصوريه، الهرم / 5 أبو الهول، نزلة السمان، الهرم 12556 | 01224233991 (Maps-grade) | no website link in the panel, no Instagram or Facebook shown | menu question not sent yet | 4.8 from 585 |
 | شقاوة كافيه SHAKAWA Restaurant & Cafe | الدقي | ٣٠ هارون، الدقي أ، قسم الدقي، الجيزة 3750341 | 02 33373323 (landline) | no site, no Instagram linked; rating 3.7 (126) | not checked yet — 22 photos |
 
 Owner's warning that goes with these: «no website» is not the same as «no menu». The next step on each is the photos, looking for a picture of a menu board — if there is one, the shop is a target for the same reason as الساقية, not a shop to skip. These two are leads with a Maps-grade number and an unknown menu — see the labels note below.
