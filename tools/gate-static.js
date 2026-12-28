@@ -303,7 +303,14 @@ if (fs.existsSync(path.join(root, 'locales', 'vertical-clinic.json'))) {
     if (!/\.html$/.test(p)) return;
     dashFiles.push(path.relative(root, p));
   };
-  ['index.html', 'portfolio', 'designs', 'buy', 'software', 'gym-sell', 'film'].forEach((d) => collect(path.join(root, d)));
+  /* The list is not kept here. It is read from the deploy script, so the gate walks exactly what
+     ships and an exclusion shows up as a number that dropped. menu/ was never excluded on purpose;
+     it was never added, and a hand-kept list cannot notice that. */
+  const sh = read('tools/deploy.sh');
+  const m = sh.match(/^SITE_PARTS="([^"]+)"/m);
+  if (!m) { fail.push('em dash gate cannot read SITE_PARTS from tools/deploy.sh, so it cannot say which files it covered'); }
+  const parts = m ? m[1].trim().split(/\s+/) : [];
+  if (m) parts.forEach((d) => collect(path.join(root, d)));
   for (const f of dashFiles) {
     let h = read(f);
     h = h.replace(/<title>[\s\S]*?<\/title>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ').replace(/<script[\s\S]*?<\/script>/gi, ' ');
@@ -314,7 +321,7 @@ if (fs.existsSync(path.join(root, 'locales', 'vertical-clinic.json'))) {
     }
   }
   if (dashBad.length) fail.push('em dash in visible text: ' + dashBad.slice(0, 8).join(' | '));
-  else ok.push('no em dash in the visible text of ' + dashFiles.length + ' served pages');
+  else ok.push('no em dash in the visible text of ' + dashFiles.length + ' served pages, walked from the ' + parts.length + ' deploy parts in tools/deploy.sh');
 }
 
 ok.forEach((l) => console.log('OK  ' + l));
