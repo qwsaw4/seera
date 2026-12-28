@@ -12,7 +12,8 @@ Every ad card is the same object with different content in it. Built once, it be
 2. Headline, one or two lines, white, the largest thing on the card. It is the offer in the words the buyer uses. It must survive at 120px, so short words and no more than two lines.
 3. One spec line under it, small, warm grey, as texture rather than information: what the buyer gets, comma-separated. At 120px this becomes a grey line and that is fine.
 4. Bottom left: the price, gold, very large, with «ج.م» small beside it. When the price is per unit, the unit goes with it — «450 ج.م للصفحة» — so two ads at the same number do not read as one offer twice.
-5. Bottom right: two outlined pills, small text, gold hairline border. First pill = the strongest reassurance (٣ مقترحات تختار منها), second = the delivery time (تسليم ٤٨ ساعة).
+5. Bottom right: two outlined pills, small text, gold hairline border. First pill = the strongest reassurance this product actually makes, taken from the body. Second = the delivery time (تسليم ٤٨ ساعة, or whatever that product's delivery actually is).
+   A pill is never copied from another product's card. The promise on it will not survive the move: the logo's «٣ مقترحات تختار منها» was copied onto the flyer card and claimed three proposals for a product whose body offers none. Read the body first, then write the pill.
 6. Bottom right corner, grey, tiny: «الصور نماذج تصميم خاصة بنا».
 
 ## Rules that keep it working
