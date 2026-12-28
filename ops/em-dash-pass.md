@@ -69,3 +69,19 @@ looked. Then one deploy, and one list of the pages verified.
   outside the twelve by the owner's scoping, not because they are invisible: `/demos/` and
   `/sites/` are what a prospect is shown.
 - The sent email batches. Counted, not touched.
+
+## The plan is two batches (main, 06:39)
+
+1. **The twelve customer-facing pages**, from `ops/em-dash-fixes.csv`. Ready now.
+2. **`/demos/` and `/sites/`**, from a second CSV the content agent is producing, same shape.
+   A demo page that reads machine-written undercuts the thing it is demonstrating, which is
+   why these are in scope after all.
+
+Same method for both: one page at a time, each page re-verified straight after its own
+edit, then one deploy and one list. If the second batch is bigger than an afternoon, do
+the twelve and stop, and say where it stands rather than rushing it.
+
+**One rule for the second batch only:** some of those dashes sit inside sample data - a
+fake appointment, a fake invoice line, a fake patient note. That text belongs to a
+fictional client, not to us, and the content agent is separating it out and counting it.
+Apply only the rows it marks as our copy; leave the sample data alone.
