@@ -306,11 +306,8 @@ if (fs.existsSync(path.join(root, 'locales', 'vertical-clinic.json'))) {
   /* The list is not kept here. It is read from the deploy script, so the gate walks exactly what
      ships and an exclusion shows up as a number that dropped. menu/ was never excluded on purpose;
      it was never added, and a hand-kept list cannot notice that. */
-  const sh = read('tools/deploy.sh');
-  const m = sh.match(/^SITE_PARTS="([^"]+)"/m);
-  if (!m) { fail.push('em dash gate cannot read SITE_PARTS from tools/deploy.sh, so it cannot say which files it covered'); }
-  const parts = m ? m[1].trim().split(/\s+/) : [];
-  if (m) parts.forEach((d) => collect(path.join(root, d)));
+  const parts = require('./site-parts').publicParts();
+  parts.forEach((d) => collect(path.join(root, d)));
   for (const f of dashFiles) {
     let h = read(f);
     h = h.replace(/<title>[\s\S]*?<\/title>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ').replace(/<script[\s\S]*?<\/script>/gi, ' ');
@@ -321,7 +318,7 @@ if (fs.existsSync(path.join(root, 'locales', 'vertical-clinic.json'))) {
     }
   }
   if (dashBad.length) fail.push('em dash in visible text: ' + dashBad.slice(0, 8).join(' | '));
-  else ok.push('no em dash in the visible text of ' + dashFiles.length + ' served pages, walked from the ' + parts.length + ' deploy parts in tools/deploy.sh');
+  else ok.push('no em dash in the visible text of ' + dashFiles.length + ' served pages, walked from the ' + parts.length + ' parts in tools/site-parts.js');
 }
 
 /* ---------- one price, one file ----------
@@ -351,6 +348,17 @@ if (fs.existsSync(path.join(root, 'locales', 'vertical-clinic.json'))) {
     if (bad.length) fail.push('price disagreement: ' + bad.slice(0, 8).join(' | '));
     else ok.push('prices agree with ' + pf + ' across ' + rows.length + ' design rows and every buy page');
   }
+}
+
+/* ---------- every directory is either published or private on purpose ----------
+   The pages build, the deploy and the dash gate each kept their own list of what ships, and each
+   one left something out in silence: demo/ was committed and answered 404 for a day. A top-level
+   entry that is in neither list now fails here, which is the moment someone has to decide. */
+{
+  const { undecided } = require('./site-parts');
+  const loose = undecided(root);
+  if (loose.length) fail.push('top-level entries that are neither published nor marked private in tools/site-parts.js: ' + loose.join(', '));
+  else ok.push('every top-level entry is decided: published or private with a reason');
 }
 
 ok.forEach((l) => console.log('OK  ' + l));
