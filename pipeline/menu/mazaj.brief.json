@@ -117,7 +117,7 @@
   "fine": "صفحة نموذج من سيرة · «مزاج» شركة وأرقام وهمية، والقائمة للعرض مش لبيع حقيقي."
  },
  "qr": {
-  "url": "https://qwsaw4.github.io/seera/menu/mazaj/",
+  "url": "https://seera-deploy.vercel.app/menu/mazaj/",
   "caption": "امسح وشوف المنيو"
  },
  "sample": {
