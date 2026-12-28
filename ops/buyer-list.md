@@ -41,6 +41,10 @@ Exclude a shop only if its menu is **text on a page** or a **designed PDF**. A *
 Every entry carries one more field: is the existing design **good**, **poor**, or **absent**? It matters more than the material. Ruby's menu is genuinely well designed — that man does not need a designer, he needs his menu unlocked. Elsobky's Soda page is clip art and rainbow gradients on a pink gradient — that man needs a designer, and an unlock pitch would insult him. Same file format, opposite sale.
 
 
+
+## The number decides actionability (owner, 28 Dec 12:34)
+A name is only actionable if it has a phone from an own source. A clean image-plus-good unlock sale with no phone is not a lead — it is a shop we would have to walk into. Those sit in their own bucket, «good target, no route», and do NOT count toward the twenty. A list of businesses we cannot contact is not a list.
+
 ## The pairing that decides the message (owner, 28 Dec 12:24)
 - **image + good** → the **unlock**. Their design is fine; it cannot be printed, scanned or edited. Never insult the design. (الساقية، Ruby's)
 - **image + poor** → the **design**. They need a designer, and opening with a QR tells them their menu is fine, which it is not. (Cairo View & Elsobky — clip-art cocktail on a pink wash, rainbow gradient header, mixed Latin/Arabic price column, «Add value tax 14%» hanging under the last line, Soda and Dessert pages on different grids because someone made them separately and guessed)
@@ -58,18 +62,18 @@ Every new name carries three words: format (image / text / PDF / absent), qualit
 |---|---|---|---|---|---|---|
 | الساقية Al Saqia | Cairo | TARGET — four designed flat images, teal, bilingual, legible prices | good | https://alsaqiacafe.com/menu | +201153381675 | own site |
 | Ruby's | Cairo | TARGET — ten menu JPGs on their own site | good | https://rubys.cafe | 01233391871 | own site (tel:) |
-| Dancing Goat Coffee | نيو جيزة (New Giza) | TARGET — the whole menu is a JPG file on their own Shopify page (`DGC_Menu.jpg`, 2480x3507) | good — branded cover, clean type, own illustration | https://www.dancinggoat.coffee/pages/menu · image: https://cdn.shopify.com/s/files/1/0659/0608/2018/files/DGC_Menu.jpg | no phone — needs a visit | no number anywhere on the site, checked home, menu and locations pages 28 Dec 12:32 |
+| لاليك زايد | البستان، الشيخ زايد | TARGET — menu lives in their own iOS app, **app only**: it exists for people who already installed it, cannot be printed, scanned at the table or changed without the developer | good | App Store listing `Lalique` (app id 6802363646) | no phone from an own source yet — find one | own-site number not found 28 Dec 12:32 |
+| Dancing Goat Coffee | نيو جيزة (New Giza) | TARGET — the whole menu is a JPG file on their own Shopify page (`DGC_Menu.jpg`, 2480x3507) | good — branded cover, clean type, own illustration | https://www.dancinggoat.coffee/pages/menu · image: https://cdn.shopify.com/s/files/1/0659/0608/2018/files/DGC_Menu.jpg | no phone — **no route** (does not count toward the twenty) | no number anywhere on the site, checked home, menu and locations pages 28 Dec 12:32 |
 | Room Art Space & Cafe | جاردن سيتي، القاهرة | TARGET — the site has no menu page at all (`/menu` 404, nothing on the home page) | absent | http://www.roomart.space/ | 01000681539 | own site |
 | Cairo View & Elsobky | المقطم | TARGET — menu is images inside the site; food side says «Coming soon!» | poor (clip art, rainbow gradients) | https://www.elsobkygroup.com/ | +201105643707 | own site |
 
-## Excluded, with the reason (seven now)
+## Excluded, with the reason (six now)
 - ديوان كافيه — designed PDF menu.
 - Gando Fly seafood — designed PDF menu.
 - SKY9 المقطم — full text menu with sections on its own site.
 - كافيه سِوار الرحاب — live text menu, bilingual, prices in EGP, favourites and subtotal, generated from a control panel. The most capable menu of the six checked.
 - واحة خطاب الشيخ زايد — text with prices on the page, 22 priced lines plus dish photos.
 - 24K — menu loads from Firebase and renders as text with prices.
-- لاليك زايد (البستان، الشيخ زايد) — no own website; the menu lives in their own iOS app (App Store listing). A native app menu is a designed digital menu, so not a target. No phone from an own source; not counted.
 
 
 ## Entries
