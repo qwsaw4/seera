@@ -99,7 +99,6 @@ and the rule has to stay in the pipeline because one of the two machines needs i
     print_samples.py the three print templates (see above)
     print_vector.py  the print export (see above)
     print_flat.py    the flat lay of the three print pieces
-    stationery.py    the earlier letterhead/envelope build; site_derivatives.py reads its output
     site_derivatives.py   web-sized derivatives of the print samples
     profile_mazag.py the profile document, 8 pages
     catalog_mazag.py the product catalog
@@ -107,6 +106,11 @@ and the rule has to stay in the pipeline because one of the two machines needs i
     menu.py          the restaurant menu and its square ad cut
     build_menu.py    the menu sheets
     cover_menu.py    the Dubizzle menu card
+    cover_logo.py    the Dubizzle logo card at 900 - a live ad, rebuilds cover-logo-900-{1200,400,120}.jpg
+    cover_flyer.py   the Dubizzle flyer card at 450 - a live ad, rebuilds cover-flyer-450-{1200,400,120}.jpg
+    flyer_sheet.py   the A5 مازاج flyer used as the sample in that card's top half (300 dpi, 3 mm bleed)
+    flyer_flat.py    the flatlay of that sheet on the dark walnut ground, straight on
+    slide_logo.py    the gallery slide behind the logo card: the eight things the 900 buys
     cover_posts.py   the posts card
     cover_posts2.py  the posts card, grid variant
     cover_print.py   the Dubizzle print-service card
@@ -122,12 +126,32 @@ and the rule has to stay in the pipeline because one of the two machines needs i
     sira_avatar.py   the profile picture
     appkit.py        mockup scaffolding shared by the board scripts
 
-Measuring and checking, not generating: `inkcheck.py` (inventory every ink in a print PDF),
+Measuring and checking, not generating: `check_ratio.py` (the mark-to-wordmark ratio of every
+card against its horizontal, exits non-zero on drift), `inkcheck.py` (inventory every ink in a print PDF),
 `verify_print.py` (vector text, CMYK, text on K alone), `measure_svg.py`, `proof2.py`,
 `proof_kheet.py`, `proof_stitch.py`, `test_marks.py`, `kc.py`, `pdftest.py`, `render.py`,
 `get_fonts.py`, `flatten.py`, `fix_a.py`, `kfix.py`.
 
+## One deliverable, one generator
+
+This is the rule the pack kept breaking, three times in one day, and it is worth more than any
+single fix below:
+
+- the certificate had two generators, one gold with a circle seal and one terracotta with the
+  stacked lockup, and the archive shipped the wrong one;
+- the flyer card had none - it was live on Dubizzle with no source in any tree;
+- the envelope had two: `print_samples.py`'s mirrored window envelope and `stationery.py`'s
+  unmirrored one with no window, and the site was serving the second while the print file was the
+  first.
+
+So: one deliverable, one generator. If a second one exists it is either retired or it is the only
+one, and the site takes its images from the same render the print file is built from rather than
+from a parallel build that looks the same on the day it is written.
+
 ## Not installed
+
+`stationery.py` and its outputs, retired 28 December. It drew a second letterhead and a second
+envelope; `site_derivatives.py` now takes both images from `print_samples.py`'s 300 dpi renders.
 
 `cover_menu_qr.py` and its outputs. The QR menu cover was refused; it is not part of the pack and
 nothing in the pack depends on it.

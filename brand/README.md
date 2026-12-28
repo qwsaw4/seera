@@ -26,9 +26,12 @@ a box gap measures as roughly twice its value in ink, which is what `HPAD` corre
 gap read as 10.9px of ink at ar 58).
 
 مزاج, بياض, خيط and زيرو also ship as horizontal lockups in this pack. Where a horizontal is supplied, the
-symbol keeps the same weight and the same drawing; only its position changes, and for خيط the
-stitch sits to the left of the wordmark with its dashes on the same -14 degree diagonal as the
-Amiri stroke.
+symbol keeps the same weight and the same drawing; only its position changes. The mark leads the
+lockup, so in Arabic it sits at the RIGHT of the wordmark - including خيط, whose stitch was described
+here as sitting to its left until 09:15 on 28 December, when all four shipped files were measured
+and every one of them puts the mark on the right. That sentence was the last place in this file
+still describing the old arrangement, and following it would have rebuilt the fault on the next
+horizontal. The stitch keeps its dashes on the same -14 degree diagonal as the Amiri stroke.
 
 Each horizontal ships in two forms: with the Latin subline (`01-mazag-h.svg`, `03-kheet-h.svg`,
 `04-zero-h.svg`) and without it (`01-mazag-h-ar.svg`, `03-kheet-h-ar.svg`, `04-zero-h-ar.svg`).
@@ -87,7 +90,16 @@ Use `python3 svg_build.py <brand>` (or list several brands). Do not run `export_
 ## The rules this pack is built on
 
 **Lockup clearance.** The clearance between the mark and the wordmark is the shortest ink-to-ink
-distance, not the CSS gap, and it is 5% of the lockup's own ink width at every size. It is verified
+distance, not the CSS gap, and it is 5% of the lockup's own ink width at every size. **Which ink
+width** is not a detail: the harness measures the span of the whole stacked lockup in one mask -
+mark, wordmark, Latin subline and tagline, widest ink to widest ink - while a reader measuring the
+mark plus the wordmark alone is measuring a different box. For three of the four brands the two
+boxes are the same width, because the tagline never reaches past the wordmark: at ar 160, مازاج
+286.0px either way, خيط 247.0 either way, زيرو 276.5 either way. For بياض the tagline is the widest
+element - 282.5px against 254.8px for mark plus wordmark, a ratio of 0.902 - so بياض's 4.67% on the
+narrower box is about 4.21% on the harness's, and one clearance is two percentages depending on
+which box is named. The 3.45% and 3.34% measured on خيط and زيرو are on the same box the harness
+uses, so they are genuinely under the five and the fault they describe is real. It is verified
 by measuring two separated colour masks in a real render (`clearance.py`, which lays the lockup out
 at its real size and samples at 4x), never by reading a gap value out of the build. A gap value and
 an ink distance are the same number only when the two shapes face each other squarely; in «خيط» the
@@ -131,6 +143,16 @@ pixels:
 The 900px cards on the site are these at 0.75: 95/240, 86/207, 111/187, 92/165, ratios 0.396, 0.415,
 0.594, 0.558. The few thousandths are anti-aliasing at the edge of the ink, not a second rule.
 
+**The ratio is the mark's ink height over the word's ink body, detached dots excluded**, and the same
+rule on both sides of any comparison. A dot sits above its letter with a gap, so counting it adds
+height to the word without adding weight to it: with the dots counted, خيط's horizontal reads 0.476
+against its card's 0.592 and looks a fifth light, and زيرو's reads 0.413 against 0.552; with the body
+only, 0.596 against 0.590 and 0.544 against 0.542. `check_ratio.py` encodes that definition rather
+than describing it - the body is the largest contiguous ink row-block in the wordmark region, a dot
+is a smaller block separated from it - and exits non-zero if any brand's card and horizontal differ
+by more than 0.02. It is a rule that needs the definition in code, because which letters carry a
+detached dot is not something a reader should have to know.
+
 The marks are not optically compensated one by one. They are sized to a common ABSOLUTE ink height.
 `MRATIO x MARKINK` is that height in ems, and it is nearly the same for all four:
 
@@ -167,6 +189,10 @@ not something we expect to be read.
 together read as a Latin 7 and a Latin 0 to anyone looking at shapes, so «٪٦٥» looks like "70%" and
 «٩ أصناف» looks like "9 أصناف". Before any numeral in an Arabic document drives a change, confirm it
 with `pdftotext` or the character codes - a glyph is not a character.
+
+**سيرة أونلاين بس، مفيش مقر، فالكارت بيحمل الرقم ومش بيحمل عنوان.** There are no premises to
+print, and a made-up address is the one thing on a card a buyer can check and find false - it costs
+them a trip. The number is the whole of the contact information, and it goes in one line.
 
 **A QR code is tested by decoding it, not by generating it.** "We generated it with a library" is not
 the same claim as "we read it back", and a product that charges for a tested code has to be able to
