@@ -160,3 +160,9 @@ After applying, read the contact line back in both states: the logo ad is the se
 ## Identity ad constraints (owner, 28 Dec 08:16) — for whenever it goes up
 1. Lead image is زيرو, the black card with the two printed sheets. It is the only dark block in a category of white and cream covers, and the ring survives any size. Never use مازاج as that ad's thumbnail: cream on cream disappears in the grid, the same failure the posts cover had before its ground was darkened.
 2. Do not post the identity ad in a slot next to the 450 menu ad. زيرو's card shows a price list, and beside a food menu a buyer reads two price lists as one product. Any other slot is fine.
+
+## Cover-vs-body rule (owner, 28 Dec 08:40) — check before every post
+Put the cover's claims and the body's claims side by side and confirm they say the same thing. Legibility at 120 and 400 is not truth.
+Why it exists: the approved 09:30 flyer cover carries a pill «٣ مقترحات تختار منها» that appears nowhere in the body, and the owner himself removed that line from the flyer copy at 02:05 because the three proposals belong to the logo. The post was held at 08:40 on that finding. Suggested replacement pill: «ملف PDF جاهز للطباعة», which is what the body actually promises.
+Checked the same way at 08:40: the 17:30 QR cover passes. Its claims (منيو إلكتروني بكود QR, 450 ج.م للصفحة, تسليم 48 ساعة, كل صفحة زيادة 250) all appear in the body, and the body promises nothing the cover omits.
+Site scope, recorded because it came up: /designs/ lists three services only (لوجو 900, منيو 450, 10 بوستات 600). It does not list the flyer, card, invoice, bags, signage or profile, four of which are live ads and one of which is Tuesday's slot. So the page is a subset of what we sell, not a catalogue of it.
