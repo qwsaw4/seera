@@ -178,3 +178,28 @@ Read every cover at 800px and every body off live text.
 7. POSTS 209859993 — clean.
 QR (not live) — passes.
 Standing exposure: card, invoice, bags and sign all carry «التعديلات مجانية» and «أول مقترح مجاني قبل أي دفع» in public.
+
+## Four body edits applied and read back, 28 Dec 08:50–08:55
+All four submitted through the live edit route and then read back off the public page, not the form.
+
+| ad | id | liabilities gone | delivery on cover | delivery in body | agree |
+|---|---|---|---|---|---|
+| كارت | 209860048 | yes (read back 08:50) | 48 ساعة | 48 ساعة | yes |
+| فاتورة | 209860061 | yes | 48 ساعة | «التسليم في 48 ساعة» | yes |
+| أكياس | 209860106 | yes | 3 أيام | «التسليم في 3 أيام» | yes |
+| لافتة | 209860124 | yes, plus «نسخة للعرض على السوشيال» | 3 أيام | «التسليم في 3 أيام» | yes |
+
+Checked on each public page: «التعديلات مجانية», «أول مقترح مجاني», «نفس اليوم» absent. Bags and sign keep 3 days because the owner's fix for those two was the liabilities only; card and invoice moved to 48 hours because their covers already said 48.
+
+## New logo cover, 28 Dec 08:51 — content passes, file does not
+Read at 400px and at 6x on the text block. Eyebrow «سيرة · لوجو», headline «لوجو مشروعك», subline «شعار بكل نسخة · ملفات جاهزة للطباعة», 900, pills «تسليم 48 ساعة» and «٣ مقترحات تختار منها», phone 01030162567, footer «الصور نماذج تصميم خاصة بنا».
+Against the live body: 3 proposals («3 مقترحات مختلفة تختار منهم واحد»), one revision round, «التسليم في يومين» = 48 hours, PNG transparent + PDF + profile image = «ملفات جاهزة للطباعة». Agrees on every claim. This also clears fault 1 of the 08:45 audit (the old cover sold the 1600 identity at 900).
+File is 400x400 / 18 KB. Every live cover is 1200x1200. Held, not swapped: a 400px cover on the most-read ad reads soft beside the other six.
+
+## New flyer cover, 28 Dec 08:51 — cover vs body
+- «ورقة واحدة» / «ملف جاهز للطباعة» / pill «ملف PDF جاهز للطباعة» / pill «تسليم 48 ساعة» / 450 / «الصورة نموذج تصميم من شغلنا» — all appear in the slot body. No printing claim, no three-proposals claim, no social-variant claim.
+- «تصميم باللونية» is the one cover word with no body counterpart. The same phrase is live on the invoice cover, so it is the designer's standard subline. Fix by adding colours to the flyer body bullet, not by cutting the word.
+- Unreadable at 400px: a small dark bar inside the sample-flyer mock, possibly «تصميم سوشيال». Needs the 1200px file before the post, because a social variant is not in this pack.
+
+## Open defect: the slot file still points at the dead cover
+ops/slots/2026-12-28-0930-flyer.md, line 5: «Cover: /downloads/cover-450-flyer-6a947be2.jpg». The owner declared that file dead at 08:51. I do not write slot files, so the line has to be changed by whoever owns the builder. Until it is, the flyer post is held even though the new card passes the content check. New card: /downloads/cover-flyer-450-400-53981578.jpg (400px; 1200px requested).
