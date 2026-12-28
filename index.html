@@ -158,6 +158,16 @@ footer a{color:var(--accent);font-weight:700}
 .prices .t b{font-size:26px;margin:0;line-height:1.15}
 .prices .t span{font-size:12.5px;color:var(--muted);margin:4px 0 0;line-height:1.4}
 .nw{white-space:nowrap}
+/* On a phone the card takes the full column and spreads its line: the label on the
+   right, the price on the left, the small print underneath. A card that hugs its
+   text leaves 124px of bare column beside it and reads as a floating strip. */
+@media(max-width:759px){
+  .prices .t{display:grid;grid-template-columns:1fr auto;align-items:baseline;
+    column-gap:12px;row-gap:5px;width:100%;box-sizing:border-box;padding:14px 18px}
+  .prices .t .eyebrow{grid-column:1;grid-row:1;justify-self:start;margin:0}
+  .prices .t b{grid-column:2;grid-row:1;justify-self:end}
+  .prices .t span{grid-column:1/-1;grid-row:2;margin:0}
+}
 h1 em{white-space:normal}
 .cap{font-size:13.5px;color:var(--muted);margin:10px 2px 0;line-height:1.6}
 .cap a{color:var(--accent);font-weight:700}
