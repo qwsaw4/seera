@@ -15,6 +15,8 @@ DROP_DASH = str.maketrans({'\u2014': '\u00b7', '\u2013': '-'})   # em dash never
 TIER_CSS = ("\n.tierh{display:flex;justify-content:flex-end;gap:14px;font-size:11px;color:var(--muted);"
             "font-weight:700;margin:-3px 0 6px}\n"
             ".tierh span{min-width:38px;text-align:center}\n"
+            ".sample{background:var(--ink);color:var(--paper);font-size:11.5px;font-weight:700;"
+            "text-align:center;padding:7px 12px;line-height:1.5}\n"
             ".cur{font-style:normal;font-size:11.5px;color:var(--muted);font-weight:700;letter-spacing:0}\n"
             ".row .d{display:block;font-size:11.5px;color:var(--muted);line-height:1.35}\n"
             ".row.tier{gap:10px}\n")
@@ -112,6 +114,9 @@ def render(b, secs):
     hours = clean(foot.get('hours') or '')
     mark = name[:1]
     o = []
+    sample = (b.get('sample') or {}).get('line')
+    if sample:
+        o.append('<div class="sample">%s</div>\n' % esc(clean(sample)))
     o.append('<header class="top">\n  <span class="mark">%s</span>\n  <div class="hd">\n    <h1>%s</h1>\n'
              '    <p>%s</p>\n  </div>\n  %s\n</header>\n' %
              (esc(mark), esc(name), esc(latin),

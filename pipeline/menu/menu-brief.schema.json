@@ -207,6 +207,18 @@
     "type": "string"
    },
    "description": "The shop's own lines that are not an item: additions and their price, a swap, a minimum. The QR page prints them under the last section. Added for the page side; the print side may ignore them."
+  },
+  "sample": {
+   "type": "object",
+   "additionalProperties": false,
+   "description": "Set only when the shop is ours and made up. The page prints this line as a strip at the very top, before the name, because a footer is read after the opinion has formed.",
+   "properties": {
+    "line": {
+     "type": "string",
+     "minLength": 1,
+     "description": "e.g. «نموذج توضيحي، مش عميل»"
+    }
+   }
   }
  }
 }
