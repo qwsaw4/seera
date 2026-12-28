@@ -303,7 +303,7 @@ if (fs.existsSync(path.join(root, 'locales', 'vertical-clinic.json'))) {
     if (!/\.html$/.test(p)) return;
     dashFiles.push(path.relative(root, p));
   };
-  ['index.html', 'portfolio', 'designs', 'buy', 'gym-sell', 'film'].forEach((d) => collect(path.join(root, d)));
+  ['index.html', 'portfolio', 'designs', 'buy', 'software', 'gym-sell', 'film'].forEach((d) => collect(path.join(root, d)));
   for (const f of dashFiles) {
     let h = read(f);
     h = h.replace(/<title>[\s\S]*?<\/title>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ').replace(/<script[\s\S]*?<\/script>/gi, ' ');
