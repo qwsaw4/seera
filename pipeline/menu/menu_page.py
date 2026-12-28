@@ -10,11 +10,18 @@ never re-defines a price, a size label or a section order: it prints what the br
 import html, json, os, re, sys, unicodedata
 
 TMPL = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'look-a.html.tmpl')
+# THE GREY RULE for every menu page. Two greys, each with one job, and no third:
+#   #757575 (4.61:1)  small secondary text: a dish description, an index count
+#   #595959 (7.00:1)  the currency label, which is bold and alone on its line
+# A third grey (#8a8378, 3.75:1) lived in this file for months after the lines it styled were gone.
+# A dead token is not harmless: it gets picked up months later on another page and nobody knows why.
+SECONDARY = '#757575'
+
 LOOKS = {'a': {'theme': '#f5ecde'}, 'b': {'theme': '#111417'}, 'ra': {'theme': '#ffffff'}}
 # A client page wears the client's colours. The default look is ours, and a gift that arrives in
 # Seera's terracotta reads as "they want to redesign us" before a word is read.
 LOOK_CSS = {
- 'ra': ("\n:root{--accent:#034EA2;--paper:#ffffff;--card:#eeeeee;--ink:#111111;--muted:#777777;"
+ 'ra': ("\n:root{--accent:#034EA2;--paper:#ffffff;--card:#eeeeee;--ink:#111111;--muted:#757575;"
         "--chip:#eeeeee;--rule:#e0e0e0}\n"
         ".top{border-bottom:2px solid #000}\n"
         ".mark{display:none}\n"
@@ -45,8 +52,8 @@ LOOK_CSS = {
         "border-bottom:1px solid #000;background:#fff}\n"
         ".idx a{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:9px 0;"
         "border-bottom:1px solid #ececec;color:#111111;text-decoration:none;font-weight:700;font-size:14px}\n"
-        ".idx a i{font-style:normal;font-weight:600;font-size:12px;color:#757575}\n"
-        ".idx a:last-child{grid-column:1 / -1}\n"
+        ".idx a i{font-style:normal;font-weight:600;font-size:12px;color:var(--muted)}\n"
+
         ".tabs.scrolls{-webkit-mask-image:none;mask-image:none}\n"
 
         # the price is the second thing read, not the first: smaller and lighter than the name

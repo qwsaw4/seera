@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#f5ecde">
+
 <title>مزاج · القائمة</title>
 <meta name="description" content="مزاج: عصير، قهوة، ساندويتش، حلويات">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c1a17'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23f5ecde' font-family='sans-serif'%3E%D9%85%3C/text%3E%3C/svg%3E">
@@ -50,7 +51,7 @@ h2:after{content:"";flex:1;height:1px;background:var(--rule)}
 .note b{color:var(--ink);font-weight:700}
 footer{margin-top:24px;padding:18px 4px calc(8px + var(--tail,0px));border-top:1px solid var(--rule);color:var(--muted);font-size:12.5px;line-height:1.85;text-align:center}
 footer b{color:var(--ink)}
-footer .seera{display:block;margin-top:9px;font-size:11.5px;color:#8a8378}
+footer .seera{display:block;margin-top:9px;font-size:11.5px;color:var(--muted)}
 @media (max-width:381px){
   .hd p{display:none}
   .open{font-size:11px;padding:6px 9px}
@@ -127,9 +128,10 @@ footer .seera{display:block;margin-top:9px;font-size:11.5px;color:#8a8378}
   </div>
 
   <footer>
-    <b>مزاج</b> · قهوة مختصة، ومشروبات ساخنة وباردة<br>
+    <b>مزاج · قهوة مختصة، ومشروبات ساخنة وباردة</b><br>
     12 شارع 9، المعادي، القاهرة · كل يوم من 7 الصبح لـ 12 بالليل
     <span class="seera">صفحة نموذج من سيرة · «مزاج» شركة وأرقام وهمية، والقائمة للعرض مش لبيع حقيقي.</span>
+    
   </footer>
 </main>
 
@@ -150,6 +152,10 @@ footer .seera{display:block;margin-top:9px;font-size:11.5px;color:#8a8378}
   function paint(){tabs.forEach(function(a,i){var on=i===cur;a.classList.toggle('on',on);
     if(on){a.setAttribute('aria-current','true')}else{a.removeAttribute('aria-current')}})}
   function calc(){
+    /* at the top of the page the section being read is the first one. The most-covered rule
+       lit Appetizers on load because it is taller than Breakfast, which told the reader he was
+       somewhere he was not. */
+    if(window.scrollY<=2){if(cur!==0){cur=0;paint()}return}
     var vh=window.innerHeight, top=edge(), best=0, most=-1;
     for(var k=0;k<secs.length;k++){
       var r=secs[k].getBoundingClientRect();
