@@ -60,3 +60,36 @@ reproduces for whoever looks at it in the afternoon.
 
 Still open from the re-walk: the sample badge's rendered sentence. It was verified as served text, not
 as a screen, because the note renders through `ui.js` on a view this run never reached.
+
+---
+
+## Two corrections to the record above (28 Dec 09:16)
+
+**1. The trial figures, with their scenarios - the tester's is the realistic one.**
+
+What I measured, and what it actually tests:
+
+| Scenario | Result | What it is |
+|---|---|---|
+| fresh profile | trial, 14 days left | the ordinary case |
+| start dated 5 days in the future | trial, 14 days left | the future-dated start, closed by the clamp |
+| mark 10 days ahead of the clock | trial, 4 days left | a synthetic mark, not a state the app reaches on its own |
+| **start 14 days back, mark 10 days back** (the tester's) | **read-only** | **the rewind that can actually happen** |
+
+The fourth is the one to trust. The mark advances to now on every load, so once the app has been
+opened the elapsed time is the full fourteen days whatever the clock says afterwards - which is why it
+reads read-only rather than four days left. My 4-left figure came from a mark placed in the future by
+hand; it proves the arithmetic follows the mark, not that the scenario occurs. Both behaviours are
+conservative in the same direction: a mark ahead of the clock shortens the trial, and a clock behind
+the mark no longer lengthens it.
+
+**2. The sample note is one neutral sentence, not one per trade.** Verbatim, as shipped:
+
+> دي أرقام معمولة للتجربة، مش بيانات محلك. البرنامج يمسحها أول ما تسجّل أول سجل حقيقي، ويبدأ بحسابك.
+
+It names no person at all - no عضو, no مريض, no عميل - which is why the vocabulary gate passes on all
+three apps. The first attempt named «عضو» and the clinic gate rejected it. **Do not re-derive a
+per-trade version of this sentence**: the neutral one is the fix.
+
+The tester confirmed the badge renders on screen in all three verticals, so the one gap this batch
+carried - served text rather than a rendered screen - is closed by someone who looked at it.
