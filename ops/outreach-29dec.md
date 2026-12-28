@@ -2,7 +2,7 @@
 
 One message per number, 20 minutes apart, 10:20 to 11:20. Nothing before 10:20. Every text leads with design and print, never with the QR code — CAVO's reply on 28 Dec («عندنا منيو QR شكرا لخدمتك بالتوفيق») showed the market already has the code, so the code is not the offer.
 
-## 10:20 — CAVO (existing thread, replying 6 hours late)
+## 10:20 — CAVO — 01286666483 (WhatsApp, the same thread; our message went out 11:18 on 28 Dec and he answered at 11:20)
 «تمام. أنا مش بشتغل على الكود — بشتغل على المنيو المطبوع اللي بيتحط على الترابيزة: التصميم، والملف الجاهز للمطبعة، مبني من قائمتكم أنتم.
 
 عندكم منيو مطبوع على الترابيزة دلوقتي، ولا كله QR؟»
