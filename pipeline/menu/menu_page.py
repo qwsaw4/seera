@@ -178,7 +178,7 @@ def render(b, secs):
         o.append('  <a href="#s%d">%s</a>\n' % (i + 1, esc(s['ar'])))
     # the tagline is in the header when there is a wordmark; a second copy under the tabs is noise
     o.append('</nav>\n\n<main>\n')
-    if not wm: o.append('  <p class="intro">%s</p>\n' % esc(tag))
+    if not (wm or logo): o.append('  <p class="intro">%s</p>\n' % esc(tag))
     for i, s in enumerate(secs):
         cur_html = '' if b.get('currency_note') else '<em class="cur">%s</em>' % esc(cur)
         o.append('\n  <section id="s%d">\n    <h2><span>%s</span>%s</h2>\n'

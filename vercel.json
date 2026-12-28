@@ -1,3 +1,7 @@
 {
-  "cleanUrls": false
+  "cleanUrls": false,
+  "redirects": [
+    { "source": "/buy/qr-menu", "destination": "/buy/menu/", "statusCode": 301 },
+    { "source": "/buy/qr-menu/", "destination": "/buy/menu/", "statusCode": 301 }
+  ]
 }
