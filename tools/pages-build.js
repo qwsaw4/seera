@@ -33,4 +33,18 @@ function walk(dir) {
   }
 }
 walk(OUT);
+/* the build reads what it just produced: a template token that survives to a page is a dead link
+   for whoever taps it, and the Pages host has no second chance to notice */
+let tokens = 0;
+(function scan(dir) {
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    const p = path.join(dir, e.name);
+    if (e.isDirectory()) { scan(p); continue; }
+    if (path.extname(e.name) !== '.html') continue;
+    const t = fs.readFileSync(p, 'utf8');
+    const m = t.match(/__[A-Z][A-Z0-9_]*__/g);
+    if (m) { tokens++; console.error('unsubstituted placeholder: ' + path.relative(OUT, p) + ' -> ' + [...new Set(m)].join(', ')); }
+  }
+})(OUT);
+if (tokens) { console.error('pages build refused: ' + tokens + ' page(s) carry a template placeholder'); process.exit(1); }
 console.log('pages build: ' + fs.readdirSync(OUT).length + ' top-level parts, ' + files + ' files rewritten to ' + BASE + '/');

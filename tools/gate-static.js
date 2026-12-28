@@ -386,6 +386,37 @@ if (fs.existsSync(path.join(root, 'locales', 'vertical-clinic.json'))) {
   else ok.push('no placeholder address in any shipped file');
 }
 
+
+/* ---------- a placeholder that survives a build is a build that does not read its own output ----------
+   «__WA__» sat on /buy/menu/ behind the main button on both hosts: a buyer taps it and gets a 404.
+   Nothing looked for the shape a template leaves behind. Nor did anything check that a phone link can
+   be dialled from abroad: the demo shipped tel:01030162567 while every other page had tel:+20.
+   Both are defects of the built file, not of the source, so both are read off what ships. */
+{
+  const parts = require('./site-parts').publicParts();
+  const TOKEN = /__[A-Z][A-Z0-9_]*__/g;
+  const BARE_TEL = /href="tel:(?!\+)[^"]*"/g;
+  const tokens = [];
+  const tels = [];
+  const walk = (p) => {
+    let st; try { st = fs.statSync(p); } catch (e) { return; }
+    if (st.isDirectory()) {
+      if (/vendor|node_modules|_site/.test(p)) return;
+      for (const f of fs.readdirSync(p)) walk(path.join(p, f));
+      return;
+    }
+    if (!/\.html$/.test(p)) return;
+    const src = read(path.relative(root, p));
+    for (const m of src.matchAll(TOKEN)) tokens.push(path.relative(root, p) + ' -> ' + m[0]);
+    for (const m of src.matchAll(BARE_TEL)) tels.push(path.relative(root, p) + ' -> ' + m[0]);
+  };
+  parts.forEach((d) => walk(path.join(root, d)));
+  if (tokens.length) fail.push('unsubstituted placeholder in shipped HTML: ' + tokens.slice(0, 6).join(' | '));
+  else ok.push('no __PLACEHOLDER__ left in any shipped HTML');
+  if (tels.length) fail.push('phone link with no country code: ' + tels.slice(0, 6).join(' | '));
+  else ok.push('every tel: link on the site carries +20');
+}
+
 ok.forEach((l) => console.log('OK  ' + l));
 fail.forEach((l) => console.log('FAIL ' + l));
 console.log(fail.length ? 'GATE FAILED' : 'GATE PASSED');
