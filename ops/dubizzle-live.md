@@ -289,3 +289,7 @@ Owner's decision 12:11: المنوفية has no demand side, so the market moves
 - 209860061 فاتورة → الدقى، الجيزة — read back off the public page 12:28 («الجيزة / خدمات شركات»، «الدقى»).
 Remaining, one per wake: 209860106 أكياس → الدقى؛ 209859943 لوجو، 209860124 لافتة، 209860048 كارت → القاهرة الجديدة.
 Method that works: governorate first (it clears the city), options clicked by coordinates because the dropdown items carry no refs, and never Enter in those fields because Enter submits the whole form.
+
+## Logo gallery slide is back, 28 Dec 12:37
+The re-encoded file worked on the first attempt: /downloads/slide-logo-900-1200-clean.jpg (88709 bytes, baseline JPEG, no EXIF, no ICC). Uploaded once, counter went 1/20 → 2/20 with no error, the card kept the «غلاف» badge and stayed first, and the edit form now reads 2/20 with the title «تصميم لوجو وشعار لمشروعك · 3 مقترحات في 48 ساعة» and the 854-character body intact. The public page's og:image is still the card, so the cover did not move.
+So the original file was the problem, not the site: the designer's export carried something the upload rejected twice, and a clean baseline re-encode fixed it. Worth remembering for every future asset from that pipeline.
