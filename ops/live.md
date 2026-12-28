@@ -37,3 +37,4 @@ Also live and unchanged: /buy/bags/ and /buy/signage/ answer 301 to /designs/.
 | 28 Dec 22:47 | (this) | prices: a thousands separator is no longer read as a decimal (1.000 was printing as 1 on volos; now 1000), unreadable prices print حسب الطلب instead of a guess; briefs carry the source's own price string; rubys index rewritten from its own rows (no brief) | 0 items under 20 in a section above 100 except volos tea 15 (source 15); served md5s roomart 29e00554 beit-ward 7366ad11 dancing-goat 4053e99a rubys 1b623e5b ta2to2a 3b1fadaf volos c6a40a7b enab 16d78f8a | 7 pages |
 00:16 saqia logo recrop 1608,1162 205x135 -> 110x72; md5 6b181969
 00:21 saqia: smoothie 2 blocks + divider; logo recrop; md5 0e2624a3e1e17d056120816775ad17f0; rubys md5 49ccd60cd9d28f9d90ae6c683b9012b8
+00:29 saqia fix: زبادي separate section after القهوة (100/105), سموزي plate spelling, divider removed; 19 sections 126 items md5 647136db
