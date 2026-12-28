@@ -24,3 +24,4 @@ Also live and unchanged: /buy/bags/ and /buy/signage/ answer 301 to /designs/.
 | 28 Dec 16:39 | 1736e6c | /menu/roomart/ (recheck, untouched) | 6063161c | 20620 |
 | 28 Dec 16:51 | 1d1b86e | / (root) | 935efe33 | 14953 |
 | 28 Dec 16:58 | 1d2920e | / (root) | 61eb53c4 | 15579 |
+| 28 Dec 17:53 | 01c080d | /menu/ta2to2a/ | c877d603 | 26562 |
