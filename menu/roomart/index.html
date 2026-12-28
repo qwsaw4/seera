@@ -286,28 +286,13 @@ footer{border-top:2px solid #000}
 (function(){
   var tabs=[].slice.call(document.querySelectorAll('.tabs a'));
   var secs=tabs.map(function(a){return document.querySelector(a.getAttribute('href'))});
-  /* an index has no sticky bar to measure, but its links still have to reach the top of the screen.
-     An anchor cannot land 12px from the edge when the page has fewer pixels of scroll left than the
-     last section's top: Mojito stopped at 67px and Exter at 398px on an 11-section page. So the tail
-     is what the last link is actually short of, measured after the page is laid out, and 42px is the
-     floor under it - enough air after the last price, never a screen of it (70vh left 633px of white). */
-  if(!secs.length){
-    var idx=[].slice.call(document.querySelectorAll('.idx a'));
-    var lastSec=idx.length?document.querySelector(idx[idx.length-1].getAttribute('href')):null;
-    var iroot=document.documentElement;
-    function fitIdx(){
-      iroot.style.removeProperty('--tail');
-      if(!lastSec){iroot.style.setProperty('--tail','42px');return}
-      var top=lastSec.getBoundingClientRect().top+window.scrollY;
-      var have=iroot.scrollHeight-window.innerHeight;
-      var need=Math.ceil(top-have-14);
-      iroot.style.setProperty('--tail',(need>42?need:42)+'px');
-    }
-    fitIdx();
-    addEventListener('resize',fitIdx);addEventListener('load',fitIdx);
-    if(document.fonts&&document.fonts.ready){document.fonts.ready.then(fitIdx)}
-    return;
-  }
+  /* an index has no sticky bar to measure and nothing that has to reach the top: the page needs
+     breathing room under the footer, not a screen of it. 70vh left 633px of white on a 390x844
+     phone, the last thing the reader saw after the last price.
+     A last section has nothing under it, so it can never reach the top of the screen, and buying
+     that room with white only moves the same fault (426px on room art, 195px on beit ward). The
+     footer is the last thing on the page; the links that cannot reach the top stay where they are. */
+  if(!secs.length){document.documentElement.style.setProperty('--tail','42px');return}
   var bar=document.querySelector('.tabs'), root=document.documentElement, root0=null, cur=-1, tick=0;
   function edge(){return Math.max(0,Math.min(bar.getBoundingClientRect().bottom,window.innerHeight))}
   function paint(){tabs.forEach(function(a,i){var on=i===cur;a.classList.toggle('on',on);
