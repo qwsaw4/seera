@@ -23,7 +23,10 @@ LOOK_CSS = {
         ".wm i{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.34em;color:#034EA2}\n"
         "h2 span{background:#E6A83D;color:#111111}\n"
         ".tabs a.on{background:#272727}\n"
-        "footer{border-top:2px solid #000}\n")
+        "footer{border-top:2px solid #000}\n"
+        "@media (min-width:760px){html{background:#ececec}"
+        "body{max-width:430px;margin:26px auto;border:1px solid #dcdcdc;border-radius:20px;overflow:hidden;"
+        "box-shadow:0 12px 34px rgba(0,0,0,.10)}}")
 }
 
 DROP_DASH = str.maketrans({'\u2014': '\u00b7', '\u2013': '-'})   # em dash never reaches a page
