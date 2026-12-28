@@ -97,3 +97,22 @@ From now on: this worker READS slot files and never writes them. Installation be
 Why: two agents pushed to main within two minutes tonight, each thinking it was installing the 09:30 flyer slot, and the version that landed carried a verification receipt appended inside the file. One writer per artefact holds without anyone remembering it; two writers works until two people are awake at the same time.
 This worker's own disclosure: the receipt in ops/slots/2026-12-28-0930-flyer.md at 2,599 bytes is mine, appended at 02:08 when I copied the attached locked file into the repo. The paste block is byte-identical to the locked copy; the extra section is a stamp, not copy. sha1 of the repo file is f6463e8cfa0d8bb1e045ce4966d3b146457b7411 against the locked 83ac2e2c6bbd2bde82e9251741cadfbe24633cf9. Not touched again by me; the builder restores it.
 Check before posting any slot: compare the paste block against the locked attachment byte for byte, not by eye.
+
+## Menu ad corrected, 28 Dec 06:07 (approved 06:07)
+Ad 209860040, description replaced, one edit, submitted. Verified verbatim on the public page at 06:07:
+منيو بالأسعار اللي عندك، مرتب ومقروء، وجاهز للطباعة عند أي مطبعة.
+- صفحة واحدة 450 جنيه، وكل صفحة زيادة 250 جنيه. التسليم في يوم لصفحة واحدة.
+- بتديني الأصناف والأسعار، وأنا أرتّبها وأصمّمها وأبعتها PDF جاهز للطباعة.
+ولو محتاج نسخة تتنشر على واتساب أو السوشيال، بعملها بنفس التصميم من غير زيادة.
+الصور اللي في الإعلان نماذج تصميم عملناها بنفسنا، مش شغل عميل، والأسعار اللي فيها أمثلة على شكل المنيو، مش أسعار مطعم حقيقي.
+بتشوف الشغل قبل ما تدفع، والملفات النضيفة بعد الدفع.
+شغل أونلاين مع كل المحافظات. التسليم على واتساب أو إيميل.
+ابعتلي اسم مشروعك ونشاطك والأصناف اللي عندك.
+سيرة
+
+What the old text had wrong, recorded so it does not come back: two multi-page prices in one description («منيو من أكتر من صفحة 800 جنيه» against «كل صفحة زيادة 250 جنيه»), «تعديل واحد مجاني» and «التعديلات مجانية» together, and «أول مقترح مجاني قبل أي دفاع» - a live standing offer of unpaid work, the most expensive line anywhere on the account. Title and price field untouched: title unchanged, price 450.
+Delivery kept at «التسليم في يوم» for a one-page menu by the owner's call: a promise belongs to a product, not to the company, and a one-page menu is a template fill.
+
+## Position after an edit — what is measured and what is not
+Measured before and after: «تصميم بوستات سوشيال ميديا» (33 ads) posts ad 209859993 first after two edits; «لوجو» (183 ads) logo ad 209859943 first after its edit. So an edit does not cost the top position.
+NOT measured: the menu ad's rank in «تصميم منيو» before its 06:07 edit. At 06:08 and 06:12 that query returned 45 results without 209860040 in them, while its public page rendered normally. That is either search-index lag right after an edit or a real demotion - the two later queries I tried came back blank, so it stays undiagnosed rather than settled. Re-check at the next wake before drawing a rule from it.
