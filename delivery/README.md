@@ -91,11 +91,29 @@ Zip with the folder at the top of the archive, then hash:
     zip -r -9 mazag-certificate.zip mazag-certificate
     sha256sum mazag-certificate.zip
 
-**Unverified note (28 Dec, 05:45):** the builder lives here at
-`<product>-pack/_template/_src/build.py`, and the commands above assume a pack directory
-that already contains `_src/`. Nobody has yet run them from a clean tree containing only
-this recipe. The dry run that answers it runs after the 08:00 deploy; when it is done this
-note is replaced with the sequence that actually worked, or with the step that failed.
+**Dry run, 28 Dec 08:16 — what the recipe actually does.** Run on a clean tree from this repo, with a
+copy of `brand/` at `/workspace/seera-brand` and `/downloads/seera-brand` as the output directory.
+Four things came out of it, and three are fixes:
+
+1. **The documented path is the wrong one.** `brand/print_samples.py` writes an image-only PDF - one
+   rendered PNG per page, no CMYK operators - and `patch_print.py` refuses it, correctly, because it
+   measures the page's cream from those operators. The vector path is `brand/print_vector.py`
+   (HTML to Chrome print-to-pdf, Ghostscript to CMYK, trimbox and crop marks). That is the one the
+   pack comes from.
+2. **An empty output directory is not enough.** Both generators load the lockup from
+   `/downloads/seera-brand/svg/01-mazag-h.svg`. With the directory empty the build still succeeds and
+   silently produces a letterhead with no logo: 97,893 bytes instead of 127,139. Copy `brand/svg/`
+   into the output directory first.
+3. **It is not bit-reproducible yet, and the cause is one word.** Two consecutive runs gave different
+   sha256 with a byte-identical page content stream (109,305 bytes) and pinned dates; only the second
+   half of the trailer `/ID` differs. `print_vector.py` saves with `doc.save(out, garbage=4,
+   deflate=True)`; adding `no_new_id=True` - the flag `patch_print.py` already carries - makes the
+   container stable and the recorded hashes usable as a target.
+4. **The rebuilt certificate names nobody.** The patch works exactly (60,630 patch pixels, 0 not
+   cream, 0 RGB operators, 0 images, 0 fonts), so the name line is genuinely blank in CMYK - but
+   there is no company name anywhere on the sheet, which is the first of the four faults
+   `ops/print-pack-defects.md` records. Either a newer generator holds that fix or it was applied in
+   the pack by hand. **This is the one that still needs the designer.**
 
 The three print PDFs the recipe is supposed to reproduce, recorded from the packs a buyer
 received on 28 Dec, so a rebuild can be checked rather than admired:
