@@ -300,3 +300,6 @@ Note on the bags ad: when its edit page first opened, the governorate and city f
 
 ## Standing wording rule (owner, 28 Dec 14:14)
 We do not print. Every asset and message says «جاهز للطباعة» / «ملف جاهز للمطبعة» and never «نطبع» or «نطبعها». Checked all seven live ads for a printing claim after the rule landed: every occurrence is the file-ready form (209859943 cover and body, 209860040 body, the flyer slot). No ad promises a printing service.
+
+## 15:10 read — the number is stuck
+myads: seven active, zero pending, zero moderated. **Views 25 total, identical to the 11:16 read** — logo 9, posts 4, menu 3, card 3, invoice 2, sign 3, bags 1. Zero phone reveals, zero chats, since the account opened. Four hours with not one new view is not a slow market, it is no traffic reaching the listings at all; the ad copy cannot be the variable when nobody has seen the page since morning. Recorded in views-log.csv.
