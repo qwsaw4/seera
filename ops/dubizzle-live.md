@@ -203,3 +203,8 @@ File is 400x400 / 18 KB. Every live cover is 1200x1200. Held, not swapped: a 400
 
 ## Open defect: the slot file still points at the dead cover
 ops/slots/2026-12-28-0930-flyer.md, line 5: «Cover: /downloads/cover-450-flyer-6a947be2.jpg». The owner declared that file dead at 08:51. I do not write slot files, so the line has to be changed by whoever owns the builder. Until it is, the flyer post is held even though the new card passes the content check. New card: /downloads/cover-flyer-450-400-53981578.jpg (400px; 1200px requested).
+
+## myads status, 28 Dec 08:56
+Menu ad 209860040 is out of review and active: it took 2h49m from the 06:07 edit, not the 87 minutes seen mid-morning. Active: logo 209859943, menu 209860040, posts 209859993. In review, expected after the four body edits: card 209860048, invoice 209860061, bags 209860106, sign 209860124.
+Views 19 total (was 15 at 07:20): logo 9, posts 2, menu 2, invoice 2, sign 2, card 1, bags 1. Still 0 phone reveals and 0 chats since the account opened.
+Read: the four edits did not cost the logo ad its place (it went 7 to 9 while live), but each edited ad goes dark for a couple of hours. That is the real price of an edit, and it is now measured: roughly three hours, not one.
