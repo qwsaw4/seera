@@ -13,6 +13,10 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 SITE="${SITE_DIR:-/workspace/seera-deploy}"
 BASE="https://seera-deploy.vercel.app"
 SITE_PARTS=$(node tools/site-parts.js --deploy)
+# a deploy that assembles nothing would publish an empty site and still say Ready
+COUNT=$(printf '%s' "$SITE_PARTS" | wc -w)
+if [ "$COUNT" -lt 10 ]; then echo "refusing to deploy: only $COUNT parts assembled" >&2; exit 1; fi
+echo "== parts: $COUNT"
 
 : "${VERCEL_TOKEN:?set VERCEL_TOKEN (vault entry: Vercel token (Seera))}"
 
