@@ -198,7 +198,7 @@ def normalise(b):
         raise BriefError('every section dropped; nothing to print')
     return secs, notes
 
-def from_price(s):
+def from_price(s, pre='\u0645\u0646'):
     """What the index prints beside a section name: the cheapest real price in that section.
 
     It used to print the item count. Under a line that says the prices are in pounds, '15' reads
@@ -222,7 +222,7 @@ def from_price(s):
                 vals.append(float(m.group(1)))
     if not vals:
         return ''
-    return '<i>\u0645\u0646 %s</i>' % esc(money(min(vals)))
+    return '<i>%s %s</i>' % (pre, esc(money(min(vals))))
 
 
 def money(p):
@@ -267,13 +267,14 @@ def render(b, secs):
     cnote = clean(str(b.get('currency_note') or ''))
     if cnote: o.append('<p class="curline">%s</p>\n' % esc(cnote))
     lbl = 'Menu sections' if (b.get('dir') or '').strip() == 'ltr' else 'أقسام القائمة'
+    pre = 'from' if (b.get('dir') or '').strip() == 'ltr' else 'من'
     if b.get('tabs') is False:
         # a sticky bar of eleven tabs on a phone is a third of the screen doing nothing while you
         # read, and it hides the coffee. An index at the top is what a printed menu does instead:
         # it shows the whole shape of the menu once, then scrolls away.
         o.append('<nav class="idx" aria-label="%s">\n' % lbl)
         for i, s in enumerate(secs):
-            o.append('  <a href="#s%d"><span>%s</span>%s</a>\n' % (i + 1, esc(s['ar']), from_price(s)))
+            o.append('  <a href="#s%d"><span>%s</span>%s</a>\n' % (i + 1, esc(s['ar']), from_price(s, pre)))
     else:
         o.append('<nav class="tabs" aria-label="%s">\n' % lbl)
         for i, s in enumerate(secs):

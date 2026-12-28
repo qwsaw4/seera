@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#D19D88">
+<meta name="theme-color" content="#ffffff">
 <meta name="robots" content="noindex">
 <title>Ruby's · Menu</title>
-<meta name="description" content="Ruby's menu: HOT DRINKS, ICE COFFEE, FRESH JUICE, ICE TEA, FRAPPE, SOFT DRINK, MILKSHAKE, DESSERTS, APPETIZERS, MAIN DISHES, PIZZA, PASTA, SOUP, SANDWICHES, SALAD, BREAKFAST">
-<link rel="icon" href="logo.png">
+<meta name="description" content="Ruby's: HOT DRINKS, BREAKFAST, APPETIZERS, MAIN DISHES, PIZZA, SANDWICHES, SALAD, MILKSHAKE, DESSERTS, ICE COFFEE, FRESH JUICE, ICE TEA, FRAPPE, SOFT DRINK, PASTA, SOUP">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c1a17'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23f5ecde' font-family='sans-serif'%3E%D9%85%3C/text%3E%3C/svg%3E">
 <style>
 :root{--accent:#be552e;--paper:#f5ecde;--card:#faf3e6;--ink:#1c1a17;--muted:#67635c;--chip:#e5dece;--rule:#ded6c9}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -84,53 +84,54 @@ h2:after{background:var(--rulec,#E6A83D);height:2px;opacity:1}
 .idx{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;padding:6px 14px 4px;border-bottom:1px solid #000;background:#fff}
 .idx a{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid #ececec;color:#111111;text-decoration:none;font-weight:700;font-size:14px}
 .idx a i{font-style:normal;font-weight:600;font-size:12px;color:var(--muted)}
+.idx{gap:0 6px;padding:4px 6px 3px}
+.idx a{font-size:11px;padding:4px 0;min-height:31px;gap:4px}
+.idx a i{font-size:9px}
+@media (max-width:380px){.idx a{font-size:11px}.idx a span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}}
 .tabs.scrolls{-webkit-mask-image:none;mask-image:none}
 .row .p{font-size:17.5px;font-weight:600;letter-spacing:.2px}
 .row .n{font-size:17px}
 .tabs a.on{background:#272727}
 .top{position:static}
-section{scroll-margin-top:12px}
+section{scroll-margin-top:14px}
 footer{border-top:2px solid #000}
-@media (min-width:760px){html{background:#ececec}body{max-width:430px;margin:26px auto;border:1px solid #dcdcdc;border-radius:20px;overflow:hidden;box-shadow:0 12px 34px rgba(0,0,0,.10)}}:root{--accent:#111111;--rulec:#111111}
-:root{--accent:#D19D88;--paper:#ffffff;--card:#ffffff;--ink:#2f3a2e;--muted:#6f6a63;--chip:#f4e9e4;--rule:#e8dcd6;--rulec:#D19D88;--sage:#bfbfa3}
-h2 span{background:var(--sage);color:#33402f}
-.wm{display:flex;align-items:center;gap:10px}
-.wm img{height:42px;width:auto;display:block;background:#D19D88;padding:5px 9px;border-radius:10px}
-.top{border-bottom:2px solid var(--accent)}
-.hd p{max-width:168px;white-space:normal;line-height:1.35}
-.curline{margin:10px 16px 0;font-size:12.5px;color:var(--muted);line-height:1.6}
-.verbatim{color:var(--accent);font-weight:600}
-footer{margin-top:26px;padding:18px 4px 8px;border-top:1px solid var(--rule);font-size:12.5px;color:var(--muted);line-height:1.7}
-footer b{color:var(--ink)}
-.note{margin-top:10px;font-size:11.5px;color:var(--muted);border:1px solid var(--rule);border-radius:10px;padding:10px 12px;background:#fdfaf9}
-</style>
+@media (min-width:760px){html{background:#ececec}body{max-width:430px;margin:26px auto;border:1px solid #dcdcdc;border-radius:20px;overflow:hidden;box-shadow:0 12px 34px rgba(0,0,0,.10)}}.lg{width:96px}
+.top{padding:9px 14px 8px;gap:10px}
+.hd p{font-size:10px}
+.curline{font-size:11px;padding:5px 14px 0}
+.idx{gap:0 6px;padding:4px 6px 3px}
+.idx a{font-size:11px;padding:4px 0;min-height:31px;gap:4px}
+.idx a i{font-size:9px}
+@media (max-width:380px){.idx a{font-size:10.5px}.idx a span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}}
+.row .p{font-size:19px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:0}
+footer .tel{font-size:13.5px}:root{--accent:#2f3a2e;--rulec:#D19D88}</style>
 </head>
 <body>
 <header class="top">
-  <span class="wm"><img src="logo.png" alt="Ruby's"></span>
+  <img class="lg" src="logo.png" alt="Ruby's" width="96" height="96" style="width:96px;height:auto">
   <div class="hd">
     <p>Trivium Mall · North 90th, Fifth Settlement</p>
   </div>
-  <a class="open" href="tel:+201233391871">01233391871</a>
+  
 </header>
-<p class="curline">Prices in EGP · 166 items in 16 sections<br><span class="verbatim">Transcribed exactly as published on rubys.cafe, spellings included.</span></p>
+<p class="curline">Prices in EGP</p>
 <nav class="idx" aria-label="Menu sections">
   <a href="#s1"><span>HOT DRINKS</span><i>from 50</i></a>
-  <a href="#s2"><span>ICE COFFEE</span><i>from 120</i></a>
-  <a href="#s3"><span>FRESH JUICE</span><i>from 90</i></a>
-  <a href="#s4"><span>ICE TEA</span><i>from 100</i></a>
-  <a href="#s5"><span>FRAPPE</span><i>from 145</i></a>
-  <a href="#s6"><span>SOFT DRINK</span><i>from 30</i></a>
-  <a href="#s7"><span>MILKSHAKE</span><i>from 140</i></a>
-  <a href="#s8"><span>DESSERTS</span><i>from 120</i></a>
-  <a href="#s9"><span>APPETIZERS</span><i>from 100</i></a>
-  <a href="#s10"><span>MAIN DISHES</span><i>from 380</i></a>
-  <a href="#s11"><span>PIZZA</span><i>from 230</i></a>
-  <a href="#s12"><span>PASTA</span><i>from 175</i></a>
-  <a href="#s13"><span>SOUP</span><i>from 110</i></a>
-  <a href="#s14"><span>SANDWICHES</span><i>from 200</i></a>
-  <a href="#s15"><span>SALAD</span><i>from 130</i></a>
-  <a href="#s16"><span>BREAKFAST</span><i>from 220</i></a>
+  <a href="#s2"><span>BREAKFAST</span><i>from 220</i></a>
+  <a href="#s3"><span>APPETIZERS</span><i>from 100</i></a>
+  <a href="#s4"><span>MAIN DISHES</span><i>from 380</i></a>
+  <a href="#s5"><span>PIZZA</span><i>from 230</i></a>
+  <a href="#s6"><span>SANDWICHES</span><i>from 200</i></a>
+  <a href="#s7"><span>SALAD</span><i>from 130</i></a>
+  <a href="#s8"><span>MILKSHAKE</span><i>from 140</i></a>
+  <a href="#s9"><span>DESSERTS</span><i>from 120</i></a>
+  <a href="#s10"><span>ICE COFFEE</span><i>from 120</i></a>
+  <a href="#s11"><span>FRESH JUICE</span><i>from 90</i></a>
+  <a href="#s12"><span>ICE TEA</span><i>from 100</i></a>
+  <a href="#s13"><span>FRAPPE</span><i>from 145</i></a>
+  <a href="#s14"><span>SOFT DRINK</span><i>from 30</i></a>
+  <a href="#s15"><span>PASTA</span><i>from 175</i></a>
+  <a href="#s16"><span>SOUP</span><i>from 110</i></a>
 </nav>
 
 <main>
@@ -171,6 +172,137 @@ footer b{color:var(--ink)}
   </section>
 
   <section id="s2">
+    <h2><span>BREAKFAST</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">AMERICAN BREAKFAST</span><span class="p">275</span></div>
+      <div class="row"><span class="n">FALAHY BREAKFAST</span><span class="p">220</span></div>
+      <div class="row"><span class="n">EGYPTIAN BREAKFAST</span><span class="p">220</span></div>
+    </div>
+  </section>
+
+  <section id="s3">
+    <h2><span>APPETIZERS</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">CHICKEN STRIPS</span><span class="p">200</span></div>
+      <div class="row"><span class="n">ONION RINGS</span><span class="p">140</span></div>
+      <div class="row"><span class="n">MEAT KIBBEH</span><span class="p">150</span></div>
+      <div class="row"><span class="n">MINI SUJUK WITH DIBS ROMAAN</span><span class="p">220</span></div>
+      <div class="row"><span class="n">FRIED CALAMARI</span><span class="p">200</span></div>
+      <div class="row"><span class="n">CHICKEN WINGS (6 PICS)</span><span class="p">200</span></div>
+      <div class="row"><span class="n">MEAT SAMBOUSEK</span><span class="p">160</span></div>
+      <div class="row"><span class="n">CHEESE SAMBOUSEK</span><span class="p">150</span></div>
+      <div class="row"><span class="n">CHICKEN QUESADILLA</span><span class="p">250</span></div>
+      <div class="row"><span class="n">SUJUK QUESADILLA</span><span class="p">260</span></div>
+      <div class="row"><span class="n">MOZZARELLA STICKS</span><span class="p">160</span></div>
+      <div class="row"><span class="n">FRENCH FIRES</span><span class="p">100</span></div>
+      <div class="row"><span class="n">CHEESE FIRES</span><span class="p">160</span></div>
+      <div class="row"><span class="n">RUBY'S COMBO</span><span class="p">275</span></div>
+    </div>
+  </section>
+
+  <section id="s4">
+    <h2><span>MAIN DISHES</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">LEMON CHICKEN</span><span class="p">540</span></div>
+      <div class="row"><span class="n">CORDON BLEU</span><span class="p">575</span></div>
+      <div class="row"><span class="n">BEEF STROGANOFF</span><span class="p">640</span></div>
+      <div class="row"><span class="n">BEEF STEAK</span><span class="p">640</span></div>
+      <div class="row"><span class="n">GRILLED CHICKEN</span><span class="p">540</span></div>
+      <div class="row"><span class="n">PICCATA WITH MUSHROOM</span><span class="p">640</span></div>
+      <div class="row"><span class="n">CHICKEN PARMESAN</span><span class="p">540</span></div>
+      <div class="row"><span class="n">MUSAHAB</span><span class="p">380</span></div>
+      <div class="row"><span class="n">SHISH TAWOOK</span><span class="p">540</span></div>
+      <div class="row"><span class="n">CHICKEN MOZZARELLA</span><span class="p">540</span></div>
+      <div class="row"><span class="n">BEEF FAJITA</span><span class="p">640</span></div>
+      <div class="row"><span class="n">CHICKEN FAJITA</span><span class="p">600</span></div>
+      <div class="row"><span class="n">CHICKEN WITH SHRIMP</span><span class="p">600</span></div>
+      <div class="row"><span class="n">BEEF WITH SHRIMP</span><span class="p">660</span></div>
+      <div class="row"><span class="n">SEAFOOD FAJETA</span><span class="p">660</span></div>
+    </div>
+  </section>
+
+  <section id="s5">
+    <h2><span>PIZZA</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">MARGHERITA PIZZA</span><span class="p">230</span></div>
+      <div class="row"><span class="n">CHICKEN BBQ PIZZA</span><span class="p">300</span></div>
+      <div class="row"><span class="n">QUATTRO STAGIONI PIZZA</span><span class="p">310</span></div>
+      <div class="row"><span class="n">PEPPERONI PIZZA</span><span class="p">300</span></div>
+      <div class="row"><span class="n">CHICKEN RANCH PIZZA</span><span class="p">275</span></div>
+      <div class="row"><span class="n">SUPER SUPREME PIZZA</span><span class="p">330</span></div>
+      <div class="row"><span class="n">HOT DOG PIZZA</span><span class="p">265</span></div>
+      <div class="row"><span class="n">BEEF SAUSAGES PIZZA</span><span class="p">285</span></div>
+      <div class="row"><span class="n">TUNA PIZZA</span><span class="p">310</span></div>
+      <div class="row"><span class="n">VEGETABLES PIZZA</span><span class="p">250</span></div>
+      <div class="row"><span class="n">CRISPY PIZZA</span><span class="p">285</span></div>
+      <div class="row"><span class="n">SEAFOOD PIZZA</span><span class="p">330</span></div>
+    </div>
+  </section>
+
+  <section id="s6">
+    <h2><span>SANDWICHES</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">SHISH TAWOOK</span><span class="p">250</span></div>
+      <div class="row"><span class="n">CHICKEN FAJITA</span><span class="p">250</span></div>
+      <div class="row"><span class="n">CHICKEN CRISPY</span><span class="p">250</span></div>
+      <div class="row"><span class="n">BEEF FAJITA</span><span class="p">275</span></div>
+      <div class="row"><span class="n">KUFTA</span><span class="p">220</span></div>
+      <div class="row"><span class="n">GRILLED CHICKEN</span><span class="p">250</span></div>
+      <div class="row"><span class="n">SYRIAN CHICKEN</span><span class="p">275</span></div>
+      <div class="row"><span class="n">CHEESE BURGER</span><span class="p">275</span></div>
+      <div class="row"><span class="n">MUSHROOM BURGER</span><span class="p">275</span></div>
+      <div class="row"><span class="n">CLUB SANDWICH</span><span class="p">200</span></div>
+    </div>
+  </section>
+
+  <section id="s7">
+    <h2><span>SALAD</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">CHICKEN CAESAR SALAD</span><span class="p">240</span></div>
+      <div class="row"><span class="n">FATTOUSH SALAD</span><span class="p">130</span></div>
+      <div class="row"><span class="n">ROCCA SALAD</span><span class="p">185</span></div>
+      <div class="row"><span class="n">GREEK SALAD</span><span class="p">160</span></div>
+      <div class="row"><span class="n">TUNA SALAD</span><span class="p">195</span></div>
+    </div>
+  </section>
+
+  <section id="s8">
+    <h2><span>MILKSHAKE</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">MILKSHAKE VANILLA</span><span class="p">140</span></div>
+      <div class="row"><span class="n">MILKSHAKE LEMONADE</span><span class="p">140</span></div>
+      <div class="row"><span class="n">MILKSHAKE SNICKERS</span><span class="p">165</span></div>
+      <div class="row"><span class="n">MILKSHAKE KINDER</span><span class="p">165</span></div>
+      <div class="row"><span class="n">MILKSHAKE KIT-KAT</span><span class="p">165</span></div>
+      <div class="row"><span class="n">MILKSHAKE OREO</span><span class="p">165</span></div>
+      <div class="row"><span class="n">MILKSHAKE PISTACHIO</span><span class="p">140</span></div>
+      <div class="row"><span class="n">MILKSHAKE CHOCOLATE</span><span class="p">140</span></div>
+      <div class="row"><span class="n">MILKSHAKE MANGO</span><span class="p">140</span></div>
+      <div class="row"><span class="n">MILKSHAKE STRWBERRY</span><span class="p">140</span></div>
+      <div class="row"><span class="n">MILKSHAKE MIX CHOCOLATE</span><span class="p">175</span></div>
+    </div>
+  </section>
+
+  <section id="s9">
+    <h2><span>DESSERTS</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">UMM ALI</span><span class="p">165</span></div>
+      <div class="row"><span class="n">CHEESECAKE</span><span class="p">165</span></div>
+      <div class="row"><span class="n">FUDGY SKILLET COOKIE</span><span class="p">220</span></div>
+      <div class="row"><span class="n">MOLTEN CAKE</span><span class="p">230</span></div>
+      <div class="row"><span class="n">SWEET POTATO CASSEROLE</span><span class="p">120</span></div>
+      <div class="row"><span class="n">FRUIT SALAD</span><span class="p">165</span></div>
+      <div class="row"><span class="n">NUTELLA CASSEROLE</span><span class="p">185</span></div>
+      <div class="row"><span class="n">PISTACHIO CASSEROLE</span><span class="p">185</span></div>
+      <div class="row"><span class="n">TIRAMISU</span><span class="p">165</span></div>
+      <div class="row"><span class="n">CHOCOLATE FONDUE</span><span class="p">180</span></div>
+      <div class="row"><span class="n">BROWNIES</span><span class="p">155</span></div>
+      <div class="row"><span class="n">KUNAFA</span><span class="p">275</span></div>
+      <div class="row"><span class="n">RICE PUDDING</span><span class="p">145</span></div>
+    </div>
+  </section>
+
+  <section id="s10">
     <h2><span>ICE COFFEE</span></h2>
     <div class="list">
       <div class="row"><span class="n">ICE LATTE</span><span class="p">120</span></div>
@@ -183,7 +315,7 @@ footer b{color:var(--ink)}
     </div>
   </section>
 
-  <section id="s3">
+  <section id="s11">
     <h2><span>FRESH JUICE</span></h2>
     <div class="list">
       <div class="row"><span class="n">AVOCADO</span><span class="p">190</span></div>
@@ -205,7 +337,7 @@ footer b{color:var(--ink)}
     </div>
   </section>
 
-  <section id="s4">
+  <section id="s12">
     <h2><span>ICE TEA</span></h2>
     <div class="list">
       <div class="row"><span class="n">ICE TEA</span><span class="p">100</span></div>
@@ -215,7 +347,7 @@ footer b{color:var(--ink)}
     </div>
   </section>
 
-  <section id="s5">
+  <section id="s13">
     <h2><span>FRAPPE</span></h2>
     <div class="list">
       <div class="row"><span class="n">FRAPPECHNO</span><span class="p">145</span></div>
@@ -227,7 +359,7 @@ footer b{color:var(--ink)}
     </div>
   </section>
 
-  <section id="s6">
+  <section id="s14">
     <h2><span>SOFT DRINK</span></h2>
     <div class="list">
       <div class="row"><span class="n">SMALL WATER</span><span class="p">30</span></div>
@@ -240,102 +372,7 @@ footer b{color:var(--ink)}
     </div>
   </section>
 
-  <section id="s7">
-    <h2><span>MILKSHAKE</span></h2>
-    <div class="list">
-      <div class="row"><span class="n">MILKSHAKE VANILLA</span><span class="p">140</span></div>
-      <div class="row"><span class="n">MILKSHAKE LEMONADE</span><span class="p">140</span></div>
-      <div class="row"><span class="n">MILKSHAKE SNICKERS</span><span class="p">165</span></div>
-      <div class="row"><span class="n">MILKSHAKE KINDER</span><span class="p">165</span></div>
-      <div class="row"><span class="n">MILKSHAKE KIT-KAT</span><span class="p">165</span></div>
-      <div class="row"><span class="n">MILKSHAKE OREO</span><span class="p">165</span></div>
-      <div class="row"><span class="n">MILKSHAKE PISTACHIO</span><span class="p">140</span></div>
-      <div class="row"><span class="n">MILKSHAKE CHOCOLATE</span><span class="p">140</span></div>
-      <div class="row"><span class="n">MILKSHAKE MANGO</span><span class="p">140</span></div>
-      <div class="row"><span class="n">MILKSHAKE STRWRBERRY</span><span class="p">140</span></div>
-      <div class="row"><span class="n">MILKSHAKE MIX CHOCOLATE</span><span class="p">175</span></div>
-    </div>
-  </section>
-
-  <section id="s8">
-    <h2><span>DESSERTS</span></h2>
-    <div class="list">
-      <div class="row"><span class="n">UMM ALI</span><span class="p">165</span></div>
-      <div class="row"><span class="n">CHEESECAKE</span><span class="p">165</span></div>
-      <div class="row"><span class="n">FUDGY SKILLET COOKIE</span><span class="p">220</span></div>
-      <div class="row"><span class="n">MOLTEN CAKE</span><span class="p">230</span></div>
-      <div class="row"><span class="n">SWEET POTATO CASSEROLE</span><span class="p">120</span></div>
-      <div class="row"><span class="n">FRUIT SALAD</span><span class="p">165</span></div>
-      <div class="row"><span class="n">NUTELLA CASSEROLE</span><span class="p">185</span></div>
-      <div class="row"><span class="n">PISTACHIO CASSEROLE</span><span class="p">185</span></div>
-      <div class="row"><span class="n">TIRAMISU</span><span class="p">165</span></div>
-      <div class="row"><span class="n">CHOCOLATE FONDUE</span><span class="p">180</span></div>
-      <div class="row"><span class="n">BROWNIES</span><span class="p">155</span></div>
-      <div class="row"><span class="n">KUNAFA</span><span class="p">275</span></div>
-      <div class="row"><span class="n">RICE PUDDING</span><span class="p">145</span></div>
-    </div>
-  </section>
-
-  <section id="s9">
-    <h2><span>APPETIZERS</span></h2>
-    <div class="list">
-      <div class="row"><span class="n">CHICKEN STRIPS</span><span class="p">200</span></div>
-      <div class="row"><span class="n">ONION RINGS</span><span class="p">140</span></div>
-      <div class="row"><span class="n">MEAT KIBBEH</span><span class="p">150</span></div>
-      <div class="row"><span class="n">MINI SUJUK WITH DIBS ROMAAN</span><span class="p">220</span></div>
-      <div class="row"><span class="n">FRIED CALAMARI</span><span class="p">200</span></div>
-      <div class="row"><span class="n">CHICKEN WINGS (6 PICS)</span><span class="p">200</span></div>
-      <div class="row"><span class="n">MEAT SAMBOUSEK</span><span class="p">160</span></div>
-      <div class="row"><span class="n">CHEESE SAMBOUSEK</span><span class="p">150</span></div>
-      <div class="row"><span class="n">CHICKEN QUESADILLA</span><span class="p">250</span></div>
-      <div class="row"><span class="n">SUJUK QUESADILLA</span><span class="p">260</span></div>
-      <div class="row"><span class="n">MOZZARELLA STICKS</span><span class="p">160</span></div>
-      <div class="row"><span class="n">FRENCH FIRES</span><span class="p">100</span></div>
-      <div class="row"><span class="n">CHEESE FIRES</span><span class="p">160</span></div>
-      <div class="row"><span class="n">RUBY'S COMBO</span><span class="p">275</span></div>
-    </div>
-  </section>
-
-  <section id="s10">
-    <h2><span>MAIN DISHES</span></h2>
-    <div class="list">
-      <div class="row"><span class="n">LEMON CHICKEN</span><span class="p">540</span></div>
-      <div class="row"><span class="n">CORDON BLEU</span><span class="p">575</span></div>
-      <div class="row"><span class="n">BEEF STROGANOFF</span><span class="p">640</span></div>
-      <div class="row"><span class="n">BEEF STEAK</span><span class="p">640</span></div>
-      <div class="row"><span class="n">GRILLED CHICKEN</span><span class="p">540</span></div>
-      <div class="row"><span class="n">PICCATA WITH MUSHROOM</span><span class="p">640</span></div>
-      <div class="row"><span class="n">CHICKEN PARMESAN</span><span class="p">540</span></div>
-      <div class="row"><span class="n">MUSAHAB</span><span class="p">380</span></div>
-      <div class="row"><span class="n">SHISH TAWOOK</span><span class="p">540</span></div>
-      <div class="row"><span class="n">CHICKEN MOZZARELLA</span><span class="p">540</span></div>
-      <div class="row"><span class="n">BEEF FAJITA</span><span class="p">640</span></div>
-      <div class="row"><span class="n">CHICKEN FAJITA</span><span class="p">600</span></div>
-      <div class="row"><span class="n">CHICKEN WITH SHRIMP</span><span class="p">600</span></div>
-      <div class="row"><span class="n">BEEF WITH SHRIMP</span><span class="p">660</span></div>
-      <div class="row"><span class="n">SEAFOOD FAJETA</span><span class="p">660</span></div>
-    </div>
-  </section>
-
-  <section id="s11">
-    <h2><span>PIZZA</span></h2>
-    <div class="list">
-      <div class="row"><span class="n">MARGHERITA PIZZA</span><span class="p">230</span></div>
-      <div class="row"><span class="n">CHICKEN BBQ PIZZA</span><span class="p">300</span></div>
-      <div class="row"><span class="n">QUATTRO STAGIONI PIZZA</span><span class="p">310</span></div>
-      <div class="row"><span class="n">PEPPERONI PIZZA</span><span class="p">300</span></div>
-      <div class="row"><span class="n">CHICKEN RANCH PIZZA</span><span class="p">275</span></div>
-      <div class="row"><span class="n">SUPER SUPREME PIZZA</span><span class="p">330</span></div>
-      <div class="row"><span class="n">HOT DOG PIZZA</span><span class="p">265</span></div>
-      <div class="row"><span class="n">BEEF SAUSAGES PIZZA</span><span class="p">285</span></div>
-      <div class="row"><span class="n">TUNA PIZZA</span><span class="p">310</span></div>
-      <div class="row"><span class="n">VEGETABLES PIZZA</span><span class="p">250</span></div>
-      <div class="row"><span class="n">CRISPY PIZZA</span><span class="p">285</span></div>
-      <div class="row"><span class="n">SEAFOOD PIZZA</span><span class="p">330</span></div>
-    </div>
-  </section>
-
-  <section id="s12">
+  <section id="s15">
     <h2><span>PASTA</span></h2>
     <div class="list">
       <div class="row"><span class="n">ALFREDO</span><span class="p">275</span></div>
@@ -348,7 +385,7 @@ footer b{color:var(--ink)}
     </div>
   </section>
 
-  <section id="s13">
+  <section id="s16">
     <h2><span>SOUP</span></h2>
     <div class="list">
       <div class="row"><span class="n">CHICKEN CREAMY SOUP</span><span class="p">125</span></div>
@@ -361,47 +398,11 @@ footer b{color:var(--ink)}
     </div>
   </section>
 
-  <section id="s14">
-    <h2><span>SANDWICHES</span></h2>
-    <div class="list">
-      <div class="row"><span class="n">SHISH TAWOOK</span><span class="p">250</span></div>
-      <div class="row"><span class="n">CHICKEN FAJITA</span><span class="p">250</span></div>
-      <div class="row"><span class="n">CHICKEN CRISPY</span><span class="p">250</span></div>
-      <div class="row"><span class="n">BEEF FAJITA</span><span class="p">275</span></div>
-      <div class="row"><span class="n">KUFTA</span><span class="p">220</span></div>
-      <div class="row"><span class="n">GRILLED CHICKEN</span><span class="p">250</span></div>
-      <div class="row"><span class="n">SYRIAN CHICKEN</span><span class="p">275</span></div>
-      <div class="row"><span class="n">CHEESE BURGER</span><span class="p">275</span></div>
-      <div class="row"><span class="n">MUSHROOM BURGER</span><span class="p">275</span></div>
-      <div class="row"><span class="n">CLUB SANDWICH</span><span class="p">200</span></div>
-    </div>
-  </section>
-
-  <section id="s15">
-    <h2><span>SALAD</span></h2>
-    <div class="list">
-      <div class="row"><span class="n">CHICKEN CAESAR SALAD</span><span class="p">240</span></div>
-      <div class="row"><span class="n">FATTOUSH SALAD</span><span class="p">130</span></div>
-      <div class="row"><span class="n">ROCCA SALAD</span><span class="p">185</span></div>
-      <div class="row"><span class="n">GREEK SALAD</span><span class="p">160</span></div>
-      <div class="row"><span class="n">TUNA SALAD</span><span class="p">195</span></div>
-    </div>
-  </section>
-
-  <section id="s16">
-    <h2><span>BREAKFAST</span></h2>
-    <div class="list">
-      <div class="row"><span class="n">AMERICAN BREAKFAST</span><span class="p">275</span></div>
-      <div class="row"><span class="n">FALAHY BREAKFAST</span><span class="p">220</span></div>
-      <div class="row"><span class="n">EGYPTIAN BREAKFAST</span><span class="p">220</span></div>
-    </div>
-  </section>
-
   <footer>
     <b>Ruby's</b><br>
-    Trivium Mall, North 90th St, Fifth Settlement, Cairo<br>
-    <a href="tel:+20123391871" style="color:inherit;text-decoration:none">01233391871</a> · rubys.cafe
-    <div class="note">Items and prices copied from the menu published on rubys.cafe on 28 December 2026, including its own spellings. This is a copy of your menu, not your official menu.</div>
+    Trivium Mall, North 90th St, Fifth Settlement, Cairo<br><a class="tel" href="tel:+201233391871" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;font-weight:700;display:inline-block;padding:4px 2px">01233391871</a>
+    <span class="seera">rubys.cafe</span>
+    
   </footer>
 </main>
 
@@ -416,9 +417,13 @@ footer b{color:var(--ink)}
 (function(){
   var tabs=[].slice.call(document.querySelectorAll('.tabs a'));
   var secs=tabs.map(function(a){return document.querySelector(a.getAttribute('href'))});
-  /* an index has no sticky bar to measure, but the last section still needs room to reach the top:
-     without it the final link lands mid-screen and looks broken. One screen of tail does it. */
-  if(!secs.length){root0=document.documentElement;root0.style.setProperty('--tail','70vh');return}
+  /* an index has no sticky bar to measure and nothing that has to reach the top: the page needs
+     breathing room under the footer, not a screen of it. 70vh left 633px of white on a 390x844
+     phone, the last thing the reader saw after the last price.
+     A last section has nothing under it, so it can never reach the top of the screen, and buying
+     that room with white only moves the same fault (426px on room art, 195px on beit ward). The
+     footer is the last thing on the page; the links that cannot reach the top stay where they are. */
+  if(!secs.length){document.documentElement.style.setProperty('--tail','42px');return}
   var bar=document.querySelector('.tabs'), root=document.documentElement, root0=null, cur=-1, tick=0;
   function edge(){return Math.max(0,Math.min(bar.getBoundingClientRect().bottom,window.innerHeight))}
   function paint(){tabs.forEach(function(a,i){var on=i===cur;a.classList.toggle('on',on);

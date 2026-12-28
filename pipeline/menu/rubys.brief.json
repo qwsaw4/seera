@@ -1,0 +1,952 @@
+{
+ "schema": "seera.menu/1",
+ "_source": "rubys.cafe, the ten menu plates published there, read 29 Dec 2026. Every line matched against the plate it came from.",
+ "_mess": [
+  "the transcription arrived as a file; each of its 177 lines was checked against the plate and the plate wins",
+  "three differences from the file: the plate heading is ICE TEA not ICED DRINKS; the milkshakes print MILKSHAKE in front of every name; and the plate spells CHOCOLATE FONDUE, so the file had that one wrong, not the shop",
+  "their own misspellings are kept exactly: SPANICH LATTE, STRWBERRY, FRENCH FIRES, CHEESE FIRES, DUBEL CHOCOLATE FRAPPE, MOANGO PICHON FRUITS, LEBANESE SAHALB, MUSAHAB, SEAFOOD FAJETA",
+  "no plate carries a price we could not read, so every item is priced"
+ ],
+ "brand": {
+  "name_ar": "Ruby's",
+  "tag_ar": "Trivium Mall · North 90th, Fifth Settlement",
+  "name_lat": "Ruby's",
+  "est": "",
+  "slug": "rubys",
+  "logo_svg": null,
+  "accent": "#2f3a2e",
+  "rule": "#D19D88",
+  "logo": "logo.png",
+  "logo_w": 96,
+  "logo_h": 96,
+  "wordmark_sub": ""
+ },
+ "lang": "en",
+ "dir": "ltr",
+ "look": "ra",
+ "currency": "EGP",
+ "notes": [],
+ "footer": {
+  "address": "Trivium Mall, North 90th St, Fifth Settlement, Cairo",
+  "phone": "01233391871",
+  "tag": false,
+  "fine": "rubys.cafe"
+ },
+ "qr": {},
+ "noindex": true,
+ "currency_note": "Prices in EGP",
+ "tabs": false,
+ "css": ".lg{width:96px}\n.top{padding:9px 14px 8px;gap:10px}\n.hd p{font-size:10px}\n.curline{font-size:11px;padding:5px 14px 0}\n.idx{gap:0 6px;padding:4px 6px 3px}\n.idx a{font-size:11px;padding:4px 0;min-height:31px;gap:4px}\n.idx a i{font-size:9px}\n@media (max-width:380px){.idx a{font-size:10.5px}.idx a span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}}\n.row .p{font-size:19px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:0}\nfooter .tel{font-size:13.5px}\n",
+ "sections": [
+  {
+   "ar": "HOT DRINKS",
+   "items": [
+    {
+     "n": "RED TEA",
+     "p": "50",
+     "d": ""
+    },
+    {
+     "n": "GREEN TEA",
+     "p": "50",
+     "d": ""
+    },
+    {
+     "n": "HOT CHOCOLATE",
+     "p": "110",
+     "d": ""
+    },
+    {
+     "n": "MOROCCO TEA POT",
+     "p": "110",
+     "d": ""
+    },
+    {
+     "n": "TURKISH TEAPOT",
+     "p": "120",
+     "d": ""
+    },
+    {
+     "n": "LEBANESE SAHALB",
+     "p": "140",
+     "d": ""
+    },
+    {
+     "n": "TIRAMISU HOT CHOCOLATE",
+     "p": "140",
+     "d": ""
+    },
+    {
+     "n": "TURKISH COFFEE",
+     "p": "60",
+     "d": ""
+    },
+    {
+     "n": "TURKISH COFFEE DOUBLE",
+     "p": "70",
+     "d": ""
+    },
+    {
+     "n": "FRENCH COFFEE",
+     "p": "90",
+     "d": ""
+    },
+    {
+     "n": "ESPRESSO",
+     "p": "70",
+     "d": ""
+    },
+    {
+     "n": "ESPRESSO DOUBLE",
+     "p": "100",
+     "d": ""
+    },
+    {
+     "n": "MACCHIATO",
+     "p": "70",
+     "d": ""
+    },
+    {
+     "n": "MACCHIATO DOUBLE",
+     "p": "110",
+     "d": ""
+    },
+    {
+     "n": "CAPPUCCINO",
+     "p": "100",
+     "d": ""
+    },
+    {
+     "n": "LATTE",
+     "p": "100",
+     "d": ""
+    },
+    {
+     "n": "LATTE DOUBLE",
+     "p": "110",
+     "d": ""
+    },
+    {
+     "n": "SPANICH LATTE",
+     "p": "150",
+     "d": ""
+    },
+    {
+     "n": "MOCHA LATTE",
+     "p": "150",
+     "d": ""
+    },
+    {
+     "n": "NESCAFE",
+     "p": "95",
+     "d": ""
+    },
+    {
+     "n": "CORTADO",
+     "p": "120",
+     "d": ""
+    },
+    {
+     "n": "WHITE CHOCOLATE",
+     "p": "120",
+     "d": ""
+    },
+    {
+     "n": "FLAT WHITE",
+     "p": "110",
+     "d": ""
+    },
+    {
+     "n": "AMERICAN COFFEE",
+     "p": "110",
+     "d": ""
+    },
+    {
+     "n": "THAI LATTE",
+     "p": "110",
+     "d": ""
+    },
+    {
+     "n": "HERBAL DRINK",
+     "p": "70",
+     "d": ""
+    },
+    {
+     "n": "HOT CIDER",
+     "p": "110",
+     "d": ""
+    },
+    {
+     "n": "MIX HERBS",
+     "p": "110",
+     "d": ""
+    },
+    {
+     "n": "HOMMS ELSHAM",
+     "p": "90",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "ar": "BREAKFAST",
+   "items": [
+    {
+     "n": "AMERICAN BREAKFAST",
+     "p": "275",
+     "d": ""
+    },
+    {
+     "n": "FALAHY BREAKFAST",
+     "p": "220",
+     "d": ""
+    },
+    {
+     "n": "EGYPTIAN BREAKFAST",
+     "p": "220",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "ar": "APPETIZERS",
+   "items": [
+    {
+     "n": "CHICKEN STRIPS",
+     "p": "200",
+     "d": ""
+    },
+    {
+     "n": "ONION RINGS",
+     "p": "140",
+     "d": ""
+    },
+    {
+     "n": "MEAT KIBBEH",
+     "p": "150",
+     "d": ""
+    },
+    {
+     "n": "MINI SUJUK WITH DIBS ROMAAN",
+     "p": "220",
+     "d": ""
+    },
+    {
+     "n": "FRIED CALAMARI",
+     "p": "200",
+     "d": ""
+    },
+    {
+     "n": "CHICKEN WINGS (6 PICS)",
+     "p": "200",
+     "d": ""
+    },
+    {
+     "n": "MEAT SAMBOUSEK",
+     "p": "160",
+     "d": ""
+    },
+    {
+     "n": "CHEESE SAMBOUSEK",
+     "p": "150",
+     "d": ""
+    },
+    {
+     "n": "CHICKEN QUESADILLA",
+     "p": "250",
+     "d": ""
+    },
+    {
+     "n": "SUJUK QUESADILLA",
+     "p": "260",
+     "d": ""
+    },
+    {
+     "n": "MOZZARELLA STICKS",
+     "p": "160",
+     "d": ""
+    },
+    {
+     "n": "FRENCH FIRES",
+     "p": "100",
+     "d": ""
+    },
+    {
+     "n": "CHEESE FIRES",
+     "p": "160",
+     "d": ""
+    },
+    {
+     "n": "RUBY'S COMBO",
+     "p": "275",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "ar": "MAIN DISHES",
+   "items": [
+    {
+     "n": "LEMON CHICKEN",
+     "p": "540",
+     "d": ""
+    },
+    {
+     "n": "CORDON BLEU",
+     "p": "575",
+     "d": ""
+    },
+    {
+     "n": "BEEF STROGANOFF",
+     "p": "640",
+     "d": ""
+    },
+    {
+     "n": "BEEF STEAK",
+     "p": "640",
+     "d": ""
+    },
+    {
+     "n": "GRILLED CHICKEN",
+     "p": "540",
+     "d": ""
+    },
+    {
+     "n": "PICCATA WITH MUSHROOM",
+     "p": "640",
+     "d": ""
+    },
+    {
+     "n": "CHICKEN PARMESAN",
+     "p": "540",
+     "d": ""
+    },
+    {
+     "n": "MUSAHAB",
+     "p": "380",
+     "d": ""
+    },
+    {
+     "n": "SHISH TAWOOK",
+     "p": "540",
+     "d": ""
+    },
+    {
+     "n": "CHICKEN MOZZARELLA",
+     "p": "540",
+     "d": ""
+    },
+    {
+     "n": "BEEF FAJITA",
+     "p": "640",
+     "d": ""
+    },
+    {
+     "n": "CHICKEN FAJITA",
+     "p": "600",
+     "d": ""
+    },
+    {
+     "n": "CHICKEN WITH SHRIMP",
+     "p": "600",
+     "d": ""
+    },
+    {
+     "n": "BEEF WITH SHRIMP",
+     "p": "660",
+     "d": ""
+    },
+    {
+     "n": "SEAFOOD FAJETA",
+     "p": "660",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "ar": "PIZZA",
+   "items": [
+    {
+     "n": "MARGHERITA PIZZA",
+     "p": "230",
+     "d": ""
+    },
+    {
+     "n": "CHICKEN BBQ PIZZA",
+     "p": "300",
+     "d": ""
+    },
+    {
+     "n": "QUATTRO STAGIONI PIZZA",
+     "p": "310",
+     "d": ""
+    },
+    {
+     "n": "PEPPERONI PIZZA",
+     "p": "300",
+     "d": ""
+    },
+    {
+     "n": "CHICKEN RANCH PIZZA",
+     "p": "275",
+     "d": ""
+    },
+    {
+     "n": "SUPER SUPREME PIZZA",
+     "p": "330",
+     "d": ""
+    },
+    {
+     "n": "HOT DOG PIZZA",
+     "p": "265",
+     "d": ""
+    },
+    {
+     "n": "BEEF SAUSAGES PIZZA",
+     "p": "285",
+     "d": ""
+    },
+    {
+     "n": "TUNA PIZZA",
+     "p": "310",
+     "d": ""
+    },
+    {
+     "n": "VEGETABLES PIZZA",
+     "p": "250",
+     "d": ""
+    },
+    {
+     "n": "CRISPY PIZZA",
+     "p": "285",
+     "d": ""
+    },
+    {
+     "n": "SEAFOOD PIZZA",
+     "p": "330",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "ar": "SANDWICHES",
+   "items": [
+    {
+     "n": "SHISH TAWOOK",
+     "p": "250",
+     "d": ""
+    },
+    {
+     "n": "CHICKEN FAJITA",
+     "p": "250",
+     "d": ""
+    },
+    {
+     "n": "CHICKEN CRISPY",
+     "p": "250",
+     "d": ""
+    },
+    {
+     "n": "BEEF FAJITA",
+     "p": "275",
+     "d": ""
+    },
+    {
+     "n": "KUFTA",
+     "p": "220",
+     "d": ""
+    },
+    {
+     "n": "GRILLED CHICKEN",
+     "p": "250",
+     "d": ""
+    },
+    {
+     "n": "SYRIAN CHICKEN",
+     "p": "275",
+     "d": ""
+    },
+    {
+     "n": "CHEESE BURGER",
+     "p": "275",
+     "d": ""
+    },
+    {
+     "n": "MUSHROOM BURGER",
+     "p": "275",
+     "d": ""
+    },
+    {
+     "n": "CLUB SANDWICH",
+     "p": "200",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "ar": "SALAD",
+   "items": [
+    {
+     "n": "CHICKEN CAESAR SALAD",
+     "p": "240",
+     "d": ""
+    },
+    {
+     "n": "FATTOUSH SALAD",
+     "p": "130",
+     "d": ""
+    },
+    {
+     "n": "ROCCA SALAD",
+     "p": "185",
+     "d": ""
+    },
+    {
+     "n": "GREEK SALAD",
+     "p": "160",
+     "d": ""
+    },
+    {
+     "n": "TUNA SALAD",
+     "p": "195",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "ar": "MILKSHAKE",
+   "items": [
+    {
+     "n": "MILKSHAKE VANILLA",
+     "p": "140",
+     "d": ""
+    },
+    {
+     "n": "MILKSHAKE LEMONADE",
+     "p": "140",
+     "d": ""
+    },
+    {
+     "n": "MILKSHAKE SNICKERS",
+     "p": "165",
+     "d": ""
+    },
+    {
+     "n": "MILKSHAKE KINDER",
+     "p": "165",
+     "d": ""
+    },
+    {
+     "n": "MILKSHAKE KIT-KAT",
+     "p": "165",
+     "d": ""
+    },
+    {
+     "n": "MILKSHAKE OREO",
+     "p": "165",
+     "d": ""
+    },
+    {
+     "n": "MILKSHAKE PISTACHIO",
+     "p": "140",
+     "d": ""
+    },
+    {
+     "n": "MILKSHAKE CHOCOLATE",
+     "p": "140",
+     "d": ""
+    },
+    {
+     "n": "MILKSHAKE MANGO",
+     "p": "140",
+     "d": ""
+    },
+    {
+     "n": "MILKSHAKE STRWBERRY",
+     "p": "140",
+     "d": ""
+    },
+    {
+     "n": "MILKSHAKE MIX CHOCOLATE",
+     "p": "175",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "ar": "DESSERTS",
+   "items": [
+    {
+     "n": "UMM ALI",
+     "p": "165",
+     "d": ""
+    },
+    {
+     "n": "CHEESECAKE",
+     "p": "165",
+     "d": ""
+    },
+    {
+     "n": "FUDGY SKILLET COOKIE",
+     "p": "220",
+     "d": ""
+    },
+    {
+     "n": "MOLTEN CAKE",
+     "p": "230",
+     "d": ""
+    },
+    {
+     "n": "SWEET POTATO CASSEROLE",
+     "p": "120",
+     "d": ""
+    },
+    {
+     "n": "FRUIT SALAD",
+     "p": "165",
+     "d": ""
+    },
+    {
+     "n": "NUTELLA CASSEROLE",
+     "p": "185",
+     "d": ""
+    },
+    {
+     "n": "PISTACHIO CASSEROLE",
+     "p": "185",
+     "d": ""
+    },
+    {
+     "n": "TIRAMISU",
+     "p": "165",
+     "d": ""
+    },
+    {
+     "n": "CHOCOLATE FONDUE",
+     "p": "180",
+     "d": ""
+    },
+    {
+     "n": "BROWNIES",
+     "p": "155",
+     "d": ""
+    },
+    {
+     "n": "KUNAFA",
+     "p": "275",
+     "d": ""
+    },
+    {
+     "n": "RICE PUDDING",
+     "p": "145",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "ar": "ICE COFFEE",
+   "items": [
+    {
+     "n": "ICE LATTE",
+     "p": "120",
+     "d": ""
+    },
+    {
+     "n": "ICE LATTE WITH CARAMEL",
+     "p": "120",
+     "d": ""
+    },
+    {
+     "n": "MATCHA",
+     "p": "130",
+     "d": ""
+    },
+    {
+     "n": "ICE LATTE WITH CHOCOLATE",
+     "p": "120",
+     "d": ""
+    },
+    {
+     "n": "ICE LATTE WITH WHITE CHOCOLATE",
+     "p": "120",
+     "d": ""
+    },
+    {
+     "n": "ICE SPANICH LATTE",
+     "p": "150",
+     "d": ""
+    },
+    {
+     "n": "ICE MOCHA LATTE",
+     "p": "150",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "ar": "FRESH JUICE",
+   "items": [
+    {
+     "n": "AVOCADO",
+     "p": "190",
+     "d": ""
+    },
+    {
+     "n": "GUAVA",
+     "p": "120",
+     "d": ""
+    },
+    {
+     "n": "LEMON & MINT",
+     "p": "90",
+     "d": ""
+    },
+    {
+     "n": "MANGO",
+     "p": "120",
+     "d": ""
+    },
+    {
+     "n": "ORANGE",
+     "p": "120",
+     "d": ""
+    },
+    {
+     "n": "DATE",
+     "p": "130",
+     "d": ""
+    },
+    {
+     "n": "WATERMELON",
+     "p": "120",
+     "d": ""
+    },
+    {
+     "n": "STRAWBERRY",
+     "p": "120",
+     "d": ""
+    },
+    {
+     "n": "BANANA & MILK",
+     "p": "130",
+     "d": ""
+    },
+    {
+     "n": "KIWI",
+     "p": "130",
+     "d": ""
+    },
+    {
+     "n": "PEACH",
+     "p": "130",
+     "d": ""
+    },
+    {
+     "n": "PINEAPPLE",
+     "p": "130",
+     "d": ""
+    },
+    {
+     "n": "MOANGO PICHON FRUITS",
+     "p": "140",
+     "d": ""
+    },
+    {
+     "n": "POMEGRANATE",
+     "p": "130",
+     "d": ""
+    },
+    {
+     "n": "FRUITS YOGURT",
+     "p": "140",
+     "d": ""
+    },
+    {
+     "n": "HONEY YOGURT",
+     "p": "120",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "ar": "ICE TEA",
+   "items": [
+    {
+     "n": "ICE TEA",
+     "p": "100",
+     "d": ""
+    },
+    {
+     "n": "ICE TEA PASSION FRUIT",
+     "p": "110",
+     "d": ""
+    },
+    {
+     "n": "ASIAN ICED TEA",
+     "p": "120",
+     "d": ""
+    },
+    {
+     "n": "ASIAN COCO MANGO ICED TEA",
+     "p": "145",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "ar": "FRAPPE",
+   "items": [
+    {
+     "n": "FRAPPECHNO",
+     "p": "145",
+     "d": ""
+    },
+    {
+     "n": "CARMEL POP CORN FRAPPE",
+     "p": "150",
+     "d": ""
+    },
+    {
+     "n": "CARMEL FRAPPE",
+     "p": "150",
+     "d": ""
+    },
+    {
+     "n": "TIRAMISU FRAPPE",
+     "p": "200",
+     "d": ""
+    },
+    {
+     "n": "COCONUT FRAPPE",
+     "p": "155",
+     "d": ""
+    },
+    {
+     "n": "DUBEL CHOCOLATE FRAPPE",
+     "p": "155",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "ar": "SOFT DRINK",
+   "items": [
+    {
+     "n": "SMALL WATER",
+     "p": "30",
+     "d": ""
+    },
+    {
+     "n": "RED BULL",
+     "p": "130",
+     "d": ""
+    },
+    {
+     "n": "FAIRUZ",
+     "p": "80",
+     "d": ""
+    },
+    {
+     "n": "SOFT DRINK",
+     "p": "65",
+     "d": ""
+    },
+    {
+     "n": "BIRELL",
+     "p": "80",
+     "d": ""
+    },
+    {
+     "n": "SCHWEPPES",
+     "p": "80",
+     "d": ""
+    },
+    {
+     "n": "SPARKLING WATER",
+     "p": "115",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "ar": "PASTA",
+   "items": [
+    {
+     "n": "ALFREDO",
+     "p": "275",
+     "d": ""
+    },
+    {
+     "n": "ARABIATA",
+     "p": "175",
+     "d": ""
+    },
+    {
+     "n": "SPAGHETTI BOLOGNESE",
+     "p": "310",
+     "d": ""
+    },
+    {
+     "n": "NEGRESCO",
+     "p": "300",
+     "d": ""
+    },
+    {
+     "n": "CRISPY PASTA",
+     "p": "340",
+     "d": ""
+    },
+    {
+     "n": "BEEF PASTA",
+     "p": "330",
+     "d": ""
+    },
+    {
+     "n": "SEAFOOD CREAMY PASTA",
+     "p": "350",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "ar": "SOUP",
+   "items": [
+    {
+     "n": "CHICKEN CREAMY SOUP",
+     "p": "125",
+     "d": ""
+    },
+    {
+     "n": "CHICKEN & MUSHROOM SOUP",
+     "p": "140",
+     "d": ""
+    },
+    {
+     "n": "TOMATO CREAM SOUP",
+     "p": "110",
+     "d": ""
+    },
+    {
+     "n": "MUSHROOM SOUP",
+     "p": "120",
+     "d": ""
+    },
+    {
+     "n": "SEAFOOD SOUP",
+     "p": "165",
+     "d": ""
+    },
+    {
+     "n": "VEGETABLE SOUP",
+     "p": "110",
+     "d": ""
+    },
+    {
+     "n": "CARAMELIZED ONION SOUP",
+     "p": "110",
+     "d": ""
+    }
+   ]
+  }
+ ]
+}
