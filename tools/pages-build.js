@@ -6,7 +6,7 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const OUT = path.join(ROOT, '_site');
 const BASE = '/seera';
-const PARTS = 'index.html portfolio designs menu gym clinic store gym-en clinic-en store-en gym-sell demos sites assets img previews gig-img film business buy'.split(' ');
+const PARTS = 'index.html portfolio designs menu demo gym clinic store gym-en clinic-en store-en gym-sell demos sites assets img previews gig-img film business buy'.split(' ');
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 for (const part of PARTS) {
