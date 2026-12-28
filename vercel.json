@@ -1,6 +1,6 @@
 {
   "redirects": [
     { "source": "/menu/mazaj", "destination": "https://qwsaw4.github.io/seera/menu/mazaj/", "statusCode": 301 },
-    { "source": "/menu/mazaj/(.*)", "destination": "https://qwsaw4.github.io/seera/menu/mazaj/", "statusCode": 301 }
+    { "source": "/menu/mazaj/", "destination": "https://qwsaw4.github.io/seera/menu/mazaj/", "statusCode": 301 }
   ]
 }

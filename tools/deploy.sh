@@ -56,9 +56,9 @@ done
 echo "== stamp check"
 bad=0
 for p in "${PATHS[@]}"; do
-  toks=$(curl -s "$BASE$p" | grep -o '?v=[0-9a-f]*' | sort -u | tr '\n' ' ')
+  toks=$(curl -s "$BASE$p" | grep -o '?v=[0-9a-f]*' | sort -u | tr '\n' ' ' || true)
   case "$toks" in *"$STAMP"*) ;; *) echo "  $p serves $toks, not $STAMP"; bad=1;; esac
-  n=$(curl -s "$BASE$p" | grep -o '?v=[0-9a-f]*' | sort -u | wc -l)
+  n=$(curl -s "$BASE$p" | grep -o '?v=[0-9a-f]*' | sort -u | wc -l || true)
   [ "$n" -le 1 ] || { echo "  $p has $n different tokens: $toks"; bad=1; }
 done
 [ "$bad" -eq 0 ] && echo "STAMP OK $STAMP on every path" || { echo "STAMP MISMATCH - a page carries more than one token"; exit 1; }
