@@ -127,18 +127,23 @@ def normalise(b):
             n = (it.get('n') or '').strip()
             if not n:
                 notes.append('%s: item with no name dropped' % ar); continue
+            pt = (it.get('pt') or '').strip()
             raw = it.get('p')
             plist = [num(x) for x in raw] if isinstance(raw, list) else None
             p = None if plist is not None else num(raw)
             if plist is not None and any(x is None for x in plist):
                 notes.append('%s: %s has a price list with a gap, dropped' % (ar, n)); continue
-            if plist is None and p is None:
+            if plist is None and p is None and not pt:
                 notes.append('%s: %s has no readable price, dropped' % (ar, n)); continue
             key = (n, tuple(plist) if plist is not None else p)
             if key in seen:
                 notes.append('%s: %s repeated with the same price, second one dropped' % (ar, n)); continue
             seen.add(key)
-            rows.append({'n': clean(n), 'd': clean(it.get('d') or ''), 'p': p, 'plist': plist})
+            if pt:
+                if plist is not None or p is not None: pass
+                rows.append({'n': clean(n), 'd': clean(it.get('d') or ''), 'p': None, 'plist': None, 'pt': clean(pt)})
+                prices.append(pt); continue
+            rows.append({'n': clean(n), 'd': clean(it.get('d') or ''), 'p': p, 'plist': plist, 'pt': None})
             prices.append(plist if plist is not None else p)
         if not rows:
             notes.append('%s: every item dropped, section dropped' % ar); continue
@@ -230,6 +235,9 @@ def render(b, secs):
             d = '<span class="d">%s</span>' % esc(dd) if dd else ''
             if s['tiered']:
                 o.append('      <div class="row tier"><span class="n">%s%s</span></div>\n' % (esc(r['n']), d))
+            elif r.get('pt'):
+                o.append('      <div class="row"><span class="n">%s%s</span><span class="p">%s</span></div>\n'
+                         % (esc(r['n']), d, esc(r['pt'])))
             elif r['plist'] is not None:
                 o.append('      <div class="row"><span class="n">%s%s</span><span class="p">%s</span></div>\n'
                          % (esc(r['n']), d, ' / '.join(money(x) for x in r['plist'])))
@@ -320,7 +328,8 @@ def check(brief_path, page_path):
     secs, notes = normalise(b)
     want = [{'ar': s['ar'], 'items': [r['n'] for r in s['rows']],
              'prices': ([] if s['tiered'] else
-                        [' / '.join(money(x) for x in r['plist']) if r['plist'] is not None else money(r['p'])
+                        [r['pt'] if r.get('pt') else
+                         (' / '.join(money(x) for x in r['plist']) if r['plist'] is not None else money(r['p']))
                          for r in s['rows']])} for s in secs]
     got = read_page(page_path)
     ok = True
