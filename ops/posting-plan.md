@@ -49,7 +49,7 @@ The rate is not a target, it is a consequence of how many cards exist. So:
 - Card templates for the identity and print families are the day's real work, on the design side.
 
 ## Tue 29 Dec
-- **17:30 — بروفايل شركة, 690.** Needs the inside-page exports and a card built on the template. If the exports are missing, no post.
+- **09:00 — بروفايل شركة, 690.** Needs the inside-page exports and a card built on the template. If the exports are missing, no post.
 - **09:30 — only if a second sample-and-card pair exists** (ستيكر وليبل from the KHEET art is the cheapest). Otherwise one post that day, not two.
 
 ## Wed 30 Dec
