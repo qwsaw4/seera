@@ -293,3 +293,7 @@ Method that works: governorate first (it clears the city), options clicked by co
 ## Logo gallery slide is back, 28 Dec 12:37
 The re-encoded file worked on the first attempt: /downloads/slide-logo-900-1200-clean.jpg (88709 bytes, baseline JPEG, no EXIF, no ICC). Uploaded once, counter went 1/20 → 2/20 with no error, the card kept the «غلاف» badge and stayed first, and the edit form now reads 2/20 with the title «تصميم لوجو وشعار لمشروعك · 3 مقترحات في 48 ساعة» and the 854-character body intact. The public page's og:image is still the card, so the cover did not move.
 So the original file was the problem, not the site: the designer's export carried something the upload rejected twice, and a clean baseline re-encode fixed it. Worth remembering for every future asset from that pipeline.
+- 209860106 أكياس → الدقى، الجيزة — read back 12:53.
+- 209860124 لافتة → القاهرة الجديدة، القاهرة — read back 13:17.
+Left: 209860048 كارت → القاهرة الجديدة، then 209859943 لوجو last.
+Note on the bags ad: when its edit page first opened, the governorate and city fields came back empty while the title and body were loaded. A reload fixed it. If that happens again, reload before touching anything — an empty field there is a half-hydrated form, not a lost location.
