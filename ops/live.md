@@ -19,3 +19,4 @@ useless to anyone who cannot see my terminal.
 
 Also live and unchanged: /buy/bags/ and /buy/signage/ answer 301 to /designs/.
 | 28 Dec 16:25 | deef2d7 | /menu/rubys/ | 8d568729 | 29135 |
+| 28 Dec 16:27 | e8a7eb8 | /menu/rubys/ | c0af0a1c | 29135 |
