@@ -96,7 +96,17 @@ Keep the five targets already in the file — they are real. Start the Maps pass
 - بلاك مود Black Mood — الدقي — no own domain found.
 - شقاوة كافيه — الدقي — no own domain found; yellowpages and directories only.
 - أوبين إيجيبت Open Egypt — الشيخ زايد — no own domain found; mall directory and yellowpages only.
-These four are the shape the owner described. They need a Maps number and a WhatsApp reachability check before they count.
+
+### Maps pass, 28 Dec 12:53 — numbers taken, menu-photo check still open
+Both listings have **no website link** (Maps offers «إضافة الموقع الإلكتروني»), which is the shape the owner described. Numbers are **Maps-grade** until the WhatsApp worker confirms them.
+
+| business | area | address (Maps) | phone (Maps-grade) | other presence | menu board photo? |
+|---|---|---|---|---|---|
+| بلاك مود Black Mood | الدقي | 40 عمان، الدقي، قسم الدقي، الجيزة 3751211 | 01009055597 | Instagram linked from the listing; rating 4.3 (176) | not checked yet — 45 photos in the listing |
+| شقاوة كافيه SHAKAWA Restaurant & Cafe | الدقي | ٣٠ هارون، الدقي أ، قسم الدقي، الجيزة 3750341 | 02 33373323 (landline) | no site, no Instagram linked; rating 3.7 (126) | not checked yet — 22 photos |
+
+Owner's warning that goes with these: «no website» is not the same as «no menu». The next step on each is the photos, looking for a picture of a menu board — if there is one, the shop is a target for the same reason as الساقية, not a shop to skip. Until that check is done these two are candidates, not leads.
+
 
 ## The number decides actionability (owner, 28 Dec 12:34)
 A name is only actionable if it has a phone from an own source. A clean image-plus-good unlock sale with no phone is not a lead — it is a shop we would have to walk into. Those sit in their own bucket, «good target, no route», and do NOT count toward the twenty. A list of businesses we cannot contact is not a list.
