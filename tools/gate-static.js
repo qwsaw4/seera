@@ -361,6 +361,31 @@ if (fs.existsSync(path.join(root, 'locales', 'vertical-clinic.json'))) {
   else ok.push('every top-level entry is decided: published or private with a reason');
 }
 
+/* ---------- no placeholder address reaches a shipped page ----------
+   A demo@example.com link on three demo pages survived every check because nothing looked for it,
+   and a placeholder that reaches a client pack held that pack for two hours. The pattern is the
+   address, not the word: "two examples closest to it" is a sentence, example.com is a defect. */
+{
+  const parts = require('./site-parts').publicParts();
+  const RX = /(@|https?:\/\/|www\.)?\bexample\.(com|org|net)\b|\byourdomain\b|\bplaceholder@|\btest@test\b/i;
+  const hits = [];
+  const walk = (p) => {
+    let st; try { st = fs.statSync(p); } catch (e) { return; }
+    if (st.isDirectory()) {
+      if (/vendor|node_modules/.test(p)) return;
+      for (const f of fs.readdirSync(p)) walk(path.join(p, f));
+      return;
+    }
+    if (!/\.(html|js|json|css|svg|md|txt)$/.test(p)) return;
+    const src = read(path.relative(root, p));
+    const m = src.match(RX);
+    if (m) hits.push(path.relative(root, p) + ' -> ' + m[0]);
+  };
+  parts.forEach((d) => walk(path.join(root, d)));
+  if (hits.length) fail.push('placeholder address in a shipped file: ' + hits.slice(0, 6).join(' | '));
+  else ok.push('no placeholder address in any shipped file');
+}
+
 ok.forEach((l) => console.log('OK  ' + l));
 fail.forEach((l) => console.log('FAIL ' + l));
 console.log(fail.length ? 'GATE FAILED' : 'GATE PASSED');
