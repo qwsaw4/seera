@@ -11,7 +11,7 @@ Supersedes ops/slots/2026-12-29-0900-profile.md, which carried one product with 
 
 ## Title
 
-بروفايل شركة 8 صفحات — أول مسودة 48 ساعة | أونلاين لكل مصر
+بروفايل شركة 8 صفحات · أول مسودة 48 ساعة | أونلاين لكل مصر
 
 ## Body
 
