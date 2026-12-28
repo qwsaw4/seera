@@ -20,3 +20,5 @@ useless to anyone who cannot see my terminal.
 Also live and unchanged: /buy/bags/ and /buy/signage/ answer 301 to /designs/.
 | 28 Dec 16:25 | deef2d7 | /menu/rubys/ | 8d568729 | 29135 |
 | 28 Dec 16:27 | e8a7eb8 | /menu/rubys/ | c0af0a1c | 29135 |
+| 28 Dec 16:39 | 1736e6c | / (root) | ab5fa984 | 14915 |
+| 28 Dec 16:39 | 1736e6c | /menu/roomart/ (recheck, untouched) | 6063161c | 20620 |
