@@ -1,0 +1,217 @@
+#!/usr/bin/env python3
+"""The web page, the QR and the card, from one seera.menu/1 brief.
+
+The print sheet is the designer's (menu_build.py). This reads the same JSON and
+never re-defines a price, a size label or a section order: it prints what the brief says.
+
+  python3 menu_page.py brief.json --out <dir>       write <dir>/index.html
+  python3 menu_page.py brief.json --check <page>    compare against an existing page
+"""
+import json, os, re, sys, unicodedata
+
+TMPL = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'look-a.html.tmpl')
+LOOKS = {'a': {'theme': '#f5ecde'}, 'b': {'theme': '#111417'}}
+DROP_DASH = str.maketrans({'\u2014': '\u00b7', '\u2013': '-'})   # em dash never reaches a page
+TIER_CSS = ("\n.tierh{display:flex;justify-content:flex-end;gap:14px;font-size:11px;color:var(--muted);"
+            "font-weight:700;margin:-3px 0 6px}\n"
+            ".tierh span{min-width:38px;text-align:center}\n"
+            ".row .d{display:block;font-size:11.5px;color:var(--muted);line-height:1.35}\n"
+            ".row.tier{gap:10px}\n")
+
+class BriefError(Exception): pass
+
+def clean(s):
+    return str(s).translate(DROP_DASH).strip()
+
+def num(v):
+    """Read a price the way a photographed board writes one. None means unreadable."""
+    if isinstance(v, bool) or v is None: return None
+    if isinstance(v, int): return v
+    if isinstance(v, float): return int(v) if v == int(v) else None
+    s = str(v).strip()
+    if not s: return None
+    s = ''.join(chr(ord(c) - 0x0660 + 48) if '\u0660' <= c <= '\u0669' else
+                chr(ord(c) - 0x06f0 + 48) if '\u06f0' <= c <= '\u06f9' else c for c in s)
+    m = re.search(r'\d+(?:[.,]\d+)?', s)
+    if not m: return None
+    x = float(m.group(0).replace(',', '.'))
+    return int(x) if x == int(x) else None
+
+def load(path):
+    b = json.load(open(path, encoding='utf-8'))
+    if b.get('schema') != 'seera.menu/1':
+        raise BriefError('schema is %r, this build reads seera.menu/1' % b.get('schema'))
+    brand = b.get('brand') or {}
+    for f in ('name_ar', 'tag_ar'):
+        if not (brand.get(f) or '').strip():
+            raise BriefError('brand.%s is empty: a menu without a name is not a menu' % f)
+    if not b.get('sections'):
+        raise BriefError('sections is empty')
+    if not (brand.get('slug') or '').strip():
+        raise BriefError('brand.slug is empty: the page, the QR URL and the card are named from it')
+    if b.get('look', 'a') not in LOOKS:
+        raise BriefError('look %r is not one of %s' % (b.get('look'), '/'.join(LOOKS)))
+    return b
+
+def normalise(b):
+    """Same refusals as the print side: nothing is invented, every drop is named."""
+    notes, secs = [], []
+    for sec in b['sections']:
+        ar = (sec.get('ar') or '').strip()
+        if not ar:
+            notes.append('section with no heading dropped'); continue
+        rows, seen, prices = [], set(), []
+        for it in sec.get('items') or []:
+            n = (it.get('n') or '').strip()
+            if not n:
+                notes.append('%s: item with no name dropped' % ar); continue
+            raw = it.get('p')
+            plist = [num(x) for x in raw] if isinstance(raw, list) else None
+            p = None if plist is not None else num(raw)
+            if plist is not None and any(x is None for x in plist):
+                notes.append('%s: %s has a price list with a gap, dropped' % (ar, n)); continue
+            if plist is None and p is None:
+                notes.append('%s: %s has no readable price, dropped' % (ar, n)); continue
+            key = (n, tuple(plist) if plist is not None else p)
+            if key in seen:
+                notes.append('%s: %s repeated with the same price, second one dropped' % (ar, n)); continue
+            seen.add(key)
+            rows.append({'n': clean(n), 'd': clean(it.get('d') or ''), 'p': p, 'plist': plist})
+            prices.append(plist if plist is not None else p)
+        if not rows:
+            notes.append('%s: every item dropped, section dropped' % ar); continue
+        lists = [x for x in prices if isinstance(x, list)]
+        tiered, tiers = False, None
+        if lists and len(lists) == len(prices) and len({len(x) for x in lists}) == 1:
+            tiered = True
+            tiers = [clean(t) for t in (sec.get('tiers') or [])]
+            if len(tiers) != len(lists[0]):
+                if sec.get('tiers'):
+                    notes.append('%s: %d tier labels for %d prices, guessed labels used'
+                                 % (ar, len(tiers), len(lists[0])))
+                else:
+                    notes.append('%s: %d unlabelled sizes, صغير / وسط / كبير used' % (ar, len(lists[0])))
+                tiers = ['صغير', 'وسط', 'كبير', 'كبير جدا', 'جدا'][:len(lists[0])]
+        elif lists:
+            notes.append('%s: size lists of different lengths, printed inline' % ar)
+        secs.append({'ar': clean(ar), 'en': clean(sec.get('en') or ''), 'rows': rows,
+                     'tiered': tiered, 'tiers': tiers})
+    if not secs:
+        raise BriefError('every section dropped; nothing to print')
+    return secs, notes
+
+def esc(s):
+    return (s.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;'))
+
+def render(b, secs):
+    br, foot, qr = b['brand'], b.get('footer') or {}, b.get('qr') or {}
+    cur = clean(b.get('currency') or 'جنيه')
+    name, tag = clean(br['name_ar']), clean(br['tag_ar'])
+    latin = ' · '.join([x for x in (clean(br.get('name_lat') or ''), clean(br.get('est') or '')) if x])
+    hours = clean(foot.get('hours') or '')
+    mark = name[:1]
+    o = []
+    o.append('<header class="top">\n  <span class="mark">%s</span>\n  <div class="hd">\n    <h1>%s</h1>\n'
+             '    <p>%s</p>\n  </div>\n  %s\n</header>\n' %
+             (esc(mark), esc(name), esc(latin),
+              '<span class="open">%s</span>' % esc(hours) if hours else ''))
+    o.append('<nav class="tabs" aria-label="أقسام القائمة">\n')
+    for i, s in enumerate(secs):
+        o.append('  <a href="#s%d">%s</a>\n' % (i + 1, esc(s['ar'])))
+    o.append('</nav>\n\n<main>\n  <p class="intro">%s</p>\n' % esc(tag))
+    for i, s in enumerate(secs):
+        o.append('\n  <section id="s%d">\n    <h2><span>%s</span></h2>\n' % (i + 1, esc(s['ar'])))
+        if s['tiered']:
+            o.append('    <div class="tierh">%s</div>\n' %
+                     ''.join('<span>%s</span>' % esc(t) for t in s['tiers']))
+        o.append('    <div class="list">\n')
+        for r in s['rows']:
+            d = '<span class="d">%s</span>' % esc(r['d']) if r['d'] else ''
+            if s['tiered']:
+                o.append('      <div class="row tier"><span class="n">%s%s</span></div>\n' % (esc(r['n']), d))
+            elif r['plist'] is not None:
+                o.append('      <div class="row"><span class="n">%s%s</span><span class="p">%s<small>%s</small></span></div>\n'
+                         % (esc(r['n']), d, ' / '.join(str(x) for x in r['plist']), esc(cur)))
+            else:
+                o.append('      <div class="row"><span class="n">%s%s</span><span class="p">%d<small>%s</small></span></div>\n'
+                         % (esc(r['n']), d, r['p'], esc(cur)))
+        o.append('    </div>\n  </section>\n')
+    addr = clean(foot.get('address') or '')
+    addr2 = clean(foot.get('address2') or '')
+    line2 = ' · '.join([x for x in (addr, addr2, hours) if x])
+    fine = clean(foot.get('fine') or '')
+    notes = [clean(x) for x in (b.get('notes') or []) if str(x).strip()]
+    if notes:
+        o.append('\n  <div class="notes">\n')
+        for nline in notes:
+            o.append('    <p class="note">%s</p>\n' % esc(nline))
+        o.append('  </div>\n')
+    o.append('\n  <footer>\n    <b>%s</b> · %s<br>\n    %s\n    %s\n  </footer>\n</main>\n' %
+             (esc(name), esc(tag), esc(line2),
+              '<span class="seera">%s</span>' % esc(fine) if fine else ''))
+    return ''.join(o)
+
+def build(brief_path, out_dir):
+    b = load(brief_path)
+    secs, notes = normalise(b)
+    tmpl = open(TMPL, encoding='utf-8').read().replace('</style>', TIER_CSS + '</style>', 1)
+    name, tag = clean(b['brand']['name_ar']), clean(b['brand']['tag_ar'])
+    title = '%s · القائمة' % name
+    desc = '%s: %s' % (name, '، '.join(s['ar'] for s in secs))
+    html = (tmpl.replace('{{TITLE}}', esc(title)).replace('{{DESC}}', esc(desc))
+                .replace('{{THEME}}', LOOKS[b.get('look', 'a')]['theme'])
+                .replace('{{BODY}}', render(b, secs)))
+    assert '{{' not in html, 'unrendered token'
+    assert '\u2014' not in html, 'em dash in generated page'
+    os.makedirs(out_dir, exist_ok=True)
+    p = os.path.join(out_dir, 'index.html')
+    open(p, 'w', encoding='utf-8').write(html)
+    return p, secs, notes
+
+def read_page(path):
+    """Sections, items and prices as a page actually prints them."""
+    s = open(path, encoding='utf-8').read()
+    out = []
+    for body in re.findall(r'<section id="[^"]*">(.*?)</section>', s, re.S):
+        head = re.search(r'<h2><span>(.*?)</span></h2>', body, re.S)
+        items = re.findall(r'<span class="n">(.*?)(?:</span>)', body, re.S)
+        items = [re.sub(r'<[^>]+>', ' ', x).strip() for x in items]
+        prices = [re.sub(r'<small>.*?</small>', '', x, flags=re.S).strip()
+                  for x in re.findall(r'<span class="p">(.*?)</span>', body, re.S)]
+        out.append({'ar': head.group(1).strip() if head else '', 'items': items, 'prices': prices})
+    return out
+
+def check(brief_path, page_path):
+    b = load(brief_path)
+    secs, notes = normalise(b)
+    want = [{'ar': s['ar'], 'items': [r['n'] for r in s['rows']],
+             'prices': ([] if s['tiered'] else
+                        [' / '.join(str(x) for x in r['plist']) if r['plist'] is not None else str(r['p'])
+                         for r in s['rows']])} for s in secs]
+    got = read_page(page_path)
+    ok = True
+    if len(want) != len(got):
+        print('FAIL sections: brief %d, page %d' % (len(want), len(got))); ok = False
+    for w, g in zip(want, got):
+        if w['ar'] != g['ar']:
+            print('FAIL heading: %r vs %r' % (w['ar'], g['ar'])); ok = False
+        if w['items'] != g['items']:
+            print('FAIL items in %s:\n  brief %s\n  page  %s' % (w['ar'], w['items'], g['items'])); ok = False
+        if w['prices'] and w['prices'] != g['prices']:
+            print('FAIL prices in %s:\n  brief %s\n  page  %s' % (w['ar'], w['prices'], g['prices'])); ok = False
+    n_items = sum(len(s['items']) for s in want)
+    print('%s: %d sections, %d items, %d priced rows' %
+          ('PASS' if ok else 'FAIL', len(want), n_items, sum(len(s['prices']) for s in want)))
+    for n in notes: print('note: %s' % n)
+    return 0 if ok else 1
+
+if __name__ == '__main__':
+    a = sys.argv[1:]
+    if not a: sys.exit(__doc__)
+    if '--check' in a:
+        sys.exit(check(a[0], a[a.index('--check') + 1]))
+    out = a[a.index('--out') + 1] if '--out' in a else '.'
+    p, secs, notes = build(a[0], out)
+    print('wrote %s  %d sections  %d items  %d bytes' %
+          (p, len(secs), sum(len(s['rows']) for s in secs), os.path.getsize(p)))
+    for n in notes: print('note: %s' % n)
