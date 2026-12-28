@@ -208,3 +208,14 @@ ops/slots/2026-12-28-0930-flyer.md, line 5: «Cover: /downloads/cover-450-flyer-
 Menu ad 209860040 is out of review and active: it took 2h49m from the 06:07 edit, not the 87 minutes seen mid-morning. Active: logo 209859943, menu 209860040, posts 209859993. In review, expected after the four body edits: card 209860048, invoice 209860061, bags 209860106, sign 209860124.
 Views 19 total (was 15 at 07:20): logo 9, posts 2, menu 2, invoice 2, sign 2, card 1, bags 1. Still 0 phone reveals and 0 chats since the account opened.
 Read: the four edits did not cost the logo ad its place (it went 7 to 9 while live), but each edited ad goes dark for a couple of hours. That is the real price of an edit, and it is now measured: roughly three hours, not one.
+
+## Flyer post runbook, staged 28 Dec 08:57 (next free slot after the 17:30 QR)
+Body staged at /downloads/flyer-body.txt (1064 bytes) — copied out of the slot file, not retyped. Checked: 48-hour line present, PDF line present, phone 01030162567 present, no Arabic-Indic digits, no em dash.
+Title, 61 characters: تصميم فلاير وبروشور لمشروعك · تسليم 48 ساعة | أونلاين لكل مصر
+Category خدمات ← خدمات شركات، service type تصميم جرافيك، أشمون المنوفية، price 450, غير قابل للتفاوض.
+Cover: the new flyer card, 1200x1200 when it exists. NOT cover-450-flyer-6a947be2.jpg, which the owner killed at 08:51.
+Three gates before the submit click, all of them pass-or-hold:
+1. The slot file's Cover line no longer names the dead file.
+2. The cover is 1200x1200, not the 400 preview.
+3. The small dark bar inside the mock has been read at full size and promises nothing the body does not sell.
+Route: post through the normal publish flow, then read the public page back signed out and signed in for the number and the description.
