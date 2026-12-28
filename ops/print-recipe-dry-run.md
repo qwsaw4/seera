@@ -115,17 +115,29 @@ text values are near-neutral but four-colour, which means their kfix did not tre
 and mine did. Ghostscript is the same on both sides, so the variable is either the Chrome version or
 the CMYK values it produces before kfix runs.
 
-## The answer: the build is reproducible on a machine, and the machine is part of the recipe
+## Two identical environments, two different inks - cause not identified
 
-The ink on this machine arrives at pure K on its own - `0/0/0/1`, three distinct fills in the whole
-certificate - so `kfix` has nothing to do and reports 4/7/23. The designer's machine gets
-0.678/0.659/0.686/0.784 for the same text from the same tree, and their `kfix` moves it to K. Two
-routes to the same plate, both landing at a **197% ceiling**.
+The designer came back with **Google Chrome 159.0.8154.58 and Ghostscript 9.55.0**: the same versions
+as this machine. So the versions do not explain the difference, and no explanation is claimed here.
 
-So there are two equivalent ways to reach the same ink and no fault in either. What the manifest must
-carry is that the environment is an input: **the Chrome version next to the Ghostscript version**,
-because Chrome decides the CMYK values that arrive before `kfix`, and Ghostscript (9.55.0 on both
-machines) only converts them. A rebuild on an unnamed Chrome is a rebuild nobody can reproduce.
+What is true: two machines with identical Chrome and Ghostscript versions produce **different CMYK
+from the same tree**. Text arrives here at pure K on its own - `0/0/0/1`, three distinct fills in the
+whole certificate - so `kfix` has nothing to do and reports 4/7/23; on the designer's machine the same
+text arrives at 0.678/0.659/0.686/0.784 and `kfix` moves it to K. Both artefacts are correct, both
+land at a **197% ceiling**, both put the text on K.
+
+Until the cause is identified, a rebuild is byte-reproducible **only on the machine that made it**.
+
+Remaining suspects, recorded so nobody starts from scratch:
+
+- **Chrome flags.** The designer's: `--headless=new --disable-gpu --no-sandbox --no-pdf-header-footer
+  --print-to-pdf`. This machine's: capture them from `print_vector.py`'s `subprocess.run` and put them
+  here beside these before the next rebuild.
+- **The ICC profile Ghostscript picks up by default.** The designer's gs invocation:
+  `-sColorConversionStrategy=CMYK -dProcessColorModel=/DeviceCMYK -dNOTRANSPARENCY -dNoOutputFonts
+  -dAutoRotatePages=/None -dDownsampleColorImages=false`.
+
+Do not chase the cause (owner, 08:37). Record it, and record that both builds are right.
 
 ## A note on the artefact, for the first real order
 
