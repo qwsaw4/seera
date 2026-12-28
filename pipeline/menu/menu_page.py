@@ -106,9 +106,22 @@ def num(v):
     if not s: return None
     s = ''.join(chr(ord(c) - 0x0660 + 48) if '\u0660' <= c <= '\u0669' else
                 chr(ord(c) - 0x06f0 + 48) if '\u06f0' <= c <= '\u06f9' else c for c in s)
-    m = re.search(r'\d+(?:[.,]\d+)?', s)
+    m = re.search(r'\d+(?:[.,]\d+)*', s)
     if not m: return None
-    x = float(m.group(0).replace(',', '.'))
+    tok = m.group(0)
+    parts = re.split(r'[.,]', tok)
+    if len(parts) == 1:
+        x = float(parts[0])
+    else:
+        # a separator with exactly three digits behind it is a thousands mark: 1.000 is a thousand
+        # pounds, and reading it as one put a one-pound dish on a live menu. One or two digits is a
+        # fraction, so 79.99 stays 79.99 - rounding a price is the quietest way to be wrong.
+        if len(parts[-1]) == 3 and all(len(d) == 3 for d in parts[1:]):
+            x = float(''.join(parts))
+        elif len(parts[-1]) in (1, 2) and all(len(d) == 3 for d in parts[1:-1]):
+            x = float(''.join(parts[:-1]) + '.' + parts[-1])
+        else:
+            return None          # not readable with confidence: the caller prints حسب الطلب
     return int(x) if x == int(x) else (round(x, 2) if round(x, 2) == x else None)
 
 def load(path):
@@ -146,6 +159,12 @@ def normalise(b):
             if plist is not None and any(x is None for x in plist):
                 notes.append('%s: %s has a price list with a gap, dropped' % (ar, n)); continue
             if plist is None and p is None and not pt:
+                rawv = it.get('p')
+                if rawv is not None and str(rawv).strip() != '':
+                    notes.append('%s: %s price %r is not readable, printed as حسب الطلب' % (ar, n, rawv))
+                    rows.append({'n': clean(n), 'd': clean(it.get('d') or ''), 'p': None,
+                                 'plist': None, 'pt': 'حسب الطلب'})
+                    prices.append('حسب الطلب'); continue
                 notes.append('%s: %s has no readable price, dropped' % (ar, n)); continue
             key = (n, tuple(plist) if plist is not None else p)
             if key in seen:
