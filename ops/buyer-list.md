@@ -107,6 +107,8 @@ Both listings have **no website link** (Maps offers «إضافة الموقع ا
 
 Owner's warning that goes with these: «no website» is not the same as «no menu». The next step on each is the photos, looking for a picture of a menu board — if there is one, the shop is a target for the same reason as الساقية, not a shop to skip. Until that check is done these two are candidates, not leads.
 
+**How the photo check went (28 Dec 13:00):** the Maps photo gallery does not open from the place panel in the cloud browser — clicking «عدة صور (45)» leaves the panel in place, and the AX tree exposes the thumbnails as links whose hrefs all carry the same photo id. Reading 45 photos one screenshot at a time is not worth the browser time for a maybe. Two cheaper routes for the next attempt: open the listing's photo links directly in a new tab and read the viewer, or settle the question in the first message — «عندكم منيو مطبوع ولا الأسعار على لوحة؟» answers it and opens the sale at the same time.
+
 
 ## The number decides actionability (owner, 28 Dec 12:34)
 A name is only actionable if it has a phone from an own source. A clean image-plus-good unlock sale with no phone is not a lead — it is a shop we would have to walk into. Those sit in their own bucket, «good target, no route», and do NOT count toward the twenty. A list of businesses we cannot contact is not a list.
