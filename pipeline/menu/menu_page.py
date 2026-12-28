@@ -259,7 +259,11 @@ def render(b, secs):
         digits = re.sub(r'[^0-9+]', '', phone)
         # an Egyptian number written the way the shop writes it still has to dial from anywhere
         if digits.startswith('0'): digits = '+20' + digits[1:]
-        line2 += '<br><a href="tel:%s" style="color:inherit;text-decoration:none">%s</a>' % (digits, esc(phone))
+        # a phone number in a footer is the one thing a reader taps from a phone: it has to look
+        # like a link. color:inherit and no underline made it look like the address line above it.
+        line2 += ('<br><a class="tel" href="tel:%s" style="color:var(--accent);text-decoration:underline;'
+                  'text-underline-offset:3px;font-weight:700;display:inline-block;padding:4px 2px">%s</a>'
+                  % (digits, esc(phone)))
     fine = clean(foot.get('fine') or '')
     notes = [clean(x) for x in (b.get('notes') or []) if str(x).strip()]
     if notes:

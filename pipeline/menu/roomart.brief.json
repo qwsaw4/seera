@@ -6,7 +6,8 @@
   "38 items carry the literal word null as a description and 19 carry none: both are recorded as no description",
   "7 descriptions are cut on the source page with three dots and stay cut here",
   "the Recommended strip repeats 7 items already in their sections, so 83 items, not 90",
-  "the last section is spelled Exter on the source page and stays that way"
+  "the last section is spelled Exter on the source page and stays that way",
+  "their logo file carried four blue crop marks in its corners; the image is cropped to the wordmark so the marks are gone and the artwork itself is untouched"
  ],
  "brand": {
   "name_ar": "Room Art Space",
@@ -15,7 +16,9 @@
   "est": "",
   "slug": "roomart",
   "logo_svg": null,
-  "logo": "logo.png"
+  "logo": "logo.png",
+  "logo_w": 132,
+  "logo_h": 93
  },
  "lang": "en",
  "dir": "ltr",
