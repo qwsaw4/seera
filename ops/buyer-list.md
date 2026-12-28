@@ -40,6 +40,16 @@ Never start from a menu search: «منيو كافيه <area>» returns aggregato
 Exclude a shop only if its menu is **text on a page** or a **designed PDF**. A **designed flat image stays a target**, because what we sell is not better taste — it is the unlock: a QR at the table, a file a printer can use, and a price change that does not need a designer.
 Every entry carries one more field: is the existing design **good**, **poor**, or **absent**? It matters more than the material. Ruby's menu is genuinely well designed — that man does not need a designer, he needs his menu unlocked. Elsobky's Soda page is clip art and rainbow gradients on a pink gradient — that man needs a designer, and an unlock pitch would insult him. Same file format, opposite sale.
 
+
+## The pairing that decides the message (owner, 28 Dec 12:24)
+- **image + good** → the **unlock**. Their design is fine; it cannot be printed, scanned or edited. Never insult the design. (الساقية، Ruby's)
+- **image + poor** → the **design**. They need a designer, and opening with a QR tells them their menu is fine, which it is not. (Cairo View & Elsobky — clip-art cocktail on a pink wash, rainbow gradient header, mixed Latin/Arabic price column, «Add value tax 14%» hanging under the last line, Soda and Dessert pages on different grids because someone made them separately and guessed)
+- **image + absent** → **the whole thing**, and it is the easiest of the three because there is nothing to compare us against.
+
+**One price for all three: 450 first page, 250 each extra.** No cheaper «unlock» price. The work is the same, and a second low price cannibalises the first — the same argument the marketing critic made about the 199 page.
+
+Every new name carries three words: format (image / text / PDF / absent), quality (good / poor / absent), and the link.
+
 ## Market fact (owner, 28 Dec 12:24)
 كافيه سِوار on the Rehab strip already runs an interactive bilingual menu with favourites and a running subtotal, generated from a control panel. A digital menu is not a new idea in Cairo. So the pitch can never be novelty — it has to be the specific thing that shop lacks. Their site is a marketing site with a menu bolted on, and that is the shape we sell against.
 
