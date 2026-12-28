@@ -303,3 +303,7 @@ We do not print. Every asset and message says «جاهز للطباعة» / «م
 
 ## 15:10 read — the number is stuck
 myads: seven active, zero pending, zero moderated. **Views 25 total, identical to the 11:16 read** — logo 9, posts 4, menu 3, card 3, invoice 2, sign 3, bags 1. Zero phone reveals, zero chats, since the account opened. Four hours with not one new view is not a slow market, it is no traffic reaching the listings at all; the ad copy cannot be the variable when nobody has seen the page since morning. Recorded in views-log.csv.
+
+## 15:17 — what the search check actually proved (owner's reading, and it is right)
+Seven of seven ads appear when a buyer searches, mostly at #1–#2, checked signed in and signed out. That is not the finding. The finding is the size of each category: تصميم لوجو 41 ads, أكياس 45, لافتة 45, منيو 33, بوستات 32, فاتورة 31, **كارت شخصي 5**. Five ads in all of Egypt. Ranking first in a category nobody searches is worth zero.
+So the 25 views were never the story: the tile, the cover and the price were all being judged on a channel with almost no buyers in it. The rule that comes out of today: **measure how many people search, not where we rank.** Dubizzle stays live and free, gets no more optimisation time, and no paid spend. Next channel is Facebook groups, and that is the owner's decision, not ours.
