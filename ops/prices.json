@@ -1,21 +1,138 @@
 {
-  "_note": "One price, one place. Every surface reads this file: the root, designs/, the buy pages and the ads. If a page disagrees with this file, the file is right and the page gets fixed. Built 28 Dec from the live designs/ rows, which agree with ops/product-sheet.md except where the sheet is stale.",
-  "currency": "ج.م",
-  "products": [
-    {"slug": "menu", "name_ar": "منيو مطبوع", "match": ["منيو مطبوع", "منيو مطعم"], "price": 450, "extra_page": 250, "delivery": "يوم لصفحة"},
-    {"slug": "qr-menu", "name_ar": "منيو إلكتروني بكود QR", "match": ["منيو إلكتروني", "منيو QR"], "price": 450, "extra_page": 250, "delivery": "48 ساعة"},
-    {"slug": "posts", "name_ar": "10 بوستات سوشيال", "match": ["بوستات"], "price": 600, "delivery": "يومين"},
-    {"slug": "logo", "name_ar": "لوجو", "match": ["لوجو"], "price": 900, "delivery": "48 ساعة"},
-    {"slug": "identity", "name_ar": "هوية كاملة", "match": ["هوية كاملة", "هوية بصرية"], "price": 1600, "delivery": "5 أيام"},
-    {"slug": "card", "name_ar": "كارت شخصي", "match": ["كارت شخصي"], "price": 250, "delivery": "48 ساعة"},
-    {"slug": "invoice", "name_ar": "فاتورة أو ريسيت", "match": ["فاتورة"], "price": 300, "delivery": "48 ساعة"},
-    {"slug": "bags", "name_ar": "أكياس وتغليف", "match": ["أكياس"], "price": 600, "delivery": "3 أيام"},
-    {"slug": "signage", "name_ar": "لافتة محل", "match": ["لافتة"], "price": 700, "delivery": "3 أيام"},
-    {"slug": "flyer", "name_ar": "فلاير", "match": ["فلاير"], "price": 450, "delivery": "48 ساعة"},
-    {"slug": "profile", "name_ar": "بروفايل شركة 8 صفحات", "match": ["بروفايل"], "price": 690, "delivery": "مسودة 48 ساعة"},
-    {"slug": "letterhead", "name_ar": "ورق مراسلات ومظروف", "match": ["مراسلات"], "price": 550, "delivery": "48 ساعة"},
-    {"slug": "certificate", "name_ar": "شهادة تقدير", "match": ["شهادة"], "price": 450, "delivery": "48 ساعة"},
-    {"slug": "catalogue", "name_ar": "كتالوج منتجات 34 صنف", "match": ["كتالوج"], "price": 1500, "from": true, "delivery": "7 أيام"},
-    {"slug": "software", "name_ar": "برنامج إدارة", "match": ["برنامج إدارة"], "price": 2500, "delivery": "أيام"}
-  ]
+ "_note": "One price, one place. Every surface reads this file: the root, designs/, the buy pages and the ads. If a page disagrees with this file, the file is right and the page gets fixed. Built 28 Dec from the live designs/ rows, which agree with ops/product-sheet.md except where the sheet is stale.",
+ "currency": "ج.م",
+ "products": [
+  {
+   "slug": "menu",
+   "name_ar": "منيو مطبوع وكود QR",
+   "match": [
+    "منيو مطبوع",
+    "منيو مطعم",
+    "منيو إلكتروني"
+   ],
+   "price": 450,
+   "extra_page": 250,
+   "delivery": "يوم لصفحة",
+   "note": "the printed menu and the QR are one product, one price: the QR is how the menu reaches the phone"
+  },
+  {
+   "slug": "posts",
+   "name_ar": "10 بوستات سوشيال",
+   "match": [
+    "بوستات"
+   ],
+   "price": 600,
+   "delivery": "يومين"
+  },
+  {
+   "slug": "logo",
+   "name_ar": "لوجو",
+   "match": [
+    "لوجو"
+   ],
+   "price": 900,
+   "delivery": "48 ساعة"
+  },
+  {
+   "slug": "identity",
+   "name_ar": "هوية كاملة",
+   "match": [
+    "هوية كاملة",
+    "هوية بصرية"
+   ],
+   "price": 1600,
+   "delivery": "5 أيام"
+  },
+  {
+   "slug": "card",
+   "name_ar": "كارت شخصي",
+   "match": [
+    "كارت شخصي"
+   ],
+   "price": 250,
+   "delivery": "48 ساعة"
+  },
+  {
+   "slug": "invoice",
+   "name_ar": "فاتورة أو ريسيت",
+   "match": [
+    "فاتورة"
+   ],
+   "price": 300,
+   "delivery": "48 ساعة"
+  },
+  {
+   "slug": "bags",
+   "name_ar": "أكياس وتغليف",
+   "match": [
+    "أكياس"
+   ],
+   "price": 600,
+   "delivery": "3 أيام"
+  },
+  {
+   "slug": "signage",
+   "name_ar": "لافتة محل",
+   "match": [
+    "لافتة"
+   ],
+   "price": 700,
+   "delivery": "3 أيام"
+  },
+  {
+   "slug": "flyer",
+   "name_ar": "فلاير",
+   "match": [
+    "فلاير"
+   ],
+   "price": 450,
+   "delivery": "48 ساعة"
+  },
+  {
+   "slug": "profile",
+   "name_ar": "بروفايل شركة 8 صفحات",
+   "match": [
+    "بروفايل"
+   ],
+   "price": 690,
+   "delivery": "مسودة 48 ساعة"
+  },
+  {
+   "slug": "letterhead",
+   "name_ar": "ورق مراسلات ومظروف",
+   "match": [
+    "مراسلات"
+   ],
+   "price": 550,
+   "delivery": "48 ساعة"
+  },
+  {
+   "slug": "certificate",
+   "name_ar": "شهادة تقدير",
+   "match": [
+    "شهادة"
+   ],
+   "price": 450,
+   "delivery": "48 ساعة"
+  },
+  {
+   "slug": "catalogue",
+   "name_ar": "كتالوج منتجات 34 صنف",
+   "match": [
+    "كتالوج"
+   ],
+   "price": 1500,
+   "from": true,
+   "delivery": "7 أيام"
+  },
+  {
+   "slug": "software",
+   "name_ar": "برنامج إدارة",
+   "match": [
+    "برنامج إدارة"
+   ],
+   "price": 2500,
+   "delivery": "أيام"
+  }
+ ]
 }

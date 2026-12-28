@@ -55,6 +55,17 @@ def decode_back(png, url):
     got, _, _ = det.detectAndDecode(img)
     return got.strip()
 
+
+def url_line(url, px, palette):
+    """A client never holds our host. A github.io path on a table card reads as a student project,
+    so the card prints the address only when the address is the shop's own."""
+    host = url.split('//')[-1].split('/')[0].lower()
+    if host.endswith('github.io') or host.endswith('vercel.app'):
+        return ''
+    shown = url.replace('https://', '').replace('http://', '').rstrip('/')
+    return ('<text x="%d" y="1082" text-anchor="middle" font-family="Segoe UI, Tahoma, sans-serif" '
+            'font-size="26" fill="%s" opacity="0.7">%s</text>\n' % (px // 2, palette['ink'], shown))
+
 def card_svg(b, palette, qr_png_rel, px=1200):
     br = b['brand']
     name = br['name_ar'].replace('\u2014', '\u00b7')
@@ -72,12 +83,10 @@ def card_svg(b, palette, qr_png_rel, px=1200):
 <image x="{qx}" y="330" width="{qs}" height="{qs}" xlink:href="{qr}"/>
 <text x="{cx}" y="1014" text-anchor="middle" font-family="Noto Naskh Arabic, Geeza Pro, Segoe UI, Tahoma, sans-serif"
  font-size="58" font-weight="700" fill="{ink}">{cap}</text>
-<text x="{cx}" y="1082" text-anchor="middle" font-family="Segoe UI, Tahoma, sans-serif" font-size="26"
- fill="{ink}" opacity="0.7">{url}</text>
-</svg>
+{urlline}</svg>
 '''.format(px=px, card=palette['card'], accent=palette['accent'], ink=palette['ink'],
            iw=px - 52, cx=px // 2, name=name, lat=lat, qx=qx, qs=qs, qr=qr_png_rel, cap=cap,
-           url=b['qr']['url'].replace('https://', '').replace('http://', '').rstrip('/'))
+           urlline=url_line(b['qr']['url'], px, palette))
 
 def main(brief_path, out):
     b = load(brief_path)
