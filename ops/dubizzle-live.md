@@ -91,3 +91,9 @@ Same sweep applied to the two ads not yet posted: the flyer and QR copy in ops/d
 Owner sent the two originals, full resolution, no watermark: post-mazag-coffee-e8ea1034.jpg (1080x1080) and post-kheet-winter-42e7049c.jpg (1080x1350).
 Uploaded into the empty-behind-cover form in that order, so the gallery came out exactly right: cover first with the غلاف badge, then mazag, then kheet. Live ids: 195385389 (cover), 195385689, 195385690. 3 images.
 No fight with the form this time: uploads append after the cover, which is the order we wanted.
+
+## Slot files are read-only for this worker (owner's rule, 28 Dec 02:42)
+From now on: this worker READS slot files and never writes them. Installation belongs to the builder alone. If a slot file is missing or wrong, say so to the owner or the builder instead of writing one.
+Why: two agents pushed to main within two minutes tonight, each thinking it was installing the 09:30 flyer slot, and the version that landed carried a verification receipt appended inside the file. One writer per artefact holds without anyone remembering it; two writers works until two people are awake at the same time.
+This worker's own disclosure: the receipt in ops/slots/2026-12-28-0930-flyer.md at 2,599 bytes is mine, appended at 02:08 when I copied the attached locked file into the repo. The paste block is byte-identical to the locked copy; the extra section is a stamp, not copy. sha1 of the repo file is f6463e8cfa0d8bb1e045ce4966d3b146457b7411 against the locked 83ac2e2c6bbd2bde82e9251741cadfbe24633cf9. Not touched again by me; the builder restores it.
+Check before posting any slot: compare the paste block against the locked attachment byte for byte, not by eye.
