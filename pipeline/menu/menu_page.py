@@ -7,7 +7,7 @@ never re-defines a price, a size label or a section order: it prints what the br
   python3 menu_page.py brief.json --out <dir>       write <dir>/index.html
   python3 menu_page.py brief.json --check <page>    compare against an existing page
 """
-import json, os, re, sys, unicodedata
+import html, json, os, re, sys, unicodedata
 
 TMPL = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'look-a.html.tmpl')
 LOOKS = {'a': {'theme': '#f5ecde'}, 'b': {'theme': '#111417'}}
@@ -27,10 +27,13 @@ def clean(s):
     return str(s).translate(DROP_DASH).strip()
 
 def num(v):
-    """Read a price the way a photographed board writes one. None means unreadable."""
+    """Read a price the way a photographed board writes one. None means unreadable.
+
+    A price with a fraction is kept as it was written (79.99), never rounded: rounding someone's
+    price is the quietest way to be wrong. More than two decimals is still refused as unreadable."""
     if isinstance(v, bool) or v is None: return None
     if isinstance(v, int): return v
-    if isinstance(v, float): return int(v) if v == int(v) else None
+    if isinstance(v, float): return int(v) if v == int(v) else (round(v, 2) if round(v, 2) == v else None)
     s = str(v).strip()
     if not s: return None
     s = ''.join(chr(ord(c) - 0x0660 + 48) if '\u0660' <= c <= '\u0669' else
@@ -38,7 +41,7 @@ def num(v):
     m = re.search(r'\d+(?:[.,]\d+)?', s)
     if not m: return None
     x = float(m.group(0).replace(',', '.'))
-    return int(x) if x == int(x) else None
+    return int(x) if x == int(x) else (round(x, 2) if round(x, 2) == x else None)
 
 def load(path):
     b = json.load(open(path, encoding='utf-8'))
@@ -103,6 +106,13 @@ def normalise(b):
         raise BriefError('every section dropped; nothing to print')
     return secs, notes
 
+def money(p):
+    """A price is printed as it was written: 79.99 stays 79.99. Rounding a price to 79 is the
+    quietest way to lie to a shop owner, and the print side never did it."""
+    if isinstance(p, str): return p
+    f = float(p)
+    return str(int(f)) if f == int(f) else ('%.2f' % f).rstrip('0').rstrip('.')
+
 def esc(s):
     return (s.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;'))
 
@@ -121,7 +131,8 @@ def render(b, secs):
              '    <p>%s</p>\n  </div>\n  %s\n</header>\n' %
              (esc(mark), esc(name), esc(latin),
               '<span class="open">%s</span>' % esc(hours) if hours else ''))
-    o.append('<nav class="tabs" aria-label="أقسام القائمة">\n')
+    o.append('<nav class="tabs" aria-label="%s">\n' %
+             ('Menu sections' if (b.get('dir') or '').strip() == 'ltr' else 'أقسام القائمة'))
     for i, s in enumerate(secs):
         o.append('  <a href="#s%d">%s</a>\n' % (i + 1, esc(s['ar'])))
     o.append('</nav>\n\n<main>\n  <p class="intro">%s</p>\n' % esc(tag))
@@ -138,10 +149,10 @@ def render(b, secs):
                 o.append('      <div class="row tier"><span class="n">%s%s</span></div>\n' % (esc(r['n']), d))
             elif r['plist'] is not None:
                 o.append('      <div class="row"><span class="n">%s%s</span><span class="p">%s</span></div>\n'
-                         % (esc(r['n']), d, ' / '.join(str(x) for x in r['plist'])))
+                         % (esc(r['n']), d, ' / '.join(money(x) for x in r['plist'])))
             else:
-                o.append('      <div class="row"><span class="n">%s%s</span><span class="p">%d</span></div>\n'
-                         % (esc(r['n']), d, r['p']))
+                o.append('      <div class="row"><span class="n">%s%s</span><span class="p">%s</span></div>\n'
+                         % (esc(r['n']), d, money(r['p'])))
         o.append('    </div>\n  </section>\n')
     addr = clean(foot.get('address') or '')
     addr2 = clean(foot.get('address2') or '')
@@ -163,8 +174,17 @@ def build(brief_path, out_dir):
     secs, notes = normalise(b)
     tmpl = open(TMPL, encoding='utf-8').read().replace('</style>', TIER_CSS + '</style>', 1)
     name, tag = clean(b['brand']['name_ar']), clean(b['brand']['tag_ar'])
-    title = '%s · القائمة' % name
-    desc = '%s: %s' % (name, '، '.join(s['ar'] for s in secs))
+    lang = clean(str(b.get('lang') or 'ar')).strip() or 'ar'
+    direction = clean(str(b.get('dir') or ('ltr' if lang.lower().startswith('en') else 'rtl'))).strip()
+    if direction not in ('ltr', 'rtl'): raise BriefError('dir is %r, not ltr or rtl' % direction)
+    latin_first = direction == 'ltr'
+    title = ('%s · Menu' if latin_first else '%s · القائمة') % name
+    desc = '%s: %s' % (name, (', ' if latin_first else '، ').join(s['ar'] for s in secs))
+    if latin_first:
+        tmpl = (tmpl.replace('"SF Arabic","Geeza Pro","Segoe UI",system-ui,-apple-system,"Noto Naskh Arabic",Tahoma,sans-serif',
+                             '"Segoe UI",system-ui,-apple-system,"SF Arabic","Geeza Pro","Noto Naskh Arabic",Tahoma,sans-serif')
+                    .replace('linear-gradient(to left,#000', 'linear-gradient(to right,#000'))
+    tmpl = tmpl.replace('{{LANG}}', esc(lang)).replace('{{DIR}}', direction)
     html = (tmpl.replace('{{TITLE}}', esc(title)).replace('{{DESC}}', esc(desc))
                 .replace('{{THEME}}', LOOKS[b.get('look', 'a')]['theme'])
                 .replace('{{BODY}}', render(b, secs)))
@@ -181,8 +201,11 @@ def read_page(path):
     out = []
     for body in re.findall(r'<section id="[^"]*">(.*?)</section>', s, re.S):
         head = re.search(r'<h2><span>(.*?)</span>', body, re.S)
+        # the description sits inside the name's span: strip it first, or every described item
+        # reads as name-plus-description and the check reports a difference that is not there
+        body = re.sub(r'<span class="d">.*?</span>', '', body, flags=re.S)
         items = re.findall(r'<span class="n">(.*?)(?:</span>)', body, re.S)
-        items = [re.sub(r'<[^>]+>', ' ', x).strip() for x in items]
+        items = [html.unescape(re.sub(r'<[^>]+>', ' ', x)).strip() for x in items]
         prices = [re.sub(r'<small>.*?</small>', '', x, flags=re.S).strip()
                   for x in re.findall(r'<span class="p">(.*?)</span>', body, re.S)]
         out.append({'ar': head.group(1).strip() if head else '', 'items': items, 'prices': prices})
@@ -193,7 +216,7 @@ def check(brief_path, page_path):
     secs, notes = normalise(b)
     want = [{'ar': s['ar'], 'items': [r['n'] for r in s['rows']],
              'prices': ([] if s['tiered'] else
-                        [' / '.join(str(x) for x in r['plist']) if r['plist'] is not None else str(r['p'])
+                        [' / '.join(money(x) for x in r['plist']) if r['plist'] is not None else money(r['p'])
                          for r in s['rows']])} for s in secs]
     got = read_page(page_path)
     ok = True

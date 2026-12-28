@@ -1,0 +1,502 @@
+{
+ "schema": "seera.menu/1",
+ "_source": "https://roomartspace.bonbell.online/restaurants/735 (Qasr El-Nile, Garden City), transcribed 2026-12-28 13:43 Cairo",
+ "_mess": [
+  "the source page has no Arabic text at all: the names stay English and no translation was invented",
+  "38 items carry the literal word null as a description and 19 carry none: both are recorded as no description",
+  "7 descriptions are cut on the source page with three dots and stay cut here",
+  "the Recommended strip repeats 7 items already in their sections, so 83 items, not 90",
+  "the last section is spelled Exter on the source page and stays that way"
+ ],
+ "brand": {
+  "name_ar": "Room Art Space",
+  "tag_ar": "Qasr El-Nile, Garden City",
+  "name_lat": "",
+  "est": "",
+  "slug": "roomart",
+  "logo_svg": null
+ },
+ "lang": "en",
+ "dir": "ltr",
+ "look": "a",
+ "currency": "EGP",
+ "sections": [
+  {
+   "ar": "Breakfast",
+   "items": [
+    {
+     "n": "Cheese Omelet",
+     "p": 120,
+     "d": ""
+    },
+    {
+     "n": "Omelet & Beef Bacon",
+     "p": 160,
+     "d": ""
+    },
+    {
+     "n": "Spanish Omelet",
+     "p": 120,
+     "d": ""
+    }
+   ]
+  },
+  {
+   "ar": "Appetizers",
+   "items": [
+    {
+     "n": "Mini Room Mix Platter",
+     "p": 120,
+     "d": "2pieces of chicken strips, pieces of crunchy fingers, 1 piec..."
+    },
+    {
+     "n": "Crunchy Fingers",
+     "p": 79.99,
+     "d": "Fries crunchy fingers"
+    },
+    {
+     "n": "Fries Loaded Bacon",
+     "p": 140,
+     "d": ""
+    },
+    {
+     "n": "French Fries",
+     "p": 70,
+     "d": ""
+    },
+    {
+     "n": "Cheese Fingers",
+     "p": 95,
+     "d": "4 Pieces"
+    },
+    {
+     "n": "Cheddar Jalapeno",
+     "p": 99.99,
+     "d": "4 Pieces"
+    },
+    {
+     "n": "Crispy Chicken Strips",
+     "p": 130,
+     "d": "4 pieces with your choice of hot sauce, barbecue sauce, hon..."
+    },
+    {
+     "n": "Room Mix Platter",
+     "p": 250,
+     "d": "3pieces of chicken strips, pieces of Crunchy Fingers,2 piece..."
+    }
+   ]
+  },
+  {
+   "ar": "Extra",
+   "items": [
+    {
+     "n": "Add Tarkey",
+     "p": 25,
+     "d": ""
+    },
+    {
+     "n": "Add cheese",
+     "p": 20,
+     "d": ""
+    },
+    {
+     "n": "Add Beef Bacon",
+     "p": 30,
+     "d": ""
+    },
+    {
+     "n": "Add fries",
+     "p": 25,
+     "d": "10 Min"
+    },
+    {
+     "n": "Add honey",
+     "p": 20,
+     "d": "0"
+    }
+   ]
+  },
+  {
+   "ar": "Fresh Smoothies",
+   "items": [
+    {
+     "n": "Fruit Smoothie",
+     "p": 90,
+     "d": "Pick 1 to 3 fruits of your choice"
+    },
+    {
+     "n": "Peanut Butter & Mango Delight Smoothie",
+     "p": 110,
+     "d": "Mango, frozen bananas, peanut butter, skimmed milk"
+    },
+    {
+     "n": "Energy Boost Smoothie",
+     "p": 110,
+     "d": "Dates, rocket, milk, chia seeds, honey"
+    },
+    {
+     "n": "Vitamins Attack Smoothie",
+     "p": 125,
+     "d": "Guava, orange, kiwi, mint & frozen bananas"
+    },
+    {
+     "n": "Passion Fruit Mango Smoothie",
+     "p": 125,
+     "d": "Mango smoothie with a twist of passion fruit"
+    }
+   ]
+  },
+  {
+   "ar": "Milkshakes",
+   "items": [
+    {
+     "n": "Oreo Milkshake",
+     "p": 115,
+     "d": ""
+    },
+    {
+     "n": "Caramel Milkshake",
+     "p": 115,
+     "d": ""
+    },
+    {
+     "n": "Espresso Milkshake",
+     "p": 110,
+     "d": ""
+    },
+    {
+     "n": "Vanilla Milkshake",
+     "p": 70,
+     "d": ""
+    },
+    {
+     "n": "Chocolate Milkshake",
+     "p": 70,
+     "d": ""
+    },
+    {
+     "n": "Mango Milkshake",
+     "p": 110,
+     "d": ""
+    },
+    {
+     "n": "Strawberry Milkshake",
+     "p": 110,
+     "d": ""
+    },
+    {
+     "n": "Peanut Butter & Chocolate Milkshake",
+     "p": 120,
+     "d": ""
+    },
+    {
+     "n": "Blueberry Milkshake",
+     "p": 110,
+     "d": ""
+    },
+    {
+     "n": "Caramel Banana Milkshake",
+     "p": 120,
+     "d": ""
+    }
+   ]
+  },
+  {
+   "ar": "Hot Coffee",
+   "items": [
+    {
+     "n": "Nescafe",
+     "p": 60,
+     "d": ""
+    },
+    {
+     "n": "Spanish latte",
+     "p": 85,
+     "d": "Rich coffee with condensed milk"
+    },
+    {
+     "n": "Singel espresso",
+     "p": 50,
+     "d": ""
+    },
+    {
+     "n": "D. Espresso",
+     "p": 70,
+     "d": "2 shots of espresso"
+    },
+    {
+     "n": "S. Espresso Macchiato",
+     "p": 60,
+     "d": ""
+    },
+    {
+     "n": "D. Espresso macchiato",
+     "p": 70,
+     "d": ""
+    },
+    {
+     "n": "Americano",
+     "p": 60,
+     "d": ""
+    },
+    {
+     "n": "Cappuccino",
+     "p": 75,
+     "d": ""
+    },
+    {
+     "n": "Latte",
+     "p": 75,
+     "d": ""
+    },
+    {
+     "n": "Mocha",
+     "p": 75,
+     "d": ""
+    },
+    {
+     "n": "Mocha Caramel",
+     "p": 90,
+     "d": ""
+    },
+    {
+     "n": "After Eight",
+     "p": 90,
+     "d": ""
+    },
+    {
+     "n": "Flat White",
+     "p": 85,
+     "d": ""
+    }
+   ]
+  },
+  {
+   "ar": "Iced Coffee",
+   "items": [
+    {
+     "n": "Iced Americano",
+     "p": 65,
+     "d": ""
+    },
+    {
+     "n": "Iced Mocha",
+     "p": 80,
+     "d": ""
+    },
+    {
+     "n": "Iced Cappuccino",
+     "p": 80,
+     "d": ""
+    },
+    {
+     "n": "Iced Latte",
+     "p": 80,
+     "d": ""
+    },
+    {
+     "n": "Frappuccino",
+     "p": 100,
+     "d": ""
+    },
+    {
+     "n": "Caramel Frappuccino",
+     "p": 110,
+     "d": ""
+    },
+    {
+     "n": "iced spanish latte",
+     "p": 90.99,
+     "d": ""
+    }
+   ]
+  },
+  {
+   "ar": "Hot Drinks",
+   "items": [
+    {
+     "n": "Karak tea",
+     "p": 94.99,
+     "d": "A rich, creamy Asian-style tea blended with signature Karak ..."
+    },
+    {
+     "n": "Fluffy Mallow Chocolate",
+     "p": 120,
+     "d": "Hot chocolate topped with fluffy marshmallows… warm and melt..."
+    },
+    {
+     "n": "Egyptian Tea With Mint",
+     "p": 50,
+     "d": ""
+    },
+    {
+     "n": "Steamer",
+     "p": 50,
+     "d": "Steamed milk with your choice of flavor"
+    },
+    {
+     "n": "Hot Chocolate",
+     "p": 100,
+     "d": "Sweet hot chocolate with hot milk topped with whipped cream ..."
+    },
+    {
+     "n": "Apple Cider",
+     "p": 65,
+     "d": "Hot apple cider with a cinnamon stick"
+    },
+    {
+     "n": "Pineapple Cider",
+     "p": 65,
+     "d": "Hot pineapple cider with a cinnamon stick"
+    },
+    {
+     "n": "Magic Drink",
+     "p": 80,
+     "d": "Mint, anise, lemon, honey, cinnamon sticks, ginger"
+    },
+    {
+     "n": "Flavored Tea",
+     "p": 50,
+     "d": ""
+    }
+   ]
+  },
+  {
+   "ar": "Cold Drinks",
+   "items": [
+    {
+     "n": "Orange juice",
+     "p": 80,
+     "d": ""
+    },
+    {
+     "n": "watermelon juice",
+     "p": 80,
+     "d": ""
+    },
+    {
+     "n": "Flavored Iced Tea",
+     "p": 60,
+     "d": ""
+    },
+    {
+     "n": "Strawberry Juice",
+     "p": 80,
+     "d": ""
+    },
+    {
+     "n": "Mango Juice",
+     "p": 80,
+     "d": ""
+    },
+    {
+     "n": "Lemon Mint",
+     "p": 60,
+     "d": ""
+    },
+    {
+     "n": "Lemon",
+     "p": 57,
+     "d": ""
+    },
+    {
+     "n": "B,H,M",
+     "p": 80,
+     "d": ""
+    },
+    {
+     "n": "guava Juice",
+     "p": 80,
+     "d": ""
+    },
+    {
+     "n": "Lemon, Mint & Ginger Detox",
+     "p": 115,
+     "d": "Pieces of lemon, mint & ginger dipped in water"
+    },
+    {
+     "n": "Soft Drink",
+     "p": 55,
+     "d": ""
+    },
+    {
+     "n": "Energy Drink",
+     "p": 110,
+     "d": ""
+    },
+    {
+     "n": "Still Water",
+     "p": 20,
+     "d": ""
+    },
+    {
+     "n": "Sparkle Water",
+     "p": 80,
+     "d": ""
+    }
+   ]
+  },
+  {
+   "ar": "Mojito",
+   "items": [
+    {
+     "n": "Classic Mojito",
+     "p": 75,
+     "d": "Served with Soda,lemon & Mint"
+    },
+    {
+     "n": "Tropical Mojito",
+     "p": 85,
+     "d": ""
+    },
+    {
+     "n": "Kiwi Mojita",
+     "p": 80,
+     "d": ""
+    },
+    {
+     "n": "Blueberry Mojito",
+     "p": 80,
+     "d": ""
+    },
+    {
+     "n": "Strawberry Mojito",
+     "p": 80,
+     "d": ""
+    }
+   ]
+  },
+  {
+   "ar": "Exter",
+   "items": [
+    {
+     "n": "Add Flavor",
+     "p": 20,
+     "d": "Cramel-Vanilya-Bluebery-Mint-Peach-Chery-Boundok-Kiwi-Passio..."
+    },
+    {
+     "n": "Add Milk",
+     "p": 20,
+     "d": ""
+    },
+    {
+     "n": "Extra Expresso",
+     "p": 15,
+     "d": ""
+    },
+    {
+     "n": "Add Ice Cream",
+     "p": 25,
+     "d": ""
+    }
+   ]
+  }
+ ],
+ "notes": [],
+ "footer": {
+  "address": "Qasr El-Nile, Garden City",
+  "hours": "",
+  "fine": "Menu as published 28 December 2026"
+ },
+ "qr": {}
+}
