@@ -70,7 +70,7 @@ window.addEventListener('error', function (e) { window.__errs.push((e.message ||
   window.SEERA_BOOT();
   const strip = document.createElement('div');
   strip.className = 'demo-strip';
-  strip.innerHTML = 'Live demo with sample data — the full program is <b>2,500 EGP</b> once, set up with your own data. <a href="https://wa.me/201030162567" target="_blank" rel="noopener" style="text-decoration:underline">Message us on WhatsApp</a>';
+  strip.innerHTML = 'Live demo with sample data — the full program is <b>2,500 EGP</b> once, set up with your own data. <a href="https://wa.me/201030162567?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%AD%D9%84." target="_blank" rel="noopener" style="text-decoration:underline">Message us on WhatsApp</a>';
   const sh = document.querySelector('.shell');
   if (sh) sh.prepend(strip);
   if (location.search.indexOf('debug=1') >= 0) {
