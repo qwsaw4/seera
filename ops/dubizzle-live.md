@@ -110,7 +110,7 @@ Ad 209860040, description replaced, one edit, submitted. Verified verbatim on th
 ابعتلي اسم مشروعك ونشاطك والأصناف اللي عندك.
 سيرة
 
-What the old text had wrong, recorded so it does not come back: two multi-page prices in one description («منيو من أكتر من صفحة 800 جنيه» against «كل صفحة زيادة 250 جنيه»), «تعديل واحد مجاني» and «التعديلات مجانية» together, and «أول مقترح مجاني قبل أي دفاع» - a live standing offer of unpaid work, the most expensive line anywhere on the account. Title and price field untouched: title unchanged, price 450.
+What the old text had wrong, recorded so it does not come back: two multi-page prices in one description («منيو من أكتر من صفحة 800 جنيه» against «كل صفحة زيادة 250 جنيه»), «تعديل واحد مجاني» and «التعديلات مجانية» together, and «أول مقترح مجاني قبل أي دفع» - a live standing offer of unpaid work, the most expensive line anywhere on the account. Title and price field untouched: title unchanged, price 450.
 Delivery kept at «التسليم في يوم» for a one-page menu by the owner's call: a promise belongs to a product, not to the company, and a one-page menu is a template fill.
 
 ## Position after an edit — what is measured and what is not
