@@ -64,7 +64,9 @@ LOOK_CSS = {
         # a printed menu's header does not follow you down the page, and a 124px sticky bar is 15%
         # of a phone screen that never moves. Their own site scrolls its header away too.
         ".top{position:static}\n"
-        "section{scroll-margin-top:12px}\n"
+        # a tapped index link lands 14px under the top edge: 12px put three of the eleven links at
+        # 11.5px once the subpixel position rounded down, and the owner asked for 12-20 on every line
+        "section{scroll-margin-top:14px}\n"
         "footer{border-top:2px solid #000}\n"
         "@media (min-width:760px){html{background:#ececec}"
         "body{max-width:430px;margin:26px auto;border:1px solid #dcdcdc;border-radius:20px;overflow:hidden;"
