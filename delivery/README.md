@@ -91,29 +91,22 @@ Zip with the folder at the top of the archive, then hash:
     zip -r -9 mazag-certificate.zip mazag-certificate
     sha256sum mazag-certificate.zip
 
-**Dry run, 28 Dec 08:16 — what the recipe actually does.** Run on a clean tree from this repo, with a
-copy of `brand/` at `/workspace/seera-brand` and `/downloads/seera-brand` as the output directory.
-Four things came out of it, and three are fixes:
+**Dry run, 28 Dec 08:16 - read `ops/print-recipe-dry-run.md` before running any of this.** The short
+version, because two of these will silently give you the wrong file:
 
-1. **The documented path is the wrong one.** `brand/print_samples.py` writes an image-only PDF - one
-   rendered PNG per page, no CMYK operators - and `patch_print.py` refuses it, correctly, because it
-   measures the page's cream from those operators. The vector path is `brand/print_vector.py`
-   (HTML to Chrome print-to-pdf, Ghostscript to CMYK, trimbox and crop marks). That is the one the
-   pack comes from.
-2. **An empty output directory is not enough.** Both generators load the lockup from
-   `/downloads/seera-brand/svg/01-mazag-h.svg`. With the directory empty the build still succeeds and
-   silently produces a letterhead with no logo: 97,893 bytes instead of 127,139. Copy `brand/svg/`
-   into the output directory first.
-3. **It is not bit-reproducible yet, and the cause is one word.** Two consecutive runs gave different
-   sha256 with a byte-identical page content stream (109,305 bytes) and pinned dates; only the second
-   half of the trailer `/ID` differs. `print_vector.py` saves with `doc.save(out, garbage=4,
-   deflate=True)`; adding `no_new_id=True` - the flag `patch_print.py` already carries - makes the
-   container stable and the recorded hashes usable as a target.
-4. **The rebuilt certificate names nobody.** The patch works exactly (60,630 patch pixels, 0 not
-   cream, 0 RGB operators, 0 images, 0 fonts), so the name line is genuinely blank in CMYK - but
-   there is no company name anywhere on the sheet, which is the first of the four faults
-   `ops/print-pack-defects.md` records. Either a newer generator holds that fix or it was applied in
-   the pack by hand. **This is the one that still needs the designer.**
+1. **The certificate comes from `brand/print_vector.py`, not `print_samples.py`.** `print_samples.py`
+   writes an image-only PDF with no CMYK operators, and `patch_print.py` refuses it - correctly,
+   because it measures the page's cream from those operators. The vector path is HTML to Chrome
+   print-to-pdf, Ghostscript to CMYK, trimbox and crop marks.
+2. **`brand/svg/` must be in the output directory before anything runs.** Both generators load
+   `01-mazag-h.svg` from `/downloads/seera-brand/svg/`. With it missing the build still exits zero
+   and produces a letterhead with no logo on it: 97,893 bytes instead of 127,139.
+3. **The rebuild is not bit-reproducible, and the template in `brand/` is not the one we ship.**
+   Two runs give different sha256 with a byte-identical content stream; only the trailer `/ID`
+   moves. And the rebuild is a different design from the shipped certificate - gold where it is
+   burnt orange, a seal where it is the lockup, one signature rule where there are two. The owner
+   has measured both; `ops/print-recipe-dry-run.md` has the numbers. Do not "fix" the generator
+   until the designer says which template is current.
 
 The three print PDFs the recipe is supposed to reproduce, recorded from the packs a buyer
 received on 28 Dec, so a rebuild can be checked rather than admired:
