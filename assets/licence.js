@@ -8,10 +8,18 @@
     dec: (s) => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0)),
   };
 
+  /* A base64url string is canonical when re-encoding its own decoded bytes gives back exactly the
+     string it came from. The last character of a signature carries padding bits, so several different
+     tails decode to the same bytes and a plain signature check accepts all of them. This makes the
+     tamper check mean what it says: one key, one spelling. */
+  function canonical(s) {
+    try { return b64.enc(b64.dec(s)) === s; } catch (e) { return false; }
+  }
   function parse(key) {
     if (!key || typeof key !== 'string') return null;
     const parts = key.trim().split('.');
     if (parts.length !== 2) return null;
+    if (!canonical(parts[0]) || !canonical(parts[1])) return null;
     try {
       const payload = JSON.parse(new TextDecoder().decode(b64.dec(parts[0])));
       return { payload, sig: parts[1], body: parts[0] };
@@ -40,5 +48,5 @@
     return { days: TRIAL_DAYS, left: Math.max(0, left), expired: left <= 0 };
   }
 
-  root.SEERA_LICENCE = { TRIAL_DAYS, parse, verify, trialState, b64 };
+  root.SEERA_LICENCE = { TRIAL_DAYS, parse, verify, trialState, b64, canonical };
 })(typeof window !== 'undefined' ? window : this);
