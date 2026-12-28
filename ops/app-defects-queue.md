@@ -8,12 +8,16 @@ days into the future and the app sits in trial with no banner, because nothing r
 date. Winding the clock back buys an unlimited trial. Fix: store a high-water mark, the latest date
 the app has ever seen, written on every launch and never decreased, and run the trial clock off the
 later of that and the trial start. The system clock alone must never be what grants entitlement.
+**The write happens on every app load, not only where the trial is evaluated** (tester, 08:30): a
+mark written only after a licence check lets a rewind that happens before the first check buy days.
 
 **2. The key tail.** Changing the last character of a base64url signature is accepted, because the
 final character carries padding bits and decodes to the same bytes. Not a forgery, but a tamper check
 that accepts a tampered string is not a tamper check. The app also stores a non-canonical key string.
 Fix: reject any key whose stored string is not byte-identical to its own canonical re-encoding. One
-line, and the check then means what it says.
+line, and the check then means what it says. **The comparison is the stored string against a
+re-encoding of the decoded payload and signature** (tester, 08:30), not a re-verification of the
+signature: re-verifying leaves the tail edit valid, because the tail edit decodes to the same bytes.
 
 **3. The banner lies.** It reads «أول ما تبدأ تسجّل بياناتك الحقيقية، البرنامج يمسحها», but adding a real
 item does not wipe the sample - only the first real sale does. Do not change the behaviour: wiping a
