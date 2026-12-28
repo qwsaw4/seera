@@ -254,3 +254,14 @@ Method note: when a Dubizzle edit submits, the tab can go busy for a minute or m
 - Four live titles still carry em dashes (sign, bags, menu, posts). Owner's call 09:05: batch them into one pass tomorrow morning, not four review windows today.
 - Menu body still says «بعملها بنفس التصميم من غير زيادة» — bounded version agreed at 09:05, applied at the 09:35 wake.
 - Logo gallery: slide-logo-900-1200-e028c372.jpg goes behind the card once the ad is out of review. Last gallery change on this ad; if a future edit costs the strip again, the cover is swapped last, never first.
+
+## 09:16–09:22: all seven active again, logo body line landed, menu bounded
+myads at 09:16 read «الإعلانات النشطة (7)» and «قيد التنفيذ (0)» — every ad out of review, including the four body edits and the logo cover swap. Views unchanged at 19 total: logo 9, sign 2, invoice 2, menu 2, posts 2, card 1, bags 1. Still 0 phone reveals, 0 chats.
+
+Logo body line, second attempt. The 09:04 submit never reached the record: at 09:16 the public page still carried «• التسليم في يومين من يوم ما تختار» and no new line, while the title had changed. So a submit click that returns is not a saved change. Re-applied from /downloads/logo-body-new.txt at 09:20, submitted, and the edit form now reads 854 characters with the line present. Public page read-back is queued for after review clears.
+Method, corrected: after a submit, re-open ?action=edit and read the field. That is the record. myads tells you status, the public page tells you the approved version, only the edit form tells you what was saved.
+
+Gallery slide, blocked by the site. slide-logo-900-1200-e028c372.jpg failed to upload twice: «خطأ في تحميل الصورة» then «فشلنا في تحميل بعض الصور، حاول مرة تانية», and after the failed upload the form's submit button stayed a loading spinner with no way forward — removing the failed image did not clear it, only a fresh page load did. The card file (91 KB) uploaded without complaint; the slide is 100 KB. Next attempt: re-encode the slide to a clean baseline JPEG in the workspace first, then upload once, and never in the same edit session as a text change, because a stuck form costs the text change too.
+Not applied, deliberately: the slide stays out until a clean upload works. The gallery is one image, as logged.
+
+Menu body bounded at 09:21, owner's exact words: «ولو محتاج نسخة واحدة للسوشيال بنفس التصميم مع كل صفحة، من غير زيادة.» Old unbounded line gone. Edit form reads 579 characters with the phrase present. In review now; public read-back after it clears.
