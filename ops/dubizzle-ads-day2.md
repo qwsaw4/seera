@@ -207,3 +207,19 @@ One edit, nothing else in it. Gallery emptied (all three old images removed), th
 Live result, verified on the public page at 02:23: 1 / 4 images, order 195387310 (grid cover, 800x800), 195387311 (Mazag square, 800x800), 195387312 (KHEET square, 800x800), 195387313 (bayad story, 800x1422 = 9:16). Exactly the order asked for.
 Public page rendered on the first check, no 404 window observed this time. إعلاناتي at 02:22: عرض الكل (7), النشطة (7), تحت الإشراف (0) — the earlier zeros were not repeated.
 Description left untouched: the rewritten text exists but the owner had not seen the exact words, and his rule was not to write new copy at 02:30 to save a review window. It still waits in this file for a window he names.
+
+
+## Posts description v2 — 28 Dec 02:25, sent to the owner for a yes/no
+v1 above promised unlimited revisions («تعديلات مجانية»), which is an exposure on a 600 product every hour it is live, and its spec line said «مربع للفيد والفيد ستوري», which is wrong twice. v2 is what goes on the ad if the owner says yes:
+10 بوستات متصممين على شكل واحد، بلون وهوية مشروعك، وجاهزين للنشر.
+- 600 جنيه للعشرة، أو 350 للخمسة.
+- مقاس مربع + ستوري مع كل بوست.
+- الكابشن مكتوب مع كل بوست: تبعتلي عرضك، وأنا أصيغ الكلام العربي وأبعتهوله تراجعه قبل التصميم.
+- التسليم في يومين.
+الصور اللي في الإعلان نماذج تصميم عملناها بنفسنا، مش شغل عميل.
+بتشوف الشغل قبل ما تدفع، والملفات النضيفة بعد الدفع.
+شغل أونلاين مع كل المحافظات. التسليم على واتساب أو إيميل.
+ابعتلي اسم مشروعك ونشاطك والعرض اللي عايز توصله.
+سيرة
+
+What v2 removed: the unlimited-revisions promise, the free-first-proposal line, and any reply-time promise. The spec line is now exactly «مقاس مربع + ستوري», which the gallery proves with two squares and a 9:16 story. The payment line is the settled policy: preview before payment, clean files after.
