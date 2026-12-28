@@ -89,6 +89,24 @@ Use `python3 svg_build.py <brand>` (or list several brands). Do not run `export_
 
 ## The rules this pack is built on
 
+**No Arabic copy inside a raster unless the same string exists as text in the source tree.** Every
+word a buyer reads in a PNG, WebP or JPEG here has a line of Python that produces it, and that line is
+the copy of record. An image cannot be grepped, so a typo inside one is invisible to every gate in this
+repo: the static gates read HTML, `check_assets.py` reads SVG text elements and PDF font tables,
+`check_ratio.py` reads geometry. None of them can tell you that a word inside a picture is wrong.
+
+The rule earns its place from a real fault. زيرو's card carried «قص · دقن · حلاقة», and at the size it
+renders two readers independently read «قصص» - stories. The word was one fragment, so the eye finished
+it. Because the tagline lived in `gen_common.py` as `desc=`, the fix was a source change and a
+re-render, and the re-render could be matched against the card it replaced: same ink width 388px, same
+left edge, 505px tall against 502. Without the source string there would have been nothing to change
+except the pixels, and nothing to compare against except memory.
+
+The rule applies to the fix as much as to the fault. When a card is re-rendered for a word, the
+re-render is a new lockup, and a new lockup can differ in ways nobody asked for - the first attempt at
+this one silently dropped the hairline above the tagline, which the other three cards have. Compare the
+ink box and look at the card beside its siblings before it replaces anything.
+
 **Lockup clearance.** The clearance between the mark and the wordmark is the shortest ink-to-ink
 distance, not the CSS gap, and it is 5% of the lockup's own ink width at every size. **Which ink
 width** is not a detail: the harness measures the span of the whole stacked lockup in one mask -
