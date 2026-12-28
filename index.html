@@ -148,15 +148,16 @@ footer a{color:var(--accent);font-weight:700}
 .steps .st:before{counter-increment:s;content:counter(s);position:absolute;top:-12px;right:16px;background:var(--accent);color:#fff;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font-weight:800;font-size:14px}
 .steps .st h3{font-size:15.5px;margin:6px 0 6px}
 .steps .st p{margin:0;font-size:14.5px;color:var(--muted)}
-/* the price strip: three prices a phone reads without scrolling */
-.tiers.prices{grid-template-columns:1fr;gap:8px;margin:0 0 18px}
-.prices .t{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
-.prices .t b{font-size:24px}
-.prices .t span{margin-top:0}
-.prices .t{padding:11px 10px;border-radius:14px;text-decoration:none;color:inherit;display:block}
-.prices .t .eyebrow{font-size:10.5px;letter-spacing:.04em;margin:0 0 2px;text-transform:none}
-.prices .t b{font-size:19px;margin:0;line-height:1.2}
-.prices .t span{font-size:11.5px;color:var(--muted);display:block;margin-top:2px;line-height:1.35}
+/* the price strip: the one number a visitor came for, in a card that fits it.
+   The card hugs its own text at every width, so it never reads as an empty box
+   next to the only thing on the page that mentions money. */
+.tiers.prices{display:block;margin:6px 0 20px}
+.prices .t{display:inline-flex;flex-direction:column;align-items:flex-start;
+  padding:14px 20px;border-radius:14px;text-decoration:none;color:inherit}
+.prices .t .eyebrow{font-size:11px;letter-spacing:.04em;margin:0 0 4px;text-transform:none}
+.prices .t b{font-size:26px;margin:0;line-height:1.15}
+.prices .t span{font-size:12.5px;color:var(--muted);margin:4px 0 0;line-height:1.4}
+.nw{white-space:nowrap}
 h1 em{white-space:normal}
 .cap{font-size:13.5px;color:var(--muted);margin:10px 2px 0;line-height:1.6}
 .cap a{color:var(--accent);font-weight:700}
@@ -171,9 +172,9 @@ h1 em{white-space:normal}
 .hero-sample .shot{margin:0;border-radius:16px;box-shadow:0 12px 34px rgba(11,15,20,.12)}
 .hero-sample .shot img{max-width:100%;max-height:330px;object-fit:cover;object-position:top;width:100%}
 @media(min-width:760px){.hero-sample{max-width:420px;margin:4px auto 24px}.hero-sample .shot img{max-height:none}}
-.hero-sample .cap{margin-top:8px}
-.hero-grid{display:grid;grid-template-areas:"copy" "prices" "sample" "cta" "receives"}
-.hero-copy{grid-area:copy}.hero-grid .prices{grid-area:prices}.hero-sample{grid-area:sample}.hero-cta{grid-area:cta}.receives{grid-area:receives}
+.hero-sample .cap{margin:0 0 10px}
+.hero-grid{display:grid;grid-template-areas:"copy" "sample" "cta" "receives"}
+.hero-copy{grid-area:copy}.hero-sample{grid-area:sample}.hero-cta{grid-area:cta}.receives{grid-area:receives}
 .receives{margin-top:18px}
 .receives ul{list-style:none;padding:0;margin:0 0 12px}
 .receives li{font-size:14px;color:var(--ink);padding:6px 22px 6px 0;position:relative;border-bottom:1px solid var(--line)}
@@ -181,7 +182,7 @@ h1 em{white-space:normal}
 .receives .note{margin-top:10px}
 @media(min-width:900px){
   .hero-grid{grid-template-columns:1.08fr .92fr;column-gap:46px;align-items:start;
-    grid-template-areas:"copy sample" "prices sample" "cta receives"}
+    grid-template-areas:"copy sample" "cta receives"}
   .hero-sample{max-width:430px;margin:0 auto}
   .hero-sample .shot img{max-height:560px;object-fit:cover;object-position:top}
   .receives{margin-top:14px}
@@ -203,15 +204,15 @@ h1 em{white-space:normal}
 
 <section class="hero"><div class="wrap"><div class="hero-grid">
   <div class="hero-copy">
-    <h1>منيو جاهز للطباعة وكود QR</h1>
+    <h1>منيو جاهز للطباعة و<span class="nw">كود QR</span></h1>
     <p class="lede">بنرتّب أصنافك وأسعارك ونطلع منيو جاهز للمطبعة، وكود QR بيفتح نسخة على الموبايل. السعر مكتوب قبل ما نبدأ.</p>
-  </div>
-  <div class="tiers prices">
-    <a class="t" href="buy/menu/"><span class="eyebrow">المنيو</span><b>450 ج.م</b><span>لحد صفحتين · 250 لكل صفحة زيادة</span></a>
+    <div class="tiers prices">
+      <a class="t" href="buy/menu/"><span class="eyebrow">المنيو</span><b>450 ج.م</b><span>لحد صفحتين · 250 لكل صفحة زيادة</span></a>
+    </div>
   </div>
   <div id="sample" class="hero-sample">
-    <a class="shot" href="menu/mazaj/" aria-label="افتح منيو مزاج"><img src="designs/img/mazaj-menu-390.webp" width="794" height="1552" alt="منيو مزاج اللي عملناه: ثلاثة عشر صنف في أربع أقسام وأسعارهم" fetchpriority="high"></a>
     <p class="cap">منيو عملناه لمزاج، شغال على الموبايل بكود QR. <a href="menu/mazaj/">افتحه وشوفه</a></p>
+    <a class="shot" href="menu/mazaj/" aria-label="افتح منيو مزاج"><img src="designs/img/mazaj-menu-390.webp" width="794" height="1552" alt="منيو مزاج اللي عملناه: ثلاثة عشر صنف في أربع أقسام وأسعارهم" fetchpriority="high"></a>
   </div>
   <div class="hero-cta">
     <a class="btn btn-accent" href="https://wa.me/201030162567?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AC%D8%A7%D9%8A%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%20%D8%B3%D9%8A%D8%B1%D8%A9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1.">كلّمنا على واتساب</a>
