@@ -95,6 +95,9 @@ A name is only actionable if it has a phone from an own source. A clean image-pl
 
 Every new name carries three words: format (image / text / PDF / absent), quality (good / poor / absent), and the link.
 
+## What ten classifications say about the market (28 Dec 12:46)
+Ten businesses opened. Eight excluded, and every exclusion is a text menu or a designed PDF. Two of the eight are the same business type at the top of their game (il Nilo, Stereo): real sites, real phones, and a PDF they are proud of. The «image menu» segment is rarer than it looked from the outside, which makes the «no menu at all» segment — Room Art Space is the clean example — the likeliest place for the first sale.
+
 ## Market fact (owner, 28 Dec 12:24)
 كافيه سِوار on the Rehab strip already runs an interactive bilingual menu with favourites and a running subtotal, generated from a control panel. A digital menu is not a new idea in Cairo. So the pitch can never be novelty — it has to be the specific thing that shop lacks. Their site is a marketing site with a menu bolted on, and that is the shape we sell against.
 
@@ -108,13 +111,16 @@ Every new name carries three words: format (image / text / PDF / absent), qualit
 | Room Art Space & Cafe | جاردن سيتي، القاهرة | TARGET — the site has no menu page at all (`/menu` 404, nothing on the home page) | absent | http://www.roomart.space/ | **no phone** — form + Instagram only (01000681539 no longer on the site, do not use) | — |
 | Cairo View & Elsobky | المقطم | TARGET — menu is images inside the site; food side says «Coming soon!» | poor (clip art, rainbow gradients) | https://www.elsobkygroup.com/ | **no phone** — WALK-IN ONLY (two addresses below; +201105643707 no longer on the site, do not use) | — |
 
-## Excluded, with the reason (six now)
+## Excluded, with the reason (eight now)
 - ديوان كافيه — designed PDF menu.
 - Gando Fly seafood — designed PDF menu.
 - SKY9 المقطم — full text menu with sections on its own site.
 - كافيه سِوار الرحاب — live text menu, bilingual, prices in EGP, favourites and subtotal, generated from a control panel. The most capable menu of the six checked.
 - واحة خطاب الشيخ زايد — text with prices on the page, 22 priced lines plus dish photos.
 - 24K — menu loads from Firebase and renders as text with prices.
+- ستريو Stereo Restaurant & Cafe (نيو كايرو / القاهرة) — /main-menu is a hub page linking «NEW Breakfast Menu» and «NEW Beverages & Desserts Menu» as designed PDFs. Excluded: designed PDF. No phone on the contact page either.
+- النيلو il Nilo (جاردن سيتي، القاهرة) — /menu says «Open the full menu as a PDF in a new tab» with «Prices exclude 12% service & 14% VAT». Designed PDF, excluded. Phone +201128080507 is on the site, so it would have been a route if the menu had been the right shape.
+
 
 
 ## Entries
