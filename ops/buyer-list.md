@@ -35,6 +35,29 @@ Facebook is not read for a menu or a phone — closed to us by policy, and a lis
 5. Phone from the shop's own site only (tel: link or visible number). Never Google Maps: two of ten numbers taken from Maps were not on WhatsApp at all.
 Never start from a menu search: «منيو كافيه <area>» returns aggregators that bury the shop's own site.
 
+
+## The rule that decides everything (owner, 28 Dec 12:24, after the researcher opened the pages)
+Exclude a shop only if its menu is **text on a page** or a **designed PDF**. A **designed flat image stays a target**, because what we sell is not better taste — it is the unlock: a QR at the table, a file a printer can use, and a price change that does not need a designer.
+Every entry carries one more field: is the existing design **good**, **poor**, or **absent**? It matters more than the material. Ruby's menu is genuinely well designed — that man does not need a designer, he needs his menu unlocked. Elsobky's Soda page is clip art and rainbow gradients on a pink gradient — that man needs a designer, and an unlock pitch would insult him. Same file format, opposite sale.
+
+## Market fact (owner, 28 Dec 12:24)
+كافيه سِوار on the Rehab strip already runs an interactive bilingual menu with favourites and a running subtotal, generated from a control panel. A digital menu is not a new idea in Cairo. So the pitch can never be novelty — it has to be the specific thing that shop lacks. Their site is a marketing site with a menu bolted on, and that is the shape we sell against.
+
+## Verified entries
+| business | area | status | design | page | phone | source of phone |
+|---|---|---|---|---|---|---|
+| الساقية Al Saqia | Cairo | TARGET — four designed flat images, teal, bilingual, legible prices | good | https://alsaqiacafe.com/menu | +201153381675 | own site |
+| Ruby's | Cairo | TARGET — ten menu JPGs on their own site | good | https://rubys.cafe | 01233391871 | own site (tel:) |
+| Cairo View & Elsobky | المقطم | TARGET — menu is images inside the site; food side says «Coming soon!» | poor (clip art, rainbow gradients) | https://www.elsobkygroup.com/ | +201105643707 | own site |
+
+## Excluded, with the reason (six now)
+- ديوان كافيه — designed PDF menu.
+- Gando Fly seafood — designed PDF menu.
+- SKY9 المقطم — full text menu with sections on its own site.
+- كافيه سِوار الرحاب — live text menu, bilingual, prices in EGP, favourites and subtotal, generated from a control panel. The most capable menu of the six checked.
+- واحة خطاب الشيخ زايد — text with prices on the page, 22 priced lines plus dish photos.
+- 24K — menu loads from Firebase and renders as text with prices.
+
 ## Entries
 ### B — no digital menu
 1. **كايرو فيو والسبكي كافيه — Cairo View & Elsobky Cafe** · المقطم · 13 ميدان النافورة · https://www.elsobkygroup.com/ — the site carries a photo, an address and nothing resembling a menu · phone **+201105643707** (own site, visible number) · checked 28 Dec 12:16.
