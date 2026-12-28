@@ -105,10 +105,24 @@ Both listings have **no website link** (Maps offers «إضافة الموقع ا
 | بلاك مود Black Mood | الدقي | 40 عمان، الدقي، قسم الدقي، الجيزة 3751211 | 01009055597 | Instagram linked from the listing; rating 4.3 (176) | not checked yet — 45 photos in the listing |
 | شقاوة كافيه SHAKAWA Restaurant & Cafe | الدقي | ٣٠ هارون، الدقي أ، قسم الدقي، الجيزة 3750341 | 02 33373323 (landline) | no site, no Instagram linked; rating 3.7 (126) | not checked yet — 22 photos |
 
-Owner's warning that goes with these: «no website» is not the same as «no menu». The next step on each is the photos, looking for a picture of a menu board — if there is one, the shop is a target for the same reason as الساقية, not a shop to skip. Until that check is done these two are candidates, not leads.
+Owner's warning that goes with these: «no website» is not the same as «no menu». The next step on each is the photos, looking for a picture of a menu board — if there is one, the shop is a target for the same reason as الساقية, not a shop to skip. These two are leads with a Maps-grade number and an unknown menu — see the labels note below.
 
 **How the photo check went (28 Dec 13:00):** the Maps photo gallery does not open from the place panel in the cloud browser — clicking «عدة صور (45)» leaves the panel in place, and the AX tree exposes the thumbnails as links whose hrefs all carry the same photo id. Reading 45 photos one screenshot at a time is not worth the browser time for a maybe. Two cheaper routes for the next attempt: open the listing's photo links directly in a new tab and read the viewer, or settle the question in the first message — «عندكم منيو مطبوع ولا الأسعار على لوحة؟» answers it and opens the sale at the same time.
 
+
+
+## Labels, corrected by the owner 28 Dec 13:02
+These are **leads with a Maps-grade number and an unknown menu**, not candidates. A file full of candidates gets re-checked forever; a file full of leads with one open question gets worked.
+
+## The first message carries the sale, not just the classification (owner, 28 Dec 13:02)
+A stranger asking «عندكم منيو مطبوع ولا الأسعار على لوحة؟» out of nowhere is an interrogation. One line of why comes first. Drafts, not sent — the owner's channel sends:
+- **بلاك مود** (4.3 from 176 — volume and a reputation it protects, so he buys polish): «مساء الخير. أنا مصمم منيوهات للكافيهات، وبعدّي على كافيهات الدقي أشوف مين عنده منيو مطبوع على الترابيزة ومين لسه الأسعار على لوحة. عندكم منيو مطبوع، ولا الأسعار على لوحة؟»
+- **شقاوة كافيه** (3.7 from 126 — a problem it knows about, so it buys help, plainer and shorter): «مساء الخير. أنا مصمم منيوهات للكافيهات. سؤال واحد بس: عندكم منيو مطبوع، ولا الأسعار على لوحة؟»
+The answer decides the next move: «منيو مطبوع» → ask for a photo of it; «الأسعار على لوحة» → that is the whole product and the demo sheet answers it; no reply → one message lost instead of forty-five screenshots.
+
+## More Maps reads, 28 Dec 13:02
+- **سيركل إم Circle M** — حدائق الأهرام، الجيزة — متجر حلويات (dessert shop, not a café) — بجوار مخزن الحديد، ٤٣٦ح حدائق الاهرام شارع الجيش — **01020901010** (Maps-grade) — web presence: a facebook.com link and nothing else — 4.8 from 29, 28 photos — menu unknown.
+- **أوبين إيجيبت** is not the shape: the Maps search resolves to **Aubaine**, a restaurant chain with its own website (Mall of Egypt branch, 02 36113192) and an online ordering link. Deprioritised, not a no-website shop. The pool name was wrong.
 
 ## The number decides actionability (owner, 28 Dec 12:34)
 A name is only actionable if it has a phone from an own source. A clean image-plus-good unlock sale with no phone is not a lead — it is a shop we would have to walk into. Those sit in their own bucket, «good target, no route», and do NOT count toward the twenty. A list of businesses we cannot contact is not a list.
