@@ -107,6 +107,7 @@ Updated in [ops/metrics.md](ops/metrics.md). A sale is recorded only after the m
 
 ## Gotchas in the app code
 
+- Month windows compare dates two ways: revenue filters by date string (a ticket on the window's last day counts) and expenses parse to a `Date` (an expense on that same day falls outside). Invisible today because no seeded expense lands on a boundary; fix both sides in one change, never one alone. Noted in `assets/ui.js` above `revOf`.
 - A chart colour set from code has to arrive as an inline style, not an SVG `fill` attribute: `engine.css` sets `.chart .bar{fill:var(--accent)}`, and a stylesheet rule beats a presentation attribute, so every two-series chart silently paints one colour until the colour moves into `style="fill:…"`.
 
 ## Known limits
