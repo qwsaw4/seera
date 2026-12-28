@@ -30,3 +30,4 @@ Also live and unchanged: /buy/bags/ and /buy/signage/ answer 301 to /designs/.
 | 28 Dec 19:56 | dcf7fab | /menu/beit-ward/ (tail 42px) | ecb7738b | 30603 |
 | 28 Dec 20:56 | b2514fa | roomart ad09fdc, beit-ward 17763b9, dancing-goat c95efe1 (index tail from the last section, scroll-margin 14px) | all links land 13.5-14.5px at 390x844 | 3 pages |
 | 28 Dec 21:01 | (this) | index tail back to a fixed 42px on roomart bb67764, beit-ward 73375d7, dancing-goat 2bedb4d; scroll-margin stays 14px | links that can reach land 13.5-14.4; Mojito 66.4, Exter 397.1 accepted | 3 pages |
+| 28 Dec 22:31 | (this) | ta2to2a 2646ea0a: logo 96px (native 200 file), index rows uniform 31px, prices red 19/800 tabular, tel red underline bold 13.5px | 13 sections / 131 rows, header+index 42.5% at 400x800 (was 57.8%), 37.8% at 1440 | noindex, unlinked |

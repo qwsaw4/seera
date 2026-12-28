@@ -89,13 +89,23 @@ h2:after{background:var(--rulec,#E6A83D);height:2px;opacity:1}
 .row .n{font-size:17px}
 .tabs a.on{background:#272727}
 .top{position:static}
-section{scroll-margin-top:12px}
+section{scroll-margin-top:14px}
 footer{border-top:2px solid #000}
-@media (min-width:760px){html{background:#ececec}body{max-width:430px;margin:26px auto;border:1px solid #dcdcdc;border-radius:20px;overflow:hidden;box-shadow:0 12px 34px rgba(0,0,0,.10)}}:root{--accent:#111111;--rulec:#E00F1D}</style>
+@media (min-width:760px){html{background:#ececec}body{max-width:430px;margin:26px auto;border:1px solid #dcdcdc;border-radius:20px;overflow:hidden;box-shadow:0 12px 34px rgba(0,0,0,.10)}}/* this page's own nudge: the shared look is sized for a client whose logo is wide, not square */
+.lg{width:96px}
+.top{padding:9px 14px 8px;gap:10px}
+.hd p{font-size:10px}
+.curline{font-size:11px;padding:5px 14px 0}
+.idx{gap:0 8px;padding:4px 10px 3px}
+.idx a{font-size:11.5px;padding:4px 0;min-height:31px;gap:6px}
+.idx a i{font-size:9.5px}
+@media (max-width:380px){.idx a{font-size:11px}.idx a span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}}
+.row .p{font-size:19px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:0}
+footer .tel{font-size:13.5px}:root{--accent:#E00F1D;--rulec:#E00F1D}</style>
 </head>
 <body>
 <header class="top">
-  <img class="lg" src="logo.png" alt="كافية طأطوؤه" width="132" height="132" style="width:132px;height:auto">
+  <img class="lg" src="logo.png" alt="كافية طأطوؤه" width="96" height="96" style="width:96px;height:auto">
   <div class="hd">
     <p>الأباجية، المقطم</p>
   </div>
@@ -331,7 +341,7 @@ footer{border-top:2px solid #000}
 
   <footer>
     <b>كافية طأطوؤه</b><br>
-    شارع 17، الأباجية، المقطم، القاهرة<br><a href="tel:+201018112111" style="color:inherit;text-decoration:none">01018112111</a>
+    شارع 17، الأباجية، المقطم، القاهرة<br><a class="tel" href="tel:+201018112111" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;font-weight:700;display:inline-block;padding:4px 2px">01018112111</a>
     
     
   </footer>
@@ -348,9 +358,13 @@ footer{border-top:2px solid #000}
 (function(){
   var tabs=[].slice.call(document.querySelectorAll('.tabs a'));
   var secs=tabs.map(function(a){return document.querySelector(a.getAttribute('href'))});
-  /* an index has no sticky bar to measure, but the last section still needs room to reach the top:
-     without it the final link lands mid-screen and looks broken. One screen of tail does it. */
-  if(!secs.length){root0=document.documentElement;root0.style.setProperty('--tail','70vh');return}
+  /* an index has no sticky bar to measure and nothing that has to reach the top: the page needs
+     breathing room under the footer, not a screen of it. 70vh left 633px of white on a 390x844
+     phone, the last thing the reader saw after the last price.
+     A last section has nothing under it, so it can never reach the top of the screen, and buying
+     that room with white only moves the same fault (426px on room art, 195px on beit ward). The
+     footer is the last thing on the page; the links that cannot reach the top stay where they are. */
+  if(!secs.length){document.documentElement.style.setProperty('--tail','42px');return}
   var bar=document.querySelector('.tabs'), root=document.documentElement, root0=null, cur=-1, tick=0;
   function edge(){return Math.max(0,Math.min(bar.getBoundingClientRect().bottom,window.innerHeight))}
   function paint(){tabs.forEach(function(a,i){var on=i===cur;a.classList.toggle('on',on);

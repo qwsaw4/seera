@@ -300,6 +300,10 @@ def build(brief_path, out_dir):
     robots = '<meta name="robots" content="noindex">' if b.get('noindex') else ''
     look = (b.get('look') or 'a').strip()
     if look in LOOK_CSS: tmpl = tmpl.replace('</style>', LOOK_CSS[look] + '</style>', 1)
+    # a page that needs a nudge the shared look cannot give carries it in its own brief: one
+    # shop's logo size or index density is not a reason to move four accepted pages
+    own_css = str(b.get('css') or '').strip()
+    if own_css: tmpl = tmpl.replace('</style>', own_css + '</style>', 1)
     # a client page wears the client's colour: the accent is the brief's, never borrowed from the
     # last client whose page used the same look
     accent = (b['brand'].get('accent') or '').strip()
