@@ -84,6 +84,10 @@ h2:after{background:var(--rulec,#E6A83D);height:2px;opacity:1}
 .idx{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;padding:6px 14px 4px;border-bottom:1px solid #000;background:#fff}
 .idx a{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid #ececec;color:#111111;text-decoration:none;font-weight:700;font-size:14px}
 .idx a i{font-style:normal;font-weight:600;font-size:12px;color:var(--muted)}
+.idx{gap:0 6px;padding:4px 6px 3px}
+.idx a{font-size:11px;padding:4px 0;min-height:31px;gap:4px}
+.idx a i{font-size:9px}
+@media (max-width:380px){.idx a{font-size:11px}.idx a span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}}
 .tabs.scrolls{-webkit-mask-image:none;mask-image:none}
 .row .p{font-size:17.5px;font-weight:600;letter-spacing:.2px}
 .row .n{font-size:17px}
@@ -95,9 +99,9 @@ footer{border-top:2px solid #000}
 .top{padding:9px 14px 8px;gap:10px}
 .hd p{font-size:10px}
 .curline{font-size:11px;padding:5px 14px 0}
-.idx{grid-template-columns:1fr 1fr 1fr;gap:0 10px;padding:4px 10px 3px}
-.idx a{font-size:11.5px;padding:4px 0;min-height:31px;gap:6px}
-.idx a i{font-size:9.5px}
+.idx{grid-template-columns:1fr 1fr 1fr;gap:0 6px;padding:4px 6px 3px}
+.idx a{font-size:11px;padding:4px 0;min-height:31px;gap:4px}
+.idx a i{font-size:9px}
 @media (max-width:380px){.idx a{font-size:11px}.idx a span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}}
 .row .p{font-size:19px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:0}
 footer .tel{font-size:13.5px}:root{--accent:#1E4636;--rulec:#E3C08A}</style>
@@ -112,28 +116,28 @@ footer .tel{font-size:13.5px}:root{--accent:#1E4636;--rulec:#E3C08A}</style>
 </header>
 <p class="curline">الأسعار بالجنيه المصري</p>
 <nav class="idx" aria-label="أقسام القائمة">
-  <a href="#s1"><span>شوربة</span><i>11</i></a>
-  <a href="#s2"><span>سلطات</span><i>18</i></a>
-  <a href="#s3"><span>مشروبات ساخنة</span><i>13</i></a>
-  <a href="#s4"><span>قهوة</span><i>26</i></a>
-  <a href="#s5"><span>فرابيه</span><i>7</i></a>
-  <a href="#s6"><span>قهوة مثلجة</span><i>7</i></a>
-  <a href="#s7"><span>مقبلات</span><i>11</i></a>
-  <a href="#s8"><span>أطباق الفراخ</span><i>18</i></a>
-  <a href="#s9"><span>بيتزا</span><i>16</i></a>
-  <a href="#s10"><span>سندوتشات</span><i>15</i></a>
-  <a href="#s11"><span>مكرونة</span><i>13</i></a>
-  <a href="#s12"><span>أطباق اللحوم</span><i>19</i></a>
-  <a href="#s13"><span>أطباق الأرز</span><i>4</i></a>
-  <a href="#s14"><span>أطباق جانبية</span><i>4</i></a>
-  <a href="#s15"><span>فاهيتا</span><i>5</i></a>
-  <a href="#s16"><span>ركن شرقي</span><i>10</i></a>
-  <a href="#s17"><span>مشروبات</span><i>19</i></a>
-  <a href="#s18"><span>أطباق الأسماك</span><i>4</i></a>
-  <a href="#s19"><span>الحلو</span><i>14</i></a>
-  <a href="#s20"><span>إضافات</span><i>20</i></a>
-  <a href="#s21"><span>إفطار</span><i>8</i></a>
-  <a href="#s22"><span>عصائر</span><i>9</i></a>
+  <a href="#s1"><span>شوربة</span><i>من 45</i></a>
+  <a href="#s2"><span>سلطات</span><i>من 35</i></a>
+  <a href="#s3"><span>مشروبات ساخنة</span><i>من 15</i></a>
+  <a href="#s4"><span>قهوة</span><i>من 20</i></a>
+  <a href="#s5"><span>فرابيه</span><i>من 45</i></a>
+  <a href="#s6"><span>قهوة مثلجة</span><i>من 35</i></a>
+  <a href="#s7"><span>مقبلات</span><i>من 180</i></a>
+  <a href="#s8"><span>أطباق الفراخ</span><i>من 135</i></a>
+  <a href="#s9"><span>بيتزا</span><i>من 85</i></a>
+  <a href="#s10"><span>سندوتشات</span><i>من 85</i></a>
+  <a href="#s11"><span>مكرونة</span><i>من 125</i></a>
+  <a href="#s12"><span>أطباق اللحوم</span><i>من 1</i></a>
+  <a href="#s13"><span>أطباق الأرز</span><i>من 45</i></a>
+  <a href="#s14"><span>أطباق جانبية</span><i>من 35</i></a>
+  <a href="#s15"><span>فاهيتا</span><i>من 135</i></a>
+  <a href="#s16"><span>ركن شرقي</span><i>من 45</i></a>
+  <a href="#s17"><span>مشروبات</span><i>من 15</i></a>
+  <a href="#s18"><span>أطباق الأسماك</span><i>من 350</i></a>
+  <a href="#s19"><span>الحلو</span><i>من 30</i></a>
+  <a href="#s20"><span>إضافات</span><i>من 10</i></a>
+  <a href="#s21"><span>إفطار</span><i>من 150</i></a>
+  <a href="#s22"><span>عصائر</span><i>من 130</i></a>
 </nav>
 
 <main>

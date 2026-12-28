@@ -38,7 +38,7 @@
  "noindex": true,
  "currency_note": "الأسعار بالجنيه المصري",
  "tabs": false,
- "css": ".lg{width:96px}\n.top{padding:9px 14px 8px;gap:10px}\n.hd p{font-size:10px}\n.curline{font-size:11px;padding:5px 14px 0}\n.idx{grid-template-columns:1fr 1fr 1fr;gap:0 10px;padding:4px 10px 3px}\n.idx a{font-size:11.5px;padding:4px 0;min-height:31px;gap:6px}\n.idx a i{font-size:9.5px}\n@media (max-width:380px){.idx a{font-size:11px}.idx a span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}}\n.row .p{font-size:19px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:0}\nfooter .tel{font-size:13.5px}\n",
+ "css": ".lg{width:96px}\n.top{padding:9px 14px 8px;gap:10px}\n.hd p{font-size:10px}\n.curline{font-size:11px;padding:5px 14px 0}\n.idx{grid-template-columns:1fr 1fr 1fr;gap:0 6px;padding:4px 6px 3px}\n.idx a{font-size:11px;padding:4px 0;min-height:31px;gap:4px}\n.idx a i{font-size:9px}\n@media (max-width:380px){.idx a{font-size:11px}.idx a span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}}\n.row .p{font-size:19px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:0}\nfooter .tel{font-size:13.5px}\n",
  "sections": [
   {
    "ar": "شوربة",

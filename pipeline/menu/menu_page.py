@@ -53,6 +53,12 @@ LOOK_CSS = {
         ".idx a{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:9px 0;"
         "border-bottom:1px solid #ececec;color:#111111;text-decoration:none;font-weight:700;font-size:14px}\n"
         ".idx a i{font-style:normal;font-weight:600;font-size:12px;color:var(--muted)}\n"
+        # the index now carries the cheapest price in each section, not a count: with "من 140" in the
+        # row, 14px wrapped two of eleven lines on a 400px screen and left the column ragged
+        ".idx{gap:0 6px;padding:4px 6px 3px}\n"
+        ".idx a{font-size:11px;padding:4px 0;min-height:31px;gap:4px}\n"
+        ".idx a i{font-size:9px}\n"
+        "@media (max-width:380px){.idx a{font-size:11px}.idx a span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}}\n"
 
         ".tabs.scrolls{-webkit-mask-image:none;mask-image:none}\n"
 
@@ -173,6 +179,33 @@ def normalise(b):
         raise BriefError('every section dropped; nothing to print')
     return secs, notes
 
+def from_price(s):
+    """What the index prints beside a section name: the cheapest real price in that section.
+
+    It used to print the item count. Under a line that says the prices are in pounds, '15' reads
+    as fifteen pounds, and the cheapest dish in that section was 85 - a wrong number on the face of
+    a page a customer is paying for. A count is not a price and never belonged there.
+    An item whose price is text rather than a number cannot be compared with the others, so it is
+    left out of the minimum; a section with no numeric price at all carries no number, just its name.
+    """
+    vals = []
+    for r in s['rows']:
+        if r['plist'] is not None:
+            vals.extend(x for x in r['plist'] if x is not None)
+        elif r['p'] is not None:
+            vals.append(r['p'])
+        elif r['pt']:
+            # a size range is printed as one line, '90 - 110'. The cheapest of it is the number it
+            # starts with, read off the page rather than inferred; text with no number at all
+            # ('حسب الطلب') cannot be compared and is left out.
+            m = re.match(r'\s*(\d+(?:\.\d+)?)', r['pt'])
+            if m:
+                vals.append(float(m.group(1)))
+    if not vals:
+        return ''
+    return '<i>\u0645\u0646 %s</i>' % esc(money(min(vals)))
+
+
 def money(p):
     """A price is printed as it was written: 79.99 stays 79.99. Rounding a price to 79 is the
     quietest way to lie to a shop owner, and the print side never did it."""
@@ -221,7 +254,7 @@ def render(b, secs):
         # it shows the whole shape of the menu once, then scrolls away.
         o.append('<nav class="idx" aria-label="%s">\n' % lbl)
         for i, s in enumerate(secs):
-            o.append('  <a href="#s%d"><span>%s</span><i>%d</i></a>\n' % (i + 1, esc(s['ar']), len(s['rows'])))
+            o.append('  <a href="#s%d"><span>%s</span>%s</a>\n' % (i + 1, esc(s['ar']), from_price(s)))
     else:
         o.append('<nav class="tabs" aria-label="%s">\n' % lbl)
         for i, s in enumerate(secs):
