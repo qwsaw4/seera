@@ -116,13 +116,22 @@ These are **leads with a Maps-grade number and an unknown menu**, not candidates
 
 ## The first message carries the sale, not just the classification (owner, 28 Dec 13:02)
 A stranger asking «عندكم منيو مطبوع ولا الأسعار على لوحة؟» out of nowhere is an interrogation. One line of why comes first. Drafts, not sent — the owner's channel sends:
-- **بلاك مود** (4.3 from 176 — volume and a reputation it protects, so he buys polish): «مساء الخير. أنا مصمم منيوهات للكافيهات، وبعدّي على كافيهات الدقي أشوف مين عنده منيو مطبوع على الترابيزة ومين لسه الأسعار على لوحة. عندكم منيو مطبوع، ولا الأسعار على لوحة؟»
-- **شقاوة كافيه** (3.7 from 126 — a problem it knows about, so it buys help, plainer and shorter): «مساء الخير. أنا مصمم منيوهات للكافيهات. سؤال واحد بس: عندكم منيو مطبوع، ولا الأسعار على لوحة؟»
+- **بلاك مود** (4.3 from 176 — volume and a reputation it protects, so he buys polish): «مساء الخير. بشتغل على منيوهات الكافيهات المطبوعة، وبعدّي على كافيهات الدقي أشوف مين عنده منيو مطبوع على الترابيزة ومين لسه الأسعار على لوحة. عندكم منيو مطبوع، ولا الأسعار على لوحة؟»
+- **شقاوة كافيه** (3.7 from 126 — a problem it knows about, so it buys help, plainer and shorter): «مساء الخير. بشتغل على منيوهات الكافيهات المطبوعة. سؤال واحد بس: عندكم منيو مطبوع، ولا الأسعار على لوحة؟»
 The answer decides the next move: «منيو مطبوع» → ask for a photo of it; «الأسعار على لوحة» → that is the whole product and the demo sheet answers it; no reply → one message lost instead of forty-five screenshots.
 
 ## More Maps reads, 28 Dec 13:02
 - **سيركل إم Circle M** — حدائق الأهرام، الجيزة — متجر حلويات (dessert shop, not a café) — بجوار مخزن الحديد، ٤٣٦ح حدائق الاهرام شارع الجيش — **01020901010** (Maps-grade) — web presence: a facebook.com link and nothing else — 4.8 from 29, 28 photos — menu unknown.
 - **أوبين إيجيبت** is not the shape: the Maps search resolves to **Aubaine**, a restaurant chain with its own website (Mall of Egypt branch, 02 36113192) and an online ordering link. Deprioritised, not a no-website shop. The pool name was wrong.
+
+
+### Circle M gets a different question (owner, 28 Dec 13:05)
+A حلويات is not a café and does not have a menu — it has a price list, which is the same problem in an easier shape, because a sweets shop reprints its list every season. Ask: «عندكم لستة أسعار مطبوعة، ولا الأسعار بتتكتب على لوحة؟» If he has one, the pitch is a laminated A4 at the counter, not a menu on a table. Do not send Circle M the café question.
+
+### Rejected names, with the reason (so nobody re-adds them)
+- **أوبين إيجيبت** — the Maps search resolves to **Aubaine**, a restaurant chain with its own site and online ordering (Mall of Egypt, 02 36113192). The pool name was wrong; it is not a no-website shop.
+- ديوان كافيه · Gando Fly · SKY9 · كافيه سِوار · واحة خطاب · 24K · ستريو · il Nilo — see the exclusions above, all designed PDFs or text menus.
+Third time today a plausible name dissolved on contact: the list is a hypothesis, contact is the test.
 
 ## The number decides actionability (owner, 28 Dec 12:34)
 A name is only actionable if it has a phone from an own source. A clean image-plus-good unlock sale with no phone is not a lead — it is a shop we would have to walk into. Those sit in their own bucket, «good target, no route», and do NOT count toward the twenty. A list of businesses we cannot contact is not a list.
