@@ -156,3 +156,7 @@ Approved text (823 chars, zero Arabic-Indic digits, zero em dashes):
 Kept deliberately: the 3-proposals line (it is what makes 900 a price rather than a claim), the 900-versus-150 paragraph (answers the objection instead of ignoring it), the 1600 identity step (already the upsell by the owner's ruling), the mockup line, delivery at two days from the moment the buyer chooses.
 Changed: unlimited revisions become one bounded round («جولة تعديلات واحدة على المقترح اللي تختاره» — the owner's wording), the reply-time and free-proposal lines go, and the payment line is the settled one.
 After applying, read the contact line back in both states: the logo ad is the second test of whether a phone number in copy survives, after the flyer at 09:30.
+
+## Identity ad constraints (owner, 28 Dec 08:16) — for whenever it goes up
+1. Lead image is زيرو, the black card with the two printed sheets. It is the only dark block in a category of white and cream covers, and the ring survives any size. Never use مازاج as that ad's thumbnail: cream on cream disappears in the grid, the same failure the posts cover had before its ground was darkened.
+2. Do not post the identity ad in a slot next to the 450 menu ad. زيرو's card shows a price list, and beside a food menu a buyer reads two price lists as one product. Any other slot is fine.
