@@ -14,11 +14,13 @@
   "name_lat": "",
   "est": "",
   "slug": "roomart",
-  "logo_svg": null
+  "logo_svg": null,
+  "wordmark": "ROOM",
+  "wordmark_sub": "ART.SPACE"
  },
  "lang": "en",
  "dir": "ltr",
- "look": "a",
+ "look": "ra",
  "currency": "EGP",
  "sections": [
   {
@@ -498,5 +500,6 @@
   "hours": "",
   "fine": "Menu as published 28 December 2026"
  },
- "qr": {}
+ "qr": {},
+ "noindex": true
 }

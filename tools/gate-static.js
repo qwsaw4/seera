@@ -441,6 +441,28 @@ if (fs.existsSync(path.join(root, 'locales', 'vertical-clinic.json'))) {
   else ok.push('no em dash in any of the ' + cfg.ship.length + ' shipped locales (' + cfg.ship.join(', ') + ')');
 }
 
+
+/* ---------- a WhatsApp link that opens an empty message ----------
+   A button whose text never made it into the href looks perfect in the HTML and opens a chat with
+   nothing in it, so the buyer has to write the first sentence himself. Every wa.me link on a shipped
+   page must carry its text. */
+{
+  const parts = require('./site-parts').publicParts();
+  const bare = [];
+  const walk = (p) => {
+    let st; try { st = fs.statSync(p); } catch (e) { return; }
+    if (st.isDirectory()) { if (/vendor|node_modules|_site/.test(p)) return; for (const f of fs.readdirSync(p)) walk(path.join(p, f)); return; }
+    if (!/\.html$/.test(p)) return;
+    const src = read(path.relative(root, p));
+    for (const m of src.matchAll(/https:\/\/wa\.me\/[^"'<>\s]*/g)) {
+      if (!/[?&]text=[^&"']+/.test(m[0])) bare.push(path.relative(root, p) + ' -> ' + m[0].slice(0, 60));
+    }
+  };
+  parts.forEach((d) => walk(path.join(root, d)));
+  if (bare.length) fail.push('WhatsApp link with no message text: ' + bare.slice(0, 6).join(' | '));
+  else ok.push('every wa.me link on the site carries a message');
+}
+
 ok.forEach((l) => console.log('OK  ' + l));
 fail.forEach((l) => console.log('FAIL ' + l));
 console.log(fail.length ? 'GATE FAILED' : 'GATE PASSED');

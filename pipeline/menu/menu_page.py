@@ -10,7 +10,22 @@ never re-defines a price, a size label or a section order: it prints what the br
 import html, json, os, re, sys, unicodedata
 
 TMPL = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'look-a.html.tmpl')
-LOOKS = {'a': {'theme': '#f5ecde'}, 'b': {'theme': '#111417'}}
+LOOKS = {'a': {'theme': '#f5ecde'}, 'b': {'theme': '#111417'}, 'ra': {'theme': '#ffffff'}}
+# A client page wears the client's colours. The default look is ours, and a gift that arrives in
+# Seera's terracotta reads as "they want to redesign us" before a word is read.
+LOOK_CSS = {
+ 'ra': ("\n:root{--accent:#034EA2;--paper:#ffffff;--card:#eeeeee;--ink:#111111;--muted:#777777;"
+        "--chip:#eeeeee;--rule:#e0e0e0}\n"
+        ".top{border-bottom:2px solid #000}\n"
+        ".mark{display:none}\n"
+        ".wm{display:flex;flex-direction:column;gap:2px}\n"
+        ".wm b{font-size:22px;font-weight:800;letter-spacing:.42em;line-height:1}\n"
+        ".wm i{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.34em;color:#034EA2}\n"
+        "h2 span{background:#E6A83D;color:#111111}\n"
+        ".tabs a.on{background:#272727}\n"
+        "footer{border-top:2px solid #000}\n")
+}
+
 DROP_DASH = str.maketrans({'\u2014': '\u00b7', '\u2013': '-'})   # em dash never reaches a page
 TIER_CSS = ("\n.tierh{display:flex;justify-content:flex-end;gap:14px;font-size:11px;color:var(--muted);"
             "font-weight:700;margin:-3px 0 6px}\n"
@@ -127,15 +142,21 @@ def render(b, secs):
     sample = (b.get('sample') or {}).get('line')
     if sample:
         o.append('<div class="sample">%s</div>\n' % esc(clean(sample)))
-    o.append('<header class="top">\n  <span class="mark">%s</span>\n  <div class="hd">\n    <h1>%s</h1>\n'
-             '    <p>%s</p>\n  </div>\n  %s\n</header>\n' %
-             (esc(mark), esc(name), esc(latin),
+    wm = (br.get('wordmark') or '').strip()
+    lead = ('<span class="wm"><b>%s</b><i>%s</i></span>' % (esc(clean(wm)), esc(clean(br.get('wordmark_sub') or '')))
+            if wm else '<span class="mark">%s</span>' % esc(mark))
+    # a wordmark already says the name: printing it twice in the same bar reads as a mistake
+    h1 = '' if wm else '<h1>%s</h1>\n    ' % esc(name)
+    o.append('<header class="top">\n  %s\n  <div class="hd">\n    %s<p>%s</p>\n  </div>\n  %s\n</header>\n' %
+             (lead, h1, esc(tag if wm else latin),
               '<span class="open">%s</span>' % esc(hours) if hours else ''))
     o.append('<nav class="tabs" aria-label="%s">\n' %
              ('Menu sections' if (b.get('dir') or '').strip() == 'ltr' else 'أقسام القائمة'))
     for i, s in enumerate(secs):
         o.append('  <a href="#s%d">%s</a>\n' % (i + 1, esc(s['ar'])))
-    o.append('</nav>\n\n<main>\n  <p class="intro">%s</p>\n' % esc(tag))
+    # the tagline is in the header when there is a wordmark; a second copy under the tabs is noise
+    o.append('</nav>\n\n<main>\n')
+    if not wm: o.append('  <p class="intro">%s</p>\n' % esc(tag))
     for i, s in enumerate(secs):
         o.append('\n  <section id="s%d">\n    <h2><span>%s</span><em class="cur">%s</em></h2>\n'
                  % (i + 1, esc(s['ar']), esc(cur)))
@@ -185,8 +206,11 @@ def build(brief_path, out_dir):
                              '"Segoe UI",system-ui,-apple-system,"SF Arabic","Geeza Pro","Noto Naskh Arabic",Tahoma,sans-serif')
                     .replace('linear-gradient(to left,#000', 'linear-gradient(to right,#000'))
     tmpl = tmpl.replace('{{LANG}}', esc(lang)).replace('{{DIR}}', direction)
-    html = (tmpl.replace('{{TITLE}}', esc(title)).replace('{{DESC}}', esc(desc))
-                .replace('{{THEME}}', LOOKS[b.get('look', 'a')]['theme'])
+    robots = '<meta name="robots" content="noindex">' if b.get('noindex') else ''
+    look = (b.get('look') or 'a').strip()
+    if look in LOOK_CSS: tmpl = tmpl.replace('</style>', LOOK_CSS[look] + '</style>', 1)
+    html = (tmpl.replace('{{TITLE}}', esc(title)).replace('{{DESC}}', esc(desc)).replace('{{ROBOTS}}', robots)
+                .replace('{{THEME}}', LOOKS.get(look, LOOKS['a'])['theme'])
                 .replace('{{BODY}}', render(b, secs)))
     assert '{{' not in html, 'unrendered token'
     assert '\u2014' not in html, 'em dash in generated page'

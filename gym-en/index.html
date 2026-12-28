@@ -71,7 +71,7 @@ window.addEventListener('error', function (e) { window.__errs.push((e.message ||
   window.SEERA_BOOT();
   const strip = document.createElement('div');
   strip.className = 'demo-strip';
-  strip.innerHTML = 'Live demo with sample data: the full program is <b>2,500 EGP</b> once, set up with your own data. <a href="https://wa.me/201030162567" target="_blank" rel="noopener" style="text-decoration:underline">Message us on WhatsApp</a>';
+  strip.innerHTML = 'Live demo with sample data: the full program is <b>2,500 EGP</b> once, set up with your own data. <a href="https://wa.me/201030162567?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%20Seera." target="_blank" rel="noopener" style="text-decoration:underline">Message us on WhatsApp</a>';
   const sh = document.querySelector('.shell');
   if (sh) sh.prepend(strip);
   if (location.search.indexOf('debug=1') >= 0) {
