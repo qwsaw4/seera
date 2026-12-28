@@ -83,6 +83,21 @@ Every entry carries one more field: is the existing design **good**, **poor**, o
 
 
 
+
+## Source change: Maps listings with no website (owner, 28 Dec 12:46)
+The roundups are the wrong source and that is now settled: a «best cafés» list selects for businesses with a web presence, and a web presence usually means somebody already built them a menu. Trawling there finds people who already bought. Two of the eight exclusions are the best of their kind — il Nilo and Stereo, real sites, real phones, designed PDFs they are proud of. They do not need us and never will.
+The businesses that need us are the ones not on the internet at all: a board on the wall and nothing else. They do not appear in any roundup, which is why this list is thin.
+New source: **Google Maps listings with no website link** — a real address, a phone, photos of the shop, and nothing else. That is the shape of a business whose prices exist only on a wall.
+Pipeline, decided 12:46: I find them on Maps with no website and mark every number **Maps-grade**; the owner passes the numbers to the WhatsApp worker; only the ones that come back reachable go on the list. Two of the first ten numbers failed that test this morning and it is not being repeated.
+Keep the five targets already in the file — they are real. Start the Maps pass alongside at the same pace.
+
+### No-own-site candidates already noticed while classifying (need a Maps-grade number)
+- سيركل إم Circle M — حدائق الأهرام، الجيزة — no own domain found; only aggregators and directories.
+- بلاك مود Black Mood — الدقي — no own domain found.
+- شقاوة كافيه — الدقي — no own domain found; yellowpages and directories only.
+- أوبين إيجيبت Open Egypt — الشيخ زايد — no own domain found; mall directory and yellowpages only.
+These four are the shape the owner described. They need a Maps number and a WhatsApp reachability check before they count.
+
 ## The number decides actionability (owner, 28 Dec 12:34)
 A name is only actionable if it has a phone from an own source. A clean image-plus-good unlock sale with no phone is not a lead — it is a shop we would have to walk into. Those sit in their own bucket, «good target, no route», and do NOT count toward the twenty. A list of businesses we cannot contact is not a list.
 
