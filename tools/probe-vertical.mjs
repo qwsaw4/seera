@@ -7,7 +7,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 const KIND = process.argv[2] || 'clinic';
 const lang = process.argv[3] || 'ar';
-const ROOT = '/workspace/seera-work';
+/* the tree this script lives in, not a checkout somewhere else: a probe pointed at another
+   directory reports on code nobody deployed. SEERA_ROOT overrides it for a deliberate reason. */
+const ROOT = process.env.SEERA_ROOT || path.join(path.dirname(new URL(import.meta.url).pathname), '..');
 const cfgPath = path.join(ROOT, 'locales', 'vertical-' + KIND + '.json');
 const cfgAll = JSON.parse(fs.readFileSync(cfgPath, 'utf8'));
 const banned = (cfgAll.banned || []).concat(cfgAll.banned_rendered || []);
