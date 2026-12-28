@@ -265,3 +265,9 @@ Gallery slide, blocked by the site. slide-logo-900-1200-e028c372.jpg failed to u
 Not applied, deliberately: the slide stays out until a clean upload works. The gallery is one image, as logged.
 
 Menu body bounded at 09:21, owner's exact words: «ولو محتاج نسخة واحدة للسوشيال بنفس التصميم مع كل صفحة، من غير زيادة.» Old unbounded line gone. Edit form reads 579 characters with the phrase present. In review now; public read-back after it clears.
+
+## Both edits read back TRUE off the public pages, 28 Dec 09:36
+Logo 209859943: the public text now carries «بتوصلك 3 مقترحات في 48 ساعة، والتسليم في يومين بعد ما تختار» and the old bullet «• التسليم في يومين من يوم ما تختار» is gone. Title, cover and body now say the same thing, and the two numbers stay apart.
+Menu 209860040: «نسخة واحدة للسوشيال بنفس التصميم مع كل صفحة، من غير زيادة» is in the live text; «بعملها بنفس التصميم من غير زيادة» is gone.
+Review was 15 minutes this time, not three hours. The 09:20 and 09:21 edits were both active by 09:35, which is the fastest window seen on this account and the first evidence that the review duration is not a fixed cost.
+myads 09:36: seven active, zero in review, views unchanged at 19 (logo 9, sign 2, invoice 2, menu 2, posts 2, card 1, bags 1), zero phone reveals, zero chats.
