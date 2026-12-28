@@ -10,7 +10,7 @@
  ],
  "brand": {
   "name_ar": "Room Art Space",
-  "tag_ar": "Qasr El-Nile, Garden City",
+  "tag_ar": "10 Etehaad Al Mohamin Al Arab St., Garden City",
   "name_lat": "",
   "est": "",
   "slug": "roomart",
@@ -496,9 +496,10 @@
  ],
  "notes": [],
  "footer": {
-  "address": "Qasr El-Nile, Garden City",
+  "address": "10 Etehaad Al Mohamin Al Arab St., Garden City",
   "hours": "",
-  "fine": "Menu as published 28 December 2026"
+  "fine": "Menu as published 28 December 2026",
+  "phone": "+20 100 068 1543"
  },
  "qr": {},
  "noindex": true

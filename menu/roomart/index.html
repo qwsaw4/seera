@@ -70,7 +70,12 @@ footer .seera{display:block;margin-top:9px;font-size:11.5px;color:#8a8378}
 .wm{display:flex;flex-direction:column;gap:2px}
 .wm b{font-size:22px;font-weight:800;letter-spacing:.42em;line-height:1}
 .wm i{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.34em;color:#034EA2}
-h2 span{background:#E6A83D;color:#111111}
+.hd p{white-space:normal;font-size:9.5px;line-height:1.35;letter-spacing:.02em}
+h2 span{background:transparent;color:#E6A83D;padding:0;font-weight:800;letter-spacing:.08em}
+h2:after{background:#E6A83D;height:1px;opacity:.55}
+.row .p{font-size:17.5px;font-weight:600;letter-spacing:.2px}
+.row .n{font-size:17px}
+.tabs.scrolls{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 44px),transparent 100%);mask-image:linear-gradient(to right,#000 calc(100% - 44px),transparent 100%)}
 .tabs a.on{background:#272727}
 footer{border-top:2px solid #000}
 @media (min-width:760px){html{background:#ececec}body{max-width:430px;margin:26px auto;border:1px solid #dcdcdc;border-radius:20px;overflow:hidden;box-shadow:0 12px 34px rgba(0,0,0,.10)}}</style>
@@ -79,7 +84,7 @@ footer{border-top:2px solid #000}
 <header class="top">
   <span class="wm"><b>ROOM</b><i>ART.SPACE</i></span>
   <div class="hd">
-    <p>Qasr El-Nile, Garden City</p>
+    <p>10 Etehaad Al Mohamin Al Arab St., Garden City</p>
   </div>
   
 </header>
@@ -249,8 +254,8 @@ footer{border-top:2px solid #000}
   </section>
 
   <footer>
-    <b>Room Art Space</b> · Qasr El-Nile, Garden City<br>
-    Qasr El-Nile, Garden City
+    <b>Room Art Space</b> · 10 Etehaad Al Mohamin Al Arab St., Garden City<br>
+    10 Etehaad Al Mohamin Al Arab St., Garden City<br><a href="tel:+201000681543" style="color:inherit;text-decoration:none">+20 100 068 1543</a>
     <span class="seera">Menu as published 28 December 2026</span>
   </footer>
 </main>
@@ -272,6 +277,10 @@ footer{border-top:2px solid #000}
   function paint(){tabs.forEach(function(a,i){var on=i===cur;a.classList.toggle('on',on);
     if(on){a.setAttribute('aria-current','true')}else{a.removeAttribute('aria-current')}})}
   function calc(){
+    /* at the top of the page the section being read is the first one. The most-covered rule
+       lit Appetizers on load because it is taller than Breakfast, which told the reader he was
+       somewhere he was not. */
+    if(window.scrollY<=2){if(cur!==0){cur=0;paint()}return}
     var vh=window.innerHeight, top=edge(), best=0, most=-1;
     for(var k=0;k<secs.length;k++){
       var r=secs[k].getBoundingClientRect();

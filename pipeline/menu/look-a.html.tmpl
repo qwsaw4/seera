@@ -77,6 +77,10 @@ footer .seera{display:block;margin-top:9px;font-size:11.5px;color:#8a8378}
   function paint(){tabs.forEach(function(a,i){var on=i===cur;a.classList.toggle('on',on);
     if(on){a.setAttribute('aria-current','true')}else{a.removeAttribute('aria-current')}})}
   function calc(){
+    /* at the top of the page the section being read is the first one. The most-covered rule
+       lit Appetizers on load because it is taller than Breakfast, which told the reader he was
+       somewhere he was not. */
+    if(window.scrollY<=2){if(cur!==0){cur=0;paint()}return}
     var vh=window.innerHeight, top=edge(), best=0, most=-1;
     for(var k=0;k<secs.length;k++){
       var r=secs[k].getBoundingClientRect();

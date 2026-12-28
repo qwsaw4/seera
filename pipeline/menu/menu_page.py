@@ -21,7 +21,16 @@ LOOK_CSS = {
         ".wm{display:flex;flex-direction:column;gap:2px}\n"
         ".wm b{font-size:22px;font-weight:800;letter-spacing:.42em;line-height:1}\n"
         ".wm i{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.34em;color:#034EA2}\n"
-        "h2 span{background:#E6A83D;color:#111111}\n"
+        # the address is long and the bar is short: let it wrap instead of running off the edge
+        ".hd p{white-space:normal;font-size:9.5px;line-height:1.35;letter-spacing:.02em}\n"
+        "h2 span{background:transparent;color:#E6A83D;padding:0;font-weight:800;letter-spacing:.08em}\n"
+        "h2:after{background:#E6A83D;height:1px;opacity:.55}\n"
+        # the price is the second thing read, not the first: smaller and lighter than the name
+        ".row .p{font-size:17.5px;font-weight:600;letter-spacing:.2px}\n"
+        ".row .n{font-size:17px}\n"
+        # eleven tabs never fit a phone: say so at the edge instead of hiding it
+        ".tabs.scrolls{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 44px),transparent 100%);"
+        "mask-image:linear-gradient(to right,#000 calc(100% - 44px),transparent 100%)}\n"
         ".tabs a.on{background:#272727}\n"
         "footer{border-top:2px solid #000}\n"
         "@media (min-width:760px){html{background:#ececec}"
@@ -180,7 +189,11 @@ def render(b, secs):
         o.append('    </div>\n  </section>\n')
     addr = clean(foot.get('address') or '')
     addr2 = clean(foot.get('address2') or '')
+    phone = clean(foot.get('phone') or '')
     line2 = ' · '.join([x for x in (addr, addr2, hours) if x])
+    if phone:
+        digits = re.sub(r'[^0-9+]', '', phone)
+        line2 += '<br><a href="tel:%s" style="color:inherit;text-decoration:none">%s</a>' % (digits, esc(phone))
     fine = clean(foot.get('fine') or '')
     notes = [clean(x) for x in (b.get('notes') or []) if str(x).strip()]
     if notes:
@@ -189,7 +202,7 @@ def render(b, secs):
             o.append('    <p class="note">%s</p>\n' % esc(nline))
         o.append('  </div>\n')
     o.append('\n  <footer>\n    <b>%s</b> · %s<br>\n    %s\n    %s\n  </footer>\n</main>\n' %
-             (esc(name), esc(tag), esc(line2),
+             (esc(name), esc(tag), line2 if phone else esc(line2),
               '<span class="seera">%s</span>' % esc(fine) if fine else ''))
     return ''.join(o)
 
