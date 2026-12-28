@@ -115,6 +115,24 @@ text values are near-neutral but four-colour, which means their kfix did not tre
 and mine did. Ghostscript is the same on both sides, so the variable is either the Chrome version or
 the CMYK values it produces before kfix runs.
 
+## The answer: the build is reproducible on a machine, and the machine is part of the recipe
+
+The ink on this machine arrives at pure K on its own - `0/0/0/1`, three distinct fills in the whole
+certificate - so `kfix` has nothing to do and reports 4/7/23. The designer's machine gets
+0.678/0.659/0.686/0.784 for the same text from the same tree, and their `kfix` moves it to K. Two
+routes to the same plate, both landing at a **197% ceiling**.
+
+So there are two equivalent ways to reach the same ink and no fault in either. What the manifest must
+carry is that the environment is an input: **the Chrome version next to the Ghostscript version**,
+because Chrome decides the CMYK values that arrive before `kfix`, and Ghostscript (9.55.0 on both
+machines) only converts them. A rebuild on an unnamed Chrome is a rebuild nobody can reproduce.
+
+## A note on the artefact, for the first real order
+
+The shipped pack was built on the designer's machine and therefore carries **four-colour black at
+281%** on its text. The rebuild from this tree, on this machine, is the better artefact: text on K
+alone, 197% ceiling. That is a v2 for the first real order, not a reason to re-issue anything today.
+
 **Do not fix the ink, do not rebuild, do not chase the counts** (owner, 08:34). What answers it is the
 designer's Chrome version. If it differs, the manifest gets a line naming the environment the product
 is built in. If it does not, then two setups that look identical produce different ink, which is
@@ -133,5 +151,5 @@ That is the third of its kind today, and the three belong together:
 2. The colour-space check searched for `" g "` and passed a DeviceGray fill (this run).
 3. A 404 passed every absence test because it contains nothing (earlier in the night).
 
-Each was a check that answered a question nobody asked. The rule that follows: when a check passes,
-ask what it would have looked at, and make sure that is the thing.
+Each was a check that answered a question nobody asked. The rule that follows, in its general form:
+**when a check passes, ask what it would have looked at, and make sure that is the thing.**
