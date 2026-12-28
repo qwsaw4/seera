@@ -297,3 +297,6 @@ So the original file was the problem, not the site: the designer's export carrie
 - 209860124 لافتة → القاهرة الجديدة، القاهرة — read back 13:17.
 Left: 209860048 كارت → القاهرة الجديدة، then 209859943 لوجو last.
 Note on the bags ad: when its edit page first opened, the governorate and city fields came back empty while the title and body were loaded. A reload fixed it. If that happens again, reload before touching anything — an empty field there is a half-hydrated form, not a lost location.
+
+## Standing wording rule (owner, 28 Dec 14:14)
+We do not print. Every asset and message says «جاهز للطباعة» / «ملف جاهز للمطبعة» and never «نطبع» or «نطبعها». Checked all seven live ads for a printing claim after the rule landed: every occurrence is the file-ready form (209859943 cover and body, 209860040 body, the flyer slot). No ad promises a printing service.
