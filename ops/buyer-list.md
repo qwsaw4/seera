@@ -268,3 +268,15 @@ Built from aklmsr category pages for الجيزة، القاهرة، الشيخ 
 
 ## What did not work
 Searching "منيو كافيه <area>" returns aggregator pages first and buries the business's own site. The reliable route is the other way round: name from an aggregator or a "best cafés in X" list, then the business's own domain, then its menu page, then whether the menu there is an image.
+
+### Maps pass, 28 Dec 14:06 — two new numbers, two names that dissolved
+Read straight off the place panels (config-b, not signed in). «Add website» on the panel means the listing has no website link — the shape the owner described at 12:46.
+
+| business | area | address (Maps) | phone (Maps-grade) | other presence | state |
+|---|---|---|---|---|---|
+| Ta2too2a Cafe (كافية طأطوؤه) | الأباجية / المقطم، القاهرة | Street 17, Al Abageyah, El Mokattam, Cairo Governorate 4414203 | **010 00046117** | no website link («Add website»); 4.9 from 60; 55 photos; open 24 hours | menu question not sent — buyer profile (no site, no menu found anywhere) |
+| Ta2too2a Cafe Gardenia (same brand, second branch) | القاهرة الجديدة | 134 Block 38, New Cairo 1, Cairo Governorate 4722525 | **010 18112111** | website field is the Facebook page only (m.facebook.com/ta2too2a) — no own domain; a **Menu** button sits on the listing; 4.0 from 2,368; 223 photos | the Maps Menu button may already be a photographed menu; settle it in the first message, do not open Facebook |
+
+- **Wallen's Specialty Coffee** — وصلة دهشور، الشيخ زايد — own site **wallens.coffee** and an «Order online» link. Not the shape: a shop with its own site is a shop that already has a menu. Excluded, reason recorded.
+- **Beano's Café** — الشيخ زايد، داخل سعودي سوبر ماركت (Al Mostakbal st, Unit No. 4) — **no phone on the listing at all** («Add place's phone number») and no website. The number decides actionability, and there is no number: not a lead today, revisit only if a phone appears.
+- Note on the branch pair: two Ta2too2a listings, one brand. If the number answers, one conversation may cover both — ask which branch the menu question is about rather than opening two threads.
