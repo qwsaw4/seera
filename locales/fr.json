@@ -205,7 +205,7 @@
  "chart_ret": "Taux de fidélisation",
  "chart_ret_sub": "Part des adhérents actifs chaque mois",
  "chart_exp": "Recettes et dépenses",
- "chart_exp_sub": "6 derniers mois — le net est la différence",
+ "chart_exp_sub": "6 derniers mois — la différence entre recettes et dépenses",
  "legend_low": "Moins",
  "legend_high": "Plus",
  "legend_rev": "Recettes",

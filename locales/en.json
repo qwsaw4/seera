@@ -127,7 +127,7 @@
  "chart_ret": "Retention",
  "chart_ret_sub": "Share of members active each month",
  "chart_exp": "Revenue vs expenses",
- "chart_exp_sub": "Last 6 months — net is the gap",
+ "chart_exp_sub": "Last 6 months — revenue minus expenses",
  "legend_low": "Low",
  "legend_high": "High",
  "legend_rev": "Revenue",
