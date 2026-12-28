@@ -126,3 +126,33 @@ Practical consequence: an edit after 06:00 may not clear before the morning traf
 ## The cost of editing a live ad (settled 28 Dec 07:21)
 An edit does not cost position - the three ads measured before and after all returned to or held position 1. What it costs is the index: while the ad is in review it does not appear in search at all. On this account that window ran from minutes (21:15, 01:32) to over seventy minutes (209860040, edited 06:07, still قيد المراجعة at 07:20).
 So the rule is not a two-hour cutoff. It is: assume an edit can take an ad out of the index for a morning, and only edit a live ad when the copy is wrong enough to be worth a morning. A standing offer of unpaid work is worth a morning; a comma is not.
+
+
+## Logo ad 209859943 — corrected description, approved 28 Dec 07:39, to apply after the 09:30 flyer and before 15:30
+Why: it is the most-read ad on the account (7 of 15 views) and it was carrying four open-ended promises in public — unlimited revisions («تعديلات على اللي تختاره لحد ما يعجبك»), a reply-time promise («وأرد عليك في نفس اليوم»), free revisions («التعديلات مجانية») and a free first proposal («أول مقترح مجاني قبل أي دفع»). Under the owner's rule an edit is worth a morning only when the copy is that wrong; this qualified.
+Approved text (823 chars, zero Arabic-Indic digits, zero em dashes):
+مشروعك محتاج لوجو يليق بيه؟ بنعمله من الصفر، مش قالب جاهز ولا صورة من النت.
+
+اللي بتاخده بـ 900 جنيه:
+• 3 مقترحات مختلفة تختار منهم واحد
+• جولة تعديلات واحدة على المقترح اللي تختاره
+• الاسم بالعربي والإنجليزي، ونسخة أفقية ونسخة مربعة
+• الملفات: PNG بخلفية شفافة + PDF للطباعة + صورة بروفايل
+• التسليم في يومين من يوم ما تختار
+
+ليه 900 وفيه إعلانات بـ 150؟ لأن اللوجو بيتعمل لمشروعك انت من الأول، وبتسلم ملفات جاهزة للطباعة واللافتة والسوشيال، مش صورة تاخدها وخلاص.
+
+شغل أونلاين مع كل المحافظات، وكله بالواتساب.
+
+محتاج هوية كاملة؟ لوجو + ألوان + خط + كارت شخصي + صورة بروفايل = 1600 جنيه.
+
+الصور اللي في الإعلان نماذج تصميم عملناها بنفسنا، مش شغل عميل، عشان تشوف المستوى قبل ما تدفع.
+
+بتشوف الشغل قبل ما تدفع، والملفات النضيفة بعد الدفع.
+
+ابعتلي اسم المشروع ونشاطه على واتساب.
+للتواصل: واتساب أو تليفون 01030162567، سيرة.
+
+Kept deliberately: the 3-proposals line (it is what makes 900 a price rather than a claim), the 900-versus-150 paragraph (answers the objection instead of ignoring it), the 1600 identity step (already the upsell by the owner's ruling), the mockup line, delivery at two days from the moment the buyer chooses.
+Changed: unlimited revisions become one bounded round («جولة تعديلات واحدة على المقترح اللي تختاره» — the owner's wording), the reply-time and free-proposal lines go, and the payment line is the settled one.
+After applying, read the contact line back in both states: the logo ad is the second test of whether a phone number in copy survives, after the flyer at 09:30.
