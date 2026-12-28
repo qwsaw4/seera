@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="robots" content="noindex">
+<title>ڤولو كافيه · القائمة</title>
+<meta name="description" content="ڤولو كافيه: شوربة، سلطات، مشروبات ساخنة، قهوة، فرابيه، قهوة مثلجة، مقبلات، أطباق الفراخ، بيتزا، سندوتشات، مكرونة، أطباق اللحوم، أطباق الأرز، أطباق جانبية، فاهيتا، ركن شرقي، مشروبات، أطباق الأسماك، الحلو، إضافات، إفطار، عصائر">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c1a17'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23f5ecde' font-family='sans-serif'%3E%D9%85%3C/text%3E%3C/svg%3E">
+<style>
+:root{--accent:#be552e;--paper:#f5ecde;--card:#faf3e6;--ink:#1c1a17;--muted:#67635c;--chip:#e5dece;--rule:#ded6c9}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);
+  font:17px/1.45 "SF Arabic","Geeza Pro","Segoe UI",system-ui,-apple-system,"Noto Naskh Arabic",Tahoma,sans-serif;
+  -webkit-text-size-adjust:100%;text-size-adjust:100%}
+.top{position:sticky;top:0;z-index:20;background:var(--paper);padding:calc(12px + env(safe-area-inset-top)) 16px 10px;
+  border-bottom:1px solid var(--rule);display:flex;align-items:center;gap:11px}
+.mark{width:40px;height:40px;border-radius:12px;background:var(--ink);color:var(--paper);display:grid;place-items:center;
+  font-weight:800;font-size:21px;flex:none}
+.hd h1{margin:0;font-size:20px;font-weight:800;letter-spacing:-.2px}
+.hd p{margin:1px 0 0;font-size:10.5px;color:var(--muted);letter-spacing:.3px;white-space:nowrap}
+.open{margin-inline-start:auto;flex:0 1 auto;min-width:0;font-size:11.5px;font-weight:700;color:var(--accent);
+  border:1px solid var(--accent);border-radius:999px;padding:6px 10px;line-height:1.25;text-align:center}
+.tabs{position:sticky;top:calc(63px + env(safe-area-inset-top));z-index:19;display:flex;gap:7px;padding:10px 12px;
+  background:var(--paper);border-bottom:1px solid var(--rule);overflow-x:auto;scrollbar-width:none}
+/* the fade only appears when the four tabs really do not fit; on a normal phone they fit and
+   a fade would eat the last label's edge for no reason */
+.tabs.scrolls{-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 26px),transparent 100%);
+  mask-image:linear-gradient(to left,#000 calc(100% - 26px),transparent 100%)}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;text-decoration:none;color:var(--ink);background:var(--chip);border-radius:999px;padding:11px 12px;
+  font-size:15px;font-weight:700;min-height:44px;display:flex;align-items:center}
+.tabs a:active,.tabs a:focus,.tabs a.on{background:var(--ink);color:var(--paper)}
+main{padding:0 14px calc(30px + env(safe-area-inset-bottom));max-width:560px;margin:0 auto}
+.intro{margin:16px 2px 4px;font-size:13.5px;color:var(--muted);line-height:1.65}
+section{scroll-margin-top:124px}
+h2{font-size:15px;margin:20px 0 9px;display:flex;align-items:center;gap:10px;color:var(--muted);font-weight:700;letter-spacing:.6px}
+h2 span{background:var(--chip);color:var(--ink);border-radius:8px;padding:4px 10px;font-size:13px}
+h2:after{content:"";flex:1;height:1px;background:var(--rule)}
+.list{background:var(--card);border:1px solid var(--rule);border-radius:16px;overflow:hidden}
+.row{display:flex;align-items:baseline;gap:12px;padding:16px 15px;min-height:60px;border-bottom:1px solid var(--rule)}
+.row:last-child{border-bottom:0}
+.row .n{font-weight:700;font-size:17.5px;line-height:1.3}
+.row .p{margin-inline-start:auto;font-weight:800;font-size:21px;white-space:nowrap;color:var(--accent);
+  font-variant-numeric:tabular-nums;letter-spacing:.5px}
+.row .p small{font-size:12px;font-weight:600;color:var(--muted);margin-inline-start:5px;letter-spacing:0;position:relative;top:-10px}
+.notes{display:grid;gap:9px;margin-top:22px}
+.note{border:1px dashed var(--rule);border-radius:12px;padding:12px 13px;font-size:13px;color:var(--muted);line-height:1.65;background:rgba(255,255,255,.35)}
+.note b{color:var(--ink);font-weight:700}
+footer{margin-top:24px;padding:18px 4px calc(8px + var(--tail,0px));border-top:1px solid var(--rule);color:var(--muted);font-size:12.5px;line-height:1.85;text-align:center}
+footer b{color:var(--ink)}
+footer .seera{display:block;margin-top:9px;font-size:11.5px;color:var(--muted)}
+@media (max-width:381px){
+  .hd p{display:none}
+  .open{font-size:11px;padding:6px 9px}
+}
+
+.tierh{display:flex;justify-content:flex-end;gap:14px;font-size:11px;color:var(--muted);font-weight:700;margin:-3px 0 6px}
+.tierh span{min-width:38px;text-align:center}
+.sample{background:var(--ink);color:var(--paper);font-size:11.5px;font-weight:700;text-align:center;padding:7px 12px;line-height:1.5}
+.cur{font-style:normal;font-size:11.5px;color:var(--muted);font-weight:700;letter-spacing:0}
+.row .d{display:block;font-size:11.5px;color:var(--muted);line-height:1.35}
+.row.tier{gap:10px}
+
+:root{--accent:#034EA2;--paper:#ffffff;--card:#eeeeee;--ink:#111111;--muted:#757575;--chip:#eeeeee;--rule:#e0e0e0}
+.top{border-bottom:2px solid #000}
+.mark{display:none}
+.wm{display:flex;flex-direction:column;gap:2px}
+.lg{display:block;width:132px;height:auto;background:#fff;flex:none}
+.wm b{font-size:22px;font-weight:800;letter-spacing:.42em;line-height:1}
+.wm i{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.34em;color:#034EA2}
+.hd p{white-space:normal;font-size:9.5px;line-height:1.35;letter-spacing:.02em}
+.hd{margin-inline-start:auto;text-align:end}
+h2 span{background:transparent;color:#111111;padding:0;font-weight:800;font-size:19px;letter-spacing:.04em}
+h2:after{background:var(--rulec,#E6A83D);height:2px;opacity:1}
+.list{background:transparent;border:0;border-radius:0}
+.row{padding:13px 2px;border-bottom:1px solid #e8e8e8;min-height:0}
+.row:last-child{border-bottom:0}
+.tabs{flex-wrap:wrap;overflow:visible;position:static;gap:6px;padding:10px 12px}
+.tabs a{padding:8px 11px;font-size:13.5px;min-height:36px}
+.curline{font-size:12px;font-weight:700;color:#595959;padding:8px 14px 2px;background:#fff}
+.idx{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;padding:6px 14px 4px;border-bottom:1px solid #000;background:#fff}
+.idx a{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid #ececec;color:#111111;text-decoration:none;font-weight:700;font-size:14px}
+.idx a i{font-style:normal;font-weight:600;font-size:12px;color:var(--muted)}
+.tabs.scrolls{-webkit-mask-image:none;mask-image:none}
+.row .p{font-size:17.5px;font-weight:600;letter-spacing:.2px}
+.row .n{font-size:17px}
+.tabs a.on{background:#272727}
+.top{position:static}
+section{scroll-margin-top:14px}
+footer{border-top:2px solid #000}
+@media (min-width:760px){html{background:#ececec}body{max-width:430px;margin:26px auto;border:1px solid #dcdcdc;border-radius:20px;overflow:hidden;box-shadow:0 12px 34px rgba(0,0,0,.10)}}.lg{width:96px}
+.top{padding:9px 14px 8px;gap:10px}
+.hd p{font-size:10px}
+.curline{font-size:11px;padding:5px 14px 0}
+.idx{grid-template-columns:1fr 1fr 1fr;gap:0 10px;padding:4px 10px 3px}
+.idx a{font-size:11.5px;padding:4px 0;min-height:31px;gap:6px}
+.idx a i{font-size:9.5px}
+@media (max-width:380px){.idx a{font-size:11px}.idx a span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}}
+.row .p{font-size:19px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:0}
+footer .tel{font-size:13.5px}:root{--accent:#1E4636;--rulec:#E3C08A}</style>
+</head>
+<body>
+<header class="top">
+  <img class="lg" src="logo.png" alt="ڤولو كافيه" width="96" height="96" style="width:96px;height:auto">
+  <div class="hd">
+    <p>المنيل، ريفر هَب</p>
+  </div>
+  
+</header>
+<p class="curline">الأسعار بالجنيه المصري</p>
+<nav class="idx" aria-label="أقسام القائمة">
+  <a href="#s1"><span>شوربة</span><i>11</i></a>
+  <a href="#s2"><span>سلطات</span><i>18</i></a>
+  <a href="#s3"><span>مشروبات ساخنة</span><i>13</i></a>
+  <a href="#s4"><span>قهوة</span><i>26</i></a>
+  <a href="#s5"><span>فرابيه</span><i>7</i></a>
+  <a href="#s6"><span>قهوة مثلجة</span><i>7</i></a>
+  <a href="#s7"><span>مقبلات</span><i>11</i></a>
+  <a href="#s8"><span>أطباق الفراخ</span><i>18</i></a>
+  <a href="#s9"><span>بيتزا</span><i>16</i></a>
+  <a href="#s10"><span>سندوتشات</span><i>15</i></a>
+  <a href="#s11"><span>مكرونة</span><i>13</i></a>
+  <a href="#s12"><span>أطباق اللحوم</span><i>19</i></a>
+  <a href="#s13"><span>أطباق الأرز</span><i>4</i></a>
+  <a href="#s14"><span>أطباق جانبية</span><i>4</i></a>
+  <a href="#s15"><span>فاهيتا</span><i>5</i></a>
+  <a href="#s16"><span>ركن شرقي</span><i>10</i></a>
+  <a href="#s17"><span>مشروبات</span><i>19</i></a>
+  <a href="#s18"><span>أطباق الأسماك</span><i>4</i></a>
+  <a href="#s19"><span>الحلو</span><i>14</i></a>
+  <a href="#s20"><span>إضافات</span><i>20</i></a>
+  <a href="#s21"><span>إفطار</span><i>8</i></a>
+  <a href="#s22"><span>عصائر</span><i>9</i></a>
+</nav>
+
+<main>
+
+  <section id="s1">
+    <h2><span>شوربة</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">شوربة كريمة دجاج<span class="d">قطع دجاج، كريمة طازجة</span></span><span class="p">55</span></div>
+      <div class="row"><span class="n">شوربة لسان عصفور<span class="d">مرقة دجاج، لسان عصفور</span></span><span class="p">45</span></div>
+      <div class="row"><span class="n">شوربة خضار<span class="d">تشكيلة خضروات طازجة</span></span><span class="p">45</span></div>
+      <div class="row"><span class="n">فولو سوب<span class="d">كريمة الكوسة والأعشاب مع النعناع ومكعبات الدجاج</span></span><span class="p">200</span></div>
+      <div class="row"><span class="n">شوربة سي فود<span class="d">كريمة بالجمبري والكاليماري والكابوريا</span></span><span class="p">290</span></div>
+      <div class="row"><span class="n">بروكلي جمبري<span class="d">كريمة البروكلي مع جمبري وأعشاب</span></span><span class="p">270</span></div>
+      <div class="row"><span class="n">شوربة عدس<span class="d">شوربة العدس مع الخبز المحمص</span></span><span class="p">145</span></div>
+      <div class="row"><span class="n">شوربة كريمة مع الدجاج أو المشروم<span class="d">كريم سوب بالدجاج أو المشروم مع الأعشاب</span></span><span class="p">185</span></div>
+      <div class="row"><span class="n">شوربة جدتي<span class="d">لسان عصفور، مكعبات دجاج أو لحم، جزر و تقدم مع خبز بالثوم</span></span><span class="p">185</span></div>
+      <div class="row"><span class="n">شوربة يوناني<span class="d">شوربة البطاطس، جبن الشيدر مع الكرفس، الأعشاب، الزبدة الكريمة، و الدجاج</span></span><span class="p">195</span></div>
+      <div class="row"><span class="n">شوربة سويت كورن تشيكن<span class="d">شوربة ذرة كريمي، دجاج، و زبدة</span></span><span class="p">195</span></div>
+    </div>
+  </section>
+
+  <section id="s2">
+    <h2><span>سلطات</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">سلطة خضراء</span><span class="p">45</span></div>
+      <div class="row"><span class="n">سلطة طحينة</span><span class="p">35</span></div>
+      <div class="row"><span class="n">بابا غنوج</span><span class="p">40</span></div>
+      <div class="row"><span class="n">سلطة كول سلو</span><span class="p">40</span></div>
+      <div class="row"><span class="n">سلطة يونانية</span><span class="p">65</span></div>
+      <div class="row"><span class="n">سلطة سيزر</span><span class="p">75</span></div>
+      <div class="row"><span class="n">سلطة جرجير</span><span class="p">55</span></div>
+      <div class="row"><span class="n">سلطة تبولة</span><span class="p">55</span></div>
+      <div class="row"><span class="n">سلطة فتوش</span><span class="p">55</span></div>
+      <div class="row"><span class="n">سلطة يوناني<span class="d">جبنة فيتا مع مزيج من الطماطم والخيار والفلفل الألوان والزيتون والخس ومكعبات البصل والأعشاب مع صوص يوناني</span></span><span class="p">200</span></div>
+      <div class="row"><span class="n">سلطة تشيكن سيزر<span class="d">خس طازج مع الخبز المحمص وجبن البارميزان وصوص السيزر وقطع الدجاج</span></span><span class="p">240</span></div>
+      <div class="row"><span class="n">سلطة بيري<span class="d">جرجير طازج، جبنة بارميزان، مشروم طازج مع صوص مشروم، طماطم كرزية وتقدم مع صوص البلسميك وخبز بالثوم</span></span><span class="p">240</span></div>
+      <div class="row"><span class="n">سلطة إيطالي<span class="d">صدور الدجاج المشوي والجبنة البارميزان والخضروات المشوية مع الخس الإيطالي والجرجير مع صوص الريحان</span></span><span class="p">240</span></div>
+      <div class="row"><span class="n">مشروم سالاد<span class="d">المشروم الطازج، فلفل ألوان، زيتون، صوص البلسميك، الخس الطازج، الجرجير</span></span><span class="p">245</span></div>
+      <div class="row"><span class="n">سلطة فولو<span class="d">صدور الدجاج المشوية مع الخس الطازج، سويت كورن، ذرة مع الفاصوليا الحمراء وميكس الجبنة الشيدر مع التورتيلا الكرسبي مع صوص الرانش</span></span><span class="p">290</span></div>
+      <div class="row"><span class="n">سلطة بوراتا<span class="d">جبن بوراتا، خس، جرجير، مكسرات تقدم مع الخل البلسميك</span></span><span class="p">285</span></div>
+      <div class="row"><span class="n">سلطة ستيك<span class="d">شرائح اللحمة، سمسم، فلفل ألوان، الخضروات مع الصويا صوص</span></span><span class="p">260</span></div>
+      <div class="row"><span class="n">سلطة الأفوكادو سلمون<span class="d">أفوكادو، سلمون مدخن، جرجير وفلفل ألوان مع خل بلسمي</span></span><span class="p">360</span></div>
+    </div>
+  </section>
+
+  <section id="s3">
+    <h2><span>مشروبات ساخنة</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">شاي</span><span class="p">15</span></div>
+      <div class="row"><span class="n">شاي بالنعناع</span><span class="p">20</span></div>
+      <div class="row"><span class="n">شاي باللبن</span><span class="p">20</span></div>
+      <div class="row"><span class="n">ينسون</span><span class="p">20</span></div>
+      <div class="row"><span class="n">قرفة</span><span class="p">20</span></div>
+      <div class="row"><span class="n">حلبة</span><span class="p">20</span></div>
+      <div class="row"><span class="n">شاي + قطعة إنجلش كيك</span><span class="p">100</span></div>
+      <div class="row"><span class="n">سحلب كلاسيك</span><span class="p">100</span></div>
+      <div class="row"><span class="n">حمص الشام</span><span class="p">120</span></div>
+      <div class="row"><span class="n">سحلب ميكس</span><span class="p">120</span></div>
+      <div class="row"><span class="n">هوت شوكلت</span><span class="p">130</span></div>
+      <div class="row"><span class="n">هوت وايت شوكلت</span><span class="p">140</span></div>
+      <div class="row"><span class="n">براد شاي</span><span class="p">140</span></div>
+    </div>
+  </section>
+
+  <section id="s4">
+    <h2><span>قهوة</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">قهوة تركي</span><span class="p">20</span></div>
+      <div class="row"><span class="n">قهوة تركي باللبن</span><span class="p">25</span></div>
+      <div class="row"><span class="n">اسبريسو</span><span class="p">25</span></div>
+      <div class="row"><span class="n">كابتشينو</span><span class="p">35</span></div>
+      <div class="row"><span class="n">لاتيه</span><span class="p">35</span></div>
+      <div class="row"><span class="n">موكا</span><span class="p">35</span></div>
+      <div class="row"><span class="n">هوت شوكليت</span><span class="p">35</span></div>
+      <div class="row"><span class="n">نسكافيه بلاك</span><span class="p">25</span></div>
+      <div class="row"><span class="n">نسكافيه باللبن</span><span class="p">30</span></div>
+      <div class="row"><span class="n">قهوة فرنسي</span><span class="p">30</span></div>
+      <div class="row"><span class="n">قهوة بندق</span><span class="p">30</span></div>
+      <div class="row"><span class="n">قهوة كراميل</span><span class="p">30</span></div>
+      <div class="row"><span class="n">قهوة تركي دايل</span><span class="p">90</span></div>
+      <div class="row"><span class="n">ميكاتو</span><span class="p">95</span></div>
+      <div class="row"><span class="n">نسكافيه</span><span class="p">90</span></div>
+      <div class="row"><span class="n">قهوة فرنشاوي</span><span class="p">100</span></div>
+      <div class="row"><span class="n">كورتادو</span><span class="p">110</span></div>
+      <div class="row"><span class="n">امريكان كوفي</span><span class="p">110</span></div>
+      <div class="row"><span class="n">اسبريسو دايل</span><span class="p">110</span></div>
+      <div class="row"><span class="n">كلاسيك لاتيه</span><span class="p">130</span></div>
+      <div class="row"><span class="n">ميكاتو دايل</span><span class="p">140</span></div>
+      <div class="row"><span class="n">موكا ( وايت - دارك )</span><span class="p">140</span></div>
+      <div class="row"><span class="n">اسبانش لاتيه</span><span class="p">140</span></div>
+      <div class="row"><span class="n">فلات وايت</span><span class="p">140</span></div>
+      <div class="row"><span class="n">لاتيه ميكس (فستق - فانيليا - كراميل)</span><span class="p">150</span></div>
+      <div class="row"><span class="n">فولوز كافيه</span><span class="p">150</span></div>
+    </div>
+  </section>
+
+  <section id="s5">
+    <h2><span>فرابيه</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">فرابيه كراميل</span><span class="p">45</span></div>
+      <div class="row"><span class="n">فرابيه موكا</span><span class="p">45</span></div>
+      <div class="row"><span class="n">فرابيه شوكولاتة</span><span class="p">45</span></div>
+      <div class="row"><span class="n">فرابيه (كراميل - فانيليا - بندق - شوكولاتة)</span><span class="p">140</span></div>
+      <div class="row"><span class="n">فرابتشينو</span><span class="p">140</span></div>
+      <div class="row"><span class="n">اسبيشال فرابيه (فستق - لوتس - شوكولاتة - فانيليا - أوريو)</span><span class="p">165</span></div>
+      <div class="row"><span class="n">اسبيشال فرابتشينو (فانيليا - شوكولاتة - كراميل - فستق - بندق - لوتس - وايت شوكولاتة)</span><span class="p">165</span></div>
+    </div>
+  </section>
+
+  <section id="s6">
+    <h2><span>قهوة مثلجة</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">آيس كوفي</span><span class="p">35</span></div>
+      <div class="row"><span class="n">آيس لاتيه كراميل</span><span class="p">40</span></div>
+      <div class="row"><span class="n">آيس موكا</span><span class="p">40</span></div>
+      <div class="row"><span class="n">آيس لاتيه</span><span class="p">145</span></div>
+      <div class="row"><span class="n">اسبيشال آيس لاتيه (كراميل - شوكولاتة - فانيليا - لوتس - بندق)</span><span class="p">150</span></div>
+      <div class="row"><span class="n">آيس دارك موكا</span><span class="p">165</span></div>
+      <div class="row"><span class="n">آيس وايت موكا</span><span class="p">165</span></div>
+    </div>
+  </section>
+
+  <section id="s7">
+    <h2><span>مقبلات</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">فرايد موتزاريللا<span class="d">أصابع الجبنة الموتزاريللا المقلية تقدم مع صوص المارينارا</span></span><span class="p">185</span></div>
+      <div class="row"><span class="n">كريسبي تشيكن ستريبس<span class="d">أصابع دجاج مقلية تقدم مع صوص الهاني مسترد</span></span><span class="p">210</span></div>
+      <div class="row"><span class="n">سبرينج رولز<span class="d">رقائق محشوة بالخضروات وتقدم مع السويت شيلي صوص</span></span><span class="p">180</span></div>
+      <div class="row"><span class="n">ديناميت شريمب<span class="d">الجمبري المقرمش مع صوص الديناميت</span></span><span class="p">360</span></div>
+      <div class="row"><span class="n">بيف ناتشوز<span class="d">رقائق الناتشوز مع صوص التشيلي والفاصوليا الحمراء، هالبينو، بيف تقدم مع المارينارا، صوص البيكو ديجالو وصوص الجبن الساخن</span></span><span class="p">240</span></div>
+      <div class="row"><span class="n">تشيكن شيتوس<span class="d">أصابع الدجاج المقرمش بطعم الشيتوس والتشيلي الحار</span></span><span class="p">250</span></div>
+      <div class="row"><span class="n">فولوز بوبس<span class="d">كرات الدجاج المقرمش + فشار الذرة بطعم الجبنة المدخنة</span></span><span class="p">220</span></div>
+      <div class="row"><span class="n">كبيبة شامي<span class="d">لحم مفروم، برغل + دبس رمان وزيت رمان</span></span><span class="p">220</span></div>
+      <div class="row"><span class="n">تاكو بيف<span class="d">عجينة التاكو المكسيكي مع اللحم المفروم والفلفل الألوان والجبنة الشيدر</span></span><span class="p">260</span></div>
+      <div class="row"><span class="n">أجنحة الدجاج<span class="d">أجنحة الدجاج المخبوزة تقدم مع صوص الباربيكيو الخاص بنا</span></span><span class="p">190</span></div>
+      <div class="row"><span class="n">طبق مقبلات مشكل<span class="d">٢ قطع كرسبي دجاج ستريبس، ٢ قطعة رقائق سبرينج رولز، ٤ قطع كرسبي شيتوس، ٢ قطع موتزاريللا ستيكس وتاكو بيف</span></span><span class="p">440</span></div>
+    </div>
+  </section>
+
+  <section id="s8">
+    <h2><span>أطباق الفراخ</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">جريلد تشيكن<span class="d">صدر دجاج المشوي مع خلطة الأعشاب الطبيعية واختيارك من صوص (المشروم - الفلفل - الكريمة)</span></span><span class="p">320</span></div>
+      <div class="row"><span class="n">تشيكن ألموند<span class="d">صدر الدجاج المشوي مع اللوز المحمص والمشروم والبطاطس المهروسة والكريمة</span></span><span class="p">390</span></div>
+      <div class="row"><span class="n">تشيكن سيرف أند تيرف<span class="d">سلمون - جمبري - كريمة - صدر دجاج</span></span><span class="p">690</span></div>
+      <div class="row"><span class="n">تشيكن كاري<span class="d">صدر الدجاج المشوي مع خلطة الكاري والزبيب</span></span><span class="p">350</span></div>
+      <div class="row"><span class="n">بتر فلاي تشيكن<span class="d">فراخ كرسبي مع الجبنة بالإضافة إلى الباستا، تقدم مع صوص مارينارا</span></span><span class="p">350</span></div>
+      <div class="row"><span class="n">تشيكن ثري تشيز<span class="d">مكعبات صدور الدجاج مع المشروم والجبنة الكريمة والجبنة الريكفورد والشيدر والبارميزان</span></span><span class="p">340</span></div>
+      <div class="row"><span class="n">كوردن بلو<span class="d">صدور الدجاج المحشية بجبن الشيدر واللحم المدخن والصوص الوردي</span></span><span class="p">350</span></div>
+      <div class="row"><span class="n">استافد تشيكن<span class="d">صدور الدجاج المحشوة بـ الدخن والفلفل الهاليبينو والجبنة الموتزاريللا وتقدم مع صوص الجبن الشيدر</span></span><span class="p">350</span></div>
+      <div class="row"><span class="n">تشيكن فولو<span class="d">صدور الدجاج المحشية بالجبن الكريمي والموتزاريللا واللحم المدخن تقدم مع كريمة الريحان والمشروم</span></span><span class="p">375</span></div>
+      <div class="row"><span class="n">تشيكن شريمب اند كراب<span class="d">صدور الدجاج المشوية تقدم مع الجمبري والكابوريا وصوص الكريمة</span></span><span class="p">490</span></div>
+      <div class="row"><span class="n">تشيكن كوردون بلو<span class="d">صدور دجاج محشوة بالجبنة واللحم المدخن تقدم مع صوص المشروم</span></span><span class="p">145</span></div>
+      <div class="row"><span class="n">تشيكن رول<span class="d">صدور دجاج محشوة بالخضروات والجبنة تقدم مع صوص الكريمة</span></span><span class="p">145</span></div>
+      <div class="row"><span class="n">تشيكن بيكاتا<span class="d">صدور دجاج مشوية تقدم مع صوص المشروم أو صوص الليمون</span></span><span class="p">145</span></div>
+      <div class="row"><span class="n">تشيكن باربيكيو<span class="d">صدور دجاج مشوية بصوص الباربيكيو</span></span><span class="p">145</span></div>
+      <div class="row"><span class="n">تشيكن سويت أند ساور<span class="d">قطع دجاج مقلية مع الخضروات بصوص السويت أند ساور</span></span><span class="p">145</span></div>
+      <div class="row"><span class="n">تشيكن كرسبي<span class="d">قطع دجاج مقلية مقرمشة تقدم مع صوص العسل والخردل</span></span><span class="p">145</span></div>
+      <div class="row"><span class="n">تشيكن بانيه<span class="d">صدور دجاج بانيه مقلية</span></span><span class="p">135</span></div>
+      <div class="row"><span class="n">تشيكن ريزوتو<span class="d">أرز إيطالي مع قطع الدجاج والمشروم</span></span><span class="p">145</span></div>
+    </div>
+  </section>
+
+  <section id="s9">
+    <h2><span>بيتزا</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">مايوركا (سي فود)<span class="d">موتزاريللا وصوص الطماطم الخاص، جمبري، كاليماري، وكابوريا</span></span><span class="p">460</span></div>
+      <div class="row"><span class="n">بيتزا سالمون<span class="d">جبنة موتزاريللا، صوص الطماطم الخاص، سالمون مدخن، جرجير، جبنة كريمية</span></span><span class="p">460</span></div>
+      <div class="row"><span class="n">رينج أوف فاير<span class="d">جبنة موتزاريللا، صوص الطماطم الخاص، وأرواح الشواء</span></span><span class="p">270</span></div>
+      <div class="row"><span class="n">كريسبي كرانش<span class="d">فراخ مقرمشة، صوص شيدر، فلفل ألوان، زيتون</span></span><span class="p">270</span></div>
+      <div class="row"><span class="n">عشاق اللحم<span class="d">موتزاريللا وصوص الطماطم الخاص، ببروني، واللحم المفروم والسجق الإيطالي</span></span><span class="p">280</span></div>
+      <div class="row"><span class="n">سجق<span class="d">موتزاريللا وصوص الطماطم الخاص، سجق، بصل، فلفل ألوان، وهالابينو</span></span><span class="p">280</span></div>
+      <div class="row"><span class="n">مارجريتا<span class="d">صوص طماطم، جبنة موتزاريللا، ريحان</span></span><span class="p">95</span></div>
+      <div class="row"><span class="n">خضروات<span class="d">صوص طماطم، جبنة موتزاريللا، فلفل، زيتون، مشروم، بصل، طماطم</span></span><span class="p">110</span></div>
+      <div class="row"><span class="n">بيبروني<span class="d">صوص طماطم، جبنة موتزاريللا، بيبروني</span></span><span class="p">130</span></div>
+      <div class="row"><span class="n">تشيكن باربيكيو<span class="d">صوص باربيكيو، جبنة موتزاريللا، قطع دجاج، بصل</span></span><span class="p">140</span></div>
+      <div class="row"><span class="n">ميكس جبن<span class="d">صوص طماطم، جبنة موتزاريللا، جبنة شيدر، جبنة رومي، جبنة بلو تشيز</span></span><span class="p">145</span></div>
+      <div class="row"><span class="n">عشاق الجبن<span class="d">جبنة موزاريلا، صوص طماطم خاص، بارميزان، شيدر، روكفور</span></span><span class="p">250</span></div>
+      <div class="row"><span class="n">تشيكن رانش<span class="d">جبنة موزاريلا، صوص طماطم خاص، فلفل ألوان، دجاج مشوي، صوص رانش</span></span><span class="p">270</span></div>
+      <div class="row"><span class="n">باربيكيو تشيكن<span class="d">جبنة موزاريلا، صوص طماطم خاص، دجاج مشوي، صوص باربيكيو، فلفل ألوان</span></span><span class="p">270</span></div>
+      <div class="row"><span class="n">سوبريم</span><span class="p">85</span></div>
+      <div class="row"><span class="n">باربيكيو</span><span class="p">85</span></div>
+    </div>
+  </section>
+
+  <section id="s10">
+    <h2><span>سندوتشات</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">تشيكن برجر<span class="d">برجر الفراخ المقرمش مع الجبن الشيدر والتوابل الخاصة بنا</span></span><span class="p">290</span></div>
+      <div class="row"><span class="n">تشيز ستيك<span class="d">شرائح اللحم البقري مع فلفل الألوان والبصل والمشروم مع الجبنة موتزاريللا وجبن الكريمة، يقدم في خبز فرنسي</span></span><span class="p">290</span></div>
+      <div class="row"><span class="n">كريسبي تشيكن<span class="d">أصابع الدجاج المقرمشة مع تركي مدخن، خس، ميكس الجبن، مخلل يقدم في خبز فرنسي</span></span><span class="p">265</span></div>
+      <div class="row"><span class="n">تشيكن كاساديا<span class="d">جريلد تشيكن، بيكو دي جالو، جبنة الشيدر بصوص المارينارا، ويقدم مع الدجاج، كريمة حامضة في خبز التورتيلا المكسيكي</span></span><span class="p">85</span></div>
+      <div class="row"><span class="n">تورنيدو تشيكن<span class="d">صدور دجاج مقليه مع صوص الشيدر والخس والرانش، ويقدم في خبز التورتيلا</span></span><span class="p">265</span></div>
+      <div class="row"><span class="n">بانيني تشيكن جريل<span class="d">صدور مشوية مع ميزا ريلا، ريحان، وطماطم</span></span><span class="p">280</span></div>
+      <div class="row"><span class="n">برجر فولووز<span class="d">أنجوس بيف برجر مشوي مع صوص الجبنة، هالابينو، مايونيز، خس، طماطم، حلقات بصل، ومخلل خيار، يقدم في خبز البرجر</span></span><span class="p">320</span></div>
+      <div class="row"><span class="n">ساندوتش دجاج كرسبي<span class="d">صدور دجاج مقلية مقرمشة، خس، طماطم، خيار مخلل، صوص مايونيز، تقدم مع بطاطس محمرة</span></span><span class="p">145</span></div>
+      <div class="row"><span class="n">ساندوتش تشيكن فاهيتا<span class="d">شرائح دجاج، فلفل ألوان، بصل، صوص فاهيتا، تقدم مع بطاطس محمرة</span></span><span class="p">155</span></div>
+      <div class="row"><span class="n">ساندوتش تشيكن رانش<span class="d">شرائح دجاج مشوية، خس، طماطم، صوص رانش، تقدم مع بطاطس محمرة</span></span><span class="p">155</span></div>
+      <div class="row"><span class="n">تشيكن فيليه</span><span class="p">85</span></div>
+      <div class="row"><span class="n">تشيكن رانش</span><span class="p">85</span></div>
+      <div class="row"><span class="n">تشيكن فاهيتا</span><span class="p">85</span></div>
+      <div class="row"><span class="n">بيف تشيز ستيك</span><span class="p">95</span></div>
+      <div class="row"><span class="n">تشيز برجر</span><span class="p">85</span></div>
+    </div>
+  </section>
+
+  <section id="s11">
+    <h2><span>مكرونة</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">مكرونة ألفريدو<span class="d">مكرونة، شرائح دجاج، صوص كريمة، مشروم، جبنة بارميزان</span></span><span class="p">165</span></div>
+      <div class="row"><span class="n">مكرونة بولونيز<span class="d">مكرونة، صوص طماطم، لحم مفروم، أعشاب إيطالية</span></span><span class="p">160</span></div>
+      <div class="row"><span class="n">مكرونة أرابياتا<span class="d">مكرونة، صوص طماطم حار، ثوم، ريحان</span></span><span class="p">125</span></div>
+      <div class="row"><span class="n">فيتوتشيني ألفريدو<span class="d">مكرونة فيتوتشيني مع دجاج مشوي، صوص كريمي، مشروم وجبنة بارميزان</span></span><span class="p">280</span></div>
+      <div class="row"><span class="n">ماك آند تشيز<span class="d">مكرونة بصوص الشيدر، مع جبنة الموتزاريللا</span></span><span class="p">290</span></div>
+      <div class="row"><span class="n">هالابينو باستا<span class="d">مكرونة بالفلفل هالابينو مع دجاج كرسبي، ومشروم وجبنة</span></span><span class="p">290</span></div>
+      <div class="row"><span class="n">مايوركا (سي فود)<span class="d">مكرونة مع الجمبري، كابوريا، والكاليماري مع جبنة كريمي، وجبنة بارميزان</span></span><span class="p">450</span></div>
+      <div class="row"><span class="n">عشاق الجبنة<span class="d">مكرونة بصوص كريمي، مع جبنة الموتزاريللا، الشيدر، والبارميزان، الأصفر، والأبيض</span></span><span class="p">260</span></div>
+      <div class="row"><span class="n">سلمون باستا<span class="d">سلمون مدخن، كريمة، أعشاب</span></span><span class="p">460</span></div>
+      <div class="row"><span class="n">ريجاتوني جمبري<span class="d">جمبري، صوص روزيه، مشروم</span></span><span class="p">450</span></div>
+      <div class="row"><span class="n">كرات اللحم<span class="d">مكرونة مع صوص الفلفل المهروس وكرات اللحم البقري</span></span><span class="p">290</span></div>
+      <div class="row"><span class="n">بيستو باستا<span class="d">صوص كريمة البيستو، دجاج مشوي</span></span><span class="p">280</span></div>
+      <div class="row"><span class="n">فولوذ باستا<span class="d">شرائح اللحم مع السجق المدخن والصوص الأحمر</span></span><span class="p">310</span></div>
+    </div>
+  </section>
+
+  <section id="s12">
+    <h2><span>أطباق اللحوم</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">فاهيتا لحم<span class="d">شرائح لحم، فلفل ألوان، بصل، صوص فاهيتا، تقدم مع أرز، خبز تورتيلا، صوصات</span></span><span class="p">185</span></div>
+      <div class="row"><span class="n">بيف استيك<span class="d">قطعة لحم مشوية تقدم مع صوص مشروم أو صوص فلفل، تقدم مع خضار سوتيه وأرز أو بطاطس</span></span><span class="p">245</span></div>
+      <div class="row"><span class="n">ميكس جريل<span class="d">كفتة، شيش طاووق، قطعة لحم، تقدم مع أرز، خبز، صوصات</span></span><span class="p">215</span></div>
+      <div class="row"><span class="n">شيش طاووق<span class="d">قطع دجاج متبلة مشوية تقدم مع أرز، خبز، صوصات</span></span><span class="p">165</span></div>
+      <div class="row"><span class="n">شيش طاووق لبناني<span class="d">شيش طاووق بالبهارات اللبنانية</span></span><span class="p">365</span></div>
+      <div class="row"><span class="n">الدجاج المسحب<span class="d">نصف دجاج مخلي بالبهارات اللبنانية و الزيتون وزيت الزيتون</span></span><span class="p">370</span></div>
+      <div class="row"><span class="n">سمان مشوي<span class="d">من السمان الطازج المتبل بالتوابل والأعشاب</span></span><span class="p">670</span></div>
+      <div class="row"><span class="n">كفتة دجاج مشوية<span class="d">كفتة دجاج، فلفل أحمر، مكسرات و أعشاب</span></span><span class="p">355</span></div>
+      <div class="row"><span class="n">كفتة مشوية<span class="d">لحم ضاني مفروم مع البهارات الخاصة بنا</span></span><span class="p">210</span></div>
+      <div class="row"><span class="n">مكس جريل<span class="d">كباب، لحم كفتة، الدجاج ريش وشيش طاووق</span></span><span class="p">650</span></div>
+      <div class="row"><span class="n">رويال ميكس جريل<span class="d">كباب لحم، كباب، شيش طاووق، كفته فراخ، حواوشي، سمان، لحم</span></span><span class="p">1</span></div>
+      <div class="row"><span class="n">أسكالوب بانيه<span class="d">قطعتين أستيك لحم مقلي تقدم مع اختيارك من السايد</span></span><span class="p">460</span></div>
+      <div class="row"><span class="n">بيف فيليه<span class="d">لحم الفيليه المشوي يقدم مع اختيارك من صوصات الفلفل والمشروم والمستردة والريكفورد</span></span><span class="p">520</span></div>
+      <div class="row"><span class="n">ريب آي ستيك<span class="d">ستيك مشوي يقدم مع الأرز المطهو بالبطاطس المهروسة</span></span><span class="p">540</span></div>
+      <div class="row"><span class="n">فوليز بيف<span class="d">لحم الفيليه المشوي مع صوص الجبنة وكرستد سوسيج</span></span><span class="p">540</span></div>
+      <div class="row"><span class="n">بيف كارباتشيو<span class="d">فيليه، بصل مكرمل، لحم مدخن، جريفى، جبن بارميزان، طماطم مجففة</span></span><span class="p">540</span></div>
+      <div class="row"><span class="n">لامب شانك<span class="d">موزة ضاني مطهية في الفرن لمدة ٦ ساعات مع الأعشاب والخضروات</span></span><span class="p">700</span></div>
+      <div class="row"><span class="n">فوليز شير<span class="d">ستيك بيف، سجق مدخن، انشيلادا - تكفي فردين</span></span><span class="p">1000</span></div>
+      <div class="row"><span class="n">تندرلوين ستيك<span class="d">قطعة لحم بقري طرية تقدم مع صوص المشروم أو الفلفل</span></span><span class="p">295</span></div>
+    </div>
+  </section>
+
+  <section id="s13">
+    <h2><span>أطباق الأرز</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">أرز بالخلطة<span class="d">أرز شرقي بالخلطة والمكسرات</span></span><span class="p">45</span></div>
+      <div class="row"><span class="n">أرز بالخضار<span class="d">أرز بسمتي مع خضروات مشكلة</span></span><span class="p">45</span></div>
+      <div class="row"><span class="n">أرز ريزو<span class="d">أرز ريزو بصوص الباربكيو وقطع الدجاج</span></span><span class="p">55</span></div>
+      <div class="row"><span class="n">أرز بالجمبري<span class="d">أرز بسمتي مع جمبري مشوي</span></span><span class="p">75</span></div>
+    </div>
+  </section>
+
+  <section id="s14">
+    <h2><span>أطباق جانبية</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">بطاطس محمرة</span><span class="p">35</span></div>
+      <div class="row"><span class="n">بطاطس بالجبنة<span class="d">بطاطس محمرة مغطاة بصوص الجبنة</span></span><span class="p">45</span></div>
+      <div class="row"><span class="n">خضار سوتيه<span class="d">تشكيلة خضروات طازجة مطهوة على البخار</span></span><span class="p">40</span></div>
+      <div class="row"><span class="n">بيوريه بطاطس<span class="d">بطاطس مهروسة بالكريمة والزبدة</span></span><span class="p">40</span></div>
+    </div>
+  </section>
+
+  <section id="s15">
+    <h2><span>فاهيتا</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">فاهيتا دجاج<span class="d">شرائح دجاج مشوية مع فلفل ألوان وبصل</span></span><span class="p">135</span></div>
+      <div class="row"><span class="n">فاهيتا لحم<span class="d">شرائح لحم مشوية مع فلفل ألوان وبصل</span></span><span class="p">155</span></div>
+      <div class="row"><span class="n">فاهيتا نص لحم و نص دجاج<span class="d">شرائح ستيك لحم وصدور دجاج مشوية على الطريقة المكسيكية تقدم في مقلاة ساخنة</span></span><span class="p">430</span></div>
+      <div class="row"><span class="n">فاهيتا جمبري<span class="d">جمبري مشوي على الفحم يقدم في مقلاة ساخنة</span></span><span class="p">550</span></div>
+      <div class="row"><span class="n">فاهيتا سالمون و جمبري<span class="d">جمبري مشوي وسالمون مشوي يقدم على الطريقة المكسيكية على المقلاة الساخنة</span></span><span class="p">900</span></div>
+    </div>
+  </section>
+
+  <section id="s16">
+    <h2><span>ركن شرقي</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">طاجن لحم بالبصل</span><span class="p">115</span></div>
+      <div class="row"><span class="n">طاجن عكاوي</span><span class="p">145</span></div>
+      <div class="row"><span class="n">ملوخية سادة</span><span class="p">45</span></div>
+      <div class="row"><span class="n">ملوخية بالجمبري</span><span class="p">95</span></div>
+      <div class="row"><span class="n">طاجن جمبري بالصلصة</span><span class="p">135</span></div>
+      <div class="row"><span class="n">طاجن بامية باللحم</span><span class="p">435</span></div>
+      <div class="row"><span class="n">كباب حله</span><span class="p">460</span></div>
+      <div class="row"><span class="n">ملوخيه مع الفراخ المحمرة</span><span class="p">410</span></div>
+      <div class="row"><span class="n">فته لحم</span><span class="p">460</span></div>
+      <div class="row"><span class="n">طاجن ارز معمر (لحمه - فراخ)</span><span class="p">480</span></div>
+    </div>
+  </section>
+
+  <section id="s17">
+    <h2><span>مشروبات</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">مياه</span><span class="p">15</span></div>
+      <div class="row"><span class="n">مياه معدنية</span><span class="p">25</span></div>
+      <div class="row"><span class="n">كانز</span><span class="p">30</span></div>
+      <div class="row"><span class="n">شاي</span><span class="p">25</span></div>
+      <div class="row"><span class="n">شاي بالنعناع</span><span class="p">30</span></div>
+      <div class="row"><span class="n">شاي باللبن</span><span class="p">35</span></div>
+      <div class="row"><span class="n">قهوة تركي</span><span class="p">35</span></div>
+      <div class="row"><span class="n">قهوة تركي باللبن</span><span class="p">45</span></div>
+      <div class="row"><span class="n">نسكافيه</span><span class="p">45</span></div>
+      <div class="row"><span class="n">نسكافيه باللبن</span><span class="p">55</span></div>
+      <div class="row"><span class="n">شاي أخضر</span><span class="p">60</span></div>
+      <div class="row"><span class="n">مكس أعشاب</span><span class="p">75</span></div>
+      <div class="row"><span class="n">شاي إيرل جراي</span><span class="p">75</span></div>
+      <div class="row"><span class="n">شاي فلافور</span><span class="p">75</span></div>
+      <div class="row"><span class="n">هوت سيدر</span><span class="p">90</span></div>
+      <div class="row"><span class="n">شاي + قطعة إنجلش كيك</span><span class="p">100</span></div>
+      <div class="row"><span class="n">سحلب كلاسيك</span><span class="p">100</span></div>
+      <div class="row"><span class="n">حمص الشام</span><span class="p">120</span></div>
+      <div class="row"><span class="n">سحلب مكس</span><span class="p">120</span></div>
+    </div>
+  </section>
+
+  <section id="s18">
+    <h2><span>أطباق الأسماك</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">جريد سالمون<span class="d">سالمون جريل، مشوي، يقدم مع صوص الليمون بالأعشاب</span></span><span class="p">620</span></div>
+      <div class="row"><span class="n">جمبري مقلي<span class="d">الجمبري المقلي مع صوص التارتار</span></span><span class="p">350</span></div>
+      <div class="row"><span class="n">سمك بالزبدة والليمون<span class="d">سمك فيليه مشوي يقدم مع صوص الزبدة والليمون</span></span><span class="p">510</span></div>
+      <div class="row"><span class="n">شيري تشيلي<span class="d">جمبري، فلفل ألوان، مشروم، بصل وصوص حلو حار</span></span><span class="p">550</span></div>
+    </div>
+  </section>
+
+  <section id="s19">
+    <h2><span>الحلو</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">تشيز كيك<span class="d">لوتس، كراميل، شوكليت، فراولة، توت</span></span><span class="p">45</span></div>
+      <div class="row"><span class="n">مولتن كيك</span><span class="p">55</span></div>
+      <div class="row"><span class="n">كريم كراميل</span><span class="p">35</span></div>
+      <div class="row"><span class="n">أرز باللبن</span><span class="p">30</span></div>
+      <div class="row"><span class="n">فروت سالاد</span><span class="p">40</span></div>
+      <div class="row"><span class="n">أيس كريم</span><span class="p">35</span></div>
+      <div class="row"><span class="n">وافل</span><span class="p">55</span></div>
+      <div class="row"><span class="n">فواكه الموسم</span><span class="p">45</span></div>
+      <div class="row"><span class="n">براونيز</span><span class="p">150</span></div>
+      <div class="row"><span class="n">شوكليت كيك</span><span class="p">170</span></div>
+      <div class="row"><span class="n">أم علي</span><span class="p">180</span></div>
+      <div class="row"><span class="n">فروت سلاط</span><span class="p">180</span></div>
+      <div class="row"><span class="n">هاني كيك</span><span class="p">190</span></div>
+      <div class="row"><span class="n">ريد فلفيت</span><span class="p">190</span></div>
+    </div>
+  </section>
+
+  <section id="s20">
+    <h2><span>إضافات</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">صوص جبنة</span><span class="p">15</span></div>
+      <div class="row"><span class="n">صوص مشروم</span><span class="p">15</span></div>
+      <div class="row"><span class="n">صوص فلفل</span><span class="p">15</span></div>
+      <div class="row"><span class="n">صوص بلو تشيز</span><span class="p">15</span></div>
+      <div class="row"><span class="n">موتزاريللا</span><span class="p">15</span></div>
+      <div class="row"><span class="n">شيدر</span><span class="p">15</span></div>
+      <div class="row"><span class="n">زيتون</span><span class="p">10</span></div>
+      <div class="row"><span class="n">هاليبينو</span><span class="p">10</span></div>
+      <div class="row"><span class="n">خضار</span><span class="p">10</span></div>
+      <div class="row"><span class="n">اكسترا لبن</span><span class="p">35</span></div>
+      <div class="row"><span class="n">اكسترا فليفر</span><span class="p">35</span></div>
+      <div class="row"><span class="n">اكسترا صوص<span class="d">شوكليت، كراميل، فراولة</span></span><span class="p">35</span></div>
+      <div class="row"><span class="n">اكسترا شوكولاتة<span class="d">كادبوري، ميرس، سنيكرز، جالاكسي</span></span><span class="p">50</span></div>
+      <div class="row"><span class="n">اكسترا ويد كريم</span><span class="p">50</span></div>
+      <div class="row"><span class="n">اكسترا زبادي</span><span class="p">50</span></div>
+      <div class="row"><span class="n">اكسترا عسل</span><span class="p">50</span></div>
+      <div class="row"><span class="n">اكسترا فريش فروت</span><span class="p">50</span></div>
+      <div class="row"><span class="n">اكسترا نوتيلا</span><span class="p">50</span></div>
+      <div class="row"><span class="n">اكسترا بولد آيس كريم<span class="d">فانيليا، شوكليت، فراولة، مانجو</span></span><span class="p">50</span></div>
+      <div class="row"><span class="n">إضافة مكس مكسرات</span><span class="p">60</span></div>
+    </div>
+  </section>
+
+  <section id="s21">
+    <h2><span>إفطار</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">شكشوكة مصر<span class="d">بيض بالطماطم والأعشاب والزبدة</span></span><span class="p">150</span></div>
+      <div class="row"><span class="n">أومليت فولو<span class="d">يقدم مع البطاطس الودجز والزيتون</span></span><span class="p">150</span></div>
+      <div class="row"><span class="n">فطار مصري<span class="d">فول، فلافل، جبنة بالطماطم، بابا غنوج، بطاطس مقلية، شرائح الخيار والطماطم، مخلل و باسكيت عيش</span></span><span class="p">210</span></div>
+      <div class="row"><span class="n">تشيز وافل<span class="d">جبنة، بيض، طماطم، بصل، أعشاب، بقدونس</span></span><span class="p">230</span></div>
+      <div class="row"><span class="n">فطار ألايت<span class="d">كرواسون محشو بـ تركي (أو بيف بيكون)، خس، جبنة، بطاطس الودجز، زيتون، عصير برتقال أو شاي</span></span><span class="p">230</span></div>
+      <div class="row"><span class="n">فطار فولو<span class="d">أومليت، بسطرمة، بطاطس ودجز، سلطة خضراء، جبنة، توست</span></span><span class="p">240</span></div>
+      <div class="row"><span class="n">بيض مولتن<span class="d">البيض المخفوق مع الخضار والجبنة، يقدم مع السلطة الخضراء و البطاطس الودجز</span></span><span class="p">240</span></div>
+      <div class="row"><span class="n">فطار فلاحي<span class="d">فطير، عسل أسود، جبنة قديمة، قشطة، عسل نحل و طحينة</span></span><span class="p">240</span></div>
+    </div>
+  </section>
+
+  <section id="s22">
+    <h2><span>عصائر</span></h2>
+    <div class="list">
+      <div class="row"><span class="n">ليمون نعناع</span><span class="p">130</span></div>
+      <div class="row"><span class="n">فراولة</span><span class="p">140</span></div>
+      <div class="row"><span class="n">خوخ</span><span class="p">140</span></div>
+      <div class="row"><span class="n">بطيخ</span><span class="p">140</span></div>
+      <div class="row"><span class="n">توت أزرق</span><span class="p">160</span></div>
+      <div class="row"><span class="n">أناناس</span><span class="p">160</span></div>
+      <div class="row"><span class="n">كيوي</span><span class="p">160</span></div>
+      <div class="row"><span class="n">مكس بيري</span><span class="p">160</span></div>
+      <div class="row"><span class="n">مانجو</span><span class="p">160</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <b>ڤولو كافيه</b><br>
+    المنيل، مجمع مطاعم ريفر هاب، القاهرة<br><a class="tel" href="tel:+201033545454" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;font-weight:700;display:inline-block;padding:4px 2px">01033545454</a>
+    
+    
+  </footer>
+</main>
+
+<script>
+/* current-section state for the tab bar; the page works unchanged without it.
+   The current section is the one covering most of the screen below the tab bar, not the
+   last one to cross a fixed line: this menu is shorter than two screens, so a line rule
+   leaves the last sections unable to ever light while they are what you are looking at.
+   A short page also cannot scroll its last section up to the reading position, which is
+   what made tapping those tabs land on the wrong one, so the footer gives the page exactly
+   the room it is missing (--tail) instead of a guessed amount of empty space. */
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tabs a'));
+  var secs=tabs.map(function(a){return document.querySelector(a.getAttribute('href'))});
+  /* an index has no sticky bar to measure and nothing that has to reach the top: the page needs
+     breathing room under the footer, not a screen of it. 70vh left 633px of white on a 390x844
+     phone, the last thing the reader saw after the last price.
+     A last section has nothing under it, so it can never reach the top of the screen, and buying
+     that room with white only moves the same fault (426px on room art, 195px on beit ward). The
+     footer is the last thing on the page; the links that cannot reach the top stay where they are. */
+  if(!secs.length){document.documentElement.style.setProperty('--tail','42px');return}
+  var bar=document.querySelector('.tabs'), root=document.documentElement, root0=null, cur=-1, tick=0;
+  function edge(){return Math.max(0,Math.min(bar.getBoundingClientRect().bottom,window.innerHeight))}
+  function paint(){tabs.forEach(function(a,i){var on=i===cur;a.classList.toggle('on',on);
+    if(on){a.setAttribute('aria-current','true')}else{a.removeAttribute('aria-current')}})}
+  function calc(){
+    /* at the top of the page the section being read is the first one. The most-covered rule
+       lit Appetizers on load because it is taller than Breakfast, which told the reader he was
+       somewhere he was not. */
+    if(window.scrollY<=2){if(cur!==0){cur=0;paint()}return}
+    var vh=window.innerHeight, top=edge(), best=0, most=-1;
+    for(var k=0;k<secs.length;k++){
+      var r=secs[k].getBoundingClientRect();
+      var seen=Math.min(r.bottom,vh)-Math.max(r.top,top);
+      if(seen>most+0.5){most=seen;best=k}
+    }
+    if(best!==cur){cur=best;paint()}
+  }
+  function fit(){
+    root.style.removeProperty('--tail');
+    var want=secs[secs.length-1].getBoundingClientRect().top+window.scrollY-edge()-56;
+    var have=root.scrollHeight-window.innerHeight, need=Math.ceil(want-have);
+    if(need>0)root.style.setProperty('--tail',need+'px');
+    bar.classList.toggle('scrolls',bar.scrollWidth>bar.clientWidth+1);
+  }
+  addEventListener('scroll',function(){if(!tick){tick=requestAnimationFrame(function(){tick=0;calc()})}},{passive:true});
+  addEventListener('resize',function(){fit();calc()});
+  addEventListener('load',function(){fit();calc()});
+  fit();calc();
+})();
+</script>
+</body>
+</html>
