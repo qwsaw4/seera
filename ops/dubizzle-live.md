@@ -122,3 +122,6 @@ Not a demotion. The menu ad 209860040 is «قيد المراجعة» in إعلا
 So the rule stands as measured: an edit does not cost position; it costs a review window. The three ads measured before and after all returned to or held position 1.
 New fact worth keeping: this review is much longer than the earlier ones (minutes at 21:15 and 01:32). Seven edits in one night may have slowed it, or review is simply slower at dawn. إعلاناتي at 06:47: عرض الكل (7), النشطة (6), تحت الإشراف (0), with the menu ad reading قيد المراجعة.
 Practical consequence: an edit after 06:00 may not clear before the morning traffic. Do not edit a live ad in the two hours before a slot unless the ad is broken.
+
+## Edit cutoff before a slot (owner, 28 Dec 06:48)
+An edit costs a review window and one ran over forty minutes tonight. So: no edits to a live ad before a slot. Nothing between 06:48 and the 09:30 flyer. Nothing on the QR ad after 15:30 for the 17:30 post. If a live ad needs a copy change, it happens well before the slot or after the ad has posted.
