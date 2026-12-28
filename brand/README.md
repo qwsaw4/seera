@@ -14,7 +14,18 @@ and measured; use them as they are.
 A horizontal arrangement is a second arrangement of the same lockup, not a separation of it.
 The rule above does not forbid a horizontal lockup, and a horizontal lockup does not break it.
 
-مزاج, خيط and زيرو also ship as horizontal lockups in this pack. Where a horizontal is supplied, the
+**The gap in a horizontal is a fraction of the mark's ink, not of the type size.** The clear space
+between the mark and the wordmark is `HGAPR[brand]` x the mark's drawn ink height, where
+`HGAPR = HGAP / (MARKINK x MRATIO)`, measured off the standalone horizontals (the larger artefact)
+and then applied to the foot strips as well. A fraction of the type size is a rule about type
+pretending to be a rule about spacing: the mark box is the same size in a foot strip and in a
+standalone horizontal, but the ink inside it is a different share of that box for every brand, so
+one fraction of the text produced a 7px gap where the horizontals carry 27px. Two further facts
+that cost an evening: a flex `gap` cannot be negative, so the lockup uses `margin-inline-start`; and
+a box gap measures as roughly twice its value in ink, which is what `HPAD` corrects (11.9px of box
+gap read as 10.9px of ink at ar 58).
+
+مزاج, بياض, خيط and زيرو also ship as horizontal lockups in this pack. Where a horizontal is supplied, the
 symbol keeps the same weight and the same drawing; only its position changes, and for خيط the
 stitch sits to the left of the wordmark with its dashes on the same -14 degree diagonal as the
 Amiri stroke.
@@ -23,11 +34,9 @@ Each horizontal ships in two forms: with the Latin subline (`01-mazag-h.svg`, `0
 `04-zero-h.svg`) and without it (`01-mazag-h-ar.svg`, `03-kheet-h-ar.svg`, `04-zero-h-ar.svg`).
 The Arabic-only form is the one for small placements; see the sizes below.
 
-بياض ships stacked only, and that is deliberate. The arch is a 2:1 band: set beside the
-wordmark it adds its full width and the lockup goes wide and top-light. Shrinking the arch to
-fit a horizontal would change the symbol-to-wordmark ratio the mark was drawn and approved at,
-so a horizontal is not offered for بياض. If a placement needs a wide format, set the stacked
-lockup in the space; do not build a horizontal from it.
+بياض's horizontal is a gap closed rather than a variant added: the arch sits beside the wordmark at
+the same MRATIO and the same MARKINK as the stacked lockup, so the identity does not change between
+the two arrangements. It is the widest of the four and the first to lose the Latin subline.
 
 ## Colour
 
@@ -57,6 +66,13 @@ brand's Latin reaches a 6px cap height, measured in a render rather than chosen:
 `gen_logos.FLOOR` carries those numbers and `lockup()` drops the Latin below them. 32px for the
 symbol on its own.
 
+There is a second floor, on the drawing rather than on the type. خيط's stitch is three dashes with
+a 9/120 gap between them, so the gap in pixels is 0.117 x ar_size: 3.98px at a 34px lockup, 3.00px
+at 26px. At 34 the dashes separate cleanly at 1:1 and it stands; below a 26px lockup the gap falls
+under the 3.00px that was verified and the stitch reads as a smudge. Recorded here beside the Latin
+floor so nobody ships a 34px lockup that shows a smudge, and nobody treats 26px as a size the
+stitch was ever checked at.
+
 Below 60px the Latin subline stops being a word and turns into a grey rule under the name, which
 reads as a printing fault rather than as letters, so it comes out of the lockup. That is why the
 horizontals ship in two forms and why the threshold is the number 60 and not "small sizes".
@@ -84,10 +100,58 @@ first in visual order. The foot strips, the cards, the portfolio and the gb page
 horizontals did not until they were rebuilt, because horiz.py forced direction:ltr and put the mark
 on the left. One relationship, one arrangement.
 
-**Mark-to-wordmark ratio.** The mark's height is `MRATIO[brand]` x the Arabic size, and that one
-ratio is what every component uses - the stacked lockup, the horizontal lockup, the cards, the foot
-strips. A component that picks its own ratio is the same fault as a component that draws the mark on
-its own side.
+**Mark-to-wordmark ratio: two quantities, two names.** The mark is drawn into a square box whose
+side is `MRATIO[brand]` x the Arabic font size. That is the whole of MRATIO: a box, and an
+instruction to the renderer. `MRATIO` is 0.46 for مزاج, 0.985 for بياض, 1.56 for خيط and 0.50 for
+زيرو, and it is one ratio for every component - the stacked lockup, the horizontal lockup, the cards,
+the foot strips. A component that picks its own ratio is the same fault as a component that draws
+the mark on its own side. The 0.50 in `MRATIO.get(k, 0.50)` is a fallback for a brand with no entry;
+it is not a target and these four never use it.
+
+The box is not the ink. `MARKINK[brand]` is the fraction of that box's HEIGHT the drawing actually
+occupies - height, not area, not width - and it is a separate constant for each mark because the
+shapes are not alike: a solid cup fills 90% of its box, a thin arch 41%, three dashes 31%, a broken
+ring 79%. The ink height of the mark is therefore `MARKINK x MRATIO x ar_size`.
+
+The number a person measures off a flattened card is ink over ink, which is
+
+    ink-to-ink = MRATIO x MARKINK / k        where k = wordmark ink height / ar_size
+
+and k is a type metric that differs per word: «مزاج» carries 1.060, «بياض» 0.961, «خيط» 0.823,
+«زيرو» 0.730. No formula should pretend otherwise. Measured on the 1200px cards, in the card's own
+pixels:
+
+| brand | ar_size | wordmark ink h | mark ink h | mark box | mark ink / box | k | ink-to-ink |
+|---|---|---|---|---|---|---|---|
+| مزاج | 300 | 318 | 125 | 138.0 | 0.906 | 1.060 | 0.393 |
+| بياض | 285 | 274 | 114 | 280.7 | 0.406 | 0.961 | 0.416 |
+| خيط | 300 | 247 | 148 | 468.0 | 0.316 | 0.823 | 0.599 |
+| زيرو | 300 | 219 | 122 | 150.0 | 0.813 | 0.730 | 0.557 |
+
+The 900px cards on the site are these at 0.75: 95/240, 86/207, 111/187, 92/165, ratios 0.396, 0.415,
+0.594, 0.558. The few thousandths are anti-aliasing at the edge of the ink, not a second rule.
+
+The marks are not optically compensated one by one. They are sized to a common ABSOLUTE ink height.
+`MRATIO x MARKINK` is that height in ems, and it is nearly the same for all four:
+
+    مازاج  0.46 x 0.905 = 0.416 em      خيط   1.56 x 0.310 = 0.484 em
+    بياض   0.985 x 0.405 = 0.399 em     زيرو  0.50 x 0.790 = 0.395 em
+
+All four sit inside 1.22x of each other, between 0.40 and 0.48 em. That is the rule: a mark's ink
+height is about 0.40 to 0.48 em of the Arabic size. The per-brand box ratio is the means to it, not
+a rule of its own - four different MRATIO values are not four different rules, and a component that
+sizes the mark by eye instead of through MRATIO is what drift looks like.
+
+Read this way, the 53% spread in the ink-to-ink ratio is the wordmark's k and not the mark's size.
+خيط's stitch is 16% taller than مازاج's cup relative to the em; its ratio reads high because «خيط»
+is a short word, not because the stitch is oversized. Tolerance for a redraw by someone else: ±0.02
+on MARKINK (2% of the box) and ±0.03 on the resulting ink-to-ink ratio, measured against the
+absolute height above - so drift shows up per brand instead of as a suspicious spread across four.
+Outside that, the mark was redrawn rather than re-scaled, and it needs looking at rather than
+measuring.
+
+زيرو reads 0.813 against a stored 0.790, 2.9% high. That is the outermost anti-aliased pixel of a
+ring that curves away from its own bounding box, and it is recorded rather than tuned away.
 
 **Minimum size floor.** Below a brand's floor the lockup is mark plus Arabic only, and the Arabic
 keeps its size relative to the mark. Dropping the Latin shortens the lockup; it does not enlarge the
@@ -108,45 +172,70 @@ with `pdftotext` or the character codes - a glyph is not a character.
 the same claim as "we read it back", and a product that charges for a tested code has to be able to
 prove the code resolves before it ships.
 
----
+**An Arabic envelope puts the address panel on the right.** The left-hand window is the Western
+convention; on an Arabic envelope the address belongs on the right panel. Mirror the whole
+envelope - symbol to the left, window and address to the right - rather than moving the address
+alone: an address moved off its window leaves a window with nothing showing through it, and a
+symbol left at the top right lands on the window's top border.
 
-## Archive notes
+## Print files
 
-*Added by the Seera ops side when this pack was archived into the site repository. Not
-written by the designer; the sections above are theirs, unedited.*
+`print-letterhead.pdf`, `print-envelope.pdf` and `print-certificate.pdf` are the print-ready files:
+vector, DeviceCMYK only, every glyph outlined, no images, no transparency groups, TrimBox inset 3mm
+and crop marks as vector lines. Each also exists under a `-cmyk` name. The two names are not an
+alias and not a legacy: they are the same file, byte for byte, and they must never diverge - the
+pack has been delivered from `print-*.pdf` while the good build sat under `-cmyk`, which is how a
+300dpi picture of the certificate came to be the file on offer. `print_vector.py` writes both, so
+regenerate with it and never by hand. The `sample-*-300.png` files are previews and are meant to
+be raster.
 
-### Where this lives, and the two paths it assumes
+Two traps in that pipeline, both of which produce a plausible wrong file before they produce an
+error:
 
-The generators were written on one machine and they assume two absolute paths:
+- The design div carries `zoom:2` for the screenshot pipeline. In paged media that doubles the
+  layout box and pushes the artwork off the page, which looks like a scaled-up crop. Print the
+  composition at 1:1 and let the PDF page carry the physical size.
+- Ghostscript's `-dCompatibilityLevel=1.3` flattens transparency by rasterising, so using it to
+  kill a live alpha turns the whole page back into an image. Use 1.4 with `-dNOTRANSPARENCY`.
 
-    /workspace/seera-brand    the source tree (these files)
-    /downloads/seera-brand    where rendered output is written
+**All black ink is K-only.** Chrome turns the ink `#1C1A17` into a rich black - `0.68 / 0.66 / 0.69 /
+0.78`, 281% total area coverage - and it renders correctly, so nothing in the pipeline complains.
+Small text set in four colours fringes on any press whose plates are not in perfect register, and a
+letterhead's body text is the smallest type in the delivery. `k_only()` in `print_vector.py` rewrites
+every near-neutral dark fill and stroke to `0 / 0 / 0 / 1` after Ghostscript: the test is `d >= 0.6`
+and a chroma spread `<= 0.06`, which cream (`0.024 / 0.059 / 0.118 / 0`), terracotta
+(`0.18 / 0.776 / 0.953 / 0.063`) and the accent (`0.208 / 0.596 / 1 / 0.063`) cannot match. The
+light greys survive because their alpha is an ExtGState on the same K fill, not a second colour.
+Highest TAC left in the files is 197%, the terracotta.
 
-45 files carry those paths as literal strings - 38 occurrences of the first, 83 of the
-second - with the declared copy at the top of `gen_common.py`. This directory sits at
-`brand/` in the site repository, which is neither of them, so **no script here runs
-as-is** until the two paths exist. On any machine:
+### The small mark at the foot
 
-    ln -s "$(cd "$(dirname "$0")" && pwd)" /workspace/seera-brand
-    mkdir -p /downloads/seera-brand
+The letterhead and the envelope each carry one small copy of the symbol at the foot, about 3.5mm of
+ink, on the side opposite the address block. It is the sender's mark: the smallest size at which the
+identity still signs a sheet, sitting on the address block's baseline so the foot reads as one line
+across the page instead of type hanging in a corner. It is not there to fill an empty foot. If that
+space is ever needed for something real, remove the mark - do not shrink it or lighten it to make it
+recede, which is the same mistake as recolouring it to the accent.
 
-Run from inside this directory, that first command points `/workspace/seera-brand` at
-`brand/` and the second gives the scripts somewhere to write. Then `python3
-gen_logos.py` and the rest work unchanged.
+Every drawn element on the stationery is in the terracotta `c1`: the band, the rule, the certificate
+frame, the stacked lockup, the small mark. `c1` is `0.18 / 0.78 / 0.95 / 0.06` in the print files.
+The accent `c2`, `0.21 / 0.60 / 1.00 / 0.06`, appears only as the straw in the cup symbol - the one
+warm note in the mark - and nowhere else. A rule or a frame in the accent reads as a second colour
+decision and pulls the eye off the lockup; the certificate frame and the letterhead rule were both
+built that way and both are `c1` now. Cream is `0.02 / 0.06 / 0.12 / 0.00` in all three files.
 
-### The debt, in plain words
+## Known defects
 
-This is a **known unfinished job, not a design choice**. The pack runs only where those
-two paths exist, 45 files hardcode them, and making it self-locating - `BASE` in
-`gen_common.py` deriving from `__file__`, then the literals replaced - has not been
-done. It was left alone deliberately: the repository is the archive of the source, not
-the build environment, and rewriting 121 literals in code that only one person can
-currently run is how you break the one machine that still works. Whoever picks this up
-next should know that before they assume the paths are load-bearing by intent.
+**The foot-strip gap clamp overrides the rule for two of four brands.** `hgap()` returns
+`max(0.0, ...)`. At foot-strip proportions the computed margin for مزاج and بياض is negative
+(-0.38px and -0.86px at ar 58), so the clamp turns it into zero and their clearance becomes whatever
+padding the mark's box happens to carry rather than the number the rule asks for. خيط and زيرو get a
+positive margin (4.00px and 4.94px) and land within 2.4 points of their rule; the two the clamp
+catches are the two that sit furthest from theirs - مزاج 2.8 points above, بياض 6.3 points above at
+ar 58. The comment in `hlockup()` says the boxes have to overlap to express the number, and the clamp
+is the line that stops them doing it.
 
-### Fonts
-
-`fonts/` holds 87 woff2 files in 14 families, all SIL Open Font License 1.1. Three of
-them declare a Reserved Font Name. See `NOTICE.md` in this directory for the families,
-their copyright lines, the RFN status of each, and the two dependencies (Chrome,
-network) that are not in this repository.
+Not fixed, deliberately. Unclamping changes the foot strips on all four logo sheets, so it is a
+re-render job rather than an edit, and it needs re-measuring at both ar 58 and ar 116 afterwards.
+Until then do not read the مزاج and بياض foot-strip gaps as rule-compliant, and do not "correct" a
+future sheet toward them.

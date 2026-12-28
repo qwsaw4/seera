@@ -11,9 +11,9 @@ from gen_logos import mark, lat_style, MRATIO, CREAM
 
 AR  = 230
 LAT = 34
-from gen_logos import HGAP   # one constant, shared with hlockup()
-DY   = {"mazag":0.124,"kheet":0.220,"zero":0.278}  # lift for the full lockup (with the Latin subline), x AR
-DY_AR= {"mazag":-0.1674,"kheet":0.0435,"zero":0.0826}  # lift for the Arabic-only variant, x AR
+from gen_logos import HGAPR, MARKINK, MRATIO   # one rule, shared with hlockup()
+DY   = {"mazag":0.124,"bayad":-0.0500,"kheet":0.220,"zero":0.278}  # lift for the full lockup (with the Latin subline), x AR
+DY_AR= {"mazag":-0.1674,"bayad":-0.1065,"kheet":0.0435,"zero":0.0826}  # lift for the Arabic-only variant, x AR
 OUT  = "/downloads/seera-brand/svg"
 W, H = 1400, 700
 
@@ -26,7 +26,7 @@ def build_html(k, latin=True, outlines=False, bg=None, dy=None):
     # so the mark comes first in visual order, matching the foot strips, the cards and the
     # portfolio. direction:ltr here put the mark on the left and made the horizontals the
     # one component that drew the relationship the other way round.
-    inner = (f'<div style="display:flex;direction:rtl;align-items:center;gap:{AR*HGAP[k]:.0f}px">'
+    inner = (f'<div style="display:flex;direction:rtl;align-items:center;gap:{HGAPR[k]*MARKINK[k]*AR*MRATIO.get(k,0.50):.0f}px">'
              f'<div style="display:flex;align-items:center;justify-content:center;height:{ms:.0f}px;'
              + ('outline:1px solid #FF00FF;' if outlines else '') +
              f'transform:translateY({-(dy if dy is not None else DY[k])*AR:.1f}px)">{mark(k, ink, ms)}</div>'
@@ -68,7 +68,7 @@ def raster(k, px):
 
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else "build"
-    ks = sys.argv[2:] or ["mazag", "kheet", "zero"]
+    ks = sys.argv[2:] or ["mazag", "bayad", "kheet", "zero"]
     for k in ks:
         build(k)
     if mode == "proof":

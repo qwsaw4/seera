@@ -1,45 +1,121 @@
 # SEERA brand pack - source
 
-This is the source half of the pack: the generators, the fonts they need, the exported
-vector logos, and the README that carries the rules. It is not the rendered output - every
-sheet, card, horizontal, gb page, post, print sample and site image is produced from these
-files, and regenerating them takes minutes rather than hours.
+The generators, the fonts they need, the exported vector logos and the README that carries the
+rules. The rendered pack sits beside them. Nothing here is a picture of the work; every sheet,
+card, horizontal, gb page, post, print sample and site image is produced from these files.
 
 ## Absolute paths
 
-The generators were written on one machine and they assume two absolute paths:
+The scripts were written on one machine and assume two paths:
 
-  /workspace/seera-brand   the source tree (this directory's contents)
-  /downloads/seera-brand   where rendered output is written
+    /workspace/seera-brand    the source tree (the contents of this directory)
+    /downloads/seera-brand    where rendered output is written
 
-Put the contents of this directory at the first path and create the second as an empty
-directory, and every script runs unchanged. If you want them elsewhere, the paths are
-declared at the top of gen_common.py (BASE) and repeated as literal strings in a handful
-of the page scripts.
+Put this directory's contents at the first path, create the second, and every script runs
+unchanged. The paths are declared at the top of `gen_common.py` (`OUT`) and repeated as literal
+strings in a handful of the page scripts.
+
+## The three print deliverables
+
+- `print-letterhead.pdf` - `print_samples.py` :: `letterhead()`
+- `print-envelope.pdf` - `print_samples.py` :: `envelope()`
+- `print-certificate.pdf` - `print_samples.py` :: `certificate()`
+
+All three are exported only by `print_vector.py`, which holds no design of its own. `python3
+print_vector.py` builds the HTML from those three functions, converts it to vector CMYK, outlines
+every glyph, sets the TrimBox and draws the crop marks, and writes each piece under both names.
+
+## The print chain, in order
+
+1. `print_samples.py` lays out the pieces in design pixels at 150 dpi: letterhead 216x303 mm,
+   envelope 226x116 mm, certificate 303x216 mm, each including 3 mm bleed.
+2. `print_vector.py` prints that HTML with `chrome --print-to-pdf` at 1:1, places the page on an
+   exact trim+bleed page as a vector form XObject, runs Ghostscript to CMYK with
+   `-dNoOutputFonts -dNOTRANSPARENCY` at compatibility 1.4, calls `kfix.fix()` on the result, sets
+   the TrimBox 3 mm in and draws crop marks as vector lines.
+3. The container is made reproducible: metadata is pinned, the trailer `/ID` is derived from the
+   document's own content stream, and the save uses `no_new_id=True`. Two consecutive exports now
+   produce identical bytes - letterhead `65e095f73d14c1d98383b1d3900b4b64`, envelope
+   `1645767f7a146d720f5329d4e71176f1`, certificate `b98d5d36a71881138e9e6fc045807cd7`.
+4. `print-*.pdf` and `print-*-cmyk.pdf` are written by that same run and are byte-identical. They
+   are two names for one file, never two files: the pack has been delivered from `print-*.pdf`
+   while a better build sat under `-cmyk`, which is how a 300 dpi picture of the certificate once
+   came to be the file on offer.
+
+### The K-only rule
+
+The rule lives in `kfix.py` and `print_vector.py` imports it; there is no second copy anywhere.
+A fill or stroke moves to the K plate when `K >= 0.6` and `max(C,M,Y) - min(C,M,Y) <= 0.06`, and a
+DeviceGray fill or stroke moves onto the K plate too, which is what the envelope's white window
+panel needed. The tolerance sits above two measured spreads and below neither: the body ink arrives
+from Ghostscript as `0.678/0.659/0.686/0.784`, spread 0.027, and the headline as
+`0.722/0.675/0.671/0.882`, spread 0.051. A pairwise test at 0.02 - which is what this file used to
+do - converts neither, and leaves 281% and 295% total coverage in the two smallest and the largest
+pieces of type in the delivery. On this artwork the rule converts 82 operators on the letterhead,
+87 on the envelope and 91 on the certificate, and the highest total area coverage left in any of
+the three files is 197%, the terracotta.
+
+**A claim in an old commit message that the code no longer supports.** Commit 2814c29 in this tree
+is titled "neutral builds on K alone". The rule as it then stood - a pairwise test at 0.02 - cannot
+convert this artwork's ink, which is 0.027 apart on one pair and 0.051 on the other. So either the
+ink value was different when that build ran, or the claim was never true. It is recorded here
+unresolved on purpose: it is worth knowing that a shipped commit says something the code does not
+do, and there is no evidence either way to settle which happened.
 
 ## What regenerates what
 
-  gen_logos.py    the four logo sheets and the lockups; owns MGAP, MRATIO, FLOOR, HGAP
-  sq2.py          the four logo-sq cards (its __main__ also overwrites the app tiles - do not
-                  run that block unless you mean it; appicons.py owns the tiles)
-  appicons.py     the three full-bleed app icons
-  portfolio.py    the portfolio PDF (also renders, so it needs chrome)
-  horiz.py        the standalone horizontal SVGs in svg/, both variants
-  horizontals_sheet.py  composites horizontals.png / horizontals-ar.png from those rasters
-  sq3.py          the gb pages and their symbol tiles
-  gen_apps.py     mockups: bayad door
-  boards_b.py     mockups: kheet bag, zero shop/receipt/phone
-  post_tiles.py   the flat posts
-  print_samples.py  the 300dpi print samples and their PDFs (trimbox + bleed)
-  stationery.py   letterhead and envelope
-  print_flat.py   the flat lay of the three print pieces
-  site_derivatives.py  web-sized resizes of the print samples
-  clearance.py    the measuring instrument: ink-to-ink clearance of a stacked lockup,
-                  with an assertion that refuses a clipped render
-  svg_build.py    the only correct way to re-export the vector logos
+    gen_common.py    shared: palette, Arabic/Latin text helpers, page head, output paths
+    gen_logos.py     the four logo sheets and the lockups; owns MRATIO, MARKINK, HGAPR, HPAD, hgap
+    marks.py         the four symbols as inline SVG
+    sq2.py           the four logo-sq cards (its __main__ also overwrites the app tiles - do not
+                     run that block unless you mean it; appicons.py owns the tiles)
+    sq3.py           the gb pages and their symbol tiles
+    appicons.py      the three full-bleed app icons
+    horiz.py         the standalone horizontal SVGs in svg/, both variants
+    horizontals_sheet.py  composites horizontals.png / horizontals-ar.png from those rasters
+    svg_build.py     the only correct way to re-export the vector logos
+    export_svg.py    the SVG export step svg_build.py drives
+    clearance.py     the measuring instrument: ink-to-ink clearance of a stacked lockup, with an
+                     assertion that refuses a clipped render
+    print_samples.py the three print templates (see above)
+    print_vector.py  the print export (see above)
+    print_flat.py    the flat lay of the three print pieces
+    stationery.py    the earlier letterhead/envelope build; site_derivatives.py reads its output
+    site_derivatives.py   web-sized derivatives of the print samples
+    profile_mazag.py the profile document, 8 pages
+    catalog_mazag.py the product catalog
+    portfolio.py     the portfolio PDF
+    menu.py          the restaurant menu and its square ad cut
+    build_menu.py    the menu sheets
+    cover_menu.py    the Dubizzle menu card
+    cover_posts.py   the posts card
+    cover_posts2.py  the posts card, grid variant
+    cover_print.py   the Dubizzle print-service card
+    post_tiles.py    the flat posts
+    post_mazag_flat.py, post_bayad_story.py, post_kheet.py, post_kheet_sq.py   individual posts
+    gen_apps.py      mockups: bayad door
+    boards_a.py      mockups: mazag storefront
+    boards_b.py      mockups: kheet boutique front
+    boards_c.py      mockups: kheet shop
+    boards_d.py      mockups: zero shop
+    plates.py        the ten product plates
+    flat_dress.py    the technical dress flat
+    sira_avatar.py   the profile picture
+    appkit.py        mockup scaffolding shared by the board scripts
+
+Measuring and checking, not generating: `inkcheck.py` (inventory every ink in a print PDF),
+`verify_print.py` (vector text, CMYK, text on K alone), `measure_svg.py`, `proof2.py`,
+`proof_kheet.py`, `proof_stitch.py`, `test_marks.py`, `kc.py`, `pdftest.py`, `render.py`,
+`get_fonts.py`, `flatten.py`, `fix_a.py`, `kfix.py`.
+
+## Not installed
+
+`cover_menu_qr.py` and its outputs. The QR menu cover was refused; it is not part of the pack and
+nothing in the pack depends on it.
 
 ## The rules
 
-README.md carries them: the clearance rule and how it is measured, the minimum size floors,
-the mark leading a horizontal lockup, the mark-to-wordmark ratio, the bottom-of-card rule,
-and the numerals rule (read them from the text layer, never from the render).
+`README.md` carries them: the clearance rule and how it is measured, the minimum size floors, the
+mark leading a horizontal lockup, the mark-to-wordmark ratio, the bottom-of-card rule, the print
+file rules including K-only ink, and the numerals rule - read them from the text layer, never from
+the render.

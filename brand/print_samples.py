@@ -4,7 +4,7 @@ Every piece is built at 3 mm bleed, rendered at 300 dpi and written as a PDF wit
 import os, sys
 sys.path.insert(0, '/workspace/seera-brand'); os.chdir('/workspace/seera-brand')
 from gen_common import P, head, write
-from gen_logos import mark
+from gen_logos import mark, lockup
 from appkit import ar, lat
 
 d = P["mazag"]
@@ -32,7 +32,7 @@ def letterhead():
 <div style="zoom:2;position:relative;width:{W}px;height:{Ht}px;background:{BG};overflow:hidden">
   <div style="position:absolute;left:0;top:0;bottom:0;width:{H(mm(BLEED+2.6))}px;background:{C1}"></div>
   <div style="position:absolute;right:{m}px;top:{H(mm(BLEED+16))}px"><img src="{LOCKUP}" style="width:{H(mm(58))}px;display:block"></div>
-  <div style="position:absolute;left:{m}px;right:{m}px;top:{H(mm(BLEED+84))}px;height:{H(mm(0.6))}px;background:{C2}"></div>
+  <div style="position:absolute;left:{m}px;right:{m}px;top:{H(mm(BLEED+84))}px;height:{H(mm(0.6))}px;background:{C1}"></div>
   <div style="position:absolute;right:{m}px;top:{H(mm(BLEED+88))}px;text-align:right">
     {ar('mazag','عصير طازة · قهوة مختصة',H(mm(3.4)),'rgba(28,26,23,.45)',400)}
   </div>
@@ -46,7 +46,7 @@ def letterhead():
     {ar('mazag','المعادي، القاهرة',H(mm(3.2)),'rgba(28,26,23,.55)',400,'line-height:1.8')}
     {ar('mazag','mazag.eg',H(mm(3.0)),'rgba(28,26,23,.40)',400,'line-height:1.8')}
   </div>
-  <div style="position:absolute;left:{m}px;bottom:{H(mm(BLEED+13))}px">{mark('mazag', C2, H(mm(7))) }</div>
+  <div style="position:absolute;left:{m}px;bottom:{H(mm(BLEED+13))}px">{mark('mazag', C1, H(mm(7))) }</div>
 </div>"""
     return write("ps-letterhead", head(css) + body)
 
@@ -58,19 +58,19 @@ def envelope():
     body = f"""
 <div style="zoom:2;position:relative;width:{W}px;height:{Ht}px;background:{BG};overflow:hidden">
   <div style="position:absolute;left:0;right:0;top:0;height:{H(mm(BLEED+2.6))}px;background:{C1}"></div>
-  <div style="position:absolute;right:{m}px;top:{H(mm(BLEED+13))}px"><img src="{LOCKUP}" style="width:{H(mm(50))}px;display:block"></div>
-  <div style="position:absolute;left:{H(win_l)}px;bottom:{H(win_b)}px;width:{H(win_w)}px;height:{H(win_h)}px;
+  <div style="position:absolute;left:{m}px;top:{H(mm(BLEED+13))}px"><img src="{LOCKUP}" style="width:{H(mm(50))}px;display:block"></div>
+  <div style="position:absolute;right:{H(win_l)}px;bottom:{H(win_b)}px;width:{H(win_w)}px;height:{H(win_h)}px;
               border:{H(mm(0.4))}px solid rgba(28,26,23,.18);border-radius:{H(mm(2))}px;background:rgba(255,255,255,.28)"></div>
-  <div style="position:absolute;left:{H(mm(BLEED+21))}px;top:{H(mm(BLEED+50.5))}px;width:{H(mm(80))}px;text-align:right">
+  <div style="position:absolute;right:{H(mm(BLEED+28))}px;top:{H(mm(BLEED+50.5))}px;width:{H(mm(74))}px;text-align:right">
     {ar('mazag','السيد / السيدة',H(mm(3.0)),'rgba(28,26,23,.62)',400,'line-height:1.8')}
     {ar('mazag','العنوان، المدينة',H(mm(2.8)),'rgba(28,26,23,.45)',400,'line-height:1.8')}
     {ar('mazag','الرمز البريدي',H(mm(2.8)),'rgba(28,26,23,.45)',400,'line-height:1.8')}
   </div>
-  <div style="position:absolute;left:{m}px;bottom:{H(mm(BLEED+7))}px;width:{H(mm(120))}px;text-align:right">
+  <div style="position:absolute;right:{m}px;bottom:{H(mm(BLEED+7))}px;width:{H(mm(120))}px;text-align:right">
     {ar('mazag','مزاج · عصير طازة · قهوة مختصة',H(mm(2.8)),'rgba(28,26,23,.55)',400,'line-height:1.8')}
     {ar('mazag','شارع ٩، المعادي، القاهرة',H(mm(2.6)),'rgba(28,26,23,.42)',400,'line-height:1.8')}
   </div>
-  <div style="position:absolute;right:{m}px;bottom:{H(mm(BLEED+7))}px">{mark('mazag', C2, H(mm(6))) }</div>
+  <div style="position:absolute;left:{m}px;bottom:{H(mm(BLEED+7))}px">{mark('mazag', C1, H(mm(6))) }</div>
 </div>"""
     return write("ps-envelope", head(css) + body)
 
@@ -81,7 +81,7 @@ def certificate():
     body = f"""
 <div style="zoom:2;position:relative;width:{W}px;height:{Ht}px;background:{BG};overflow:hidden">
   <div style="position:absolute;left:{m}px;right:{m}px;top:{H(mm(BLEED+14))}px;bottom:{H(mm(BLEED+14))}px;
-              border:{H(mm(0.7))}px solid {C2}"></div>
+              border:{H(mm(0.7))}px solid {C1}"></div>
   <div style="position:absolute;left:{m+H(mm(3))}px;right:{m+H(mm(3))}px;top:{H(mm(BLEED+17))}px;bottom:{H(mm(BLEED+17))}px;
               border:{H(mm(0.25))}px solid rgba(28,26,23,.35)"></div>
   <div style="position:absolute;left:0;right:0;top:{H(mm(BLEED+30))}px;text-align:center">
@@ -102,9 +102,11 @@ def certificate():
     {ar('mazag','التوقيع',H(mm(3.0)),'rgba(28,26,23,.50)',400,'margin-top:'+str(H(mm(2)))+'px')}
   </div>
   <div style="position:absolute;right:{H(mm(40))}px;bottom:{H(mm(BLEED+30))}px;text-align:center">
-    <div style="width:{H(mm(26))}px;height:{H(mm(26))}px;border-radius:50%;border:{H(mm(0.6))}px solid {C2};
-                display:flex;align-items:center;justify-content:center;margin:0 auto">{mark('mazag', C2, H(mm(12))) }</div>
-    {ar('mazag','ديسمبر ٢٠٢٦',H(mm(3.0)),'rgba(28,26,23,.50)',400,'margin-top:'+str(H(mm(3)))+'px')}
+    {lockup('mazag', C1, C1, C1, ar_size=H(mm(9.5)), lat_size=H(mm(2.2)), show_desc=False)}
+  </div>
+  <div style="position:absolute;left:{H(mm(115))}px;bottom:{H(mm(BLEED+34))}px;width:{H(mm(60))}px;text-align:center">
+    <div style="height:{H(mm(0.3))}px;background:rgba(28,26,23,.35)"></div>
+    {ar('mazag','التاريخ',H(mm(3.0)),'rgba(28,26,23,.50)',400,'margin-top:'+str(H(mm(2)))+'px')}
   </div>
 </div>"""
     return write("ps-certificate", head(css) + body)

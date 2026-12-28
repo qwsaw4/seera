@@ -35,19 +35,13 @@ def envelope():
 <div style="position:relative;width:{W}px;height:{H}px;background:{BG};overflow:hidden">
   <div style="position:absolute;left:0;right:0;top:0;height:9px;background:{C1}"></div>
   <div style="position:absolute;right:84px;top:92px"><img src="/downloads/seera-brand/svg/01-mazag-h.svg" style="width:212px;display:block"></div>
-  <div style="position:absolute;left:84px;bottom:70px;width:520px;text-align:right">
+  <div style="position:absolute;right:84px;bottom:70px;width:520px;text-align:right">
     {ar('mazag','مزاج · عصير طازة · قهوة مختصة',23,'rgba(28,26,23,.55)',400,'line-height:1.8')}
     {ar('mazag','شارع ٩، المعادي، القاهرة',22,'rgba(28,26,23,.42)',400,'line-height:1.8')}
   </div>
-  <div style="position:absolute;right:84px;bottom:70px">{mark('mazag', C2, 30)}</div>
+  <div style="position:absolute;left:84px;bottom:70px">{mark('mazag', C2, 30)}</div>
 </div>"""
     return write("st-envelope", head(css) + body)
-
-if __name__ == "__main__":
-    from render import render
-    print(render(letterhead(), "/downloads/seera-brand/sample-letterhead.png", w=1240, h=1754, final=(1240,1754)))
-    print(render(envelope(), "/downloads/seera-brand/sample-envelope.png", w=1300, h=650, final=(1300,650)))
-    print(render(spread(), "/downloads/seera-brand/sample-stationery.png", w=1600, h=1200, final=(1600,1200)))
 
 
 def spread():
@@ -64,3 +58,10 @@ def spread():
   </div>
 </div>"""
     return write("st-spread", head(css) + body)
+
+
+if __name__ == "__main__":
+    from render import render
+    print(render(letterhead(), "/downloads/seera-brand/sample-letterhead.png", w=1240, h=1754, final=(1240,1754)))
+    print(render(envelope(), "/downloads/seera-brand/sample-envelope.png", w=1300, h=650, final=(1300,650)))
+    print(render(spread(), "/downloads/seera-brand/sample-stationery.png", w=1600, h=1200, final=(1600,1200)))

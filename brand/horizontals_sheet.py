@@ -12,9 +12,9 @@ sys.path.insert(0, '/workspace/seera-brand')
 from PIL import Image
 
 SQ = "/downloads/seera-brand"
-CREAM = {"mazag": "#F5ECDE", "kheet": "#F1EAE1", "zero": "#EFEBE3"}
-ORDER = ["mazag", "kheet", "zero"]
-ROW = 340
+CREAM = {"mazag": "#F5ECDE", "bayad": "#F6F2EA", "kheet": "#F1EAE1", "zero": "#EFEBE3"}
+ORDER = ["mazag", "bayad", "kheet", "zero"]
+ROW = 300
 W = 1200
 
 

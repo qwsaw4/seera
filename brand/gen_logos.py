@@ -10,7 +10,26 @@ MRATIO = {"mazag":0.46,"bayad":0.985,"kheet":1.56,"zero":0.50}
 # hlockup() and a separate HGAP dict in horiz.py: two numbers with the same name, neither
 # scaling with the lockup. Measured off the standalone horizontals, the larger artefact, and
 # applied to both.
-HGAP = {"mazag":0.12,"bayad":0.12,"kheet":0.125,"zero":0.146}
+MARKINK = {"mazag":0.905,"bayad":0.405,"kheet":0.310,"zero":0.790}
+
+# Horizontal lockup gap, as a fraction of the MARK'S DRAWN INK HEIGHT - not of the type size.
+# A fraction of the type size is a rule about type pretending to be a rule about spacing: the
+# mark box is the same size in a foot strip and in a standalone horizontal, but the ink inside
+# it is a different share of that box for every brand (mazag's cup fills 90% of its box, kheet's
+# dashes fill 31%), so one fraction of the text produced a 7px gap where the horizontals carry
+# 27px. Measured off the standalone horizontals - the larger, reviewed artefact - and then
+# applied to the foot strips as well. HGAPR = HGAP / (MARKINK x MRATIO).
+HGAPR = {"mazag":0.288,"bayad":0.301,"kheet":0.420,"zero":0.370}
+
+# The gap is set between two boxes, but the rule is about ink: the mark's ink sits inside a
+# wider box and the wordmark's block carries a side bearing, so a box gap of X measures as
+# roughly 2X of clear space. HPAD is that difference per unit of mark size, measured from the
+# renders and stable across sizes (mazag 0.205 at ar58 and 0.205 at ar116; kheet 0.093, 0.092).
+HPAD = {"mazag":0.275,"bayad":0.137,"kheet":0.086,"zero":0.122}
+
+def hgap(k, mark_size):
+    """The box gap a horizontal lockup needs so the INK gap is HGAPR x the mark's ink height."""
+    return max(0.0, (HGAPR[k] * MARKINK[k] - HPAD[k]) * mark_size)
 # One gap rule for all four lockups: the visible gap between the mark's drawn
 # bottom and the wordmark is 0.10 x ar_size. Each value below compensates for the
 # empty space inside that mark's own SVG box, measured from the drawn ink, so the
@@ -77,10 +96,14 @@ def lockup(k, color, latin_color, desc_color, ar_size=300, lat_size=44, desc_siz
 
 def hlockup(k, color, latin_color, ar_size=58, lat_size=13, mark_size=58):
     d=P[k]
-    gap = ar_size * HGAP[k]
-    return (f'<div style="display:flex;align-items:center;gap:{gap:.1f}px">'
+    gap = hgap(k, mark_size)
+    # The gap is a margin, not a flex gap: a flex gap cannot be negative, and at foot-strip
+    # proportions the mark's box padding alone is larger than the clearance the rule asks for
+    # (11.9px of padding against a 10.9px target at ar 58), so the boxes have to overlap to
+    # express the number. The stacked lockup has done exactly that with MGAP all along.
+    return (f'<div style="display:flex;direction:rtl;align-items:center">'
             f'<div style="display:flex;align-items:center;justify-content:center;height:{mark_size}px">{mark(k,color,mark_size)}</div>'
-            f'<div style="display:flex;flex-direction:column;align-items:flex-start">'
+            f'<div style="display:flex;flex-direction:column;align-items:flex-start;margin-inline-start:{gap:.2f}px">'
             f'<div style="font-family:\'{d["arfont"]}\';font-weight:{d["arw"]};font-size:{ar_size}px;'
             f'line-height:1.05;color:{color}">{d["ar"]}</div>'
             f'<div style="height:7px"></div>'
