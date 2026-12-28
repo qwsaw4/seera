@@ -29,10 +29,23 @@ const ev = async (expr) => { const r = await send('Runtime.evaluate', { expressi
 await ev(`window.__BANNED__=${JSON.stringify(banned)};(()=>{const b=[...document.querySelectorAll('button,a')].find(x=>/تجريبية|demo|démo/i.test(x.textContent)); if(b)b.click(); return !!b;})()`);
 await sleep(1900);
 const scan = `(()=>{const t=document.body.innerText; return window.__BANNED__.filter(w=>t.includes(w));})()`;
+const readScreens = async () => (await ev("(()=>[...document.querySelectorAll('#nav a')].map(a=>a.getAttribute('data-go')).filter(Boolean))()")) || [];
+// Zero screens means the app never finished loading, not that a trade's words leaked. Left alone it
+// reports a vocabulary breach and fails the whole deploy, which is how a flake teaches people to
+// ignore the gate. Retry once, and say which attempt produced the verdict.
+let attempt = 1;
+let screens = await readScreens();
+if (!screens.length) {
+  attempt = 2;
+  console.error('probe: 0 screens on attempt 1 for ' + KIND + ' ' + lang + ' - reloading once before judging');
+  await send('Page.reload', {}); await sleep(1700);
+  await ev(`window.__BANNED__=${JSON.stringify(banned)};(()=>{const b=[...document.querySelectorAll('button,a')].find(x=>/تجريبية|demo|démo/i.test(x.textContent)); if(b)b.click(); return !!b;})()`);
+  await sleep(1900);
+  screens = await readScreens();
+}
 const hits = {};
 const here = await ev(scan);
 if (here && here.length) hits.current = [...new Set(here)];
-const screens = (await ev("(()=>[...document.querySelectorAll('#nav a')].map(a=>a.getAttribute('data-go')).filter(Boolean))()")) || [];
 for (const s of screens) {
   await ev(`location.hash='#${s}'`); await sleep(650);
   const h = await ev(scan);
@@ -40,6 +53,7 @@ for (const s of screens) {
 }
 const bad = Object.keys(hits);
 console.log(JSON.stringify({ kind: KIND, lang, banned: banned.length, screens: screens.length, hits }, null, 1));
-if (bad.length) { console.error('VERTICAL RENDER FAILED: ' + KIND + ' shows banned words on ' + bad.join(', ')); process.exitCode = 1; }
-else console.log('render clean: ' + KIND + ' - none of ' + banned.length + ' banned words on ' + (screens.length + 1) + ' screens');
+if (!screens.length) { console.error('VERTICAL RENDER FAILED: ' + KIND + ' ' + lang + ' never loaded - 0 screens on attempt ' + attempt + (attempt > 1 ? ' (both attempts), so this is not a flake' : '')); process.exitCode = 1; }
+else if (bad.length) { console.error('VERTICAL RENDER FAILED: ' + KIND + ' shows banned words on ' + bad.join(', ') + ' (attempt ' + attempt + ')'); process.exitCode = 1; }
+else console.log('render clean: ' + KIND + ' - none of ' + banned.length + ' banned words on ' + (screens.length + 1) + ' screens' + (attempt > 1 ? ' (after one retry)' : ''));
 ws.close(); chrome.kill('SIGKILL');
