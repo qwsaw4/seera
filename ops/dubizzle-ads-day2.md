@@ -176,3 +176,27 @@ The Western-digits rule is about our voice, not about where the pixels are.
 - Ours, always Western: ad titles, descriptions, prices, delivery times, counts, the pills, the honesty line, our own phone number, anything we write as Seera.
 - The client's artefact, their convention: a fictional brand's own artwork inside a sample. KHEET's «شتاء ٢٠٢٦/٢٠٢٧» stays Arabic-Indic, as do the certificate caption and the letterhead spec lines. An Egyptian garment label in Western digits would read like a foreign catalogue.
 So the gallery goes in as it stands; no Western-digit version of the KHEET sample is needed.
+
+## 09:30 flyer: the locked copy is NOT in this repo (28 Dec 02:06)
+Owner says the flyer copy is locked at ops/slots/2026-12-28-0930-flyer.md, commit 49e5632. Checked at 02:06: that path does not exist on main or on any branch of github.com/qwsaw4/seera (batch-27dec, demo-no-wipe, demo-seed, import-records, plans-edit, portfolio-designs), and 49e5632 is not an object in this clone. So the file lives somewhere this repo cannot see.
+Consequence: section A copy above is SUPERSEDED and must not be posted. Do not post the flyer from this file.
+
+Four things the owner pulled out of the old copy and must not reappear:
+- «التعديلات مجانية» — open-ended promise we would have to honour or break.
+- «أرد عليك في نفس اليوم» and «أول مقترح مجاني قبل أي دفع» — a reply-time promise and a free-work promise.
+- «3 مقترحات تختار منهم واحد» — the three proposals belong to the logo, not the flyer.
+- «نسخة مربعة للعرض على السوشيال» — a deliverable we have not built.
+And the payment line now means: «بتشوف الشغل قبل ما تدفع، والملفات النضيفة بعد الدفع.» — watermarked preview, then payment, then clean files. Not handing over a finished design before money.
+
+FALLBACK DRAFT, only if the locked file is still missing at 09:30 and the owner confirms it in the moment. Built from section A with exactly those five removals and the new payment line, nothing else invented:
+عندك عرض أو خصم أو افتتاح ومحتاج ورقة توزعها؟ الفلاير بتاعك بيتصمم وبيطلع ملف جاهز للمطبعة.
+اللي بتاخده بـ 450 جنيه:
+• تصميم فلاير أو بروشور ورقة واحدة (وش واحد أو وشين)
+• الاسم واللوجو وبياناتك ومكانك واضحين
+• ملف جاهز للطباعة
+• التسليم في 48 ساعة
+الصورة اللي في الإعلان نموذج تصميم عملناه بنفسنا لبراند تجريبي — مش شغل عميل، ومش صورة من النت.
+شغل أونلاين مع كل المحافظات — كله بالواتساب.
+ابعتلي اسم مشروعك ونشاطك والعرض اللي عايز توصله.
+بتشوف الشغل قبل ما تدفع، والملفات النضيفة بعد الدفع. التسليم على واتساب أو إيميل.
+سيرة
