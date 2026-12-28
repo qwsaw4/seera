@@ -18,3 +18,4 @@ useless to anyone who cannot see my terminal.
 | 28 Dec 16:01 | 60ebefc | /buy/menu/ | 13b4aee8 | 10626 |
 
 Also live and unchanged: /buy/bags/ and /buy/signage/ answer 301 to /designs/.
+| 28 Dec 16:25 | deef2d7 | /menu/rubys/ | 8d568729 | 29135 |
