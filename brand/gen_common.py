@@ -22,10 +22,10 @@ P = {
    place="الزمالك، القاهرة", tag="قطع مختارة",
  ),
  "zero": dict(
-   key="zero", num="04", ar="زيرو", latin="ZERO", desc="قص · دقن · حلاقة", trade="barbershop",
+   key="zero", num="04", ar="زيرو", latin="ZERO", desc="قص شعر · دقن · حلاقة", trade="barbershop",
    arfont="Tajawal", arw="900", latfont="Bebas Neue", latw="400",
    ink="#121110", c1="#B5342A", c2="#EFEBE3", bg="#EFEBE3", c3="#6E7378",
-   place="وسط البلد، القاهرة", tag="قص · دقن · حلاقة",
+   place="وسط البلد، القاهرة", tag="قص شعر · دقن · حلاقة",
  ),
 }
 
