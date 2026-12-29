@@ -43,3 +43,8 @@ Approved by main after being shown the exact words. All seven were read back fro
 | signage | 209860124 | لافتة تبان من آخر الشارع \| تصميم جاهز للمطبعة بالمقاس اللي تحدده (64) | محلك يبان من آخر الشارع. لافتة واجهة بالمقاس اللي تحدده، تصميم جاهز للمطبعة. |
 
 The logic: the title now opens with what the buyer gets and keeps the search word (لوجو، بوستات، منيو، كارت، فاتورة، كيس، لافتة); the first line describes the result before the product. No new promise was added: the numbers in the lines (3 مقترحات، 48 ساعة، 10 بوستات) already existed in those ads.
+
+## Two hours after the second pass: nothing moved
+18:48, two hours after the titles and first lines changed: logo 9, signage 5, posts 4, menu 4, card 4, invoice 2, bags 2, profile ad 0. Total 30 on the seven, identical to 15:25 and to 07:21 this morning. Zero phone reveals, zero chats, inbox unchanged since 27 Dec.
+
+That is the answer to main's question. Across 24 hours, eight live ads, two copy passes and one new ad, the shelf produced 30 views and no contact of any kind. Copy was not the binding constraint, and a third pass on the same channel would be measuring the same empty room.
