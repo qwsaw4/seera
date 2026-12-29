@@ -22,3 +22,6 @@ The six identity ads carry `outbox/proof-identities-1200.png` (exported as JPEG 
 
 ## Published in the same window
 - New ad **209871926** — بروفايل شركة، 690، خدمات شركات / تصميم جرافيك، المنوفية ← أشمون، free, published 08:48. Images: `profile-p3-1200.jpg` (cover) and `profile-p4-1200.jpg`.
+
+## Missed reading, 11:22
+إعلاناتي returned every bucket as (0) — عرض الكل (0), النشطة (0), غير نشطة (0), تحت الإشراف (0) — twice, seven seconds apart, while the chat page and the public ad pages rendered normally. This is the same zeroed dashboard seen on 28 Dec at 01:37 after a batch of edits. No rows were written to views-log.csv for 11:22: a zeroed dashboard is not a view count. Next scheduled reading is 13:22.
