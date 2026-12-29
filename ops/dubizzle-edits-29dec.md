@@ -28,3 +28,18 @@ The six identity ads carry `outbox/proof-identities-1200.png` (exported as JPEG 
 
 ## The zeroed dashboard was a wedged tab, not the account
 13:22 check came back zeroed again on the same lease. Releasing that lease and acquiring a fresh one on the same config returned the real dashboard at once: 8 ads, 8 view blocks. So a zeroed إعلاناتي means the tab's own JavaScript stopped answering, not that the ads are gone. Confirmed live at 13:28: the profile ad's public page rendered its h1, and the chat page rendered normally. Rule: on a zeroed dashboard, release the lease and re-acquire before concluding anything.
+
+## 16:33–16:39 — second pass: benefit-first titles and first lines on the seven
+Approved by main after being shown the exact words. All seven were read back from `?action=edit` after submitting; none was rejected and none was truncated by the 70-character title limit.
+
+| ad | id | new title (chars) | new first line |
+|---|---|---|---|
+| logo | 209859943 | لوجو يبان محترف على الكيس واللافتة \| 3 مقترحات في 48 ساعة (57) | اسمك يبان محترف على الكيس واللافتة والموبايل. 3 مقترحات توصلك في 48 ساعة، تختار واحد وتاخد الملفات جاهزة للطباعة. |
+| posts | 209859993 | صفحتك تبان مليانة شغل \| 10 بوستات بتصميم واحد جاهزة للنشر (57) | صفحتك تبقى مليانة شغل منظم. 10 بوستات بتصميم واحد متناسق، جاهزة للنشر على صفحتك. |
+| menu | 209860040 | منيو مرتب بأسعارك \| ملف جاهز للمطبعة، صفحة واحدة أو أكتر (56) | أسعارك تبقى واضحة ومرتبة في إيد عميلك. منيو مطبوع بنفس أصنافك وأسعارك، وملف جاهز للمطبعة. |
+| card | 209860048 | كارت شخصي باسمك ورقمك \| تصميم جاهز للمطبعة في 48 ساعة (53) | عميلك يمشي وفي إيده حاجة تفضل معاه. كارت شخصي مطبوع باسمك ورقمك، تصميم جاهز للمطبعة. |
+| invoice | 209860061 | فاتورة وقائمة أسعار بشكل منظم \| جاهزة للطباعة (45) | تبقى شكلك منظم مع كل عميل. فاتورة وريسيت وقائمة أسعار بتصميم واحد، جاهزة للطباعة. |
+| bags | 209860106 | كيس وعلبة عليهم اسمك \| تصميم جاهز للمطبعة (41) | عميلك يمشي بكيس عليه اسمك، والناس تشوفه في الشارع. تصميم كيس وعلبة جاهز للمطبعة. |
+| signage | 209860124 | لافتة تبان من آخر الشارع \| تصميم جاهز للمطبعة بالمقاس اللي تحدده (64) | محلك يبان من آخر الشارع. لافتة واجهة بالمقاس اللي تحدده، تصميم جاهز للمطبعة. |
+
+The logic: the title now opens with what the buyer gets and keeps the search word (لوجو، بوستات، منيو، كارت، فاتورة، كيس، لافتة); the first line describes the result before the product. No new promise was added: the numbers in the lines (3 مقترحات، 48 ساعة، 10 بوستات) already existed in those ads.
