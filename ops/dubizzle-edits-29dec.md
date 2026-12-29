@@ -25,3 +25,6 @@ The six identity ads carry `outbox/proof-identities-1200.png` (exported as JPEG 
 
 ## Missed reading, 11:22
 إعلاناتي returned every bucket as (0) — عرض الكل (0), النشطة (0), غير نشطة (0), تحت الإشراف (0) — twice, seven seconds apart, while the chat page and the public ad pages rendered normally. This is the same zeroed dashboard seen on 28 Dec at 01:37 after a batch of edits. No rows were written to views-log.csv for 11:22: a zeroed dashboard is not a view count. Next scheduled reading is 13:22.
+
+## The zeroed dashboard was a wedged tab, not the account
+13:22 check came back zeroed again on the same lease. Releasing that lease and acquiring a fresh one on the same config returned the real dashboard at once: 8 ads, 8 view blocks. So a zeroed إعلاناتي means the tab's own JavaScript stopped answering, not that the ads are gone. Confirmed live at 13:28: the profile ad's public page rendered its h1, and the chat page rendered normally. Rule: on a zeroed dashboard, release the lease and re-acquire before concluding anything.
