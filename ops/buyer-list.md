@@ -285,3 +285,57 @@ Read straight off the place panels (config-b, not signed in). «Add website» on
 - **بيت ورد Beit Ward is not a "no website" shop.** Maps shows no website link, but the business has its own site, **beitwardegy.com**, with six phone numbers on it (tel: links, 01011744456 / 01011744483 / 01011884552 / 01011886559 / 01040111772 / 01040111773) and its own ordering app. That is the Aubaine case again: a Maps listing without a website link does not mean no website. **Out of profile — it already has a web menu.**
 - **Ruby's is the best build candidate left**: own site, phone on the site (01233391871), and its menu is **ten designed JPEGs**, one per section (hot drinks, ice coffee, iced drinks, milkshake/dessert, appetizers, main dishes, soup/pasta, pizza, salad/sandwich, breakfast). Read one at full size: HOT DRINKS is 29 items with prices 50–150, clean Latin type, no transcription guesswork. Designed images with no print-ready file and no QR page — the wedge is exactly right.
 - Everything else left is an image menu behind Facebook (بلاك مود، شقاوة، سيركل إم) or no published menu at all (طأطوؤة: the Maps Menu button opens a blank tab).
+
+## Maps pass, 30 Dec 09:25 — 40 shops with a published phone (owner's order 09:00)
+
+Owner's order, 30 Dec 09:00: build 40 real cafés/restaurants in Cairo and Giza from Google Maps — name, number, email if published, address — and email every one that has an email. Method: one Maps area search per district, then each shop's own place panel read for `data-item-id="phone"`, the address line, and whether the listing carries a website. Every number below is the number the shop itself publishes on its own listing; nothing here came from an aggregator.
+
+**These are Maps-grade numbers, not site-verified ones.** The earlier note in this file stands: two of ten Maps numbers on 28 Dec were not on WhatsApp. The sending agent must open each number on WhatsApp first and drop the ones that do not resolve, instead of sending blind.
+
+**43 numbers, 43 shops, one per shop. 22 of them carry a website on the listing, 21 have none.** The 7 numbers already messaged on 28 Dec and the two emailed this morning are excluded.
+
+| # | shop | area | address (Maps) | phone (Maps-grade) | website on listing |
+|---|---|---|---|---|---|
+| 1 | روف العجوزة Mawlana Cafe | المهندسين | روف فندق كونتينتال، برج 188، ش جمال عبد الناصر، الحويتية، حي العجوزة، محافظة القاهرة‬ 3753703 | **01013035600** | yes |
+| 2 | Geo Restaurant & Cafe | المهندسين | 30 ش الاسراء, لبنان، محافظة الجيزة | **033455342** | yes |
+| 3 | سيلنترو جامعة الدول | المهندسين | 2 Wady El Nile Street, Corner of Gameat El Dowal El Arabia Street، محافظة الجيزة | **01288944985** | yes |
+| 4 | Warda Cafe | المهندسين | 57 جامعة الدول العربية، جزيرة ميت عقبة، حي العجوزة، محافظة الجيزة 3752240 | **01122988886** | no |
+| 5 | بينوس | مدينة نصر | 388V+CM، 94 مكرم عبيد, St، مدينة نصر، محافظة القاهرة‬ 11765 | **0223494783** | no |
+| 6 | دي كابتشينو | مدينة نصر | إبن الهيثم، المنطقة الأولى، مدينة نصر، محافظة القاهرة‬ 4450124 | **01110002911** | yes |
+| 7 | Upstairs Cafe | مدينة نصر | المنطقة الولى شارع انور المفتى، رقم ١٣، مدينة نصر | **01154002777** | no |
+| 8 | VINE | مدينة نصر | أحمد تيسير، ،، مدينة نصر، محافظة القاهرة‬ 4451114 | **01091524112** | no |
+| 9 | سفرانو كافية | مصر الجديدة | 5 الخلفاء، البستان، قسم مصر الجديدة، محافظة القاهرة‬ 4460362 | **01208400844** | no |
+| 10 | سكند كب | مصر الجديدة | المنتزه، قسم مصر الجديدة، محافظة القاهرة‬ 4460212 | **0222913156** | yes |
+| 11 | كافيه فيلا 14 | مصر الجديدة | 14 رفيق صلاح الدين، البستان، قسم مصر الجديدة، محافظة القاهرة‬ 4460301 | **01289579767** | yes |
+| 12 | شغف | مصر الجديدة | 8 عثمان ابن عفان، الماظة، قسم مصر الجديدة، محافظة القاهرة‬ 11775 | **01555799296** | yes |
+| 13 | Kalāmantina | الزمالك | 2 شارع طه حسين، أبو الفدا، الزمالك، محافظة القاهرة‬ 4271133 | **01279000033** | yes |
+| 14 | بوترى كافيه | الزمالك | Om Kolthoum Tower Hotel، 5 أبو الفدا، الزمالك | **0227357974** | no |
+| 15 | بينوس كافيه | الزمالك | 8 الشيخ المرصفي، St، الزمالك، محافظة القاهرة‬ 12654 | **0227350576** | no |
+| 16 | بينوس | وسط البلد القاهرة | 26VQ+8P، 49 شارع محمد محمود، الدواوين، عابدين، محافظة القاهرة‬ 4280103 | **0227948807** | no |
+| 17 | مطعم وكافيه اولدش | وسط البلد القاهرة | خلف الجريك كامبس، 20 شارع محمد محمود، عابدين، محافظة القاهرة‬ | **01060119488** | yes |
+| 18 | Up town cafe&Restaurant | وسط البلد القاهرة | امام سينما ميامي فندق، 33 شارع طلعت حرب، باب اللوق، قسم قصر النيل، محافظة القاهرة‬ 4280160 | **01120030016** | no |
+| 19 | The Jungle café | وسط البلد القاهرة | 7 شارع عماد الدين، عرابي، الأزبكية، محافظة القاهرة‬ 4320103 | **01119884447** | no |
+| 20 | ذا بلكون كافيه الشيخ زايد | الشيخ زايد | مول المعز بلازا خلف الجامعه الكنديه امام كمبوند, ثاني الشيخ زايد، محافظة الجيزة 3243533 | **01226490879** | no |
+| 21 | CAF Cafe - Park St. | الشيخ زايد | Park St, البستان، ثاني الشيخ زايد، محافظة الجيزة 3245504 | **01200087334** | yes |
+| 22 | Marasy cafe | التجمع الخامس | قسم أول القاهرة الجديدة، محافظة القاهرة‬ 4723421 | **01000984344** | no |
+| 23 | صاحب السعاده فرع التجمع | التجمع الخامس | 2C9C+MG3، مول 106، التسعين الشمالي، قسم أول القاهرة الجديدة، محافظة القاهرة‬ 4730114 | **01278861071** | no |
+| 24 | Mazzika | التجمع الخامس | مول توينز، قسم أول القاهرة الجديدة، محافظة القاهرة‬ 11835 | **01113507755** | no |
+| 25 | كازابلانكا كافية و مطعم 6 أكتوبر | 6 اكتوبر | قسم أول 6 أكتوبر، محافظة الجيزة 3231476 | **01002060105** | yes |
+| 26 | Bluebell | 6 اكتوبر | الحى الخامس مجاوره4 شارع22، قسم أول 6 أكتوبر، October،، محافظة الجيزة | **01017200041** | no |
+| 27 | Uno Cafe | 6 اكتوبر | شارع السوريين، قسم أول 6 أكتوبر، محافظة الجيزة 3232030 | **01116676171** | yes |
+| 28 | El Qahwa Khan | المعادي | 25 عرابي، معادي السرايات الغربية، قسم المعادي | **01202512482** | no |
+| 29 | 1980 Coffee Maadi | المعادي | 250، معادي السرايات الغربية، قسم المعادي | **01211000990** | yes |
+| 30 | جريكو كافيه Greco | المعادي | 64 Rd 9، معادي الخبيري الشرقية، قسم المعادي | **01227930397** | no |
+| 31 | pottery cafe | المعادي | 14 ش 9، المعادي | **0223801276** | yes |
+| 32 | ZEN cafe lounge | المعادي | ‪Holiday Inn Cairo Maadi، 29 كورنيش النيل، El Nil‬، محافظة القاهرة‬ 11511 | **01158122200** | yes |
+| 33 | princess cafe, gateway mall Al-Rehab | الرحاب | عمر بن الخطاب st، ثانى القاهرة الجديدة، محافظة القاهرة‬ 22222 | **01200002230** | yes |
+| 34 | سوار كافيه | SEWAR CAFE | الرحاب | 3GC8+8G4، ثانى القاهرة الجديدة، محافظة القاهرة‬ 4752280 | **01555310210** | yes |
+| 35 | La Poire Café | الرحاب | Sporting Club، أبو بكر الصديق، ثانى القاهرة الجديدة، محافظة القاهرة‬ 11841 | **01149399581** | no |
+| 36 | La Rosa Restaurant & Café | الرحاب | 3F7H+MHR LA Rosa، Gateway Mall، ثانى القاهرة الجديدة، محافظة القاهرة‬ 4750061 | **01010281669** | no |
+| 37 | السبكي كايرو فيو كافيه | المقطم | الاهرام الأباجية 650 شارع الاهرام, كورنيش المقطم, القديم, الخليفة، محافظة القاهرة‬ | **01151889670** | yes |
+| 38 | سيلنترو | المقطم | 13، شارع 9، قسم، المقطم، محافظة القاهرة‬ 4414513 | **01278354889** | yes |
+| 39 | Nile Cafe | الهرم | جمال الدين البنا، كفر نصار، الهرم، محافظة الجيزة 3550144 | **01140074695** | no |
+| 40 | Roof 207 Restaurant & Cafe | الهرم | أهرامات الجيزة، شارع ابو الهول السياحي - امام بنك مصر - بجوار بوابة، الهرم، نزلة السمان، محافظة الجيزة 27426 | **01117232823** | no |
+| 41 | كافيه راديو | الهرم | الهرم ٧ شارع محمود سامي البارودي خاتم المرسلين شارع, الشعب، محافظة الجيزة | **01008050010** | yes |
+| 42 | Tree Cafe | الهرم | جمال عبد الناصر، العمرانية الغربية، قسم العمرانية، | **01066254322** | yes |
+| 43 | Safary 2000 - Cairo Mall | الهرم | ٢٤٢ الهرم، مول، El haram، محافظة الجيزة 12555 | **01111129097** | yes |
