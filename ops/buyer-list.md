@@ -286,13 +286,13 @@ Read straight off the place panels (config-b, not signed in). «Add website» on
 - **Ruby's is the best build candidate left**: own site, phone on the site (01233391871), and its menu is **ten designed JPEGs**, one per section (hot drinks, ice coffee, iced drinks, milkshake/dessert, appetizers, main dishes, soup/pasta, pizza, salad/sandwich, breakfast). Read one at full size: HOT DRINKS is 29 items with prices 50–150, clean Latin type, no transcription guesswork. Designed images with no print-ready file and no QR page — the wedge is exactly right.
 - Everything else left is an image menu behind Facebook (بلاك مود، شقاوة، سيركل إم) or no published menu at all (طأطوؤة: the Maps Menu button opens a blank tab).
 
-## The Maps list, consolidated 30 Dec 09:50 — 75 unique numbers, one row per number
+## The Maps list, consolidated — 76 unique numbers, 75 unique shops
 
-Built to the owner's 09:00 order: 40 real cafés and restaurants in Greater Cairo from Google Maps, with the number the shop publishes on its own listing. Main's 09:26 ask raised the target to 100.
+Built to the owner's 09:00 order (40 real cafés and restaurants in Greater Cairo from Google Maps, with the number each shop publishes on its own listing), raised by main at 09:26 to 100.
 
-**Every number here is Maps-grade** — published by the shop on its own listing, never taken from an aggregator. It is not verified on WhatsApp: the sending agent opens each number in WhatsApp first and drops the ones that do not resolve (two of ten Maps numbers on 28 Dec were dead there).
+**Every number here is Maps-grade** — published by the shop on its own listing, never from an aggregator. It is not verified on WhatsApp: the sending agent opens each number in WhatsApp first and drops the ones that do not resolve (two of ten Maps numbers on 28 Dec were dead there).
 
-The four tables written between 09:25 and 09:42 are folded into this one. That is why the WhatsApp agent counted 57 while I counted 75: the 09:31 table already held the 09:25 rows, and the 09:40 table re-listed all of them again with numbering starting at 58. The count that was wrong was mine — the file had 175 rows for 75 distinct numbers.
+This table is generated from `ops/maps-list.tsv` by `ops/build_maps_table.py`. Do not hand-edit it; add a district to the tsv and re-run the script.
 
 | # | shop | area | address (Maps) | phone (Maps-grade) | website on listing |
 |---|---|---|---|---|---|
@@ -329,7 +329,7 @@ The four tables written between 09:25 and 09:42 are folded into this one. That i
 | 31 | pottery cafe | المعادي | 14 ش 9، المعادي | **0223801276** | yes |
 | 32 | ZEN cafe lounge | المعادي | ‪Holiday Inn Cairo Maadi، 29 كورنيش النيل، El Nil‬، محافظة القاهرة‬ 11511 | **01158122200** | yes |
 | 33 | princess cafe, gateway mall Al-Rehab | الرحاب | عمر بن الخطاب st، ثانى القاهرة الجديدة، محافظة القاهرة‬ 22222 | **01200002230** | yes |
-| 34 | سوار كافيه | SEWAR CAFE | الرحاب | **38844752280** | no |
+| 34 | سوار كافيه | SEWAR CAFE | الرحاب | 3GC8+8G4، ثانى القاهرة الجديدة، محافظة القاهرة‬ 4752280 | **01555310210** | yes |
 | 35 | La Poire Café | الرحاب | Sporting Club، أبو بكر الصديق، ثانى القاهرة الجديدة، محافظة القاهرة‬ 11841 | **01149399581** | no |
 | 36 | La Rosa Restaurant & Café | الرحاب | 3F7H+MHR LA Rosa، Gateway Mall، ثانى القاهرة الجديدة، محافظة القاهرة‬ 4750061 | **01010281669** | no |
 | 37 | السبكي كايرو فيو كافيه | المقطم | الاهرام الأباجية 650 شارع الاهرام, كورنيش المقطم, القديم, الخليفة، محافظة القاهرة‬ | **01151889670** | yes |
@@ -371,6 +371,7 @@ The four tables written between 09:25 and 09:42 are folded into this one. That i
 | 73 | Kings cafe | عين شمس | 48MF+5GH، عين شمس، عين شمس الشرقية، قسم عين شمس،، المرج، محافظة القاهرة‬ | **01003595829** | no |
 | 74 | كافيه شمس | المرج | شارع محطة المرج، القديمة، المرج، محافظة القاهرة‬ 4611443 | **01096850277** | no |
 | 75 | Bebo Cafe | المرج | شارع طريق العزبه البيضاء امام مدرسه الاورمان - المرج الجديده المرج الجديده القاهرة، 11833 | **01002440371** | no |
+| 76 | Le VERRE | الزيتون | سليم الاول، الزيتون الشرقية، قسم الزيتون، محافظة القاهرة‬ 4521364 | **01021390096** | yes |
 
 ### Emails found on the 43, 30 Dec 09:27
 Checked the six listings that carry a website. Three of the six "websites" are Facebook pages (كافيه فيلا 14، اولدش، كازابلانكا) — no email route there, and Facebook stays closed. One is a linktree (Kalāmantina). Two are real domains:
