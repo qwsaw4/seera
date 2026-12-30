@@ -339,3 +339,10 @@ Owner's order, 30 Dec 09:00: build 40 real cafés/restaurants in Cairo and Giza 
 | 41 | كافيه راديو | الهرم | الهرم ٧ شارع محمود سامي البارودي خاتم المرسلين شارع, الشعب، محافظة الجيزة | **01008050010** | yes |
 | 42 | Tree Cafe | الهرم | جمال عبد الناصر، العمرانية الغربية، قسم العمرانية، | **01066254322** | yes |
 | 43 | Safary 2000 - Cairo Mall | الهرم | ٢٤٢ الهرم، مول، El haram، محافظة الجيزة 12555 | **01111129097** | yes |
+
+### Emails found on the 43, 30 Dec 09:27
+Checked the six listings that carry a website. Three of the six "websites" are Facebook pages (كافيه فيلا 14، اولدش، كازابلانكا) — no email route there, and Facebook stays closed. One is a linktree (Kalāmantina). Two are real domains:
+- **CAF Cafe - Park St.** (الشيخ زايد, 01200087334) — **Info@cafcafeeg.com** on cafcafeeg.com/contact — email sent 30 Dec 09:26.
+- **شغف Shaghaf** (مصر الجديدة, 01555799296) — shaghafcoworking.com would not load (crawl network error), no email yet.
+
+So the email half of the order is much thinner than the number half: the listing "website" field is mostly a Facebook page, and a real domain with a published address is roughly one in six. Emails sent so far: 3 (الساقية، Dancing Goat، CAF Cafe).
