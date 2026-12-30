@@ -379,3 +379,18 @@ Checked the six listings that carry a website. Three of the six "websites" are F
 - **شغف Shaghaf** (مصر الجديدة, 01555799296) — shaghafcoworking.com would not load (crawl network error), no email yet.
 
 So the email half of the order is much thinner than the number half: the listing "website" field is mostly a Facebook page, and a real domain with a published address is roughly one in six. Emails sent so far: 3 (الساقية، Dancing Goat، CAF Cafe).
+
+### Emails sent, 30 Dec 10:36 — five, no replies yet
+One text, unchanged, to every shop with a published email: intro line, «سؤال واحد: المنيو اللي على الترابيزة عندكم مطبوع، ولا الأسعار على لوحة؟», signed with the number.
+
+| # | shop | address | sent |
+|---|---|---|---|
+| 1 | الساقية Al Saqia | contact@alsaqiacafe.com | 09:04 |
+| 2 | Dancing Goat | support@dancinggoat.coffee | 09:04 |
+| 3 | CAF Cafe - Park St. | Info@cafcafeeg.com | 09:26 |
+| 4 | Second Cup (سكند كب، مصر الجديدة) | info@mysecondcup.com | 10:33 |
+| 5 | Kobaia (مدينتي) | hello@kobaia.co | 10:35 |
+
+**Replies: zero** as of 10:36 (checked `in:anywhere newer_than:2d` on abdelrahman086r@gmail.com — the only inbound is freelancer/LinkedIn noise and old mailer-daemon bounces from the 28 Dec campaign).
+
+Sites checked and dead for email: sewarcafe.com (no contact page), shaghafcoworking.com (site will not load), josiancoffee.com (no address on the site), daysteacafe.com (503), leverreweb (contact page unreachable), radiocafee.com (no address), and the Facebook-only listings which stay closed. The email channel on this list is close to exhausted: five addresses out of 76 shops.
