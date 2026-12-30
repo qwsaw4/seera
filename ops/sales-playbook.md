@@ -87,3 +87,17 @@ Never argue. Never repeat the pitch twice in one conversation. If they say no cl
 - No invented numbers, reviews, client names or "بنشتغل مع 50 جيم".
 - No bulk sends, no copy-paste to many numbers, no groups.
 - No promising a feature the build does not have. If they ask for something we cannot do, say so and offer what we can.
+
+## Market reference, 30 Dec — where our price actually sits
+Main brought these numbers on 30 Dec. They are the reason the price does not move, not a reason to change it.
+
+| ما نبيعه | الوسيط على خمسات | الوسيط على فايفر | سعرنا | موقفنا |
+|---|---|---|---|---|
+| منيو | $15 (المدى $5–40، وفيه لحد $110) | — | ٤٥٠ ج = **$8.4** | تحت الوسيط العالمي — وده مقصود: عميلنا كافيه مصري مش مشتري دولي |
+| لوجو وهوية | $12.5 | $30 | ٩٠٠ ج = **$16.7** | في النص |
+| ١٠ بوستات | $5 | $10 | ٦٠٠ ج = **$11.2** | **فوق السوق** |
+
+**قاعدتان من اللي فوق:**
+1. **السعر يفضل ٤٥٠ في التواصل المحلي.** مش بنرفعه عشان «إحنا أرخص من السوق»، ومش بننزّله عشان «إحنا أغلى في الباقة التانية».
+2. **متبدأش بالباقة بتاعة ١٠ بوستات في أي عرض.** هي فوق السوق، فبتخلي أول رقم يشوفه العميل غالي. تتباع كإضافة بعد ما المنيو يتم.
+3. **مفيش خصم، ومفيش «منيو هدية + سعر تحت السوق» في نفس الصفقة.** اللي بياخد الاتنين مش بيرجع.
