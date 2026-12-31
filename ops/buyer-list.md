@@ -394,3 +394,20 @@ One text, unchanged, to every shop with a published email: intro line, «سؤا�
 **Replies: zero** as of 10:36 (checked `in:anywhere newer_than:2d` on abdelrahman086r@gmail.com — the only inbound is freelancer/LinkedIn noise and old mailer-daemon bounces from the 28 Dec campaign).
 
 Sites checked and dead for email: sewarcafe.com (no contact page), shaghafcoworking.com (site will not load), josiancoffee.com (no address on the site), daysteacafe.com (503), leverreweb (contact page unreachable), radiocafee.com (no address), and the Facebook-only listings which stay closed. The email channel on this list is close to exhausted: five addresses out of 76 shops.
+
+### Follow-up sent, 31 Dec 09:18 — five, one text
+Checked the inbox first: no reply from any of the five (`from:` search over all five domains returned 0). Then sent one short follow-up to each, subject «متابعة صغيرة — منيو <name>»:
+
+> صباح الخير. تذكير صغير على رسالتي امبارح — سؤال واحد: المنيو عندكم على الترابيزة مطبوع، ولا الأسعار على لوحة؟ لو مش وقته، قوللي وأنا مش هزعجك تاني.
+>
+> عبدالله — سيرة / 01030162567
+
+| shop | address | message id |
+|---|---|---|
+| الساقية | contact@alsaqiacafe.com | 1a2caf6e56427a44 |
+| Dancing Goat | support@dancinggoat.coffee | 1a2caf6e7fe08bea |
+| CAF Cafe | Info@cafcafeeg.com | 1a2caf6e90a06413 |
+| Second Cup | info@mysecondcup.com | 1a2caf6ead4ad796 |
+| Kobaia | hello@kobaia.co | 1a2caf6ecc676858 |
+
+This is the last email touch. A third message to a shop that has not answered twice is spam, not follow-up.
