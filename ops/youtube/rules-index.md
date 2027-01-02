@@ -1,8 +1,8 @@
-# فهرس كل القواعد — P1 → P1139
+# فهرس كل القواعد — P1 → P1168
 
-**الإجمالي:** 1139 قاعدة · **الطبقة أ:** 16 · **ب:** 1123
+**الإجمالي:** 1168 قاعدة · **الطبقة أ:** 16 · **ب:** 1152
 
-**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٨٨ (P501–P1139). الطبقة أ بتتحسب بالسكربت من سطر «الحكم».
+**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٩١ (P501–P1168). الطبقة أ بتتحسب بالسكربت من سطر «الحكم».
 
 | # | القاعدة | الطبقة | القناة | الدقيقة | اللينك |
 |---|---|---|---|---|---|
@@ -1145,3 +1145,32 @@
 | P1137 | لازم تبدأ في لحظة | ب | Think Media | ~0:12 | https://youtu.be/ev9hhAWvFjM |
 | P1138 | الفرصة في أماكن مش متوقعة | ب | Think Media | ~6:35 | https://youtu.be/ev9hhAWvFjM |
 | P1139 | الخلفية لازم تكون ليها معنى | ب | Think Media | ~2:26 | https://youtu.be/gMpd--WkaKA |
+| P1140 | ابحث قبل ما تدوس تسجيل | ب | Think Media | ~0:21 | https://youtu.be/WpL6tEIfznQ |
+| P1141 | اكتب سكريبت | ب | Think Media | ~1:46 | https://youtu.be/WpL6tEIfznQ |
+| P1142 | خطط للقطات قبل التصوير | ب | Think Media | ~4:12 | https://youtu.be/WpL6tEIfznQ |
+| P1143 | خمس خطوات قبل التصوير = وقت أقل ومشاهدات أكتر | ب | Think Media | ~0:06 | https://youtu.be/WpL6tEIfznQ |
+| P1144 | فيديو ضعيف = مشاهدات أقل، مش أكتر | ب | Think Media | ~0:51 | https://youtu.be/Rbu6f_iM6r4 |
+| P1145 | لازم تعمل فيديو كويس | ب | Think Media | ~1:00 | https://youtu.be/Rbu6f_iM6r4 |
+| P1146 | الإنترو امتداد للثمبنيل | ب | Think Media | ~1:31 | https://youtu.be/Rbu6f_iM6r4 |
+| P1147 | الإنترو هو اللي بيحافظ على المشاهد | ب | Think Media | ~2:33 | https://youtu.be/Rbu6f_iM6r4 |
+| P1148 | غيّر طريقة توليد الأفكار | ب | Think Media | ~0:56 | https://youtu.be/WpjPeSzJEBA |
+| P1149 | فكّك ليه دُست على الفيديو ده | ب | Think Media | ~4:17 | https://youtu.be/WpjPeSzJEBA |
+| P1150 | متعتمدش على إن أول محاولة تظبط | ب | Nick Nimmin | ~1:08 | https://youtu.be/GVH9M2ZrEC4 |
+| P1151 | اكتب الحاجات اللي بتنساها | ب | Nick Nimmin | ~4:44 | https://youtu.be/GVH9M2ZrEC4 |
+| P1152 | حط التذكيرات في مكانها في السكريبت | ب | Nick Nimmin | ~4:51 | https://youtu.be/GVH9M2ZrEC4 |
+| P1153 | مش لازم الناس تشوف الفيديو كله | ب | Nick Nimmin | ~1:12 | https://youtu.be/p5ubgYwERAM |
+| P1154 | سهّل على المشاهد إنه يلاقي أكتر | ب | Nick Nimmin | ~2:01 | https://youtu.be/p5ubgYwERAM |
+| P1155 | ثبّت تعليق فيه لينك | ب | Nick Nimmin | ~2:36 | https://youtu.be/p5ubgYwERAM |
+| P1156 | الكاردز في آخر ٢٠٪ | ب | Nick Nimmin | ~3:23 | https://youtu.be/p5ubgYwERAM |
+| P1157 | ادخل مجتمعات مجاللك | ب | Nick Nimmin | ~1:47 | https://youtu.be/8JUmP_lv5TI |
+| P1158 | دور على صوتك واظبطه | ب | Nick Nimmin | ~3:11 | https://youtu.be/8JUmP_lv5TI |
+| P1159 | التدريب المستمر مش موهبة | ب | Nick Nimmin | ~5:26 | https://youtu.be/8JUmP_lv5TI |
+| P1160 | اللينك لازم يشتغل | ب | Think Media | ~0:42 | https://youtu.be/S-akOpICpU8 |
+| P1161 | متعدّلش اللينك بعد النسخ | ب | Think Media | ~1:15 | https://youtu.be/S-akOpICpU8 |
+| P1162 | متشيلش الـhttps | ب | Think Media | ~2:53 | https://youtu.be/S-akOpICpU8 |
+| P1163 | اللينك في الوصف أو التعليق المثبّت | ب | Think Media | ~1:15 | https://youtu.be/S-akOpICpU8 |
+| P1164 | لو في YPP، الشورتس بتكسب من أول شورت | ب | Think Media | ~2:36 | https://youtu.be/gMMfV3iiniM |
+| P1165 | حدّث الشروط أول ما تطلع | ب | Think Media | ~0:39 | https://youtu.be/gMMfV3iiniM |
+| P1166 | عدد الرفعات لازم يرتاح في حياتك | ب | Nick Nimmin | ~4:17 | https://youtu.be/xqnxaKALKDM |
+| P1167 | الضغط الزيادة بيوصل للإرهاق | ب | Nick Nimmin | ~5:27 | https://youtu.be/xqnxaKALKDM |
+| P1168 | البداية بالمجاني مقبولة | ب | Nick Nimmin | ~1:22 | https://youtu.be/O7uoNdROg4Y |

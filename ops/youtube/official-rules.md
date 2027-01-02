@@ -12662,3 +12662,342 @@
 3. **P1138 معلومة سياقية** مش قاعدة.
 4. **٢ «دمج مع»**.
 5. **التغطية بالفيديوهات:** +٢ → **٢٧٥ من ٧٠٥ = ٣٩٫٠٪** · فاضل ٤٣٠.
+
+
+---
+
+# الدفعة الكبيرة ٦٧ — @thinkmediatv: بحث وسكريبت قبل التصوير · ليه مشاهداتك قليلة (١٠ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Think Media · **٣ فيديوهات ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ١٠ قواعد · P1140 → P1149.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | Get More Views! 5 MUST-KNOW Tips BEFORE You Shoot | https://youtu.be/WpL6tEIfznQ |
+| ٢ | This is Why You Don't Get Views on YouTube | https://youtu.be/Rbu6f_iM6r4 |
+| ٣ | How I Got 1,500,000 Views on a NEW Channel | https://youtu.be/WpjPeSzJEBA |
+
+---
+
+## أ) قبل التصوير (P1140 – P1143)
+
+### P1140 — ابحث قبل ما تدوس تسجيل
+
+**الحرفي:** "The first thing you need to do is research before you press record."
+**المثال من نفس الفيديو:** القناة بتحط البحث كأول حاجة من خمسة قبل التصوير (0:21).
+**المصدر:** Think Media · Get More Views! 5 Tips BEFORE You Shoot · ~0:21 · https://youtu.be/WpL6tEIfznQ
+**الشرح:** البحث قبل التصوير بيحدد الفكرة والزاوية. البحث بعده بيبقى تصحيح، مش تخطيط.
+**الحكم:** نصيحة صانع (ب). **دمج مع P625**.
+
+### P1141 — اكتب سكريبت
+
+**الحرفي:** "The second thing that you want to do is start to write a script."
+**المثال من نفس الفيديو:** السكريبت تاني خطوة في القايمة (1:46).
+**المصدر:** Think Media · Get More Views! 5 Tips BEFORE You Shoot · ~1:46 · https://youtu.be/WpL6tEIfznQ
+**الشرح:** الكتابة بتكشف الفراغات قبل التصوير. الفراغ اللي بيتكشف في المونتاج بيتكلف تصوير تاني.
+**الحكم:** نصيحة صانع (ب). **دمج مع P627**.
+
+### P1142 — خطط للقطات قبل التصوير
+
+**الحرفي:** "it's important to think about all the shots that you're going to need to get and this really will save you a lot of time."
+**المثال من نفس الفيديو:** القناة بتربط التخطيط للقطات بتوفير الوقت (4:12).
+**المصدر:** Think Media · Get More Views! 5 Tips BEFORE You Shoot · ~4:12 · https://youtu.be/WpL6tEIfznQ
+**الشرح:** اللقطات اللي مش متخططة بتتعاد. التخطيط بيحول التصوير لجلسة واحدة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P966**.
+
+### P1143 — خمس خطوات قبل التصوير = وقت أقل ومشاهدات أكتر
+
+**الحرفي:** "the five things that you need to do before shooting your next YouTube video to get more views and to get more done in less time."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: نتيجتين (مشاهدات + وقت أقل) من نفس الخطوات.
+**المصدر:** Think Media · Get More Views! 5 Tips BEFORE You Shoot · ~0:06 · https://youtu.be/WpL6tEIfznQ
+**الشرح:** التجهيز بيشتغل على الاتنين: جودة أعلى وزمن إنتاج أقل. الشغل قبل التصوير بيوفر بعده.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1140**.
+
+---
+
+## ب) ليه مشاهداتك قليلة (P1144 – P1147)
+
+### P1144 — فيديو ضعيف = مشاهدات أقل، مش أكتر
+
+**الحرفي:** "if you don't make great YouTube videos, you could post less, but then you're just gonna get less views."
+**المثال من نفس الفيديو:** القناة بتقولها كأهم جزء في الفيديو (0:51).
+**المصدر:** Think Media · This is Why You Don't Get Views · ~0:51 · https://youtu.be/Rbu6f_iM6r4
+**الشرح:** تقليل الكمية على محتوى ضعيف مش حل. الحل في تحسين الفيديو، مش في تغيير الجدول.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1066**.
+
+### P1145 — لازم تعمل فيديو كويس
+
+**الحرفي:** "You need to make great videos and that's what we're gonna talk about today."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: الشرط واضح قبل أي تكتيك (1:00).
+**المصدر:** Think Media · This is Why You Don't Get Views · ~1:00 · https://youtu.be/Rbu6f_iM6r4
+**الشرح:** كل التكتيكات بتشتغل على فيديو كويس. على فيديو ضعيف بتسرّع الخروج.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1125**.
+
+### P1146 — الإنترو امتداد للثمبنيل
+
+**الحرفي:** "you need to use your intro, kind of as an extension of this thumbnail, to entice people to keep watching and to click into that video."
+**المثال من نفس الفيديو:** القناة بتربط الإنترو بالثمبنيل كوعد واحد (1:31).
+**المصدر:** Think Media · This is Why You Don't Get Views · ~1:31 · https://youtu.be/Rbu6f_iM6r4
+**الشرح:** الثمبنيل بيعمل وعد، والإنترو بيكمّله. لو الإنترو بدأ موضوع تاني، الوعد بيتكسر.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1**.
+
+### P1147 — الإنترو هو اللي بيحافظ على المشاهد
+
+**الحرفي:** "And this really just shows how important those intros are."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: أهمية الإنترو نتيجة مباشرة للاحتفاظ (2:33).
+**المصدر:** Think Media · This is Why You Don't Get Views · ~2:33 · https://youtu.be/Rbu6f_iM6r4
+**الشرح:** الكليك بيجيب المشاهد، والإنترو بيخليه يفضل. من غيره الكليك بيتحول لخروج سريع.
+**الحكم:** نصيحة صانع (ب). **دمج مع P869**.
+
+---
+
+## ج) أفكار أكبر (P1148 – P1149)
+
+### P1148 — غيّر طريقة توليد الأفكار
+
+**الحرفي:** "if you wanna be successful on YouTube, you need to completely change your mindset when it comes to video ideas."
+**المثال من نفس الفيديو:** القناة بتقارن بين كتابة الأفكار اللي بتيجي في الدماغ (0:37) وبين التفكير الكبير (2:56).
+**المصدر:** Think Media · How I Got 1,500,000 Views · ~0:56 · https://youtu.be/WpjPeSzJEBA
+**الشرح:** الأفكار اللي بتيجي عشوائي بتشبه اللي عند غيرك. التفكير الكبير بيبدأ من حجم النتيجة المطلوبة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P76**.
+
+### P1149 — فكّك ليه دُست على الفيديو ده
+
+**الحرفي:** "You're probably gonna go and watch this video and then later you can start to dissect why you clicked on that video."
+**المثال من نفس الفيديو:** القناة بتوصي بتفكيك الكليك بعد المشاهدة (4:17).
+**المصدر:** Think Media · How I Got 1,500,000 Views · ~4:17 · https://youtu.be/WpjPeSzJEBA
+**الشرح:** سبب الكليك معلومة قابلة للتحويل لعنوان تاني. التحليل بعد المشاهدة أدق من التخمين.
+**الحكم:** نصيحة صانع (ب). **دمج مع P666**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **٣ فيديوهات Think Media ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **إعلان vidIQ في الفيديو التالت اتشال** — مش قاعدة.
+3. **٩ «دمج مع»**.
+4. **التغطية بالفيديوهات:** +٣ → **٢٦٨ من ٦٦٩ = ٤٠٫١٪** · فاضل ٤٠١.
+   *(المقام اتثبت نهائيًا على ٦٦٩: فيديوهات فيها ٤ جمل نصيحة على الأقل وعنوانها مش معدات/مقابلة/منصة تانية. الرقم ده مش هيتغير تاني، وأي تغطية جاية بتتحسب عليه.)*
+
+
+---
+
+# الدفعة الكبيرة ٦٨ — @nicknimmin: تصوير بلا أخطاء · ٤٠٠٠ ساعة · صوتك (١٠ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Nick Nimmin · **٣ فيديوهات ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ١٠ قواعد · P1150 → P1159.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | How To Make YouTube Videos WITHOUT Messing Up | https://youtu.be/GVH9M2ZrEC4 |
+| ٢ | How To Get 4000 Hours Of Watch Time On YouTube | https://youtu.be/p5ubgYwERAM |
+| ٣ | How To Succeed On Youtube FOR REAL | https://youtu.be/8JUmP_lv5TI |
+
+---
+
+## أ) تصوير بلا أخطاء (P1150 – P1152)
+
+### P1150 — متعتمدش على إن أول محاولة تظبط
+
+**الحرفي:** "Sometimes you can nail it on the first try, where everything just comes out right, everything comes out exactly as you intended it."
+**المثال من نفس الفيديو:** القناة بتقولها كحالة استثنائية قبل ما تشرح إزاي تمنع الغلط (1:08).
+**المصدر:** Nick Nimmin · How To Make YouTube Videos WITHOUT Messing Up · ~1:08 · https://youtu.be/GVH9M2ZrEC4
+**الشرح:** التخطيط للغلط جزء من الشغل. اللي بيعتمد على الحظ بيعيد التصوير في أسوأ وقت.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1142**.
+
+### P1151 — اكتب الحاجات اللي بتنساها
+
+**الحرفي:** "When you are structuring and planning your content, it's also extremely valuable to make sure that you are writing in things that you might forget later."
+**المثال من نفس الفيديو:** مثال القناة: تذكير الاشتراك اللي بتنساه دايمًا (4:51).
+**المصدر:** Nick Nimmin · How To Make YouTube Videos WITHOUT Messing Up · ~4:44 · https://youtu.be/GVH9M2ZrEC4
+**الشرح:** النسيان بيتحل بالكتابة في السكريبت. الملاحظة الذهنية بتضيع تحت ضغط التصوير.
+**الحكم:** نصيحة صانع (ب). **دمج مع P627**.
+
+### P1152 — حط التذكيرات في مكانها في السكريبت
+
+**الحرفي:** "if you want to remind people to subscribe in your videos, but you find yourself always forgetting, then in that situation, just write it in."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: اكتبها في المكان اللي بتتقال فيه (4:51).
+**المصدر:** Nick Nimmin · How To Make YouTube Videos WITHOUT Messing Up · ~4:51 · https://youtu.be/GVH9M2ZrEC4
+**الشرح:** التذكير المكتوب في مكانه بيتنفذ تلقائيًا. اللي بتفتكره بعدين بيتحول لطلب متأخر (P872).
+**الحكم:** نصيحة صانع (ب). **دمج مع P1151**.
+
+---
+
+## ب) ٤٠٠٠ ساعة (P1153 – P1156)
+
+### P1153 — مش لازم الناس تشوف الفيديو كله
+
+**الحرفي:** "So you don't have to have people watching a hundred percent of your video."
+**المثال من نفس الفيديو:** القناة بتحطها كتصحيح لفكرة إن الاحتفاظ لازم يكون كامل (1:12).
+**المصدر:** Nick Nimmin · How To Get 4000 Hours · ~1:12 · https://youtu.be/p5ubgYwERAM
+**الشرح:** الساعات بتتجمع من أجزاء. الفيديو المتوسط بيجمع لو الناس بتفضل نصه.
+**الحكم:** نصيحة صانع (ب). **دمج مع P4**.
+
+### P1154 — سهّل على المشاهد إنه يلاقي أكتر
+
+**الحرفي:** "So what you need to do is you may need to make it easy for them to find more."
+**المثال من نفس الفيديو:** القناة بتربط ده بزيادة وقت المشاهدة (2:01).
+**المصدر:** Nick Nimmin · How To Get 4000 Hours · ~2:01 · https://youtu.be/p5ubgYwERAM
+**الشرح:** المشاهد اللي بيلاقي الفيديو اللي بعده بيفضل. اللي بيدور بيمشي.
+**الحكم:** نصيحة صانع (ب). **دمج مع P978**.
+
+### P1155 — ثبّت تعليق فيه لينك
+
+**الحرفي:** "Another thing you need to do is you need to make sure that you're pinning some comments as well."
+**المثال من نفس الفيديو:** القناة بتحط التثبيت كخطوة عملية لزيادة الساعات (2:36).
+**المصدر:** Nick Nimmin · How To Get 4000 Hours · ~2:36 · https://youtu.be/p5ubgYwERAM
+**الشرح:** التعليق المثبّت ظاهر دايمًا. ده بيوفر على المشاهد خطوة البحث وبيوصل لهدف محدد.
+**الحكم:** نصيحة صانع (ب). **دمج مع P979**.
+
+### P1156 — الكاردز في آخر ٢٠٪
+
+**الحرفي:** "the thing that YouTube cards is that you want to make sure that you're using those in the last 20% of your video."
+**المثال من نفس الفيديو:** القناة بتحدد المكان: آخر ٢٠٪ (3:23).
+**المصدر:** Nick Nimmin · How To Get 4000 Hours · ~3:23 · https://youtu.be/p5ubgYwERAM
+**الشرح:** الكارد في آخر جزء بيلاقي المشاهد خلص اللي جه عشانه. الكارد في النص بيقطع الموضوع.
+**الحكم:** نصيحة صانع (ب). **دمج مع P980**.
+
+---
+
+## ج) صوتك (P1157 – P1159)
+
+### P1157 — ادخل مجتمعات مجاللك
+
+**الحرفي:** "By being a part of or an active participant in those communities, people are gonna start to get familiar with who you are and your brand."
+**المثال من نفس الفيديو:** القناة بتحط المشاركة في المجتمعات كطريق للنجاح (1:47).
+**المصدر:** Nick Nimmin · How To Succeed On Youtube FOR REAL · ~1:47 · https://youtu.be/8JUmP_lv5TI
+**الشرح:** التعرف بييجي من الحضور المتكرر. المجتمع بيبني الثقة قبل ما الفيديو يوصل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P985**.
+
+### P1158 — دور على صوتك واظبطه
+
+**الحرفي:** "Another thing to do to for success on YouTube is you need to find and fine-tune your voice."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: «find» ثم «fine-tune»، مش خطوة واحدة (3:11).
+**المصدر:** Nick Nimmin · How To Succeed On Youtube FOR REAL · ~3:11 · https://youtu.be/8JUmP_lv5TI
+**الشرح:** الصوت بيتلاقى بالتجربة وبيتحسن بالتكرار. اللي بيدور على الصوت النهائي من الأول بيفضل يقلد.
+**الحكم:** نصيحة صانع (ب). **دمج مع P607**.
+
+### P1159 — التدريب المستمر مش موهبة
+
+**الحرفي:** "Here's the thing, if you're an athlete, you're always training, you're always trying to get better."
+**المثال من نفس الفيديو:** القناة بتستخدم مثال الرياضي لتوضيح الاستمرار في التطوير (5:26).
+**المصدر:** Nick Nimmin · How To Succeed On Youtube FOR REAL · ~5:26 · https://youtu.be/8JUmP_lv5TI
+**الشرح:** المهارة بتتحسن بالتمرين المتكرر، مش بالمعرفة. التمرين اليومي هو الفرق (P672).
+**الحكم:** نصيحة صانع (ب). **دمج مع P672**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **٣ فيديوهات Nick Nimmin ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **٩ «دمج مع»**.
+3. **التغطية بالفيديوهات:** +٣ → **٢٧١ من ٦٦٩ = ٤٠٫٥٪** · فاضل ٣٩٨.
+
+
+---
+
+# الدفعة الكبيرة ٦٩ — لينكات شغالة · إعلان Shorts · الوتيرة اللي تريحك (٩ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **قناتين** · **٤ فيديوهات ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٩ قواعد · P1160 → P1168.
+
+| # | الفيديو | القناة | اللينك |
+|---|---|---|---|
+| ١ | MUST KNOW Trick For Adding Clickable Links | Think Media | https://youtu.be/S-akOpICpU8 |
+| ٢ | BREAKING NEWS: YouTube is PAYING Creators MORE! | Think Media | https://youtu.be/gMMfV3iiniM |
+| ٣ | This Video Will Keep YOU From Quitting YouTube | Nick Nimmin | https://youtu.be/xqnxaKALKDM |
+| ٤ | How To Use TubeBuddy To Get MORE VIEWS | Nick Nimmin | https://youtu.be/O7uoNdROg4Y |
+
+---
+
+## أ) اللينكات (P1160 – P1163)
+
+### P1160 — اللينك لازم يشتغل
+
+**الحرفي:** "If people are watching your video and you wanna send them to a website or some sort of funnel, you really wanna make sure that that link is working."
+**المثال من نفس الفيديو:** القناة بتبدأ بمشكلة فتح الفيديو جوه تطبيق المتصفح (0:17).
+**المصدر:** Think Media · MUST KNOW Trick For Clickable Links · ~0:42 · https://youtu.be/S-akOpICpU8
+**الشرح:** لينك مكسور = زائر ضايع. الفحص بياخد ثانية، والإصلاح بعد النشر بيكلف الوصول.
+**الحكم:** نصيحة صانع (ب). **دمج مع P813**.
+
+### P1161 — متعدّلش اللينك بعد النسخ
+
+**الحرفي:** "You have to make sure that when you are sharing a video link in your description or your pinned comment, it cannot be unaltered."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: النسخ زي ما هو (1:15).
+**المصدر:** Think Media · MUST KNOW Trick For Clickable Links · ~1:15 · https://youtu.be/S-akOpICpU8
+**الشرح:** أي تعديل في اللينك بيكسره. النسخ الحرفي هو الأضمن.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1160**.
+
+### P1162 — متشيلش الـhttps
+
+**الحرفي:** "You don't wanna go in here and take away any of that https stuff."
+**المثال من نفس الفيديو:** القناة بتوضح إن الحذف بيلغي عمل اللينك (2:58).
+**المصدر:** Think Media · MUST KNOW Trick For Clickable Links · ~2:53 · https://youtu.be/S-akOpICpU8
+**الشرح:** البروتوكول جزء من اللينك مش زينة. حذفه بيخلي اللينك نص مش قابل للدوس.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1161**.
+
+### P1163 — اللينك في الوصف أو التعليق المثبّت
+
+**الحرفي:** "when you are sharing a video link in your description or your pinned comment"
+**المثال من نفس الفيديو:** القناة بتسمي المكانين دول كمكانين للّينك (1:15).
+**المصدر:** Think Media · MUST KNOW Trick For Clickable Links · ~1:15 · https://youtu.be/S-akOpICpU8
+**الشرح:** المكانين الوحيدين اللي المشاهد بيدور فيهم. لينك في مكان تاني بيضيع.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1155**.
+
+---
+
+## ب) إعلان Shorts (P1164 – P1165)
+
+### P1164 — لو في YPP، الشورتس بتكسب من أول شورت
+
+**الحرفي:** "So if you're already in the YPP, you do not need 10 million Shorts views to start throwing ads on those Shorts."
+**المثال من نفس الفيديو:** "You could post your very first Short and you can start monetizing it right away." (2:42)
+**المصدر:** Think Media · BREAKING NEWS: YouTube is PAYING Creators MORE! · ~2:36 · https://youtu.be/gMMfV3iiniM
+**الشرح:** ده **إعلان القناة**، مش متحقق من صفحة رسمية. **ملاحظة مهمة:** الـ١٠ مليون شورتس شرط **للدخول** لـYPP (موثق في P275)، مش شرط للأرباح بعد الدخول — والفرق ده مسجل هنا ومحتاج تأكيد من الصفحة الرسمية قبل ما يبقى «أ».
+**الحكم:** نصيحة صانع (ب) — **إعلان، مش متحقق**.
+
+### P1165 — حدّث الشروط أول ما تطلع
+
+**الحرفي:** "So make sure when this comes out that you sign it, you update it, and you do everything you need to do so that you can get into that Shorts ad revenue and start making money from your Shorts."
+**المثال من نفس الفيديو:** القناة بتحط التحديث كخطوة فورية (0:39).
+**المصدر:** Think Media · BREAKING NEWS: YouTube is PAYING Creators MORE! · ~0:39 · https://youtu.be/gMMfV3iiniM
+**الشرح:** الشرط الرسمي المعتمد عندنا (P278) هو قبول شروط YPP المحدّثة قبل **٣١ يناير ٢٠٢٧**. القاعدة دي متسقة معاه، ومصدرها الرسمي هو P278 مش الفيديو.
+**الحكم:** نصيحة صانع (ب). **دمج مع P278**.
+
+---
+
+## ج) الوتيرة اللي تريحك (P1166 – P1168)
+
+### P1166 — عدد الرفعات لازم يرتاح في حياتك
+
+**الحرفي:** "if you don't wanna give up, it's really important to make sure that the amount of uploads that you're doing fits comfortably into your lifestyle."
+**المثال من نفس الفيديو:** القناة بتربط الوتيرة بالتوقف النهائي (4:17).
+**المصدر:** Nick Nimmin · This Video Will Keep YOU From Quitting · ~4:17 · https://youtu.be/xqnxaKALKDM
+**الشرح:** الوتيرة اللي مش مريحة بتتحول لضغط، والضغط بيتحول لتوقف. الراحة شرط استمرار مش رفاهية.
+**الحكم:** نصيحة صانع (ب). **دمج مع P727**.
+
+### P1167 — الضغط الزيادة بيوصل للإرهاق
+
+**الحرفي:** "But unfortunately, that create a lot of pressure that you probably don't need in your life, and that pressure can actually lead to burnout, and that burnout can lead to you quitting YouTube."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: سلسلة من الضغط للتوقف (5:27).
+**المصدر:** Nick Nimmin · This Video Will Keep YOU From Quitting · ~5:27 · https://youtu.be/xqnxaKALKDM
+**الشرح:** السلسلة دي بتفسر ليه ناس بتسيب وهي ناجحة. المشكلة في الحمل مش في النتيجة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1108**.
+
+### P1168 — البداية بالمجاني مقبولة
+
+**الحرفي:** "So if you don't want to, you never have to upgrade, which is pretty cool."
+**المثال من نفس الفيديو:** القناة بتحكي عن أداة بخطة مجانية كافية للبداية (1:22).
+**المصدر:** Nick Nimmin · How To Use TubeBuddy · ~1:22 · https://youtu.be/O7uoNdROg4Y
+**الشرح:** الأداة المدفوعة بتحل مشكلة موجودة، مش بتخلق واحدة. البدء بالمجاني بيمنع مصروف قبل دخل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P686**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **٤ فيديوهات ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **P1164 فيها فرق مهم:** ١٠ مليون شورتس شرط **دخول** YPP (موثق P275)، مش شرط أرباح بعد الدخول. مسجل «إعلان مش متحقق» لحد ما يتأكد من الصفحة الرسمية.
+3. **فيديو TubeBuddy معظمه شرح أداة** — مسجلت قاعدة واحدة بس.
+4. **٧ «دمج مع»**.
+5. **التغطية بالفيديوهات:** +٤ → **٢٧٥ من ٦٦٩ = ٤١٫١٪** · فاضل ٣٩٤.
