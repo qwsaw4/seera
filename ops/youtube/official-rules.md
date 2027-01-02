@@ -507,3 +507,95 @@
 ## التعارض اللي اتقرر (٢ يناير ١٢:٥١)
 
 قاعدة ١١ في البلايبوك كانت «شورت واحد على الأقل كل يوم + فاصل ٦ ساعات». **اتعدّلت** إلى «شورت واحد كل ٤٨–٧٢ ساعة — قرارنا بدليل أرقامنا». القرار ده **قرار تشغيلي (طبقة ب)**، مش قاعدة يوتيوب: يوتيوب بيقول مفيش عتبة كمية، وvidIQ قال في سؤال «مفيش عقوبة» وفي سؤال تاني «النشر ورا بعضه خنق التوزيع». اللي بيحكم في الآخر: أرقام قناتنا (٣ شورتات في ٤ ساعات → ٣ و١٤ مشاهدة).
+
+
+---
+
+# إضافة على `ops/youtube/official-rules.md` — دفعة ١ (الهوك والاحتفاظ)
+
+**بتتضاف في آخر الملف كأقسام جديدة. الأقسام الموجودة (R1–R22 · الطبقات · فورم البوابة) مش متلموسة.**
+
+**المصادر الجديدة:** @colinandsamir · @filmbooth · @nicknimmin · @derraleves · @thinkmediatv + فيديو `youtu.be/c8VcUnz3nVc`.
+**السحب:** **٤٣٦٤ فيديو** من الخمس قنوات (فيديوهات + شورتس) — **٤٣٠٢** فيهم ترانسكريبت كامل اتقرا. **٦٢** من غير ترانسكريبت، و**٣٠** ترانسكريبتهم مقطوع عند ٥٠ ألف حرف من المصدر — كلهم هيتسجلوا في «مشوفتهاش» بآخر الملف.
+**الدفعة دي:** ٥ قواعد (٣ هوك · ٢ احتفاظ). الباقي (الطول · الشورتس · العنوان · التكرار · الخوارزمية · الحكاية · الأنالتكس) في دفعـات بعده.
+
+**عن الدقيقة:** الترانسكريبت المسحوب **مفيهوش تايم كودات**، فالدقيقة المكتوبة جنب كل اقتباس **تقريبية** (نسبة موقع الكلام في النص × مدة الفيديو، بحدود ±دقيقة في الفيديوهات الطويلة). مفيش دقيقة مكتوبة على إنها مضبوطة.
+
+**عن الحكم:** الاقتباسات دي **كلام صانعين**، مش يوتيوب. فمفيش واحدة منها مكتوب عليها «قاعدة يوتيوب متحققة» — لأن القاعدة اللي عندنا في الملف: ممنوع يتحوّل رأي حد لقاعدة. اللي متحقق هنا هو **إن الكلام اتقال بالحرف** (الترانسكريبت الكامل). التحقق الخارجي (vidIQ/Gemini) لسه ما اتعملش على الدفعة دي، ومكتوب كده في كل سطر.
+
+---
+
+## P1 — الهوك بيتصمم قبل التصوير، ومقسّم: ثمبنيل ← فيديو ← ٥ ثواني ← ٣٠ ثانية
+
+**الحرفي:** "before you do, you film a video, what is the thumbnail, what is the video? And then what's the first five seconds and then what's the first 30 seconds? You know, by the first five seconds it's like, goes with the thumbnail."
+— **Think Media** · **MrBeast Shares His Best YouTube Advice** (٦ يوليو ٢٠٢٣) · https://youtu.be/9DBJXRy5dvk · ~٥:٣٢
+
+**وفي نفس الفيديو:** "Now you have to convince people to click and watch at the same time… With the first five seconds." و"Your title and thumbnail set expectations and at the very beginning of the video to minimize dropoff, you want to assure them that those expectations are being met."
+
+**الشرح:** الترتيب عند مستر بيست: الثمبنيل الأول، بعدين فكرة الفيديو، بعدين أول ٥ ثواني، بعدين أول ٣٠ ثانية. أول ٥ ثواني شغلتها إنها تطابق وعد الثمبنيل — مش مقدمة تعريفية. (ده بيتوافق مع R10 اللي متحققة عندنا: أول فريم/١٫٥–٢ ث.)
+
+**التحقق:** vidIQ: لسه. · Gemini: لسه.
+**الحكم:** **نصيحة صانع — مش قاعدة يوتيوب.** لو اعتمدناها: **قرار تشغيلي (طبقة ب)**.
+**القياس عندنا:** سحب٪ للشورت + احتفاظ أول ٣٠ ثانية في الفيلم الطويل، ويتقارنوا بالشورت/الفيلم اللي قبله.
+
+---
+
+## P2 — أول ٣٠ ثانية لحد دقيقة هي «القفل»: راقب أول ٣٠ ثانية عند الناجحين في مجالك
+
+**الحرفي:** "Now is the time to just be ruthless when it comes to your first 30 seconds, and really the first minute of your YouTube video. And the reason for that is because if you can keep somebody engaged in that first 30 seconds to a minute, then if they get past that part, then they're kind of locked into your video."
+— **Nick Nimmin** · **7 PROVEN Ways You Can Get WATCH TIME On YouTube** (٢٨ أغسطس ٢٠٢٦) · https://youtu.be/YJLn35qE5y4 · ~١٤:٣٨
+
+**والتطبيق عنده:** "you want to make sure that you are taking notes on the first 30 seconds to a minute of all of the high-performing content in your niche. It doesn't matter if the channels are big, doesn't matter if the channels are small."
+
+**الشرح:** أول ٣٠–٦٠ ثانية هي اللي بتحدد إذا كان المشاهد «اتقفل» جوه الفيديو ولا هيسيب. والطريقة اللي بيقترحها مش تخمين: تاخد ملاحظات من أول ٣٠ ثانية في أكتر فيديوهات ناجحة في مجالك (كبير وصغير) وتطلع منها نمط تكرره.
+
+**التحقق:** vidIQ: لسه. · Gemini: لسه.
+**الحكم:** **نصيحة صانع — مش قاعدة يوتيوب.** لو اعتمدناها: **قرار تشغيلي (طبقة ب)**.
+**القياس عندنا:** منحنى الاحتفاظ عند الدقيقة ٠:٣٠ و١:٠٠ لكل فيلم، ومقارنة بأعلى فيديو في المجال.
+
+---
+
+## P3 — هوك جديد لازم ييجي بحلول ٣٠ ثانية (أو ١٥)، والوش + النص مش كفاية لوحدهم
+
+**الحرفي:** "we typically say by 30 seconds, but you do this at 15 seconds, you have to introduce a new hook… I think important too that the audience now knows what they're waiting for."
+— **Colin and Samir** · **The YouTube Playbook in 37 Minutes** (٢٣ أغسطس ٢٠٢٥) · https://youtu.be/8XSssH3B_Dk · ~٨:٢٥
+
+**وفي نفس الفيديو (~٢٧:٢٦):** "there's best practices like having your face in the the first frame and like having text on the screen, but also like if you follow every single thing in the rule book, people won't care."
+
+**الشرح:** الهوك مش حاجة واحدة في الأول وخلاص. بعد أول هوك، لازم هوك تاني بحلول الـ٣٠ ثانية (وهم بيعملوه في ١٥) يقول للمشاهد هو مستني إيه. والوش في أول فريم + نص على الشاشة = أساسيات، بس مش كفاية لوحدها.
+
+**التحقق:** vidIQ: لسه. · Gemini: لسه.
+**الحكم:** **نصيحة صانع — مش قاعدة يوتيوب.** لو اعتمدناها: **قرار تشغيلي (طبقة ب)**.
+**القياس عندنا:** هل الفيلم فيه نقطة تحول/هوك تاني مكتوب في السكربت قبل الدقيقة الأولى؟ (شيك ليست)
+
+---
+
+## P4 — الاحتفاظ: مفيش رقم سحري، المقياس إنك تكسر رقمك السابق
+
+**الحرفي:** "What I want you to realize is this number doesn't matter at all. What matters is how you react to this number when you see it. A good audience retention percentage is always about trying to beat your previous personal best."
+— **Film Booth** · **Can't Hit 57% YouTube Video Retention? TRY THIS** (١ أبريل ٢٠٢١) · https://youtu.be/YwbPVcGQT5s · ~١:١٧
+
+**وفي نفس الفيديو قبلها:** "isn't 50% or 60. It's 85 in the case of Mr. Beast."
+
+**الشرح:** الأرقام اللي بتتقال (٥٠٪ · ٦٠٪ · ٨٥٪) مش عتبات رسمية. الصح إنك تقيس نفسك على نفسك: كل فيديو يحاول يكسر أفضل رقم وصله اللي قبله.
+
+**التحقق:** vidIQ: لسه. · Gemini: لسه.
+**الحكم:** **نصيحة صانع — مش قاعدة يوتيوب.** لو اعتمدناها: **قرار تشغيلي (طبقة ب)**.
+**القياس عندنا:** أفضل نسبة احتفاظ عندنا لحد الآن تتسجل كخط أساس، وكل فيلم جديد يتقاس عليها (مش على رقم خارجي).
+
+---
+
+## P5 — ٥٠٪ احتفاظ على فيديو ٣٠ دقيقة إنجاز نادر، حتى لفريق كامل
+
+**الحرفي:** "Now, anybody that makes 30-inute videos that get 50% retention, understand that that's very hard to do if you have a month, much less one day."
+— **Colin and Samir** · **Why the Biggest YouTube Family Just Went to Netflix: Jordan Matter** (٤ فبراير ٢٠٢٦) · https://youtu.be/d18ud-4epP8 · ~١٣:٠٩
+
+**الشرح:** جوردن مارتر (فريق إنتاج كامل + نتفليكس) بيقول إن ٥٠٪ احتفاظ على ٣٠ دقيقة حاجة صعبة جدًا. يعني ما نحكمش على فيلم ١٢–١٤ دقيقة بمعيار شورت، ولا نستنى احتفاظ ٥٠٪+ على فيلم طويل.
+
+**التحقق:** vidIQ: لسه. · Gemini: لسه.
+**الحكم:** **نصيحة صانع — مش قاعدة يوتيوب.** لو اعتمدناها: **قرار تشغيلي (طبقة ب)**.
+**القياس عندنا:** معيار الاحتفاظ للفيلم الطويل يتفصل عن معيار الشورت، ويتكتب رقم لكل نوع لوحده.
+
+---
+
+**تقدّم الشغل:** اتدفّع من الستة مصادر **٤٣٦٤ فيديو** · اتفرّغ **٤٣٠٢** · اتصنّفوا موضوعيًا **٤٣٠٢** · اتحوّلوا لقواعد لحد دلوقتي **٥**.
