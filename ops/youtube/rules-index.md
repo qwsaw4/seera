@@ -1,8 +1,8 @@
-# فهرس كل القواعد — P1 → P1031
+# فهرس كل القواعد — P1 → P1049
 
-**الإجمالي:** 1031 قاعدة · **الطبقة أ:** 16 · **ب:** 1015
+**الإجمالي:** 1049 قاعدة · **الطبقة أ:** 16 · **ب:** 1033
 
-**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٧٢ (P501–P1031). الطبقة أ بتتحسب بالسكربت من سطر «الحكم».
+**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٧٥ (P501–P1049). الطبقة أ بتتحسب بالسكربت من سطر «الحكم».
 
 | # | القاعدة | الطبقة | القناة | الدقيقة | اللينك |
 |---|---|---|---|---|---|
@@ -1037,3 +1037,21 @@
 | P1029 | الكلمة اللي بترتب عليها في العنوان | ب | Nick Nimmin | ~8:32 | https://youtu.be/dui4buTRx5o |
 | P1030 | ابدأ بالـA-roll | ب | Think Media | ~5:48 | https://youtu.be/gGacbsvm7Hc |
 | P1031 | الإمبريشن/البمبر في مكانه الثابت | ب | Think Media | ~7:21 | https://youtu.be/gGacbsvm7Hc |
+| P1032 | الطرفين غلط: «هسيب» و«عمري ما هسيب» | ب | Nick Nimmin | ~0:28 | https://youtu.be/X_4aC2GmqhY |
+| P1033 | الإرهاق الحقيقي علامة | ب | Nick Nimmin | ~0:45 | https://youtu.be/X_4aC2GmqhY |
+| P1034 | البريك بديل قبل الانسحاب | ب | Nick Nimmin | ~1:38 | https://youtu.be/X_4aC2GmqhY |
+| P1035 | مش لازم تتبادلوا الفوتاج | ب | Nick Nimmin | ~0:36 | https://youtu.be/N-15UMXhMxg |
+| P1036 | الملفات في السحابة، مش إيميل | ب | Nick Nimmin | ~1:46 | https://youtu.be/N-15UMXhMxg |
+| P1037 | الشغل في مستند واحد | ب | Nick Nimmin | ~2:35 | https://youtu.be/N-15UMXhMxg |
+| P1038 | سجّل الموعد ونفّذه | ب | Nick Nimmin | ~4:54 | https://youtu.be/N-15UMXhMxg |
+| P1039 | اسمع المكان قبل التسجيل | ب | Think Media | ~1:48 | https://youtu.be/56lEsgUUA84 |
+| P1040 | استخدم اللي عندك | ب | Think Media | ~2:02 | https://youtu.be/56lEsgUUA84 |
+| P1041 | ثبّت الإعدادات قبل التصوير | ب | Think Media | ~2:47 | https://youtu.be/56lEsgUUA84 |
+| P1042 | الثمبنيل أهم جزء في الفيديو | ب | Think Media | ~0:00 | https://youtu.be/tvZeilht-Rk |
+| P1043 | اتعلّم الثمبنيل بالعمل مش بالمشاهدة | ب | Think Media | ~0:14 | https://youtu.be/tvZeilht-Rk |
+| P1044 | حدد قواعد التعليقات | ب | Andrew Kan | ~0:54 | https://youtu.be/K8RZVeUTOHc |
+| P1045 | الميزة ممكن تكون في بيتا | ب | Andrew Kan | ~1:00 | https://youtu.be/K8RZVeUTOHc |
+| P1046 | التكيّف مهارة، مش خطر | ب | Film Booth | ~0:46 | https://youtu.be/GYnRCb3ppAg |
+| P1047 | الفيديوهات المعلوماتية أول اللي بيتأثر | ب | Film Booth | ~2:58 | https://youtu.be/GYnRCb3ppAg |
+| P1048 | فيديو واحد قوي بيغيّر المسار | ب | Jon Youshaei | ~18:51 | https://youtu.be/bP0PgQQKHj8 |
+| P1049 | الستيجما على «اللي بيقلّد» | ب | Jon Youshaei | ~39:19 | https://youtu.be/bP0PgQQKHj8 |

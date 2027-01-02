@@ -10799,3 +10799,228 @@
 3. **أسماء الأدوات اتشالت** من القواعد عمدًا — القاعدة عملية، مش إعلان.
 4. **٦ «دمج مع»**.
 5. **التغطية بعد الدفعة:** Think Media ٢٤٦ → **٢٤٨** · Nick Nimmin ٢٢٠ → **٢٢٤** · الإجمالي **٥٥٠** من ٦٤١ = **٨٥٫٨٪** · فاضل ٩١.
+
+
+---
+
+# الدفعة الكبيرة ٥١ — @nicknimmin: الانسحاب · التعاون التقني (٧ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Nick Nimmin · **فيديوهين ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٧ قواعد · P1032 → P1038.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | Should You Quit YouTube Once and For All? | https://youtu.be/X_4aC2GmqhY |
+| ٢ | How To Collaborate With Other Video Creators | https://youtu.be/N-15UMXhMxg |
+
+---
+
+## أ) الانسحاب (P1032 – P1034)
+
+### P1032 — الطرفين غلط: «هسيب» و«عمري ما هسيب»
+
+**الحرفي:** "Or are you on the other side of the fence where you think, I'm never quitting YouTube, I don't care what happens?"
+**المثال من نفس الفيديو:** الفيديو بيبدأ بسؤال بين قرارين، والجواب في النص (0:28).
+**المصدر:** Nick Nimmin · Should You Quit YouTube · ~0:28 · https://youtu.be/X_4aC2GmqhY
+**الشرح:** القرار المتطرف في الاتجاهين بيوقف التقييم. اللي بيسأل «هل ده شغال؟» بيعرف يعدّل بدل ما يستقيل أو يكمل بالإكراه.
+**الحكم:** نصيحة صانع (ب). **دمج مع P990**.
+
+### P1033 — الإرهاق الحقيقي علامة
+
+**الحرفي:** "If you feel burned out in any way, shape, or form to where what you're doing, you're just not into it anymore, well then you should probably hang it up."
+**المثال من نفس الفيديو:** القناة بتحط الإرهاق كأول سبب مشروع للانسحاب (0:45).
+**المصدر:** Nick Nimmin · Should You Quit YouTube · ~0:45 · https://youtu.be/X_4aC2GmqhY
+**الشرح:** الإرهاق المستمر مش مرحلة بتعدي، هو إشارة. اللي بيكمله بيفقد السبب اللي بدأ بيه.
+**الحكم:** نصيحة صانع (ب). **دمج مع P746**.
+
+### P1034 — البريك بديل قبل الانسحاب
+
+**الحرفي:** "maybe not quit, maybe you should quit, but maybe you should just take a break."
+**المثال من نفس الفيديو:** القناة بتضيف «بريك» كخيار تالت بين القرارين (1:38).
+**المصدر:** Nick Nimmin · Should You Quit YouTube · ~1:38 · https://youtu.be/X_4aC2GmqhY
+**الشرح:** البريك بيرجّع الرغبة بلا ما يضيع الشغل. القرار النهائي بيتاخد بعد الراحة، مش قبلها.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1032**.
+
+---
+
+## ب) التعاون عمليًا (P1035 – P1038)
+
+### P1035 — مش لازم تتبادلوا الفوتاج
+
+**الحرفي:** "You don't have to exchange footage or anything like that."
+**المثال من نفس الفيديو:** القناة بتوري طريقة تعاون من غير تبادل ملفات (0:36).
+**المصدر:** Nick Nimmin · How To Collaborate With Other Video Creators · ~0:36 · https://youtu.be/N-15UMXhMxg
+**الشرح:** التعاون مش لازم يكون معقد. الفورمات البسيطة بتخلي التعاون يحصل أكتر.
+**الحكم:** نصيحة صانع (ب). **دمج مع P775**.
+
+### P1036 — الملفات في السحابة، مش إيميل
+
+**الحرفي:** "you are basically exchanging this information in the cloud so you don't have to e-mail stuff back and forth."
+**المثال من نفس الفيديو:** القناة بتستخدم مستند مشترك لتجميع الشغل (1:46).
+**المصدر:** Nick Nimmin · How To Collaborate With Other Video Creators · ~1:46 · https://youtu.be/N-15UMXhMxg
+**الشرح:** الملف المشترك بيقلل النسخ والنسخ الغلط. كل طرف بيشوف نفس النسخة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1035**.
+
+### P1037 — الشغل في مستند واحد
+
+**الحرفي:** "Another thing that you're gonna wanna do is you are going to want to make sure that you contain both of the videos in this same doc."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: الفيديوهين في نفس المستند (2:35).
+**المصدر:** Nick Nimmin · How To Collaborate With Other Video Creators · ~2:35 · https://youtu.be/N-15UMXhMxg
+**الشرح:** المكان الواحد بيقلل سؤال «فين النسخة الأخيرة». التنظيم هو اللي بيحمي التعاون.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1036**.
+
+### P1038 — سجّل الموعد ونفّذه
+
+**الحرفي:** "And then what you do from there is you just make sure that that date and time actually takes place on your end."
+**المثال من نفس الفيديو:** القناة بتحط الموعد كخطوة أخيرة بعد تجهيز الأجزاء (4:54).
+**المصدر:** Nick Nimmin · How To Collaborate With Other Video Creators · ~4:54 · https://youtu.be/N-15UMXhMxg
+**الشرح:** التعاون بيفشل في التنفيذ مش في الاتفاق. الموعد المسجل هو اللي بيحوّل الاتفاق لفيديو.
+**الحكم:** نصيحة صانع (ب). **دمج مع P728**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **فيديوهين Nick Nimmin ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **P1032–P1034 تكملة لباب الانسحاب (P990–P993)** — نفس الموضوع من زاوية القرار.
+3. **٦ «دمج مع»**.
+4. **التغطية بعد الدفعة:** Nick Nimmin ٢٢٤ → **٢٣١** من ٢٦٨ · الإجمالي **٥٥٧** من ٦٤١ = **٨٦٫٩٪** · فاضل ٨٤.
+
+
+---
+
+# الدفعة الكبيرة ٥٢ — @thinkmediatv: أول تسجيل · الثمبنيل كأهم جزء (٥ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Think Media · **فيديوهين ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٥ قواعد · P1039 → P1043.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | How to Record Your First YouTube Video! | https://youtu.be/56lEsgUUA84 |
+| ٢ | How To Make YouTube Thumbnails (Beginners Tutorial) | https://youtu.be/tvZeilht-Rk |
+
+---
+
+### P1039 — اسمع المكان قبل التسجيل
+
+**الحرفي:** "You might also want to listen to the room that you're in and just make sure that the sound environment is not too echoey or you're not super close to a window that has a lot of traffic near a road."
+**المثال من نفس الفيديو:** القناة بتحط السمع كخطوة قبل تجهيز المعدات (1:48).
+**المصدر:** Think Media · How to Record Your First YouTube Video · ~1:48 · https://youtu.be/56lEsgUUA84
+**الشرح:** الصدى بيتكشف بالأذن في ثانية، وبيتكلف إعادة تصوير لو اتكشف في المونتاج.
+**الحكم:** نصيحة صانع (ب). **دمج مع P685**.
+
+### P1040 — استخدم اللي عندك
+
+**الحرفي:** "step number three is to get your gear set up for recording, and the key thing here is you just want to use what you already have."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: تجهيز الموجود، مش شراء جديد (2:02).
+**المصدر:** Think Media · How to Record Your First YouTube Video · ~2:02 · https://youtu.be/56lEsgUUA84
+**الشرح:** التعلم بيبدأ بالمتاح. الانتظار للمعدات بيأجل أول فيديو بلا سبب.
+**الحكم:** نصيحة صانع (ب). **دمج مع P686**.
+
+### P1041 — ثبّت الإعدادات قبل التصوير
+
+**الحرفي:** "Once your phone settings are all dialed in, you do want to make sure you put your phone in a stable position."
+**المثال من نفس الفيديو:** القناة بتخلي الإعدادات والتثبيت خطوة واحدة قبل التسجيل (2:47).
+**المصدر:** Think Media · How to Record Your First YouTube Video · ~2:47 · https://youtu.be/56lEsgUUA84
+**الشرح:** الإعداد المتغير في نص التصوير بيعمل ملفات مختلفة. التثبيت بيوفر وقت المونتاج.
+**الحكم:** نصيحة صانع (ب). **دمج مع P687**.
+
+### P1042 — الثمبنيل أهم جزء في الفيديو
+
+**الحرفي:** "One of the most important parts about a YouTube video hands down is the thumbnail."
+**المثال من نفس الفيديو:** الفيديو كله مخصص للثمبنيل من الأول للآخر (0:00).
+**المصدر:** Think Media · How To Make YouTube Thumbnails · ~0:00 · https://youtu.be/tvZeilht-Rk
+**الشرح:** الثمبنيل هو نقطة القرار. اللي بعده بيتقاس على اللي دخل، مش على اللي عدّى.
+**الحكم:** نصيحة صانع (ب). **دمج مع P810**.
+
+### P1043 — اتعلّم الثمبنيل بالعمل مش بالمشاهدة
+
+**الحرفي:** "I'm making my own thumbnail from start to finish just here in my office."
+**المثال من نفس الفيديو:** القناة بتعمل ثمبنيل كامل قدام المشاهد بدل شرح نظري (0:14).
+**المصدر:** Think Media · How To Make YouTube Thumbnails · ~0:14 · https://youtu.be/tvZeilht-Rk
+**الشرح:** التنفيذ قدامك بيفرّق عن الشرح. مهارة الثمبنيل بتتبني بالتكرار على فيديوهات حقيقية.
+**الحكم:** نصيحة صانع (ب). **دمج مع P720**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **فيديوهين Think Media ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **قواعد بصرية اتشالت:** لون الخلفية، الإضاءة، فتحة العدسة، معدل الفريمات — بصرية/تقنية، مش بنسجلها من ترانسكريبت.
+3. **الدفعة صغيرة (٥)** لأن نص الفيديو الأول معدات، والتاني شرح تصميم خطوة بخطوة.
+4. **٥ «دمج مع»**.
+5. **التغطية بعد الدفعة:** Think Media ٢٤٨ → **٢٥٣** من ٣١٧ · الإجمالي **٥٦٢** من ٦٤١ = **٨٧٫٧٪** · فاضل ٧٩.
+
+
+---
+
+# الدفعة الكبيرة ٥٣ — قواعد التعليقات · التكيّف · الستيجما (٦ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **٣ قنوات** · **٣ فيديوهات ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٦ قواعد · P1044 → P1049.
+
+| # | الفيديو | القناة | اللينك |
+|---|---|---|---|
+| ١ | YouTube Channel Guidelines | Andrew Kan | https://youtu.be/K8RZVeUTOHc |
+| ٢ | Why Chat GPT Will Change YouTube Forever | Film Booth | https://youtu.be/GYnRCb3ppAg |
+| ٣ | From Homeless to YouTube's 2nd Biggest Channel | Jon Youshaei | https://youtu.be/bP0PgQQKHj8 |
+
+---
+
+### P1044 — حدد قواعد التعليقات
+
+**الحرفي:** "Once on the community section, you'll see three tabs, but we're going to focus on the Channel Guidelines tab."
+**المثال من نفس الفيديو:** القناة بتوري المكان والتسجيل خطوة بخطوة (0:54).
+**المصدر:** Andrew Kan · YouTube Channel Guidelines · ~0:54 · https://youtu.be/K8RZVeUTOHc
+**الشرح:** القواعد المكتوبة بتحمي المساحة قبل ما تحتاج تتدخل. الجمهور بيعرف الحد من الأول.
+**الحكم:** نصيحة صانع (ب). **قاعدة أمان — مرتبطة بالبند ١٣**.
+
+### P1045 — الميزة ممكن تكون في بيتا
+
+**الحرفي:** "It is important to note that this feature is in beta, so you may not have access to it or it may have changed since the time of this video."
+**المثال من نفس الفيديو:** القناة بتحط التنبيه ده قبل الشرح (1:00).
+**المصدر:** Andrew Kan · YouTube Channel Guidelines · ~1:00 · https://youtu.be/K8RZVeUTOHc
+**الشرح:** ميزات المنصة بتتغير. اللي بيبني إجراء على ميزة في بيتا لازم يتوقع إنها تتغير.
+**الحكم:** نصيحة صانع (ب). **دمج مع P982**.
+
+### P1046 — التكيّف مهارة، مش خطر
+
+**الحرفي:** "The world's constantly changing and if you want to stay relevant and successful, you need to be able to adapt and learn new things."
+**المثال من نفس الفيديو:** الفيديو عن أداة AI جديدة وتأثيرها على صناع المحتوى (0:46).
+**المصدر:** Film Booth · Why Chat GPT Will Change YouTube Forever · ~0:46 · https://youtu.be/GYnRCb3ppAg
+**الشرح:** الأداة بتتغير، والتعلّم بيفضل. اللي بيعتمد على مهارة واحدة بيمشي مع الأداة اللي اتعلمها.
+**الحكم:** نصيحة صانع (ب). **دمج مع P672**.
+
+### P1047 — الفيديوهات المعلوماتية أول اللي بيتأثر
+
+**الحرفي:** "for a lot of new YouTubers when they start out, they build their skills making heavily information-based videos."
+**المثال من نفس الفيديو:** القناة بتشرح إن الاعتماد على المعلومات المباشرة بيبقى أضعف نقطة (2:58).
+**المصدر:** Film Booth · Why Chat GPT Will Change YouTube Forever · ~2:58 · https://youtu.be/GYnRCb3ppAg
+**الشرح:** المعلومة بقت متاحة بسهولة. التجربة الشخصية والرأي هما اللي مش سهل يتولّدوا.
+**الحكم:** نصيحة صانع (ب) — **توقع، مش قاعدة**. **دمج مع P895**.
+
+### P1048 — فيديو واحد قوي بيغيّر المسار
+
+**الحرفي:** "And I remember our first ever YouTube video that did really well for us."
+**المثال من نفس الفيديو:** القناة بتحكي عن الفيديو الأول اللي نجح كبداية المسار (18:51).
+**المصدر:** Jon Youshaei · From Homeless to YouTube's 2nd Biggest Channel · ~18:51 · https://youtu.be/bP0PgQQKHj8
+**الشرح:** النمو مش خط مستقيم. فيديو واحد بيجيب الجمهور، والباقي بيبني عليه.
+**الحكم:** نصيحة صانع (ب). **دمج مع P923**.
+
+### P1049 — الستيجما على «اللي بيقلّد»
+
+**الحرفي:** "you don't want to be that creator that everyone like has a certain stigma about where, okay, this person is just known for doing this or they're only where they are because they copied."
+**المثال من نفس الفيديو:** القناة بتحكي عن نظرة الجمهور لصانع معروف بالتقليد (39:19).
+**المصدر:** Jon Youshaei · From Homeless to YouTube's 2nd Biggest Channel · ~39:19 · https://youtu.be/bP0PgQQKHj8
+**الشرح:** التقليد بيجيب نتيجة سريعة وسمعة طويلة. الأسلوب الخاص بيدوم أكتر من الفورمات المنسوخ.
+**الحكم:** نصيحة صانع (ب). **دمج مع P750**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **٣ فيديوهات ما اتحفروش قبل كده** (Andrew Kan · Film Booth · Jon Youshaei) · صفر vidIQ · صفر طبقة أ جديدة.
+2. **P1047 مسجل «توقع»** مش قاعدة — رأي القناة على اتجاه الأدوات.
+3. **الدفعة صغيرة (٦)** لأن التلاتة نصهم حوار/رأي.
+4. **٥ «دمج مع»**.
+5. **التغطية بعد الدفعة:** Andrew Kan ٢٤ → **٢٦** · Film Booth ٣٠ → **٣٢** · Jon Youshaei ١٠ → **١٢** · الإجمالي **٥٦٨** من ٦٤١ = **٨٨٫٦٪** · فاضل ٧٣.
