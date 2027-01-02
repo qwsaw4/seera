@@ -1581,3 +1581,95 @@
 ---
 
 **تقدّم الشغل:** قواعد **٤٤** (P1–P44) · متحققة من مستندات يوتيوب **٨** (P6 · P16 · P17 · P21 · P22 · P23 · P24 · P35) · من المصادر الجديدة: **١٠ قواعد**.
+
+
+---
+
+# إضافة على `ops/youtube/official-rules.md` — دفعة ١٥ (الـAI · الفورمات · السكربت — من المصادر الجديدة)
+
+**بتتضاف بعد دفعة ١٤.** كلها نصايح صانعين بالحرف.
+
+---
+
+## P45 — النسخة المولّدة بالـAI من نفس المحتوى مش بتشتغل — الجمهور عايز «إنت»
+
+**الحرفي:** «I made an animated version of the Fooplers. And you know, everything was the same pretty much like same setup, same characters, it was my writing, it was my voice, but it just didn't catch on like the original… you got 16,000 views on this video, the others, 14,000, 10,000 views. It just didn't catch on like the original — 1.4 million, 500,000… People were saying, "Listen, I like the animation. and it's cute and all, but we want the real you in the wigs."»
+— **Creator Dynamics (Matt Koval)** · **How creators can beat AI SLOP** (١٥ أكتوبر ٢٠٢٥) · https://youtu.be/-7M9ieU0IYI · ~٠:٤٠
+
+**وفي نفس الفيديو (~٢:٣٠):** «this AI stuff is really fun, but eventually… it's just going to be like a meme generator. The novelty is going to wear off… people are going to get kind of tired of it. They're going to want real authentic human beings on camera again… Use it to your advantage. Like make fun B-roll with this stuff, but carry on as your true human self.»
+
+**الشرح — وده يخصنا مباشرة:** نفس المحتوى بالظبط، بنفس الكتابة ونفس الصوت، لما اتحوّل لنسخة مولّدة **نزل من ١٫٤ مليون لـ١٦ ألف**. السبب اللي الجمهور قاله: عايزين «الإنسان الحقيقي». يعني الـAI ينفع في **B-roll والخلفيات**، ومش ينفع يبقى **هو** اللي بيقدّم.
+**والتوافق:** ده بيتوافق مع P16 (سياسة يوتيوب: القالب المولّد العام ممنوع من الفلوس) وP23 (جودة محتوى الأطفال).
+
+**الحكم:** **نصيحة صانع + حالة مسجلة.** · **الطبقة: ب** (وبتتساند على P16 المتحققة).
+
+---
+
+## P46 — تعدد الفورمات بيخلي المشاهدين ينفضّوا
+
+**الحرفي:** «What you don't want is to be all over the place with your formats because uploading multiple formats causes viewers to tune out and turns the channel into a content dump.»
+— **Creator Dynamics** · **You're overthinking the YouTube algorithm** (١ أكتوبر ٢٠٢٦) · https://youtu.be/D2IgpXph_AM · ~١:١٢
+
+**الحكم:** **نصيحة صانع.** · **الطبقة: ب.**
+
+---
+
+## P47 — فورمات وشخصية ثابتين = الخوارزمية بتبقى آخر همّك
+
+**الحرفي:** «if you have a really consistent format or consistent personality or both, you know, you can really kind of like forget the algorithm.»
+— **Creator Dynamics** · نفس الفيديو · ~٣:٢٣
+
+**الخلاف:** ده **يخالف** P41 (الثبات لوحده مش كفاية). الفرق: P41 بيتكلم عن **ثبات على الغلط**، وده عن **ثبات الفورمات**. الاتنين مسجلين.
+
+**الحكم:** **نصيحة صانع.** · **الطبقة: ب.**
+
+---
+
+## P48 — التخطي المتكرر بيشيل القناة من الهوم
+
+**الحرفي:** «I don't know how many skips it takes for the algorithm to take your channel off of my home screen, but it will eventually if I skip enough times.»
+— **Creator Dynamics** · نفس الفيديو · ~٣:٠٥
+
+**الشرح:** فيديو بياخد تخطي متكرر = القناة بتقل في التوصيات. (وده بيرجّعنا لنفس منطق R2: المقياس هو سلوك المشاهد.)
+**الحكم:** **نصيحة صانع.** · **الطبقة: ب.**
+
+---
+
+## P49 — الرجوع بعد انقطاع = حفرة محتاجة إنعاش
+
+**الحرفي:** «when you come back, and I haven't uploaded on this channel in, I think, two or three years… you sort of are in a hole, and you have to kind of dig yourself out, and really it's almost like doing CPR on a YouTube channel.»
+— **Creator Dynamics** · **Why I'm not built for consistency** (١ أكتوبر ٢٠٢٦) · https://youtu.be/32bDB8FBXSA · ~١:٤٣
+
+**الحكم:** **نصيحة صانع.** · **الطبقة: ب.**
+
+---
+
+## P50 — قناة جديدة: النظام ميعرفش حاجة، ومحتاجة فيديوهات كتير قبل ما «يثق»
+
+**الحرفي:** «it's tough starting over because YouTube, the system knows nothing about your channel and it takes… so many videos before the algorithm is like, hmm, all right, maybe we can start to trust this channel.»
+— **Creator Dynamics** · **When to start over on YouTube** (١ أكتوبر ٢٠٢٦) · https://youtu.be/5vdBa-HsO0w · ~٦:٢٩
+
+**الحكم:** **نصيحة صانع.** · **الطبقة: ب.**
+
+---
+
+## P51 — السكربت بيتكتب شهور، وأول سطر ممكن يبقى سؤال غريب بيتقفل في الآخر
+
+**الحرفي (MKBHD):** «I worked on the script for like 6 months… you get all the way down to the bottom of the scale. And it's just silicon that is doing billions of compute per second. It's just rocks doing math… I had nowhere to put it. So, I just opened the video with it. And hopefully by the end, if there's rewatch, like replay value, people hit that line again and they're like, "That is kind of crazy."»
+— **Jon Youshaei** · **MKBHD Breaks Down His Biggest Video Ever** (٩ مايو ٢٠٢٦) · https://youtu.be/s0yq_9meV_4 · ~١:٥٧
+
+**الشرح:** أول سطر مش لازم يشرح الفيديو — ممكن يكون **سؤال غريب** بيتقفل في آخر الفيديو، واللي بيرجع يشوفه تاني بيلاقيه معنى. (وده يدعم اللوب P25.)
+**الحكم:** **نصيحة صانع + حالة.** · **الطبقة: ب.**
+
+---
+
+## P52 — بث ساعة = مصدر لحد ٣٠ شورت
+
+**الحرفي:** «one of the best hacks to create YouTube shorts is to go live because from a live stream where you are filming for one hour you can easily remix up to 30 shorts if you do it well.»
+— **Andrew Kan** · **YouTube Livestream Hacks to get more watchtime** (٩ يونيو ٢٠٢٣) · https://youtu.be/a42rvGSe5wQ · ~٠:٠٠
+
+**الحكم:** **نصيحة صانع.** · **الطبقة: ب.**
+
+---
+
+**تقدّم الشغل:** قواعد **٥٢** (P1–P52) · متحققة من مستندات يوتيوب **٨** · من المصادر الأربعة الجديدة **١٨ قاعدة**.
