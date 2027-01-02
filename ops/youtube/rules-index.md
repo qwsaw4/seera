@@ -1,8 +1,8 @@
-# فهرس كل القواعد — P1 → P1049
+# فهرس كل القواعد — P1 → P1058
 
-**الإجمالي:** 1049 قاعدة · **الطبقة أ:** 16 · **ب:** 1033
+**الإجمالي:** 1058 قاعدة · **الطبقة أ:** 16 · **ب:** 1042
 
-**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٧٥ (P501–P1049). الطبقة أ بتتحسب بالسكربت من سطر «الحكم».
+**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٧٦ (P501–P1058). الطبقة أ بتتحسب بالسكربت من سطر «الحكم».
 
 | # | القاعدة | الطبقة | القناة | الدقيقة | اللينك |
 |---|---|---|---|---|---|
@@ -1055,3 +1055,12 @@
 | P1047 | الفيديوهات المعلوماتية أول اللي بيتأثر | ب | Film Booth | ~2:58 | https://youtu.be/GYnRCb3ppAg |
 | P1048 | فيديو واحد قوي بيغيّر المسار | ب | Jon Youshaei | ~18:51 | https://youtu.be/bP0PgQQKHj8 |
 | P1049 | الستيجما على «اللي بيقلّد» | ب | Jon Youshaei | ~39:19 | https://youtu.be/bP0PgQQKHj8 |
+| P1050 | في حاجة رابعة أغلب القنوات مش عارفة بيها | ب | Film Booth | ~0:44 | https://youtu.be/ePrFTUC3Ibo |
+| P1051 | العنوان بيحدد الفيديو كله | ب | Film Booth | ~2:01 | https://youtu.be/ePrFTUC3Ibo |
+| P1052 | ابنِ نسخة بسيطة الأول | ب | Film Booth | ~2:15 | https://youtu.be/7gTvqauiXSg |
+| P1053 | المكافأة بتخليك تكمل | ب | Film Booth | ~3:20 | https://youtu.be/7gTvqauiXSg |
+| P1054 | الفكرة لازم تبقى قابلة للكلام | ب | Colin and Samir | ~3:59 | https://youtu.be/evwBqYv_G4E |
+| P1055 | الفشل أصغر في الحقيقة من الدماغ | ب | Colin and Samir | ~6:16 | https://youtu.be/evwBqYv_G4E |
+| P1056 | «١٠ من ١٠» بتوجع دايمًا | ب | Colin and Samir | ~6:44 | https://youtu.be/evwBqYv_G4E |
+| P1057 | أفكار كل يوم، مش لما تحتاج | ب | Colin and Samir | ~4:09 | https://youtu.be/WiykZ3rYBuQ |
+| P1058 | «لأ» بتحمي وقت الطرفين | ب | Jon Youshaei | ~0:00 | https://youtu.be/aZVXqD4APgo |
