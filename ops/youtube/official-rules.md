@@ -5326,3 +5326,230 @@
 3. **«مشوفتهاش»:** صفر.
 4. **التكرار:** ٢٥ «تكملة» + ٢ «مكررة» (P469 مع P440، P474 مع P450).
 5. **الإجمالي:** ٤٧٤ قاعدة (P1–P474). باقي **٢٦** للهدف ٥٠٠.
+
+
+---
+
+# الدفعة الكبيرة ٩ — @thinkmediatv: إغلاق الهدف (٢٦ قاعدة)
+
+**المصدر:** Think Media — ٩ فيديوهات جديدة.
+**التاريخ:** ٢ يناير ٢٠٢٧.
+**الطبقة:** كلها **ب — نصيحة صانع**.
+**العدد:** ٢٦ قاعدة · P475 → P500 → **الهدف ٥٠٠ مكتمل**.
+
+**الفيديوهات:** _9lG8N9Tb-g (Why Videos Don't Get Views 22د) · KJBEGEH2xwA (Tactics That Feel Too Easy) · WIklOWuEWD8 (NEW Rules of Growth) · rKW7_-EDSQY (After 1,000 Subs 18د) · oeQuN3V_bZM (Best Advice 11د) · bulcOIY5o5o (7 Types of Videos 14د) · 8EPZ8ndasMg (Channel Name 10د) · sGKXSLmZBz8 (Create a Channel 11د) · 9FROue4-aN8 (Why Start).
+
+---
+
+## أ) ليه الفيديو مش بياخد مشاهدات (P475 – P482)
+
+### P475 — المحتوى الكويس مش التفسير الوحيد
+
+**الحرفي:** "we're going to break down why videos don't perform even if the content itself is good, why your title and thumbnail matter more than you might think."
+**المصدر:** Think Media · The Real Reason Your Videos Don't Get Views · ~0:50 · https://youtu.be/_9lG8N9Tb-g
+**الشرح:** الفيديو ممكن يكون كويس ويقع. التفسير بيتنقل من «الجودة» لـ«التغليف» — وده تشخيص مختلف بعلاج مختلف.
+**الحكم:** نصيحة صانع (ب). **تكملة P368**.
+
+### P476 — ابدأ من الوجع، مش من الموضوع
+
+**الحرفي:** "if I want to do a video about what are the best cameras for YouTube, people have pain points of like what camera they should buy and in different price brackets."
+**المصدر:** Think Media · The Real Reason Your Videos Don't Get Views · ~1:38 · https://youtu.be/_9lG8N9Tb-g
+**الشرح:** الوجع بيحدد التقسيم (سعر، استخدام، مستوى). الفيديو اللي بيدخل من الوجع بيجاوب سؤال حقيقي، مش بيعرض معلومة.
+**الحكم:** نصيحة صانع (ب). **تكملة P305**.
+
+### P477 — السوق مش مشبع، فيه مساحة للترتيب
+
+**الحرفي:** "People think YouTube is oversaturated, but there's always room for these videos, and I'm always impressed when there's still room to like have these videos ranked."
+**المصدر:** Think Media · The Real Reason Your Videos Don't Get Videos · ~3:55 · https://youtu.be/_9lG8N9Tb-g
+**الشرح:** الإشباع العام مش إشباع على كل استعلام. الفرصة بتظهر في السؤال المحدد اللي لسه الإجابة عليه ضعيفة.
+**الحكم:** نصيحة صانع (ب). **تكملة P88/P134**.
+
+### P478 — أول عنوان في دماغك هو اللي بيقتل الفيديو
+
+**الحرفي:** "what I notice a lot of beginners make is they'll pick the first title that comes in their mind, and they'll run with it."
+**المصدر:** Think Media · The Real Reason Your Videos Don't Get Views · ~4:54 · https://youtu.be/_9lG8N9Tb-g
+**الشرح:** نفس ملاحظة P109 من مصدر تاني: العنوان الأول عادة أضعف واحد. التنفيذ الفوري بيقفل باب التحسين.
+**الحكم:** نصيحة صانع (ب). **مكررة مع P109**.
+
+### P479 — مش ثمبنيل واحد، كذا ثمبنيل
+
+**الحرفي:** "We're not just generating one thumbnail, we're generating multiple."
+**المصدر:** Think Media · The Real Reason Your Videos Don't Get Views · ~5:52 · https://youtu.be/_9lG8N9Tb-g
+**الشرح:** التوليد المتعدد بيدي خيارات للاختبار، مش قرار واحد بالذوق. ده اللي بيغذي أداة A/B (P237).
+**الحكم:** نصيحة صانع (ب). **تكملة P238**.
+
+### P480 — لو المشاهد مش عارف هياخد إيه، مش هيدوس
+
+**الحرفي:** "Look, if viewers don't know what they're going to get, they won't click."
+**المصدر:** Think Media · YouTube Tactics That Feel Too Easy · ~؟ · https://youtu.be/KJBEGEH2xwA
+**الشرح:** الغموض بيمنع الكليك، مش بيحرّضه. الوضوح شرط، والإثارة بتيجي بعده.
+**الحكم:** نصيحة صانع (ب). **تكملة P101/P296**.
+
+### P481 — إجراء واحد بس في الفيديو
+
+**الحرفي:** "try to simplify it down to what is the one action you want viewers to be taking."
+**المصدر:** Think Media · YouTube Tactics That Feel Too Easy · ~؟ · https://youtu.be/KJBEGEH2xwA
+**الشرح:** أكتر من طلب = مفيش طلب. الـCTA الواحد بيتنفذ، والزحمة بتخلي المشاهد يعمل ولا حاجة.
+**الحكم:** نصيحة صانع (ب). **تكملة P68**.
+
+### P482 — الفكرة الضعيفة مش بتتشال بالتغليف
+
+**الحرفي:** "the eighth mistake is basically having weak ideas, ideas that people don't even want to click on."
+**المصدر:** Think Media · YouTube Tactics That Feel Too Easy · ~؟ · https://youtu.be/KJBEGEH2xwA
+**الشرح:** الفكرة الضعيفة بتفضل ضعيفة مهما اشتغلت على العنوان. التغليف بيبيع فكرة موجودة، مش بيخلق فكرة.
+**الحكم:** نصيحة صانع (ب). **تكملة P126**.
+
+---
+
+## ب) الأخطاء في طريقة الشغل (P483 – P489)
+
+### P483 — استهلاك معلومات بدل تنفيذ
+
+**الحرفي:** "Small YouTubers are staying small because they're 30 minutes a day or 2 hours a day or 3 hours a day is just going to overconumption of information and not doing."
+**المصدر:** Think Media · The NEW Rules of YouTube Growth · ~؟ · https://youtu.be/WIklOWuEWD8
+**الشرح:** المشاهدة بتحس بتقدم مش موجود. الوقت اللي بيروح في فيديوهات «إزاي تعمل» كان ممكن يروح في فيديو.
+**الحكم:** نصيحة صانع (ب). **تكملة P86**.
+
+### P484 — متحطش إحساسك في إيد الآلة
+
+**الحرفي:** "if you base your success on how the algorithm feels about you that day, I mean, you're giving up control of how you feel to a machine."
+**المصدر:** Think Media · The NEW Rules of YouTube Growth · ~؟ · https://youtu.be/WIklOWuEWD8
+**الشرح:** القياس على اللي انت بتتحكم فيه (الشغل، الجودة، الالتزام) بدل اللي مش بتتحكم فيه. ده بيحفظ الاستمرارية.
+**الحكم:** نصيحة صانع (ب). **تكملة P366**.
+
+### P485 — العلاقة بتخلي حتى الفيديو العادي مهم
+
+**الحرفي:** "there are millions of views on this video about a lobster who had passed away because he had built this relationship over time with his with with his viewers."
+**المصدر:** Think Media · The NEW Rules of YouTube Growth · ~؟ · https://youtu.be/WIklOWuEWD8
+**الشرح:** المتابعة الطويلة بتخلي التفاصيل الصغيرة محتوى. القناة اللي بتبني علاقة بتقدر تنشر حاجات ملهاش طلب مستقل.
+**الحكم:** نصيحة صانع (ب). **تكملة P221**.
+
+### P486 — اللي بيعوقك في الأول: مفيش وضوح
+
+**الحرفي:** "They don't necessarily have clarity of expectations of what their channel is even going to be about."
+**المصدر:** Think Media · Why Everything Changes After 1,000 Subscribers · ~1:05 · https://youtu.be/rKW7_-EDSQY
+**الشرح:** مشكلة أول مئات المشتركين مش الجودة، هي عدم الوضوح. الوضوح بيسهّل على النظام وعلى المشاهد.
+**الحكم:** نصيحة صانع (ب). **تكملة P89**.
+
+### P487 — المهارة الأولى: صناعة الفيديو
+
+**الحرفي:** "let's talk about tip number one, and that's simply building the skill of YouTube, building the skill of making videos."
+**المصدر:** Think Media · Why Everything Changes After 1,000 Subscribers · ~1:37 · https://youtu.be/rKW7_-EDSQY
+**الشرح:** المهارة الأساسية مش التسويق ولا الأدوات، هي إنك تعرف تعمل فيديو حلو. الباقي بيتبني فوقها.
+**الحكم:** نصيحة صانع (ب). **تكملة P327**.
+
+### P488 — بعد ١٠٠٠ مشترك بتتفتح المونيتايز
+
+**الحرفي:** "What's also important is once you reach 1,000 subscribers is you unlock monetization potential."
+**المصدر:** Think Media · Why Everything Changes After 1,000 Subscribers · ~5:23 · https://youtu.be/rKW7_-EDSQY
+**الشرح:** الرقم بيفتح باب، مش بيضمن دخل. الشروط الكاملة والعتبات في P275 (متحققة من التوثيق).
+**الحكم:** نصيحة صانع (ب). **تكملة P275**.
+
+### P489 — ارفع فيديو واحد في الأسبوع على الأقل
+
+**الحرفي:** "figure out a way to upload one video a week if you're trying to grow on YouTube, if that's what your main goal is."
+**المصدر:** Think Media · Starting on YouTube? Here's My Best Advice · ~2:03 · https://youtu.be/oeQuN3V_bZM
+**الشرح:** الحد الأدنى العملي للنمو هو فيديو أسبوعيًا. أقل من كده بيبقى صعب تكوين نمط يقيسه النظام.
+**الحكم:** نصيحة صانع (ب). **تكملة P33**.
+
+---
+
+## ج) الأدوات والمقاييس (P490 – P495)
+
+### P490 — الهاشتاجات للتنظيم، مش للترتيب
+
+**الحرفي:** "That would be the reason you would wanna use hashtags on YouTube is for consolidation or organization."
+**المصدر:** Think Media · Starting on YouTube? Here's My Best Advice · ~1:04 · https://youtu.be/oeQuN3V_bZM
+**الشرح:** وظيفة الهاشتاج تجميع المحتوى المتشابه، مش رفع الترتيب. التوثيق الرسمي (P248) بيقول ٣ هاشتاجات بتظهر فوق العنوان.
+**الحكم:** نصيحة صانع (ب). **تكملة P248/P53**.
+
+### P491 — وقت النشر مش مهم لو محدش يعرفك
+
+**الحرفي:** "when people ask the question like, "What's the best time to upload," they're usually asking the question, "How can I get the most views when I drop my video?" And if nobody knows who you are, then it doesn't matter."
+**المصدر:** Think Media · Starting on YouTube? Here's My Best Advice · ~2:26 · https://youtu.be/oeQuN3V_bZM
+**الشرح:** وقت النشر بيشتغل على جمهور موجود. القناة اللي مالهاش جمهور، التوقيت مش المتغير اللي بيحركها.
+**الحكم:** نصيحة صانع (ب). **قريبة من R18** (مفيش وقت نشر مفضّل رسمي).
+
+### P492 — رقمين بس: الكليك ومتوسط مدة المشاهدة
+
+**الحرفي:** "The only two metrics you need to worry about on YouTube is click-through rate, and average viewer duration."
+**المصدر:** Think Media · Starting on YouTube? Here's My Best Advice · ~5:01 · https://youtu.be/oeQuN3V_bZM
+**الشرح:** تبسيط متكرر عند القناة (زي P14 و P410). فايدته إنه بيمنع الغرق في الأرقام، وخطرُه إنه بيسيب إشارات تانية (رضا، رجوع).
+**الحكم:** نصيحة صانع (ب). **مكررة مع P14**.
+
+### P493 — السيو على يوتيوب حاجة مش موجودة على المنصات التانية
+
+**الحرفي:** "It clicked for me in terms of SEO, 'cause that's what you don't have right now on Spotify or Apple or anything else like that."
+**المصدر:** Think Media · Starting on YouTube? Here's My Best Advice · ~4:22 · https://youtu.be/oeQuN3V_bZM
+**الشرح:** البحث هو الميزة اللي بتخلي المحتوى بيتراكم. على منصات الصوت المحتوى بيتعرض، على يوتيوب بيتلاقى.
+**الحكم:** نصيحة صانع (ب). **تكملة P438**.
+
+### P494 — متفتكرش إن جمهورك عارف كل حاجة
+
+**الحرفي:** "And a tip here is to not assume that your audience knows everything."
+**المصدر:** Think Media · 7 Types of YouTube Videos For Small Channels · ~1:42 · https://youtu.be/bulcOIY5o5o
+**الشرح:** افتراض المعرفة بيقصّر الشرح ويقلل الفايدة. الشرح من نقطة أبسط بيوسّع الجمهور ويقلل الانسحاب.
+**الحكم:** نصيحة صانع (ب). **تكملة P106**.
+
+### P495 — يوتيوب بيدفع القنوات الصغيرة
+
+**الحرفي:** "reason number one is that YouTube is pushing out smaller YouTube channels."
+**المصدر:** Think Media · Why Starting a YouTube Channel Will Change Your Life · ~0:00 · https://youtu.be/9FROue4-aN8
+**الشرح:** القناة بتبدأ قايمة أسبابها بالادعاء ده. ملاحظة: ده رأي قناة، والملف الرسمي (R4) بيقول كل شورت بياخد فرصة — التطابق جزئي.
+**الحكم:** نصيحة صانع (ب). **قريبة من R4**.
+
+---
+
+## د) الفورمات والاسم (P496 – P500)
+
+### P496 — نفس نوع الفيديو كل مرة = نمو أبطأ
+
+**الحرفي:** "If you feel like you're posting the same type of video over and over again, that might actually be the reason why your channel is not growing as fast as you'd like."
+**المصدر:** Think Media · 7 Types of YouTube Videos For Small Channels · ~0:00 · https://youtu.be/bulcOIY5o5o
+**الشرح:** التكرار الحرفي بيخنق النمو. ملاحظة: دي بتتعارض ظاهريًا مع P259 (فورمات ثابت) — الفرق إن الثبات في الهوية، والتنويع في الأنواع جوه الهوية.
+**الحكم:** نصيحة صانع (ب). **تعارض مسجل مع P259**.
+
+### P497 — الهاو-تو دائم الخضرة
+
+**الحرفي:** "A lot of our videos are how-to tutorials because they are evergreen, which means that they are year round will get views."
+**المصدر:** Think Media · 7 Types of YouTube Videos For Small Channels · ~0:52 · https://youtu.be/bulcOIY5o5o
+**الشرح:** الفيديو التعليمي بيتجدد طلبه كل ما حد يتعلم الموضوع. ده أرخص نوع للبناء طويل المدى.
+**الحكم:** نصيحة صانع (ب). **تكملة P353**.
+
+### P498 — الريأكشن بيوصّلك لجمهور جديد
+
+**الحرفي:** "Another reason why this react format is so powerful is because you are getting in front of a completely new audience."
+**المصدر:** Think Media · 7 Types of YouTube Videos For Small Channels · ~3:04 · https://youtu.be/bulcOIY5o5o
+**الشرح:** الفورمات بتستعير اهتمام موجود وتضيف رأيك. التكلفة إن الجمهور الجديد مش بالضرورة جمهورك.
+**الحكم:** نصيحة صانع (ب).
+
+### P499 — اسم القناة يقول انت بتعمل إيه
+
+**الحرفي:** "if you can make your channel name actually speak to what it is you're making content about, this is going to actually help you a lot, attracting eyes and the right viewers to your audience."
+**المصدر:** Think Media · YouTube Name Ideas · ~2:30 · https://youtu.be/8EPZ8ndasMg
+**الشرح:** الاسم بيشتغل كإشارة تعريف قبل أي فيديو. الاسم الغامض بيسيب التعريف للثمبنيل لوحده.
+**الحكم:** نصيحة صانع (ب). **تكملة P181**.
+
+### P500 — الاسم والحاندل بيتغيروا، فمتجمّدش
+
+**الحرفي:** "So whether you're just creating your YouTube channel or you already have one, the good news is you can always change your YouTube name."
+**المصدر:** Think Media · YouTube Name Ideas · ~0:06 · https://youtu.be/8EPZ8ndasMg
+**الشرح:** قرار الاسم مش نهائي، فمش سبب لتأجيل الإطلاق. التصحيح متاح، والتوقف مش.
+**الحكم:** نصيحة صانع (ب). **تكملة P355**.
+
+---
+
+## إغلاق الهدف
+
+**٥٠٠ قاعدة من P1 إلى P500.**
+
+| البند | العدد |
+|---|---|
+| قواعد طبقة أ (متحققة من توثيق يوتيوب) | ١٦ |
+| قواعد طبقة ب (نصيحة صانع) | ٤٨٤ |
+| قواعد «مشوفتهاش» | ٠ |
+| قواعد مكررة (مسجلة، مش محسوبة كجديدة) | ٧ |
+| بنود معرفة مسجلة (N1–N3، مش قواعد) | ٣ |
+
+**المصادر المستخدمة:** Think Media (٢٤٢ فيديو اتحفر فيهم) · Colin and Samir (٧) · Nick Nimmin (١٠) · Film Booth (٩) · Andrew Kan (٧) · Creator Dynamics (٢) · Jon Youshaei (٢) · Matt Koval (٨٢ اتفحصوا، صفر قواعد) · توثيق يوتيوب (٧ صفحات).
+**الفجوة الباقية:** ٥٠٧٢ فيديو في الكوربس، اتحفر فيهم ~٣٠٠. الباقي بيدخل بنفس الطريقة في دفعات جاية.
