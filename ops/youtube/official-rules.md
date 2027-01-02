@@ -1864,3 +1864,48 @@
 ---
 
 **تقدّم الشغل:** قواعد **٦٧** (P1–P67) · متحققة من مستندات يوتيوب **٩** · رصيد vidIQ: **١٨ من ١٩٠** (خلص).
+
+
+---
+
+# إضافة على `ops/youtube/official-rules.md` — دفعة ١٩ (مشوفتهاش — المصادر الأربعة الجديدة)
+
+**مفيش ولا حرف من محتوى الفيديوهات دي في أي قاعدة.** كل واحد بسببه بالظبط. **٣٣ فيديو** من ٧٠٨.
+
+| # | القناة | الفيديو | اللينك | السبب |
+|---|---|---|---|---|
+| 1 | youshaei | The IShowSpeed Interview: Streamer of the Year | https://youtu.be/SmE4vAAOvcI | CRAWL_HTTP_403 |
+| 2 | andrewk | How I got verified WITHOUT 100K subscribers #shorts #verified | https://youtu.be/LcWyARee8lw | CRAWL_LIVECRAWL_TIMEOUT |
+| 3 | youshaei | How Casey Neistat Made Nike's Craziest Video | https://youtu.be/Lwbd3FsM3pM | الصفحة رجعت من غير ترانسكريبت |
+| 4 | youshaei | Why Dude Perfect Rejected Budweiser | https://youtu.be/oEyVDVDQfaY | CRAWL_HTTP_403 |
+| 5 | andrewk | Do NOT ignore these tiny YouTube adjustments! | https://youtu.be/CkqrGE1C2XI | الصفحة رجعت من غير ترانسكريبت |
+| 6 | andrewk | EASILY edit colors with Adobe Express! #Shorts #AdobeExpress | https://youtu.be/fZdtQod1LcY | الصفحة رجعت من غير ترانسكريبت |
+| 7 | andrewk | FIX this YouTube hook Mistake! #youtubegrowth | https://youtu.be/tj26oS5OPdE | الصفحة رجعت من غير ترانسكريبت |
+| 8 | andrewk | How YouTube KNOWS what’s in your video! #youtubegrowth | https://youtu.be/6Jx2C9RlpmQ | الصفحة رجعت من غير ترانسكريبت |
+| 9 | andrewk | How to Choose the RIGHT Content Format Your Audience WANTS! | https://youtu.be/r1KUNUYA4Ss | الصفحة رجعت من غير ترانسكريبت |
+| 10 | andrewk | How to Understand your YouTube Analytics Fast & Easy! | https://youtu.be/03yWNixHgSs | الصفحة رجعت من غير ترانسكريبت |
+| 11 | andrewk | How to make engaging YouTube Shorts! #youtubeshorts | https://youtu.be/mHkcier_RIM | الصفحة رجعت من غير ترانسكريبت |
+| 12 | andrewk | MAJOR sign of a potentially Viral YouTube Video! #youtubegrowth | https://youtu.be/vZK23ZvSh2I | الصفحة رجعت من غير ترانسكريبت |
+| 13 | andrewk | Sort by oldest on YouTube is BACK! #shorts #youtubeupdate | https://youtu.be/FStyWaMORgs | الصفحة رجعت من غير ترانسكريبت |
+| 14 | andrewk | The Uncomfortable Truth About Your YouTube Video Ideas... | https://youtu.be/sNpmOLAB4_I | الصفحة رجعت من غير ترانسكريبت |
+| 15 | andrewk | Would you rather have a million shorts or long form views? | https://youtu.be/MF8dBMUG6y0 | الصفحة رجعت من غير ترانسكريبت |
+| 16 | andrewk | YouTube Algorithm Explained! How it works for Viewers! | https://youtu.be/GmBO4rwrC8M | الصفحة رجعت من غير ترانسكريبت |
+| 17 | andrewk | YouTube shorts filming just got easier with this monitor! | https://youtu.be/Bnkl50xmOZw | الصفحة رجعت من غير ترانسكريبت |
+| 18 | youshaei | Asking Hollywood Tourists Who Sings This Song? (Sunroof) #shorts #trending | https://youtu.be/tClKwDjCe_w | الصفحة رجعت من غير ترانسكريبت |
+| 19 | youshaei | Asking Hollywood Tourists: Who Sings This Viral Song? (Say So) #shorts #tre | https://youtu.be/tmEzYg1s6bc | الصفحة رجعت من غير ترانسكريبت |
+| 20 | youshaei | Asking Strangers What’s On Their TikTok “For You” Page #shorts #tiktok | https://youtu.be/DLaKeWC5Qpw | الصفحة رجعت من غير ترانسكريبت |
+| 21 | youshaei | I Rented A Movie Theater For A YouTube Video | https://youtu.be/5p2znsIDTfs | الصفحة رجعت من غير ترانسكريبت |
+| 22 | youshaei | It Took Nas Daily 10 Years To Pull This Off #shorts #nasdaily | https://youtu.be/9oOpQHebp7o | الصفحة رجعت من غير ترانسكريبت |
+| 23 | youshaei | Justin Bieber vs Cameron Dallas: Asking Hollywood Tourists Who’s More Famou | https://youtu.be/ikXsAixfack | الصفحة رجعت من غير ترانسكريبت |
+| 24 | youshaei | Khaby Lame or Jim Carrey? Asking Hollywood Tourists Who’s More Famous #shor | https://youtu.be/PE8M-z1VtYU | الصفحة رجعت من غير ترانسكريبت |
+| 25 | youshaei | MrBeast reveals funniest moment from Beast Games | https://youtu.be/EMRVVzdPS3o | الصفحة رجعت من غير ترانسكريبت |
+| 26 | youshaei | PewDiePie vs Lionel Messi: Asking Hollywood Tourists Who's More Famous #sho | https://youtu.be/a9y1BiJRp00 | الصفحة رجعت من غير ترانسكريبت |
+| 27 | youshaei | Showing Paris Hilton her $210,114 NFT #shorts #nft | https://youtu.be/glI4nodgMzY | الصفحة رجعت من غير ترانسكريبت |
+| 28 | youshaei | Who Sings This Song? (Supalonely) #shorts #trending | https://youtu.be/-TcSpu6pe4Y | الصفحة رجعت من غير ترانسكريبت |
+| 29 | youshaei | Who Sings This Viral Song? (About Damn Time) #shorts #lizzo | https://youtu.be/V_np8i9KYGg | الصفحة رجعت من غير ترانسكريبت |
+| 30 | mattkoval | 8 Dates: TRAILER | https://youtu.be/ydBDIc33Vmw | الصفحة رجعت من غير ترانسكريبت |
+| 31 | mattkoval | Cell Phone Etiquette / MATT KOVAL | https://youtu.be/2fDm8nzcxFI | الصفحة رجعت من غير ترانسكريبت |
+| 32 | mattkoval | Seat Belt Safety Has Gone Too Far | https://youtu.be/c5WCIR9m7-I | الصفحة رجعت من غير ترانسكريبت |
+| 33 | mattkoval | the Fuplers REVEALED #shorts | https://youtu.be/S69ucM0xKjE | الصفحة رجعت من غير ترانسكريبت |
+
+**تقدّم الشغل:** قواعد **٦٧** · «مشوفتهاش» **٣٣** من المصادر الأربعة + **٩٢** من المصادر الستة.
