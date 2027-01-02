@@ -1161,3 +1161,52 @@
 ---
 
 **تقدّم الشغل:** قواعد **٢٢** (P1–P22)، منهم **٥ متحققة من مستندات يوتيوب** (P6 · P16 · P17 · P21 · P22) و١٧ نصيحة صانعين.
+
+
+---
+
+# إضافة على `ops/youtube/official-rules.md` — دفعة ٨ (معايير جودة محتوى الأطفال — قاعدتين متحققتين)
+
+**بتتضاف بعد دفعة ٧.** تكمّل P22: دي بنود «الجودة» نفسها اللي يوتيوب بيحكم بيها على قناة أطفال.
+**كل حرف منقول من:** https://support.google.com/youtube/answer/10774223 (Best practices for kids & family content) — «These principles were developed with child development specialists… and apply to both long-form content and YouTube Shorts.»
+
+---
+
+## P23 — محتوى الأطفال «عالي الجودة»: ٥ حاجات يوتيوب بيرفعها في التوصيات
+
+**قاعدة يوتيوب متحققة — الحرفي:** "High-quality content should be age-appropriate, enriching, engaging, and inspiring… it should promote:"
+1. **"Looking after yourself and others"** — "promotes positive behavior, respect, and healthy habits… demonstrating kindness, good friendship, and self-care routines."
+2. **"Learning and inspiring curiosity"** — "gets kids excited to explore, learn and think critically… Thinking critically means helping kids to ask questions when learning about a topic and not just believing everything they hear or read."
+3. **"Creativity, play, and a sense of imagination"** — "designed to make kids think and engage with things in new, creative ways… creating an imaginary world, inventing and telling their own stories."
+4. **"Life skills and experiences"** — "It often includes a complete narrative (like character development, plot, resolution) and clear takeaway or lesson."
+5. **"Shows them the world"** — "shows a wide range of experiences, people, and places in the world which helps kids find stories relatable to their own lives."
+
+**الشرح:** الخمسة دول مش شروط تقنية — دول اللي يوتيوب بيقول إنه بيرفع المحتوى اللي فيهم: "High-quality 'made for kids' content gets raised up in recommendations."
+
+**القياس عندنا (لكل فيلم أطفال):** هل فيه درس/قيمة واضحة (١)؟ هل بيسأل الطفل يفكر (٢)؟ هل فيه خيال وإبداع (٣)؟ هل الحكاية كاملة (بداية/وسط/نهاية) بدرس واضح (٤)؟ هل بيعرّف الطفل على عالم حقيقي (٥)؟
+
+**الحكم:** **متحققة**. · **الطبقة: أ — إلزامية.**
+
+---
+
+## P24 — محتوى الأطفال «منخفض الجودة»: ٦ أشكال، ومنها «مش مفهوم» و«حشو كلمات»
+
+**قاعدة يوتيوب متحققة — الحرفي:** "Avoid making low-quality content. Low-quality content is:"
+1. **"Heavily promotional"** — "mainly features products, brands and logos (such as toys or food), or encourages excessive buying like unboxing videos."
+2. **"Encouraging negative behaviors or attitudes"** — "dangerous activities, wastefulness, bullying, dishonesty, or a lack of respect for others… dangerous/unsafe pranks, unhealthy eating habits."
+3. **"Deceptively educational"** — "uses titles or thumbnails to trick kids into thinking it's educational, when it's really not."
+4. **"Hard to follow"** — "confusing or make no sense, often due to jumbled storylines, unclear audio, or lack of clear storyline (beginning, middle & end). **This type of video is often the result of mass production or autogeneration.**"
+5. **"Sensational or misleading"** — "untrue, exaggerated, or bizarre and may confuse a young audience. It might also include 'keyword stuffing'… using popular keywords of interest to children in a repetitive, altered, or exaggerated way."
+6. **"Strange use of children's characters"** — "takes characters kids know and love… and puts them in inappropriate or potentially risky situations."
+
+**والتأثير (الحرفي):** "High-quality 'made for kids' content gets raised up in recommendations. They also guide decisions both for inclusion in YouTube Kids and channel and video monetization. If a channel is found to have a strong focus on low-quality 'made for kids' content, it may be suspended from the YouTube Partner Program. If an individual video is found to violate these quality principles, it may get limited or no ads."
+
+**الشرح — ليه البند ٤ هو الأخطر علينا:** يوتيوب بيقول بالحرف إن الفيديو «الصعب المتابعة» (حكاية ملخبطة، صوت مش واضح، مفيش بداية/وسط/نهاية) **غالبًا نتيجة إنتاج بكميات أو توليد آلي**. يعني فيلم أطفال مولّد بالـAI من غير بناء واضح = بنود ٤ و٥ مع بعض. وده بالظبط اللي ممكن يوقف القناة من البرنامج.
+
+**القياس عندنا (٦ أسئلة نعم/لا):** فيه منتجات/ماركات؟ · فيه سلوك سلبي؟ · العنوان/الثمبنيل بيوعد بتعليم مش موجود؟ · الصوت واضح والحكاية ليها بداية/وسط/نهاية؟ · فيه مبالغة أو كلام مش منطقي أو حشو كلمات مفتاحية؟ · فيه شخصيات معروفة في موقف غريب؟
+
+**الحكم:** **متحققة**. · **الطبقة: أ — إلزامية (بتوقف القناة).**
+
+---
+
+**تقدّم الشغل:** قواعد **٢٤** (P1–P24)، منهم **٧ متحققة من مستندات يوتيوب** (P6 · P16 · P17 · P21 · P22 · P23 · P24) و١٧ نصيحة صانعين.
