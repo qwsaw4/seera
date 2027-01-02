@@ -1,6 +1,6 @@
 # فهرس الـ٥٠٠ قاعدة — قواعد يوتيوب (qwsaw4/seera)
 
-**التاريخ:** ٢ يناير ٢٠٢٧ · **الإجمالي:** ٦٢٤ قاعدة (P1–P624) · **الملفات:** ٣٦ دفعة (batch1–batch36).
+**التاريخ:** ٢ يناير ٢٠٢٧ · **الإجمالي:** ٦٨٢ قاعدة (P1–P682) · **الملفات:** ٣٩ دفعة (batch1–batch39).
 
 **الطبقة أ** = متحققة من توثيق يوتيوب · **ب** = نصيحة صانع · **ج** = معرفة مسجلة (مش قاعدة، مش بتدخل البوابة).
 
@@ -630,10 +630,70 @@
 | P622 | السكشن التاني: اللي بيجيب انتباه دلوقتي | ب | Nick Nimmin | 2:16 | https://youtu.be/o_de-peFLEM |
 | P623 | الفيديو اللي بعده منطقيًا | ب | Nick Nimmin | 2:23 | https://youtu.be/o_de-peFLEM |
 | P624 | الأفكار المستقبلية مش رفاهية | ب | Nick Nimmin | 2:38 | https://youtu.be/LCU3tjJHOaY |
+| P625 | ظبط العنوان والثمبنيل قبل ما تصوّر | ب | Think Media | 1:24 | https://youtu.be/MUksAeI1zmQ |
+| P626 | متاخدش أول عنوان جه في دماغك | ب | Think Media | 2:32 | https://youtu.be/MUksAeI1zmQ |
+| P627 | نقاط مش سكريبت كامل | ب | Think Media | 5:38 | https://youtu.be/MUksAeI1zmQ |
+| P628 | راجع الفيديو بعين المشاهد بعد التصوير | ب | Think Media | 6:28 | https://youtu.be/MUksAeI1zmQ |
+| P629 | وصل المعلومة باختصار | ب | Think Media | 6:57 | https://youtu.be/MUksAeI1zmQ |
+| P630 | سيب المونتاج لبكرة | ب | Think Media | 7:16 | https://youtu.be/MUksAeI1zmQ |
+| P631 | التعامل مع الكاميرا مهارة بتتحسّن بالتكرار | ب | Think Media | 3:28 | https://youtu.be/MUksAeI1zmQ |
+| P632 | الأفكار من التعليقات عايزة تعامل مع الجمهور | ب | Think Media | 8:49 | https://youtu.be/MUksAeI1zmQ |
+| P633 | جمّع التعليقات كملف أفكار | ب | Think Media | 9:01 | https://youtu.be/MUksAeI1zmQ |
+| P634 | من غير استراتيجية مفيش نمو | ب | Think Media | 2:00 | https://youtu.be/YHp_ayW3C5w |
+| P635 | «الواحد وعشرين ألف» مش بالصدفة | ب | Think Media | 2:16 | https://youtu.be/YHp_ayW3C5w |
+| P636 | النيتش لازم يكون واضح «إيه» | ب | Think Media | 5:50 | https://youtu.be/YHp_ayW3C5w |
+| P637 | علامة مميزة في كل فيديو | ب | Think Media | 3:39 | https://youtu.be/YHp_ayW3C5w |
+| P638 | التمييز لازم يبقى في مستوى أعلى من «الموضوع» | ب | Think Media | 4:04 | https://youtu.be/YHp_ayW3C5w |
+| P639 | مفيش «أعمال محتوى عشوائية» | ب | Think Media | 3:25 | https://youtu.be/aPhFkyrdJLM |
+| P640 | الهوك هو اللي بيوصّل المشاهد للمعلومة | ب | Think Media | 20:28 | https://youtu.be/aPhFkyrdJLM |
+| P641 | ابنِ مرة واحدة، استخدم كل مرة | ب | Think Media | 21:26 | https://youtu.be/aPhFkyrdJLM |
+| P642 | الشكل بيتكرر أكتر من فكرة الفيديو | ب | Think Media | 9:57 | https://youtu.be/aPhFkyrdJLM |
+| P643 | متحتاجش تبقى خبير، محتاج تبقى خطوتين قدام | ب | Think Media | 4:08 | https://youtu.be/MNDeTg4IFGQ |
+| P644 | الدخل بيغذي الهواية، مش العكس | ب | Think Media | 4:26 | https://youtu.be/MNDeTg4IFGQ |
+| P645 | الدخل الكامل له طريقين: جمهور كبير أو منتج غالي | ب | Nick Nimmin | 0:56 | https://youtu.be/ztxZ1Ggo_rg |
+| P646 | شروط الدخول لبرنامج الشراكة: ١٠٠٠ مشترك + ٤٠٠٠ ساعة | أ | Nick Nimmin | 2:28 | https://youtu.be/ztxZ1Ggo_rg |
+| P647 | احسب بالمقلوب من رقمك الشهري | ب | Nick Nimmin | 2:53 | https://youtu.be/ztxZ1Ggo_rg |
+| P648 | الإعلانات بداية، مش نهاية | ب | Nick Nimmin | 3:03 | https://youtu.be/ztxZ1Ggo_rg |
+| P649 | جرّب طرق الكسب بنفسك | ب | Nick Nimmin | 3:35 | https://youtu.be/ztxZ1Ggo_rg |
+| P650 | البداية الصغيرة رقم مش فشل | ب | Nick Nimmin | 0:41 | https://youtu.be/ztxZ1Ggo_rg |
+| P651 | البراندات مش عارفة إنك موجود | ب | Nick Nimmin | 1:53 | https://youtu.be/Aw1cvGBPhVI |
+| P652 | القيمة للبراند أوسع من متوسط المشاهدات | ب | Nick Nimmin | 3:44 | https://youtu.be/Aw1cvGBPhVI |
+| P653 | العرض العام بيتشبه بكل العروض التانية | ب | Nick Nimmin | 4:39 | https://youtu.be/Aw1cvGBPhVI |
+| P654 | فلوس البراند مش موزعة عشوائي | ب | Nick Nimmin | 4:49 | https://youtu.be/Aw1cvGBPhVI |
+| P655 | ابحث عن اللي يهم البراند دلوقتي | ب | Nick Nimmin | 5:11 | https://youtu.be/Aw1cvGBPhVI |
+| P656 | انشر كل يوم على المنصة التانية | ب | Nick Nimmin | 1:10 | https://youtu.be/zcsP2ZeRWEE |
+| P657 | لينك القناة وتعبئة البايو | ب | Nick Nimmin | 1:19 | https://youtu.be/zcsP2ZeRWEE |
+| P658 | محادثات، مش بث | ب | Nick Nimmin | 2:26 | https://youtu.be/zcsP2ZeRWEE |
+| P659 | نفّذ من النهارده مش من بكره | ب | Nick Nimmin | 0:12 | https://youtu.be/zcsP2ZeRWEE |
+| P660 | الأسلوب بيتغير مع المرحلة | ب | Nick Nimmin | 0:08 | https://youtu.be/oHbYPd_xbdQ |
+| P661 | خلّي صناعة المحتوى جزء من حياتك | ب | Nick Nimmin | 3:28 | https://youtu.be/oHbYPd_xbdQ |
+| P662 | التعليقات بتكبر أسرع من الفيديوهات | ب | Nick Nimmin | 3:00 | https://youtu.be/oHbYPd_xbdQ |
+| P663 | احجز وقت للرد | ب | Nick Nimmin | 3:20 | https://youtu.be/oHbYPd_xbdQ |
+| P664 | النمو بيجيب شغل مش موجود في البداية | ب | Nick Nimmin | 1:57 | https://youtu.be/oHbYPd_xbdQ |
+| P665 | عادة صغيرة كل يوم بتعمل فرق | ب | Nick Nimmin | 0:09 | https://youtu.be/k1bElDRTGbo |
+| P666 | ادرس بنية عناوين الفيديوهات الناجحة | ب | Nick Nimmin | 0:29 | https://youtu.be/k1bElDRTGbo |
+| P667 | صوّر واحفظ اللي بيشدك | ب | Nick Nimmin | 1:00 | https://youtu.be/k1bElDRTGbo |
+| P668 | دوس على حاجة من نوع محتواك | ب | Nick Nimmin | 1:48 | https://youtu.be/k1bElDRTGbo |
+| P669 | لاحظ البداية والوسط والنهاية | ب | Nick Nimmin | 2:03 | https://youtu.be/k1bElDRTGbo |
+| P670 | بص على اللي بيعلنوه في الوصف | ب | Nick Nimmin | 2:32 | https://youtu.be/k1bElDRTGbo |
+| P671 | شوف القنوات متعددة الفورمات بتعمل إيه | ب | Nick Nimmin | 3:22 | https://youtu.be/k1bElDRTGbo |
+| P672 | اتعلم مهارة واحدة كل يوم | ب | Nick Nimmin | 3:55 | https://youtu.be/k1bElDRTGbo |
+| P673 | التواصل هو المهارة الأولى | ب | Nick Nimmin | 0:28 | https://youtu.be/O7-_InAdltQ |
+| P674 | مش محتاج أفضل كاميرات، محتاج أساسيات | ب | Nick Nimmin | 1:21 | https://youtu.be/O7-_InAdltQ |
+| P675 | الصوت الواضح مش رفاهية | ب | Nick Nimmin | 2:37 | https://youtu.be/O7-_InAdltQ |
+| P676 | الصوت الكويس بيبني حضورك قصاد الكاميرا | ب | Nick Nimmin | 2:56 | https://youtu.be/O7-_InAdltQ |
+| P677 | استعد للتغيرات قبل ما تحصل | ب | Nick Nimmin | 0:57 | https://youtu.be/9yEduDmuRZA |
+| P678 | متربطش قيمتك بنفسك على الإنترنت | ب | Nick Nimmin | 1:05 | https://youtu.be/9yEduDmuRZA |
+| P679 | الأرقام مش هويتك | ب | Nick Nimmin | 5:49 | https://youtu.be/9yEduDmuRZA |
+| P680 | حط حدود بينك وبين الجمهور | ب | Nick Nimmin | 7:02 | https://youtu.be/9yEduDmuRZA |
+| P681 | متقطعش حياتك الحقيقية للرد | ب | Nick Nimmin | 7:21 | https://youtu.be/9yEduDmuRZA |
+| P682 | التقييم الذاتي مش نقد | ب | Nick Nimmin | 6:17 | https://youtu.be/9yEduDmuRZA |
 
 ---
 
 ## ملاحظات على الفهرس
+
+0. **الدفعات ٣٧–٣٩ (P625–P682)** — Think Media وNick Nimmin، ٥٨ قاعدة، طبقة ب (ما عدا الموسوم).
 
 0. **الدفعتين ٣٥ و٣٦ (P579–P624)** — Nick Nimmin، ٤٦ قاعدة، طبقة ب.
 

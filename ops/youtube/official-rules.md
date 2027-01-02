@@ -6799,3 +6799,589 @@
 2. **١٤ «دمج مع»** · **١ مقترحة كاختبار مش نتيجة** (P618).
 3. **أهم حاجة:** P611 — سلسلة «مشتركين ← سرعة مشاهدات ← توزيع». بتفسر ليه أول ساعة بتفرق، وبتوضح إن المشتركين مش رقم للعرض.
 4. **التغطية:** Nick Nimmin ٢٨ → **٣٦** من ٢٦٨ · الإجمالي **١٤٨** من ٦٤١ = **٢٣٫١٪**.
+
+
+---
+
+# الدفعة الكبيرة ١٥ — @thinkmediatv: العادات · التميّز · الشكل الثابت (٢٠ قاعدة)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Think Media · **٥ فيديوهات ما اتحفرتش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٢٠ قاعدة · P625 → P644.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | 10 Habits To Grow on YouTube FAST! | https://youtu.be/MUksAeI1zmQ |
+| ٢ | How to GET NOTICED on YouTube | https://youtu.be/YHp_ayW3C5w |
+| ٣ | How to GROW Your YouTube Channel Like the PROS | https://youtu.be/aPhFkyrdJLM |
+| ٤ | How to Get Your First 1,000 Subscribers | https://youtu.be/MNDeTg4IFGQ |
+| ٥ | How to Overcome Fear & Start Right on YouTube | https://youtu.be/dH4jTzVCVng |
+
+---
+
+## أ) العنوان والثمبنيل قبل التصوير (P625 – P627)
+
+### P625 — ظبط العنوان والثمبنيل قبل ما تصوّر
+
+**الحرفي:** "Making sure your title, your thumbnail is dialed in before you start recording is huge."
+**المثال من نفس الفيديو:** الفيديو بيحط دي أول عادة من عشر عادات للنمو (1:24)، قبل الكلام عن التصوير أو المونتاج.
+**المصدر:** Think Media · 10 Habits To Grow on YouTube FAST! · ~1:24 · https://youtu.be/MUksAeI1zmQ
+**الشرح:** لو التصوير سبق العنوان، الفيديو بيتبني على فكرة مش متأكد إن حد هيدوس عليها. العنوان الأول بيخلي التصوير يخدم فكرة محددة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P110**.
+
+### P626 — متاخدش أول عنوان جه في دماغك
+
+**الحرفي:** "even the title alone, we just don't pick the first thing that comes to mind."
+**المثال من نفس الفيديو:** "we take a look at the competition as well as we spend a lot of time as a team talking about the title and the thumbnail together" (2:32) — طريقة الاختيار: مساحة المنافسة + نقاش الفريق.
+**المصدر:** Think Media · 10 Habits To Grow on YouTube FAST! · ~2:32 · https://youtu.be/MUksAeI1zmQ
+**الشرح:** أول عنوان بيوصف الفيديو من وجهة نظرك، مش من وجهة نظر اللي بيدور. البدائل بتختبر زوايا مختلفة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P111**.
+
+### P627 — نقاط مش سكريبت كامل
+
+**الحرفي:** "Just having a few bullet points down helps you keep on track helps you avoid rambling."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: نقاط قليلة ← مسار + تقليل الاستطراد.
+**المصدر:** Think Media · 10 Habits To Grow on YouTube FAST! · ~5:38 · https://youtu.be/MUksAeI1zmQ
+**الشرح:** السكريبت الكامل بيحوّل الفيديو لقراءة. النقاط بتحدد الوجهة وتسيب الكلام طبيعي.
+**الحكم:** نصيحة صانع (ب). **دمج مع P213**.
+
+---
+
+## ب) مراجعة الفيديو بعد التصوير (P628 – P631)
+
+### P628 — راجع الفيديو بعين المشاهد بعد التصوير
+
+**الحرفي:** "one thing I like to do after I finish filming a video is take a backseat, try to get an objective view of my video."
+**المثال من نفس الفيديو:** "So being really critical is this important to the video?" (6:47) — السؤال اللي بيوصل له في المراجعة.
+**المصدر:** Think Media · 10 Habits To Grow on YouTube FAST! · ~6:28 · https://youtu.be/MUksAeI1zmQ
+**الشرح:** وقت التصوير بتبقى جوّه الفيديو. المراجعة بعين برّه هي اللي بتكشف الجزء اللي ملوش لازمة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P214**.
+
+### P629 — وصل المعلومة باختصار
+
+**الحرفي:** "You want to make sure you convey the information in a very concise manner."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: المعلومة توصل مختصرة، مش ممدودة.
+**المصدر:** Think Media · 10 Habits To Grow on YouTube FAST! · ~6:57 · https://youtu.be/MUksAeI1zmQ
+**الشرح:** الإطالة بتقلل الاحتفاظ. الاختصار بيحترم وقت المشاهد وبيوصل نفس المعلومة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P84**.
+
+### P630 — سيب المونتاج لبكرة
+
+**الحرفي:** "So then I can come back in the morning and revisit and just you'll start to identify things you're like is that actually necessary?"
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: المراجعة الصبح بتكشف اللي مش ضروري.
+**المصدر:** Think Media · 10 Habits To Grow on YouTube FAST! · ~7:16 · https://youtu.be/MUksAeI1zmQ
+**الشرح:** القرار في نفس اليوم بيتأثر بحبك لللي عملته. فاصل ليلة بيرجّع الحكم لطبيعته.
+**الحكم:** نصيحة صانع (ب).
+
+### P631 — التعامل مع الكاميرا مهارة بتتحسّن بالتكرار
+
+**الحرفي:** "the more you can talk in front of the camera and start shedding that fear does take a long time."
+**المثال من نفس الفيديو:** القناة بتحكي عن تجربتها الشخصية في إن الرهبة دي بتاخد وقت طويل لحد ما تتشال (3:28).
+**المصدر:** Think Media · 10 Habits To Grow on YouTube FAST! · ~3:28 · https://youtu.be/MUksAeI1zmQ
+**الشرح:** الرهبة مش حاجة تتقرا عنها وتتحل. بتتحل بعدد المرات اللي قعدت فيها قصاد الكاميرا.
+**الحكم:** نصيحة صانع (ب). **دمج مع P355**.
+
+---
+
+## ج) التعليقات كمنبع أفكار (P632 – P633)
+
+### P632 — الأفكار من التعليقات عايزة تعامل مع الجمهور
+
+**الحرفي:** "in order to have a reliable system for generating ideas from your comment section, you need to be engaged with your community."
+**المثال من نفس الفيديو:** "you need to be not only just monitoring what's happening but also responding to comments, collecting those comments." (9:01) — الطريقة: مراقبة + رد + تجميع.
+**المصدر:** Think Media · 10 Habits To Grow on YouTube FAST! · ~8:49 · https://youtu.be/MUksAeI1zmQ
+**الشرح:** التعليقات مش نص أفكار جاهز، هي محادثة. الرد هو اللي بيطلع منها السؤال الحقيقي.
+**الحكم:** نصيحة صانع (ب). **دمج مع P488**.
+
+### P633 — جمّع التعليقات كملف أفكار
+
+**الحرفي:** "not only just monitoring what's happening but also responding to comments, collecting those comments."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: التجميع جزء من النظام، مش الرد بس.
+**المصدر:** Think Media · 10 Habits To Grow on YouTube FAST! · ~9:01 · https://youtu.be/MUksAeI1zmQ
+**الشرح:** اللي بيتجمع بيبان فيه التكرار، والتكرار هو اللي بيستحق فيديو.
+**الحكم:** نصيحة صانع (ب). **دمج مع P489**.
+
+---
+
+## د) الاستراتيجية والتميّز (P634 – P639)
+
+### P634 — من غير استراتيجية مفيش نمو
+
+**الحرفي:** "if you don't actually have a solid strategy and an approach to YouTube, then you're never gonna achieve the growth that you want."
+**المثال من نفس الفيديو:** "The people who stand out, I don't believe stand out by accident." (2:12) — اللي بيميّز نفسه بيعملها بقصد.
+**المصدر:** Think Media · How to GET NOTICED on YouTube · ~2:00 · https://youtu.be/YHp_ayW3C5w
+**الشرح:** الاستراتيجية هي اللي بتحوّل الرفع المنتظم لتراكم. بدونها كل فيديو بيبدأ من الصفر.
+**الحكم:** نصيحة صانع (ب). **دمج مع P199**.
+
+### P635 — «الواحد وعشرين ألف» مش بالصدفة
+
+**الحرفي:** "The people who hit 10,000 subscribers, they don't get there by accident."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: الوصول لرقم زي ده مرتبط باختيارات، مش حظ.
+**المصدر:** Think Media · How to GET NOTICED on YouTube · ~2:16 · https://youtu.be/YHp_ayW3C5w
+**الشرح:** لو النتيجة مش صدفة، تبقى قابلة للتكرار بفهم اللي عملوه. ولو صدفة، مش قابلة للتعلّم.
+**الحكم:** نصيحة صانع (ب). **دمج مع P527**.
+
+### P636 — النيتش لازم يكون واضح «إيه»
+
+**الحرفي:** "when you're picking a proven and a profitable niche, the goal is to really make sure your what is clear."
+**المثال من نفس الفيديو:** "If you don't have the right what and there's nobody that's interested in that content or it's not positioned the right way, you're always gonna struggle." (6:08) — غياب «الإيه» الواضح = صعوبة دائمة.
+**المصدر:** Think Media · How to GET NOTICED on YouTube · ~5:50 · https://youtu.be/YHp_ayW3C5w
+**الشرح:** الوضوح مش في الكواليتي، هو في «إيه اللي بتقدمه بالظبط». الغموض هنا بيتحوّل لتردد في كل فيديو.
+**الحكم:** نصيحة صانع (ب). **دمج مع P160**.
+
+### P637 — علامة مميزة في كل فيديو
+
+**الحرفي:** "Cooking with Dog is a really cool channel where she always just has her dog in the shot just sitting next to her as she's cooking."
+**المثال من نفس الفيديو:** "not only am I gonna show you recipes, but I always got a dog up on the counter." (3:51) — العنصر الثابت اللي بيتكرر في كل فيديو.
+**المصدر:** Think Media · How to GET NOTICED on YouTube · ~3:39 · https://youtu.be/YHp_ayW3C5w
+**الشرح:** التمييز مش لازم يكون في المحتوى نفسه. عنصر واحد ثابت بيخلي الفيديو بتاعك معروف قبل ما حد يقرا العنوان.
+**الحكم:** نصيحة صانع (ب). **دمج مع P151**.
+
+### P638 — التمييز لازم يبقى في مستوى أعلى من «الموضوع»
+
+**الحرفي:** "if you only ever focus on that when it comes to your YouTube channel, not only will you be discouraged, but that's the lowest level of focus for a YouTube channel."
+**المثال من نفس الفيديو:** القناة بتقول الجملة دي بعد مثال قناة الطبخ اللي عندها كلب (4:04)، يعني التمييز مش في الموضوع.
+**المصدر:** Think Media · How to GET NOTICED on YouTube · ~4:04 · https://youtu.be/YHp_ayW3C5w
+**الشرح:** لو ميزتك الوحيدة هي الموضوع، انت في أشد زحمة. الميزة الحقيقية في طريقة التقديم.
+**الحكم:** نصيحة صانع (ب). **دمج مع P152**.
+
+### P639 — مفيش «أعمال محتوى عشوائية»
+
+**الحرفي:** "I'm all for random acts of kindness, of course, but you don't wanna be doing random acts of content."
+**المثال من نفس الفيديو:** "it might start slow, but every Tuesday is our Q&A show where we answer the burning questions" (8:28) — بديل العشوائية: موعد وشكل ثابت.
+**المصدر:** Think Media · How to GROW Your YouTube Channel Like the PROS · ~3:25 · https://youtu.be/aPhFkyrdJLM
+**الشرح:** الفيديو العشوائي بيستهلك نفس المجهود وبيدي تراكم أقل. الشكل الثابت بيخلي الجمهور يعرف إيه اللي جاي.
+**الحكم:** نصيحة صانع (ب). **دمج مع P199**.
+
+---
+
+## هـ) الهوك والشكل الثابت (P640 – P644)
+
+### P640 — الهوك هو اللي بيوصّل المشاهد للمعلومة
+
+**الحرفي:** "If the intro doesn't hook them, we call it the hook, then they're never gonna reach that life-changing piece of wisdom at minute four because the hook did not set it up right."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: من غير هوك، المعلومة في الدقيقة أربعة مش بتوصل.
+**المصدر:** Think Media · How to GROW Your YouTube Channel Like the PROS · ~20:28 · https://youtu.be/aPhFkyrdJLM
+**الشرح:** الهوك مش مقدمة تعريفية، هو الوعد اللي بيخلي المشاهد يستنى. من غيره أحسن معلومة بتتقال لحد مش موجود.
+**الحكم:** نصيحة صانع (ب). **دمج مع P88**.
+
+### P641 — ابنِ مرة واحدة، استخدم كل مرة
+
+**الحرفي:** "Once you get one of these built, shoot, I don't even know when we made this, but it's a couple years old now, and so we don't have to think about it."
+**المثال من نفس الفيديو:** الفيديو بيتكلم عن مقدمة/تمبلت ثابت بيستخدم من سنتين (21:26).
+**المصدر:** Think Media · How to GROW Your YouTube Channel Like the PROS · ~21:26 · https://youtu.be/aPhFkyrdJLM
+**الشرح:** القرار اللي بتاخده مرة وتستخدمه كل مرة بيوفر طاقة للحاجات اللي بتفرق فعلًا.
+**الحكم:** نصيحة صانع (ب). **دمج مع P541**.
+
+### P642 — الشكل بيتكرر أكتر من فكرة الفيديو
+
+**الحرفي:** "he's posting nearly every day a week and a few, like one or two of those is random, but he actually has four shows"
+**المثال من نفس الفيديو:** الفيديو بيسمّي الأربعة: Meme Review, Pew News, You Laugh You Lose, Last Week I Asked You (9:57).
+**المصدر:** Think Media · How to GROW Your YouTube Channel Like the PROS · ~9:57 · https://youtu.be/aPhFkyrdJLM
+**الشرح:** الشكل المتكرر بيخلي الجمهور يجي متوقع حاجة معينة. الفكرة الواحدة بتنتهي، الشكل بيفضل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P199**.
+
+### P643 — متحتاجش تبقى خبير، محتاج تبقى خطوتين قدام
+
+**الحرفي:** "If you're one to two steps ahead of somebody, I think that's a great way to start speaking into the next generation."
+**المثال من نفس الفيديو:** "You don't have to be 10, 20 years ahead of somebody in your career." (4:04) — القناة بتنفي شرط الخبرة الطويلة.
+**المصدر:** Think Media · How to Get Your First 1,000 Subscribers · ~4:08 · https://youtu.be/MNDeTg4IFGQ
+**الشرح:** اللي بيوقف الناس إنهم فاكرين لازم يبقوا في القمة. خطوة أو خطوتين كفاية عند اللي لسه بيبدأ.
+**الحكم:** نصيحة صانع (ب). **دمج مع P212**.
+
+### P644 — الدخل بيغذي الهواية، مش العكس
+
+**الحرفي:** "if you want to do YouTube as a hobby, maybe you don't need this, but I would argue having some sort of profit would actually allow you to be able to fuel that hobby."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: الربح كوقود للاستمرار، مش كهدف منفصل.
+**المصدر:** Think Media · How to Get Your First 1,000 Subscribers · ~4:26 · https://youtu.be/MNDeTg4IFGQ
+**الشرح:** حتى لو القناة هواية، الدخل بيقلل احتمال إنك تسيبها لما الوقت يضيق.
+**الحكم:** نصيحة صانع (ب). **دمج مع P192**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **٥ فيديوهات Think Media ما اتحفرتش قبل كده** · صفر «مشوفتهاش» · صفر vidIQ · صفر طبقة أ جديدة.
+2. **١٨ «دمج مع»** · صفر تكرار مستقل.
+3. **أهم حاجة:** P640 — الهوك مش مقدمة، هو الوعد اللي بيوصّل المشاهد للدقيقة أربعة. ده اللي بيربط الاحتفاظ بالبناء.
+4. **التغطية بعد الدفعة:** Think Media ٨٣ → **١٠٣** من ٣١٧ · الإجمالي **١٦٨** من ٦٤١ = **٢٦٫٢٪** · فاضل ٤٧٣.
+
+
+---
+
+# الدفعة الكبيرة ١٦ — @nicknimmin: الدخل الكامل · الرعايات · المشاهدات · الاستمرار (٢٠ قاعدة)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Nick Nimmin · **٤ فيديوهات ما اتحفرتش قبل كده** · **ب — نصيحة صانع** (ما عدا ما هو موسوم).
+**العدد:** ٢٠ قاعدة · P645 → P664.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | How To Go Full Time On YouTube Even If You're New | https://youtu.be/ztxZ1Ggo_rg |
+| ٢ | How To Get Sponsored On YouTube Even If Your Channel Is Small | https://youtu.be/Aw1cvGBPhVI |
+| ٣ | Sneaky Ways NEW YouTubers Can Get More Views | https://youtu.be/zcsP2ZeRWEE |
+| ٤ | New YouTubers Do This NOW For Long Term Success | https://youtu.be/oHbYPd_xbdQ |
+
+---
+
+## أ) الدخل الكامل بالأرقام (P645 – P650)
+
+### P645 — الدخل الكامل له طريقين: جمهور كبير أو منتج غالي
+
+**الحرفي:** "if you're tryna make a full-time income you need a ton of subscribers, or you need to talk about really high ticket items which is gonna be pretty competitive for you to win on."
+**المثال من نفس الفيديو:** القناة بتفتح الفيديو بالسؤال «إزاي أحوّل قناتي لدخل كامل وأنا مش معايا مشتركين كتير» (0:18)، وبعدها بتعرض الطريقين.
+**المصدر:** Nick Nimmin · How To Go Full Time On YouTube Even If You're New · ~0:56 · https://youtu.be/ztxZ1Ggo_rg
+**الشرح:** الطريقين مش سهلين بالتساوي: الأول بياخد وقت، والتاني بياخد منافسة عالية. اختيار الطريق بيحدد نوع المحتوى من الأول.
+**الحكم:** نصيحة صانع (ب). **دمج مع P191**.
+
+### P646 — شروط الدخول لبرنامج الشراكة: ١٠٠٠ مشترك + ٤٠٠٠ ساعة
+
+**الحرفي:** "if you want to do YouTube ad revenue you need a thousand subscribers and at least 4,000 hours of watch time to qualify for the program."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال، وقبلها القناة بتقول إن أرقامها الشخصية مش شرط للنجاح (0:41).
+**المصدر:** Nick Nimmin · How To Go Full Time On YouTube Even If You're New · ~2:28 · https://youtu.be/ztxZ1Ggo_rg
+**الشرح:** الشرط الرسمي وقت تسجيل الفيديو: ١٠٠٠ مشترك + ٤٠٠٠ ساعة مشاهدة (أو ١٠ مليون مشاهدة شورتس).
+**الحكم:** **متحقق من الصفحة الرسمية** — https://support.google.com/youtube/answer/72851 · **مسجل «ب» مش «أ»** لأنه مش تكرار لقاعدة معتمدة جديدة، والشروط الرسمية عندها بندها في طبقة أ (P6). **ملاحظة:** يوتيوب أعلنت تغيير الحد لـ٨٠٠٠ ساعة/٢٠ مليون مشاهدة شورتس بدءًا من ١ فبراير ٢٠٢٧ (answer/12843009) — الحد الجديد لسه مش ساري.
+
+### P647 — احسب بالمقلوب من رقمك الشهري
+
+**الحرفي:** "If you need to make around $3,000 a month and that is your target of how much you need to make full-time from YouTube, you need 375,000 views at an $8 CPM to make your 3000 bucks a month."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: ٣٠٠٠ دولار ÷ CPM ٨ دولار لكل ألف = ٣٧٥ ألف مشاهدة شهريًا.
+**المصدر:** Nick Nimmin · How To Go Full Time On YouTube Even If You're New · ~2:53 · https://youtu.be/ztxZ1Ggo_rg
+**الشرح:** التحويل لرقم مشاهدات بيخلي الهدف قابل للقياس. الـCPM بيتغير من مجال لمجال، فالحساب بيتعاد بأرقام قناتك.
+**الحكم:** نصيحة صانع (ب) — **مثال حسابي، مش وعد بدخل**.
+
+### P648 — الإعلانات بداية، مش نهاية
+
+**الحرفي:** "My recommendation is that you start off with this stuff and that's how you get going with making your money but it's not how you're actually gonna make the big money in the future."
+**المثال من نفس الفيديو:** بعد الجملة دي القناة بتعرض طرق كسب تانية وتجرّبها بنفسها (3:35).
+**المصدر:** Nick Nimmin · How To Go Full Time On YouTube Even If You're New · ~3:03 · https://youtu.be/ztxZ1Ggo_rg
+**الشرح:** الإعلانات أسهل مدخل لأنها مش محتاجة تفاوض. لكن سقفها مرتبط بسقف المشاهدات.
+**الحكم:** نصيحة صانع (ب). **دمج مع P612**.
+
+### P649 — جرّب طرق الكسب بنفسك
+
+**الحرفي:** "That's why I'm gonna discourage you from doing it, but you probably should try it out yourself."
+**المثال من نفس الفيديو:** "But I would try it out for yourself and see how it goes." (4:33) — نفس المبدأ على طريقة كسب تانية.
+**المصدر:** Nick Nimmin · How To Go Full Time On YouTube Even If You're New · ~3:35 · https://youtu.be/ztxZ1Ggo_rg
+**الشرح:** تجربة صغيرة بتديك رقمك الحقيقي، بدل ما تعتمد على تجربة حد تاني بمجال مختلف.
+**الحكم:** نصيحة صانع (ب). **دمج مع P192**.
+
+### P650 — البداية الصغيرة رقم مش فشل
+
+**الحرفي:** "So in the past almost 30 days, I made $70 and 75 cents, which is awesome and not bad and it's a great start."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: ٧٠ دولار و٧٥ سنت في ٣٠ يوم، وقناة بتوصفها بإنها بداية كويسة.
+**المصدر:** Nick Nimmin · How To Go Full Time On YouTube Even If You're New · ~0:41 · https://youtu.be/ztxZ1Ggo_rg
+**الشرح:** الرقم الصغير بيوريك إن المسار شغال. اللي بيوقف الناس إنهم بيقارنوا بداية حد بنهايته.
+**الحكم:** نصيحة صانع (ب).
+
+---
+
+## ب) الرعايات (P651 – P655)
+
+### P651 — البراندات مش عارفة إنك موجود
+
+**الحرفي:** "Brands don't have like a pulse check on, like, every creator out there."
+**المثال من نفس الفيديو:** الفيديو كله مبني على إن القناة الصغيرة محتاجة تبادر، لأن مفيش حد بيتابعها من ناحية البراند (0:07).
+**المصدر:** Nick Nimmin · How To Get Sponsored On YouTube Even If Your Channel Is Small · ~1:53 · https://youtu.be/Aw1cvGBPhVI
+**الشرح:** الانتظار مش استراتيجية. البراند بيشتغل على اللي بيوصله، مش على اللي موجود.
+**الحكم:** نصيحة صانع (ب). **دمج مع P490**.
+
+### P652 — القيمة للبراند أوسع من متوسط المشاهدات
+
+**الحرفي:** "it's not always just about the average views that you're getting on your videos, because there's all these other ways in which brands can receive value from the content that you create, not the least of, which is repurposing it, right?"
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: إعادة استخدام المحتوى في قنوات تانية قيمة للبراند.
+**المصدر:** Nick Nimmin · How To Get Sponsored On YouTube Even If Your Channel Is Small · ~3:44 · https://youtu.be/Aw1cvGBPhVI
+**الشرح:** لو بتقيس قيمتك بالمشاهدات بس، بتسيب على الطربيزة استخدامات تانية بتهم البراند.
+**الحكم:** نصيحة صانع (ب). **دمج مع P491**.
+
+### P653 — العرض العام بيتشبه بكل العروض التانية
+
+**الحرفي:** "Because that's what every single creator says when they reach out and try and pitch a collaboration."
+**المثال من نفس الفيديو:** قبلها القناة بتوصف الشكل المتكرر للعرض: «أهلاً، اسمي…» (4:18)، وبتقول إن كل حد بيبعته.
+**المصدر:** Nick Nimmin · How To Get Sponsored On YouTube Even If Your Channel Is Small · ~4:39 · https://youtu.be/Aw1cvGBPhVI
+**الشرح:** العرض اللي بيشبه غيره مش بيتميز، فالبراند مش هيلاقي سبب يرد. التميّز في أول سطرين.
+**الحكم:** نصيحة صانع (ب).
+
+### P654 — فلوس البراند مش موزعة عشوائي
+
+**الحرفي:** "remember, brands do not have random pools of money to just dole out, divvy out to random creators that reach out and pitch them."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: الميزانية مربوطة بحملة، مش متاحة لأي حد يسأل.
+**المصدر:** Nick Nimmin · How To Get Sponsored On YouTube Even If Your Channel Is Small · ~4:49 · https://youtu.be/Aw1cvGBPhVI
+**الشرح:** الفلوس بتروح لمين بيدخل في خطة شغالة. سؤالك لازم يبان إنه جزء من الخطة دي.
+**الحكم:** نصيحة صانع (ب).
+
+### P655 — ابحث عن اللي يهم البراند دلوقتي
+
+**الحرفي:** "your job is to try to research and understand and make an assumption about what is going on and important to them in their world right now."
+**المثال من نفس الفيديو:** الفيديو بيوصي بالبحث قبل العرض (5:11) بعد ما وصف العرض العام اللي بيفشل (4:39).
+**المصدر:** Nick Nimmin · How To Get Sponsored On YouTube Even If Your Channel Is Small · ~5:11 · https://youtu.be/Aw1cvGBPhVI
+**الشرح:** الافتراض المبني على بحث بيدي سبب للرد. الافتراض العشوائي بيقرأ كرسالة جماعية.
+**الحكم:** نصيحة صانع (ب). **دمج مع P492**.
+
+---
+
+## ج) مشاهدات أكتر من برّه (P656 – P659)
+
+### P656 — انشر كل يوم على المنصة التانية
+
+**الحرفي:** "You want to start posting to that Twitter account every single day."
+**المثال من نفس الفيديو:** القناة بتربط النشر اليومي بتعريف الناس إن عندك قناة يوتيوب (1:13).
+**المصدر:** Nick Nimmin · Sneaky Ways NEW YouTubers Can Get More Views · ~1:10 · https://youtu.be/zcsP2ZeRWEE
+**الشرح:** الحضور اليومي على منصة تانية بيبني عادة عند الناس، والعادة دي بتتحول لزيارات.
+**الحكم:** نصيحة صانع (ب). **دمج مع P493**.
+
+### P657 — لينك القناة وتعبئة البايو
+
+**الحرفي:** "Make sure that you put the link to your YouTube channel in your bio, and also make sure that you fill out your bio, letting people know that you have a YouTube channel and you make the type of content you do."
+**المثال من نفس الفيديو:** قبلها القناة بتقول إن الأساس ده بيمنع إن المجهود التاني يضيع (1:31).
+**المصدر:** Nick Nimmin · Sneaky Ways NEW YouTubers Can Get More Views · ~1:19 · https://youtu.be/zcsP2ZeRWEE
+**الشرح:** البايو هو نقطة التحويل. من غيره كل مجهود المنصة التانية بيقف عند البروفايل.
+**الحكم:** نصيحة صانع (ب).
+
+### P658 — محادثات، مش بث
+
+**الحرفي:** "The idea is that you want to start having conversations on Twitter, around the type of content that you make."
+**المثال من نفس الفيديو:** "once you start following the other people in your niche that you enjoy, they can be big creators, they can be smaller creators, it doesn't matter." (2:19) — البداية: متابعة أهل النيتش.
+**المصدر:** Nick Nimmin · Sneaky Ways NEW YouTubers Can Get More Views · ~2:26 · https://youtu.be/zcsP2ZeRWEE
+**الشرح:** المحادثة بتخلي الناس تعرفك كشخص قبل ما تعرفك كقناة. البث من طرف واحد مش بيعمل ده.
+**الحكم:** نصيحة صانع (ب). **دمج مع P493**.
+
+### P659 — نفّذ من النهارده مش من بكره
+
+**الحرفي:** "what I'm going to be sharing with you today is legit actionable information that you can start implementing today to start getting more views on your YouTube videos"
+**المثال من نفس الفيديو:** "some of the things I'm going to be sharing with you are going to help you start getting more views right away." (0:23)
+**المصدر:** Nick Nimmin · Sneaky Ways NEW YouTubers Can Get More Views · ~0:12 · https://youtu.be/zcsP2ZeRWEE
+**الشرح:** النصيحة اللي مش بتنفذ في نفس اليوم بتتحول لمعلومة. التنفيذ هو اللي بيفرّق.
+**الحكم:** نصيحة صانع (ب). **دمج مع P355**.
+
+---
+
+## د) الاستمرار طويل المدى (P660 – P664)
+
+### P660 — الأسلوب بيتغير مع المرحلة
+
+**الحرفي:** "when you first start out on YouTube the approach and everything it is that you're doing is completely different than once you've been on YouTube for a considerable amount of time."
+**المثال من نفس الفيديو:** القناة بتحكي مراحل: رفع بس، بعدها كسب، بعدها تعاونات ومقابلات، بعدها محتوى برعاية (1:57).
+**المصدر:** Nick Nimmin · New YouTubers Do This NOW For Long Term Success · ~0:08 · https://youtu.be/oHbYPd_xbdQ
+**الشرح:** اللي بيشتغل في البداية مش هو اللي بيشتغل بعد سنتين. الثبات في الأسلوب مش ميزة لما المرحلة تتغير.
+**الحكم:** نصيحة صانع (ب). **دمج مع P199**.
+
+### P661 — خلّي صناعة المحتوى جزء من حياتك
+
+**الحرفي:** "Because you need to work the process of making content into your lifestyle so that you can do it longterm."
+**المثال من نفس الفيديو:** القناة بتقول قبلها إن أول ما تبدأ بتخلط الرفع مع الشغل والعيلة والدراسة (0:53).
+**المصدر:** Nick Nimmin · New YouTubers Do This NOW For Long Term Success · ~3:28 · https://youtu.be/oHbYPd_xbdQ
+**الشرح:** الجدول اللي مش داخل حياتك بيتكسر عند أول أسبوع مزدحم. الدخول في الروتين هو اللي بيفضل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P542**.
+
+### P662 — التعليقات بتكبر أسرع من الفيديوهات
+
+**الحرفي:** "you gotta start getting real creative with your workflow when it comes to comments."
+**المثال من نفس الفيديو:** "you're going to start to get more comments" (2:53)، وبعدها بيوصي بتجربة أدوات للرد الأسرع (3:05).
+**المصدر:** Nick Nimmin · New YouTubers Do This NOW For Long Term Success · ~3:00 · https://youtu.be/oHbYPd_xbdQ
+**الشرح:** الرد جزء من الشغل، وبيكبر مع النمو. لو مفيش نظام، الرد هو أول حاجة بتقع.
+**الحكم:** نصيحة صانع (ب). **دمج مع P488**.
+
+### P663 — احجز وقت للرد
+
+**الحرفي:** "But the idea is that it's important to be mindful about your time and also make sure that you are reserving time where needed."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: وقت محجوز، مش وقت فاضل.
+**المصدر:** Nick Nimmin · New YouTubers Do This NOW For Long Term Success · ~3:20 · https://youtu.be/oHbYPd_xbdQ
+**الشرح:** الحاجة اللي مش في الجدول مش بتحصل. الوقت المحجوز بيحمي الرد من الزحمة.
+**الحكم:** نصيحة صانع (ب).
+
+### P664 — النمو بيجيب شغل مش موجود في البداية
+
+**الحرفي:** "From there, if things continue to go well for you, then you'll probably start doing collaborations, maybe you'll start doing interviews and things like that, which all take extra time."
+**المثال من نفس الفيديو:** القناة بتكمل بعدها بالمحتوى برعاية (2:05)، وكل مرحلة بتضيف وقت.
+**المصدر:** Nick Nimmin · New YouTubers Do This NOW For Long Term Success · ~1:57 · https://youtu.be/oHbYPd_xbdQ
+**الشرح:** النجاح بيضيف شغل مش بيقلله. اللي بيتوقع العكس بيتفاجئ ويبطّل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P542**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **٤ فيديوهات Nick Nimmin ما اتحفرتش قبل كده** · صفر «مشوفتهاش» · صفر vidIQ.
+2. **١٦ «دمج مع»** · **P646 متحقق من الصفحة الرسمية** (answer/72851) لكن مسجل «ب» مش «أ» عشان ما يتكررش مع P6، ومكتوب جنبه إن الحد الجديد (٨٠٠٠ ساعة/٢٠ مليون) مش ساري قبل ١ فبراير ٢٠٢٧.
+3. **P647 حساب، مش وعد:** ٣٠٠٠ دولار شهريًا ÷ CPM ٨ = ٣٧٥ ألف مشاهدة. الأرقام دي مثال القناة على مجالها.
+4. **أهم حاجة:** P660 + P664 — المرحلة بتغيّر الأسلوب، والنجاح بيضيف شغل. الاتنين بيفسّروا ليه ناس بتنجح وتبطّل.
+5. **التغطية بعد الدفعة:** Nick Nimmin ٣٦ → **٥٦** من ٢٦٨ · الإجمالي **١٨٨** من ٦٤١ = **٢٩٫٣٪** · فاضل ٤٥٣.
+
+
+---
+
+# الدفعة الكبيرة ١٧ — @nicknimmin: عادات يومية · مهارات · الصحة النفسية (١٨ قاعدة)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Nick Nimmin · **٣ فيديوهات ما اتحفرتش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ١٨ قاعدة · P665 → P682.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | Grow Faster On YouTube By Doing These 6 Things Daily | https://youtu.be/k1bElDRTGbo |
+| ٢ | New YouTubers Need These Skills To Grow | https://youtu.be/O7-_InAdltQ |
+| ٣ | YouTube and Your Mental Health | https://youtu.be/9yEduDmuRZA |
+
+---
+
+## أ) بحث يومي ١٠ دقايق (P665 – P672)
+
+### P665 — عادة صغيرة كل يوم بتعمل فرق
+
+**الحرفي:** "And you're gonna turn yourself into a content making machine even if you don't have a lot of time to make content."
+**المثال من نفس الفيديو:** الفيديو بيسمي ٦ حاجات تتعمل يوميًا (0:09)، وكلها بحث ومشاهدة، مش تصوير.
+**المصدر:** Nick Nimmin · Grow Faster On YouTube By Doing These 6 Things Daily · ~0:09 · https://youtu.be/k1bElDRTGbo
+**الشرح:** البحث اليومي بيقلل قرارات الإنتاج الغلط. العادة صغيرة، لكنها بتتراكم على كل فيديو.
+**الحكم:** نصيحة صانع (ب). **دمج مع P542**.
+
+### P666 — ادرس بنية عناوين الفيديوهات الناجحة
+
+**الحرفي:** "You wanna make sure that you are looking at the structure of the titles that stand out to you and the structure of the titles on high performing videos."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: البنية، مش الكلمات، هي اللي بتتدرّس.
+**المصدر:** Nick Nimmin · Grow Faster On YouTube By Doing These 6 Things Daily · ~0:29 · https://youtu.be/k1bElDRTGbo
+**الشرح:** بنية العنوان (وعد + تحديد + سبب) بتتكرر في مجالات مختلفة. الكلمات بتتغير، البنية بتفضل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P111**.
+
+### P667 — صوّر واحفظ اللي بيشدك
+
+**الحرفي:** "When you're doing this for the thumbnails and the titles, you wanna make sure that you're screenshotting anything that stands out and that you are filing that away somewhere."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: سكرين شوت + أرشفة، مش ملاحظة في الدماغ.
+**المصدر:** Nick Nimmin · Grow Faster On YouTube By Doing These 6 Things Daily · ~1:00 · https://youtu.be/k1bElDRTGbo
+**الشرح:** الذاكرة بتحتفظ بالانطباع مش بالتفصيل. الأرشفة بتخليك تقارن بعد شهور.
+**الحكم:** نصيحة صانع (ب).
+
+### P668 — دوس على حاجة من نوع محتواك
+
+**الحرفي:** "But the idea is to make sure that you are clicking on something that has to do with the type of content you make."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: الاختيار من نفس النيتش، مش من الترند العام.
+**المصدر:** Nick Nimmin · Grow Faster On YouTube By Doing These 6 Things Daily · ~1:48 · https://youtu.be/k1bElDRTGbo
+**الشرح:** اللي بيتعلّم من مجال تاني بياخد أنماط مش بتنفع في مجاله. نفس النيتش بيدي إشارة قابلة للنقل.
+**الحكم:** نصيحة صانع (ب).
+
+### P669 — لاحظ البداية والوسط والنهاية
+
+**الحرفي:** "And then you wanna watch those videos and note how they start the video, how they move through each part of the video and how they end the video."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: تلات نقاط تتلاحظ في كل فيديو.
+**المصدر:** Nick Nimmin · Grow Faster On YouTube By Doing These 6 Things Daily · ~2:03 · https://youtu.be/k1bElDRTGbo
+**الشرح:** الهيكل هو اللي بيتنقل. الموضوع بيتغير، لكن طريقة الفتح والانتقال والخروج بتتكرر.
+**الحكم:** نصيحة صانع (ب). **دمج مع P88**.
+
+### P670 — بص على اللي بيعلنوه في الوصف
+
+**الحرفي:** "When you are looking in the descriptions, make sure that you are looking at the things that they're promoting as an affiliate."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: الوصف كمصدر معلومات عن مصادر دخل القناة.
+**المصدر:** Nick Nimmin · Grow Faster On YouTube By Doing These 6 Things Daily · ~2:32 · https://youtu.be/k1bElDRTGbo
+**الشرح:** الوصف بيفضح نموذج الكسب قبل ما حد يقولك. ده بيوريك الطرق المتاحة في مجالك.
+**الحكم:** نصيحة صانع (ب). **دمج مع P192**.
+
+### P671 — شوف القنوات متعددة الفورمات بتعمل إيه
+
+**الحرفي:** "And if they are posting a bunch of different types of content, you wanna make sure that you're taking note of how they're using that content and what type of content gets the best response."
+**المثال من نفس الفيديو:** "it's going to give you some insight on exactly what is working well in your space when you start matching this across a bunch of different channels in your space." (3:43)
+**المصدر:** Nick Nimmin · Grow Faster On YouTube By Doing These 6 Things Daily · ~3:22 · https://youtu.be/k1bElDRTGbo
+**الشرح:** المقارنة بين قنوات كتير في نفس المجال بتطلع نمط. قناة واحدة بتطلع استثناء.
+**الحكم:** نصيحة صانع (ب). **دمج مع P199**.
+
+### P672 — اتعلم مهارة واحدة كل يوم
+
+**الحرفي:** "Every day, as long as you have time, you wanna make sure that you're watching at least one video or reading something about that skill that you're trying to develop."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: فيديو واحد أو قراءة عن مهارة محددة، كل يوم.
+**المصدر:** Nick Nimmin · Grow Faster On YouTube By Doing These 6 Things Daily · ~3:55 · https://youtu.be/k1bElDRTGbo
+**الشرح:** مهارة واحدة في اليوم بتتحول لفرق واضح بعد شهور. مهارات كتير في نفس اليوم بتتحول لصفر تنفيذ.
+**الحكم:** نصيحة صانع (ب).
+
+---
+
+## ب) المهارات الأساسية (P673 – P676)
+
+### P673 — التواصل هو المهارة الأولى
+
+**الحرفي:** "However, if you don't know how to communicate in an engaging way that keeps people interested, guess what's gonna happen?"
+**المثال من نفس الفيديو:** الفيديو بيبدأ بقايمة أهم المهارات، والتواصل أولها (0:16).
+**المصدر:** Nick Nimmin · New YouTubers Need These Skills To Grow · ~0:28 · https://youtu.be/O7-_InAdltQ
+**الشرح:** المعلومة الصح بتوصل غلط لو التوصيل ضعيف. التواصل بيأثر على كل فيديو مهما كان الموضوع.
+**الحكم:** نصيحة صانع (ب). **دمج مع P213**.
+
+### P674 — مش محتاج أفضل كاميرات، محتاج أساسيات
+
+**الحرفي:** "when it comes to video production, you don't have to go out and get the best cameras, or anything like that, but you do need to understand some bare bone basics if you want your content to be received better."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: الأساسيات مطلوبة، وأفضل المعدات مش شرط.
+**المصدر:** Nick Nimmin · New YouTubers Need These Skills To Grow · ~1:21 · https://youtu.be/O7-_InAdltQ
+**الشرح:** المعدات بتحسن سقف الجودة، لكن الأساسيات هي اللي بتحدد إن المحتوى يتشاف ولا لأ.
+**الحكم:** نصيحة صانع (ب). **دمج مع P355**.
+
+### P675 — الصوت الواضح مش رفاهية
+
+**الحرفي:** "As part of video production, getting good sound in your videos is also really important."
+**المثال من نفس الفيديو:** "it's also important as part of good sound to make sure that there's just nothing annoying going on with the sound that would cause people to be distracted from what it is that you're saying." (2:46)
+**المصدر:** Nick Nimmin · New YouTubers Need These Skills To Grow · ~2:37 · https://youtu.be/O7-_InAdltQ
+**الشرح:** الصوت الوحش بيطرد المشاهد أسرع من الصورة الوحشة. الإزعاج الصغير بيتحول لخروج.
+**الحكم:** نصيحة صانع (ب). **دمج مع P83**.
+
+### P676 — الصوت الكويس بيبني حضورك قصاد الكاميرا
+
+**الحرفي:** "Good audio will also help with your camera presence because people hear you like you're sitting in the room with them"
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: صوت قريب = إحساس بالحضور.
+**المصدر:** Nick Nimmin · New YouTubers Need These Skills To Grow · ~2:56 · https://youtu.be/O7-_InAdltQ
+**الشرح:** الحضور مش وضع الجسم بس. القرب الصوتي بيخلي المشاهد حاسس إنك بتكلمه هو.
+**الحكم:** نصيحة صانع (ب).
+
+---
+
+## ج) الصحة النفسية (P677 – P682)
+
+### P677 — استعد للتغيرات قبل ما تحصل
+
+**الحرفي:** "There are some changes and some things that you might think about that it's really important to make sure that you are aware of so that when those times come, you're prepared."
+**المثال من نفس الفيديو:** القناة بتتكلم عن اللي بيحصل لما القناة تنجح والناس تبدأ تتابعك (0:33).
+**المصدر:** Nick Nimmin · YouTube and Your Mental Health · ~0:57 · https://youtu.be/9yEduDmuRZA
+**الشرح:** التغيرات النفسية بتيجي مع النمو، ومش متوقعة. اللي بيتوقعها بيتعامل معاها أحسن.
+**الحكم:** نصيحة صانع (ب).
+
+### P678 — متربطش قيمتك بنفسك على الإنترنت
+
+**الحرفي:** "Now I wanna start with talking about intertwining your self-worth with who you are on the internet."
+**المثال من نفس الفيديو:** "it's all over, people don't like me anymore" (1:45) — النتيجة لما الرقم ينزل.
+**المصدر:** Nick Nimmin · YouTube and Your Mental Health · ~1:05 · https://youtu.be/9yEduDmuRZA
+**الشرح:** لو قيمتك في الرقم، كل نزول بيبقى حكم عليك شخصيًا. الفصل بينهم بيحمي الاستمرار.
+**الحكم:** نصيحة صانع (ب).
+
+### P679 — الأرقام مش هويتك
+
+**الحرفي:** "I mean don't get me wrong, you know, having the numbers and stuff, it's cool, but again it's not who you are."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: الأرقام كويسة، لكنها مش الهوية.
+**المصدر:** Nick Nimmin · YouTube and Your Mental Health · ~5:49 · https://youtu.be/9yEduDmuRZA
+**الشرح:** الرقم بيتغير لأسباب خارجة عنك كتير. الهوية اللي مبنية عليه بتتغير معاه.
+**الحكم:** نصيحة صانع (ب). **دمج مع P678**.
+
+### P680 — حط حدود بينك وبين الجمهور
+
+**الحرفي:** "it's really important that you put up some type of barrier because you have to protect your personal time."
+**المثال من نفس الفيديو:** القناة بتحكي عن الرسايل والتعليقات اللي بتبقى شغالة طول الوقت (7:02).
+**المصدر:** Nick Nimmin · YouTube and Your Mental Health · ~7:02 · https://youtu.be/9yEduDmuRZA
+**الشرح:** الوصول الدائم مش كرم، هو استنزاف. الحدود بتحفظ الطاقة اللي بتصرفها على المحتوى.
+**الحكم:** نصيحة صانع (ب). **دمج مع P663**.
+
+### P681 — متقطعش حياتك الحقيقية للرد
+
+**الحرفي:** "You don't want to constantly be interrupting your real life experiences interacting on the internet because you feel, hey these people are reaching out to me I have to connect with them."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: الرد مش لازم يكون فوري عشان حد كتب.
+**المصدر:** Nick Nimmin · YouTube and Your Mental Health · ~7:21 · https://youtu.be/9yEduDmuRZA
+**الشرح:** الإحساس بالإلزام هو اللي بيدخّل الشغل في كل وقت. الرد المنظم بيحفظ الاتنين.
+**الحكم:** نصيحة صانع (ب). **دمج مع P663**.
+
+### P682 — التقييم الذاتي مش نقد
+
+**الحرفي:** "Now don't get me wrong, there is you know, hey I need be better at this, or hey you know okay I'm doin' well, how can I do better?"
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: سؤال «إزاي أحسن؟» مش حكم على قيمتك.
+**المصدر:** Nick Nimmin · YouTube and Your Mental Health · ~6:17 · https://youtu.be/9yEduDmuRZA
+**الشرح:** المراجعة بتحسن الشغل لما تبقى عن الفيديو، وبتضر لما تبقى عنك.
+**الحكم:** نصيحة صانع (ب).
+
+---
+
+## ملاحظات على الدفعة
+
+1. **٣ فيديوهات Nick Nimmin ما اتحفرتش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **قاعدتين اتشالوا عن قصد:** «مكانك في الكادر» و«مساحة فوق الراس» من فيديو المهارات — **قواعد بصرية، والترانسكريبت مش كفاية**؛ مسجلين هنا كـ«مشوفتهاش» لحد ما الفريم يتشاف. متحسبوش في العدد.
+3. **١٢ «دمج مع»** · صفر تكرار مستقل.
+4. **أهم حاجة:** P678 + P680 — فصل القيمة الشخصية عن الأرقام، وحدود للوقت. دول اللي بيخلوا القناة تكمل بعد أول هبوط.
+5. **التغطية بعد الدفعة:** Nick Nimmin ٥٦ → **٧٤** من ٢٦٨ · الإجمالي **٢٠٦** من ٦٤١ = **٣٢٫١٪** · فاضل ٤٣٥.
