@@ -3315,3 +3315,409 @@
 4. **التكرار:** ١٤ قاعدة «تكملة» لقواعد قديمة (P1, P3, P8, P9, P12, P14, P15, P28, P36, P40, P41, P47, P50, P65, P68, P73, P130, P131, P132, P163, P173, P174, P188) — كلها زاوية جديدة.
 5. **«مشوفتهاش»:** صفر — مفيش قاعدة هنا بتعتمد على حاجة بتتشاف.
 6. **الإجمالي:** ١٧٤ قاعدة (P1–P174).
+
+
+---
+
+# الدفعة الكبيرة ٤ — @filmbooth · @youshaei · @andrewk · Creator Dynamics (٥٠ قاعدة)
+
+**المصدر:** Film Booth (٢٢١ فيديو) · Jon Youshaei (٢٨١) · Andrew Kan (٢٦١) · Creator Dynamics (٢٥) · Matt Koval (٨٢ — اتفحص، مفيش فيه محتوى نصايح يوتيوب، كله محتوى ترفيهي قديم).
+**التاريخ:** ٢ يناير ٢٠٢٧.
+
+**الطبقة:** ٤٨ قاعدة **ب — نصيحة صانع**، و**٢ قاعدة أ متحققة** من توثيق يوتيوب (P237 و P248) اتقروا النهاردة من صفحات المساعدة بالحرف.
+**الدقايق:** تقديرية، متعلّمة بـ«~».
+**العدد:** ٥٠ قاعدة · P225 → P274.
+
+---
+
+## أ) الجمهور والطلب (P225 – P233)
+
+### P225 — الجمهور المستهدف مستحيل يكون «أي حد»
+
+**الحرفي:** "if I ask you who your target audience is, the answer can't be anyone because it's pretty much impossible to make videos that have interest to absolutely everyone."
+**المصدر:** Film Booth · Waking up with NO NEW YOUTUBE SUBSCRIBERS? Try this · ~0:53 · https://youtu.be/OaRLap_D07I
+**الشرح:** «الكل» إجابة مش موجودة. ولو الفيديو معمول للكل، مفيش سبب يخلي حد بعينه يفتحه.
+**الحكم:** نصيحة صانع (ب). **تكملة P83**.
+
+### P226 — يوتيوب مش بينشر لفئة، بينشر لاهتمام
+
+**الحرفي:** "YouTube isn't about making videos for a niche, but simply making videos that people are interested in, videos that keep people coming back to the platform for more."
+**المصدر:** Film Booth · Waking up with NO NEW YOUTUBE SUBSCRIBERS? Try this · ~2:42 · https://youtu.be/OaRLap_D07I
+**الشرح:** النيتش وسيلة تنظيم، مش شرط قبول. الشرط الحقيقي إن فيه ناس مهتمة بالموضوع ده، مهما كان تصنيفه.
+**الحكم:** نصيحة صانع (ب).
+
+### P227 — الصياغة بتغيّر الطلب: «أفضل صنارة» مقابل «اللي هتصطاد بيها ١٠ أضعاف»
+
+**الحرفي:** "a video titled The Best Night Fishing Rod might not get the same traction as a video called the rod that will catch you 10 times more fish at night."
+**المصدر:** Film Booth · Waking up with NO NEW YOUTUBE SUBSCRIBERS? Try this · ~3:12 · https://youtu.be/OaRLap_D07I
+**الشرح:** العنوان الأول بيبيع منتج، والتاني بيبيع نتيجة. النتيجة بتخص شريحة أكبر من اللي عايزين يشتروا صنارة.
+**الحكم:** نصيحة صانع (ب).
+
+### P228 — اعرف الأول ليه الفيديو مش بياخد مشاهدات
+
+**الحرفي:** "Figuring out why your videos aren’t getting views is the first step in learning how to fix it."
+**المصدر:** Andrew Kan · Why you're NOT getting views on YouTube · ~1:05 · https://youtu.be/b2a04-iutto
+**الشرح:** التشخيص قبل العلاج. تغيير التوبيك أو الثمبنيل بلا سبب بيبقى تخبيط، ومش هيتقاس.
+**الحكم:** نصيحة صانع (ب). **تكملة P150**.
+
+### P229 — رضا المشاهد هو اللي بيحدد التوصية
+
+**الحرفي:** "If you’ve never heard of viewer satisfaction, it’s basically how YouTube decides to recommend content."
+**المصدر:** Andrew Kan · Why you're NOT getting views on YouTube · ~0:23 · https://youtu.be/b2a04-iutto
+**الشرح:** القرار مش «الفيديو جاب كليك»، القرار «اللي دخل طلع راضي». نفس الفكرة اللي قالها Think Media (P138) من مصدر تاني.
+**الحكم:** نصيحة صانع (ب). **تكملة P138**.
+
+### P230 — التخطيط يبدأ من اللي جمهورك بيتفرج عليه فعلًا
+
+**الحرفي:** "But if you suddenly switch to a completely different topic, like a new game or subject, don’t be surprised when it doesn’t"
+**المصدر:** Andrew Kan · Why you're NOT getting views on YouTube · ~4:20 · https://youtu.be/b2a04-iutto
+**الشرح:** الفجوة بين اللي بيتشاف واللي بتعمله هي سبب مباشر لضعف التوصية. الأنالتكس بيقولك الجمهور فين، وانت بتغيّر مكانك.
+**الحكم:** نصيحة صانع (ب). **تكملة P162**.
+
+### P231 — التخطيط على سلوك الجمهور بيسهّل التوصية
+
+**الحرفي:** "Planning your content based on what your audience is already watching is crucial because it allows YouTube to promote your videos to the right people."
+**المصدر:** Andrew Kan · Why you're NOT getting views on YouTube · ~4:33 · https://youtu.be/b2a04-iutto
+**الشرح:** لما الموضوع يبقى قريب من اللي بيتشاف، السياق جاهز للنظام يوصّلك. الموضوع البعيد بيحتاج النظام يخمّن من الأول.
+**الحكم:** نصيحة صانع (ب).
+
+### P232 — تاب الإلهام قبل كل فيديو
+
+**الحرفي:** "before you make your next video, check out the Inspiration Tab to get a feel for what your audience is engaging with, and create content that fits those interests and equally as important YOUR interests."
+**المصدر:** Andrew Kan · Why you're NOT getting views on YouTube · ~4:42 · https://youtu.be/b2a04-iutto
+**الشرح:** الأداة بتورّي الاهتمام الفعلي للجمهور، والشرط التاني إن الموضوع يهمك انت كمان — الاتنين مطلوبين.
+**الحكم:** نصيحة صانع (ب).
+
+### P233 — الفيديو القابل للبحث بيفتح الباب، والمحتوى هو اللي بيمشي المشاهد
+
+**الحرفي:** "the goal is get the people into the doors like watch our video because it's searchable, it's informational."
+**المصدر:** Creator Dynamics · How 2 Creators RESET The Algorithm · ~4:47 · https://youtu.be/JxbgrFMvMcc
+**الشرح:** البحث بيدخل الناس من برّه، وبعد كده المحتوى نفسه هو اللي بيخليهم يكملوا. الوظيفتين مش حاجة واحدة.
+**الحكم:** نصيحة صانع (ب). **تكملة P175**.
+
+---
+
+## ب) العنوان والثمبنيل والاختبار (P234 – P244)
+
+### P234 — العنوان والثمبنيل قبل التسجيل في أي فورمات
+
+**الحرفي:** "Your title and thumbnail are the first things people see, so you need to plan and think of those before you even start recording a normal video, short, or livestream."
+**المصدر:** Andrew Kan · Why you're NOT getting views on YouTube · ~3:07 · https://youtu.be/b2a04-iutto
+**الشرح:** القاعدة مش خاصة بالفيديو الطويل: شورت ولا بث، التغليف بيتقرر الأول. الفورمات بتتغير، والترتيب ثابت.
+**الحكم:** نصيحة صانع (ب). **تكملة P36/P131**.
+
+### P235 — فكر في اللي جمهورك عايزه، مش اللي انت عايز تقوله
+
+**الحرفي:** "This doesn’t just mean thinking about what you want to talk about—it means thinking about what your audience wants to see."
+**المصدر:** Andrew Kan · Why you're NOT getting views on YouTube · ~3:24 · https://youtu.be/b2a04-iutto
+**الشرح:** سؤال التغليف سؤال مزدوج: موضوعي إيه، وجمهوري عايز يشوف إيه من الموضوع ده. الإجابة التانية هي اللي بتتباع.
+**الحكم:** نصيحة صانع (ب).
+
+### P236 — الثمبنيل عامل أساسي في قرار الكليك
+
+**الحرفي:** "YouTube built this tool because thumbnails are one of the most important factors in whether someone clicks through to watch your video."
+**المصدر:** Andrew Kan · A/B Test YOUR YouTube Thumbnails For FREE! · ~0:14 · https://youtu.be/U0S-TuEaLwE
+**الشرح:** الثمبنيل مش تحسين تجميلي؛ هو أحد عاملين القرار. لولا أهميته، يوتيوب مكانش بنى أداة اختبار مخصوصة له.
+**الحكم:** نصيحة صانع (ب).
+
+### P237 — اختبار A/B الرسمي: ٣ عناوين/ثمبنيلات، والفايز أعلى وقت مشاهدة
+
+**الحرفي:** "Creators can test and compare up to 3 different titles and thumbnails. At the end of the test, the title or combination of title and thumbnail with the highest watch time will be shown to all viewers."
+**المصدر:** **توثيق يوتيوب** · A/B test titles & thumbnails · https://support.google.com/youtube/answer/16391400 (اتقرأ ٢ يناير ٢٠٢٧)
+**الشرح:** معيار الفوز هو **وقت المشاهدة**، مش نسبة الكليك. الأداة على الديسكتوب بس، ومحتاجة «الميزات المتقدمة»، ومش متاحة للشورتس ولا البريميير ولا البث المجدول ولا فيديوهات الأطفال/الخصوصية. الاختبار بيخلص خلال أسبوعين، ولو غيّرت العنوان أو الثمبنيل أثناءه بيتوقف.
+**الحكم:** **قاعدة أ — متحققة من توثيق يوتيوب.** **تكملة P35** (P35 قال إن الأداة متاحة؛ دي بتضيف الشرط والمعيار).
+**طبقة أ** — التفاصيل اللي فوق كلها من نفس الصفحة، مش من الفيديو.
+
+### P238 — الثمبنيل الأحسن هو اللي جمهورك بيحبه، والاختبار هو الطريقة الوحيدة
+
+**الحرفي:** "The best thumbnail isn't always the one you like, it's the one your audience likes, and the only way to know it is to test it."
+**المصدر:** Andrew Kan · A/B Test YOUR YouTube Thumbnails For FREE! · ~0:33 · https://youtu.be/U0S-TuEaLwE
+**الشرح:** ذوقك مش مقياس. الحكم للجمهور، والاختبار بيحوّل الذوق لبيانات.
+**الحكم:** نصيحة صانع (ب). **تكملة P38**.
+
+### P239 — الثمبنيل بيشرح الفيديو، مش بيشد بس
+
+**الحرفي:** "Great YouTube thumbnails don't just get people to click, they help viewers understand what the video is about so they don't waste time clicking on the wrong video."
+**المصدر:** Andrew Kan · A/B Test YOUR YouTube Thumbnails For FREE! · ~1:28 · https://youtu.be/U0S-TuEaLwE
+**الشرح:** الثمبنيل اللي بيشد الجمهور الغلط بيجيب كليك ويقتل الاحتفاظ. وظيفته الفلترة قبل الجذب.
+**الحكم:** نصيحة صانع (ب). **تكملة P39/P62**.
+
+### P240 — الاختبار على ثمبنيلين متشابهين بيطوّل ومش بيحسم
+
+**الحرفي:** "testing thumbnails that are too similar can cause the test to run longer because there's not enough difference to pick a winner."
+**المصدر:** Andrew Kan · A/B Test YOUR YouTube Thumbnails For FREE! · ~3:36 · https://youtu.be/U0S-TuEaLwE
+**الشرح:** الاختبار محتاج فرق واضح في الفكرة، مش فرق في اللون. الفرق الصغير مش بيطلع نتيجة.
+**الحكم:** نصيحة صانع (ب) — القناة بتنسبها ليوتيوب، وأنا مالقيتش الجملة دي في الصفحة اللي قريتها (answer/16391400)، فمش متحققة عندنا.
+
+### P241 — الاختبار بيحول الشك لمعرفة
+
+**الحرفي:** "So whether you're just starting or you've been A/B testing for years like me, YouTube's A/B testing means you can stop wondering what works and start knowing."
+**المصدر:** Andrew Kan · A/B Test YOUR YouTube Thumbnails For FREE! · ~1:56 · https://youtu.be/U0S-TuEaLwE
+**الشرح:** الفايدة مش بس اختيار ثمبنيل، دي إنك تبطّل تخمين وتقيس. ده اللي بيخلي القرار الجاي أسرع.
+**الحكم:** نصيحة صانع (ب).
+
+### P242 — من غير كليك، الفيديو مش هيتشاف
+
+**الحرفي:** "If you don’t compel a user to click with the title and thumbnail, your video will never get seen."
+**المصدر:** Andrew Kan · YouTube Tips to help YOU GROW · ~7:17 · https://youtu.be/UsTLkANr4vc
+**الشرح:** الكليك بوابة إجبارية، مش خيار. كل شغل جوه الفيديو مش بيتحسب قبلها.
+**الحكم:** نصيحة صانع (ب). **تكملة P207** (القاعدة الأولى عند Colin and Samir).
+
+### P243 — فيديوهاتك «تابلويد» أكتر منها برودشيت
+
+**الحرفي:** "it's just worth considering most YouTube videos are more tabloid than broad sheet."
+**المصدر:** Film Booth · Insane Chat GPT Tricks · ~5:38 · https://youtu.be/P1BusWrlwSA
+**الشرح:** السوق بيجيب العنوان المباشر الجاذب أكتر من العنوان الرصين. ده وصف للسوق، مش تبرير للكذب.
+**الحكم:** نصيحة صانع (ب) — رأي القناة، مكتوب كرأي.
+
+### P244 — عنوان تحت ٥٠ حرف
+
+**الحرفي:** "I needed titles under 50 characters"
+**المصدر:** Film Booth · Insane Chat GPT Tricks · ~6:48 · https://youtu.be/P1BusWrlwSA
+**الشرح:** الطول المحدود بيجبر الاختصار، والاختصار بيرفع الوضوح. ده معيار القناة على عنوانها، مش قاعدة يوتيوب.
+**الحكم:** نصيحة صانع (ب). **قريبة من P102** (أقل حمل ذهني).
+
+---
+
+## ج) السيو والوصف والهاشتاجات (P245 – P251)
+
+### P245 — الكلام في الفيديو بيتقرأ كسيو
+
+**الحرفي:** "This is useful because YouTube uses what you say in your videos to better understand them."
+**المصدر:** Andrew Kan · 3 Free AI Tools That Fix Your YouTube SEO! · ~0:36 · https://youtu.be/zdspPycVi0s
+**الشرح:** الترانسكريبت والكابشن مش رفاهية وصول، دول مدخل فهم للموضوع. الكلام الغامض بيسيب النظام يخمّن.
+**الحكم:** نصيحة صانع (ب). **تكملة P137**.
+
+### P246 — أول ٢٠٠ حرف من الوصف هي اللي بتتقرأ
+
+**الحرفي:** "Do keep in mind for YouTube descriptions, the first 200 characters matter the most as that's not only what's above the fold, but also what YouTube looks at to match what you title and say in the video."
+**المصدر:** Andrew Kan · 3 Free AI Tools That Fix Your YouTube SEO! · ~2:55 · https://youtu.be/zdspPycVi0s
+**الشرح:** الوصف الطويل مش كله بنفس الوزن. أول سطرين هما اللي بيظهروا واللي بيتقرأوا، والباقي بيتبني عليهم.
+**الحكم:** نصيحة صانع (ب). رقم «٢٠٠» من القناة، مش من توثيق متحقق عندنا.
+
+### P247 — الكابشن بيوسّع الجمهور
+
+**الحرفي:** "YouTube says captions let you share your videos with a larger audience, and this includes deaf or hard of hearing viewers and viewers who speak another language."
+**المصدر:** Andrew Kan · 3 Free AI Tools That Fix Your YouTube SEO! · ~0:45 · https://youtu.be/zdspPycVi0s
+**الشرح:** الكابشن بيفتح جمهور تاني مش بس بيحسّن السيو، ومع انتشار التشغيل من غير صوت بقت أهم.
+**الحكم:** نصيحة صانع (ب) — القناة بتنقل عن يوتيوب، ومش متحقق عندنا.
+
+### P248 — فوق العنوان بيظهر ٣ هاشتاجات «الأكثر تفاعلًا»، مش أول ٣
+
+**الحرفي:** "Out of all the hashtags you add to the video's description, up to three hashtags that are considered most engaging will appear by your video title."
+**المصدر:** **توثيق يوتيوب** · Find playlists & videos using hashtags · https://support.google.com/youtube/answer/6390658 (اتقرأ ٢ يناير ٢٠٢٧)
+**الشرح:** التصحيح المهم: الاختيار مش بالترتيب، يوتيوب بيختار اللي يعتبره الأكثر تفاعلًا. يعني كتابة الهاشتاج في أول الوصف مش ضمان ظهوره.
+**الحكم:** **قاعدة أ — متحققة من توثيق يوتيوب.** **تصحيح P18 عند Andrew Kan** اللي قال «أول ٣ هاشتاجات بتظهر» — التوثيق بيقول «الأكثر تفاعلًا». **تكملة P53**.
+
+### P249 — الهاشتاجات سقفها ٦٠، والحشو ممنوع
+
+**الحرفي:** "YouTube themselves says that you can have up to 60 hashtags, don't use this as a way to spam or stuff keywords."
+**المصدر:** Andrew Kan · 3 Free AI Tools That Fix Your YouTube SEO! · ~3:21 · https://youtu.be/zdspPycVi0s
+**الشرح:** السقف مش هدف. استعمال السقف كامل بحشو بيحوّل الأداة لضرر.
+**الحكم:** نصيحة صانع (ب). **مكررة مع P53** (اللي فيها القاعدة من التوثيق) — مسجلة هنا لأنها من مصدر تاني بنفس الرقم.
+
+### P250 — السيو محادثات الناس، مش حشو كلمات
+
+**الحرفي:** "SEO has always been about conversations your audience is looking up and is interested in."
+**المصدر:** Andrew Kan · YouTube SEO is NOT Dead! · ~0:46 · https://youtu.be/SjkLgTh6TXo
+**الشرح:** السيو مش كلمة مفتاحية ملزوقة، ده السؤال اللي الجمهور بيكتبه. الصياغة بتتاخد من السؤال، مش من القاموس.
+**الحكم:** نصيحة صانع (ب). **تكملة P135**.
+
+### P251 — «السيو مات» سوء فهم، مش خبر
+
+**الحرفي:** "And the problem with that is is SEO is commonly misunderstood."
+**المصدر:** Andrew Kan · YouTube SEO is NOT Dead! · ~0:00 · https://youtu.be/SjkLgTh6TXo
+**الشرح:** العنوان اللي بينفي السيو مبني على تعريف ضيق ليه (حشو كلمات). لما يتعرّف صح، النفي بيسقط.
+**الحكم:** نصيحة صانع (ب). **تكملة P135**.
+
+---
+
+## د) الاحتفاظ والإيديت (P252 – P258)
+
+### P252 — الاحتفاظ مش رقم سحري
+
+**الحرفي:** "retention should be about always trying to improve your videos, not just aiming for a single magic number."
+**المصدر:** Film Booth · Can't Hit 57% YouTube Video Retention? TRY THIS · ~0:31 · https://youtu.be/YwbPVcGQT5s
+**الشرح:** الرقم الواحد مش هدف، لإن كل نوع فيديو وكل طول ليه معدل مختلف. الهدف هو التحسن النسبي.
+**الحكم:** نصيحة صانع (ب). **تكملة P4/P5**.
+
+### P253 — المقياس: تتغلّب على أفضل رقمك انت
+
+**الحرفي:** "A good audience retention percentage is always about trying to beat your previous personal best."
+**المصدر:** Film Booth · Can't Hit 57% YouTube Video Retention? TRY THIS · ~1:21 · https://youtu.be/YwbPVcGQT5s
+**الشرح:** المرجع قناتك، مش قناة تانية. المقارنة بالغير بتخلّي الرقم محبط بلا فايدة.
+**الحكم:** نصيحة صانع (ب). **تكملة P81** (نفس المنطق في الأوتلاير).
+
+### P254 — الحكاية هي اللي بتمسك المشاهد
+
+**الحرفي:** "Story is incredibly important when it comes to getting a high viewer retention percentage and keeping people interested."
+**المصدر:** Film Booth · Can't Hit 57% YouTube Video Retention? TRY THIS · ~1:39 · https://youtu.be/YwbPVcGQT5s
+**الشرح:** الاحتفاظ مش نتيجة مؤثرات، نتيجة إن فيه حاجة بتحصل ومفيش إجابة لسه. الحكاية هي المحرك.
+**الحكم:** نصيحة صانع (ب). **تكملة P56**.
+
+### P255 — اشتغل على اللي جمهورك بيهتم بيه جوه الفيديو نفسه
+
+**الحرفي:** "you want to work out what your viewers really care about within the video you are making."
+**المصدر:** Film Booth · Can't Hit 57% YouTube Video Retention? TRY THIS · ~2:26 · https://youtu.be/YwbPVcGQT5s
+**الشرح:** الاهتمام بيتحدد على مستوى المقطع، مش الفيديو كله. فيه دقايق مهمة ودقايق بتمشي المشاهد.
+**الحكم:** نصيحة صانع (ب).
+
+### P256 — أحسن المحتوى بيقص ٧٠٪ من اللي اتصوّر
+
+**الحرفي:** "The best YouTube content cut out over 70% of what they film and show only the best 30% of a video."
+**المصدر:** Film Booth · What a YouTube editor with 5 BILLION VIEWS can teach · ~4:44 · https://youtu.be/FnxCpMbRY08
+**الشرح:** النسبة بتقول إن الشغل الحقيقي في الحذف. الفيديو اللي فيه كل اللي اتصوّر بيبقى أطول وأضعف.
+**الحكم:** نصيحة صانع (ب). الرقم تقدير من محرر، مش قاعدة.
+
+### P257 — الخطأ إنك ماتتوقعش إزاي الجمهور هيتفاعل
+
+**الحرفي:** "people make the mistake in not anticipating how audiences will engage in the video."
+**المصدر:** Film Booth · What a YouTube editor with 5 BILLION VIEWS can teach · ~4:13 · https://youtu.be/FnxCpMbRY08
+**الشرح:** التفاعل بيتوقع قبل المونتاج: فين هيقف، فين هيزهق، فين هيتفاعل. التوقع ده هو اللي بيحدد القص.
+**الحكم:** نصيحة صانع (ب).
+
+### P258 — قرار التقطيع بيتاخد قبل العنوان والكونسبت
+
+**الحرفي:** "I make that decision very early on like before I even come up with like the title and the concept and that's always my priority."
+**المصدر:** Film Booth · What a YouTube editor with 5 BILLION VIEWS can teach · ~3:59 · https://youtu.be/FnxCpMbRY08
+**الشرح:** المحرر بيدخل قراراته من الأول، مش بعد التصوير. القرار المتأخر بيبقى إصلاح، والقرار المبكر بيبقى تصميم.
+**الحكم:** نصيحة صانع (ب).
+
+---
+
+## هـ) الفورمات والثبات (P259 – P263)
+
+### P259 — فورمات ثابت هو اللي بيخلّي المشاهد يرجع
+
+**الحرفي:** "you want to be in the middle there in that red band with a very consistent show format uh that viewers are going to come back to again and again."
+**المصدر:** Creator Dynamics · You're overthinking the YouTube algorithm · ~0:49 · https://youtu.be/D2IgXph_AM
+**الشرح:** الرجوع مش بيحصل لشخص بس، بيحصل لشكل متوقع. الفورمات الثابت هو العقد مع المشاهد.
+**الحكم:** نصيحة صانع (ب). **تكملة P47**.
+
+### P260 — الفورمات المتعددة بتحوّل القناة لـ«مقلب محتوى»
+
+**الحرفي:** "What you don't want is to be all over the place with your formats because uploading multiple formats causes viewers to tune out and turns the channel into a content dump."
+**المصدر:** Creator Dynamics · You're overthinking the YouTube algorithm · ~1:12 · https://youtu.be/D2IgXph_AM
+**الشرح:** التنويع بيخلط إشارة «القناة دي عن إيه»، والنتيجة إن المشاهد بيسحب. التصنيف عند المشاهد أهم من التصنيف عندك.
+**الحكم:** نصيحة صانع (ب). **مكررة مع P46** (نفس الفكرة من مصدر مختلف).
+
+### P261 — السكب في الفيد إشارة سالبة
+
+**الحرفي:** "when an individual viewer skips your video in the feed, it kind of creates a negative signal to the algorithm."
+**المصدر:** Creator Dynamics · You're overthinking the YouTube algorithm · ~2:26 · https://youtu.be/D2IgXph_AM
+**الشرح:** المشاهد اللي بيعدّي فيديوك مش محايد. التخطي بيتسجل، وتراكمه بيأثر على الظهور بعد كده.
+**الحكم:** نصيحة صانع (ب). **تكملة P48**.
+
+### P262 — عدد السكيب اللي بيطرد القناة من الهوم مش معلن
+
+**الحرفي:** "I don't know how many skips it takes for the algorithm to take your channel off of my home screen, but it will eventually if I skip enough times."
+**المصدر:** Creator Dynamics · You're overthinking the YouTube algorithm · ~3:05 · https://youtu.be/D2IgXph_AM
+**الشرح:** القناة بتقول إن العتبة غير معروفة بس موجودة. يعني الافتراض الصح إن كل سكيب بيقرّب، ومفيش «عدد آمن».
+**الحكم:** نصيحة صانع (ب). الرقم مش معلن ومش متحقق عندنا.
+
+### P263 — القراءة الصحيحة للأنالتكس: الجمهور مهتم بإيه فعلًا
+
+**الحرفي:** "your viewers were most of your viewers were interested in Spain and those uhformational tips and guides and things like that."
+**المصدر:** Creator Dynamics · How 2 Creators RESET The Algorithm · ~11:02 · https://youtu.be/JxbgrFMvMcc
+**الشرح:** الأنالتكس بيقول الموضوع الحقيقي اللي جمهورك جاي له، وهو غالبًا أضيق من اللي انت فاكره. التضييق على الحاجة دي هو إعادة الضبط.
+**الحكم:** نصيحة صانع (ب). **تكملة P230**.
+
+---
+
+## و) المكتبة والبحث الدائم (P264 – P268)
+
+### P264 — فيديو بيشتغل وانت نايم
+
+**الحرفي:** "it will always be a reminder to produce a video that grows your channel while you sleep."
+**المصدر:** Film Booth · How to make evergreen videos for YouTube · ~0:08 · https://youtu.be/k_Yo9o_XEOw
+**الشرح:** الفيديو الدائم بيجيب مشاهدات من غير أي شغل جديد. ده اللي بيخلي المكتبة أصل مش أرشيف.
+**الحكم:** نصيحة صانع (ب). **تكملة P97**.
+
+### P265 — الفيديو الدائم بينزل مع الوقت بس مابيقفش
+
+**الحرفي:** "although you might get less views over time as fewer people search it, some will always trickle in."
+**المصدر:** Film Booth · How to make evergreen videos for YouTube · ~1:37 · https://youtu.be/k_Yo9o_XEOw
+**الشرح:** المتوقع انخفاض تدريجي، مش صفر. الحكم على فيديو البحث بعد شهور بيبان، مش بعد أسبوع.
+**الحكم:** نصيحة صانع (ب). **تكملة P176**.
+
+### P266 — المعادلة: حجم بحث عالي ومنافسة أقل
+
+**الحرفي:** "You need to work out what people are searching for, whats got a high search volume and less competition, how to title your video properly."
+**المصدر:** Film Booth · How to make evergreen videos for YouTube · ~2:03 · https://youtu.be/k_Yo9o_XEOw
+**الشرح:** الطلب لوحده مش كفاية؛ الطلب العالي مع منافسة قليلة هو اللي بيديك فرصة ظهور. والتسمية بتوصل الفيديو للمصطلح.
+**الحكم:** نصيحة صانع (ب). **تكملة P134**.
+
+### P267 — الفيديوهات القديمة بقت هي اللي بتجيب المشاهدات
+
+**الحرفي:** "That's because some of our old videos from before the new strategy ranked and bring in the bulk of views."
+**المصدر:** Film Booth · We made 3 VIDEOS A WEEK FOR A YEAR · ~3:20 · https://youtu.be/Z5c3hqKoVT8
+**الشرح:** المكتبة القديمة بتفضل شغالة، وبتشيل نصيب كبير من المشاهدات. إهمال تحديثها إهمال لأكبر أصل عندك.
+**الحكم:** نصيحة صانع (ب).
+
+### P268 — الطويل يتقصّر ويتبسّط فيرتب
+
+**الحرفي:** "mainly because we took long videos, made them short, and then put them in simple terms."
+**المصدر:** Film Booth · We made 3 VIDEOS A WEEK FOR A YEAR · ~4:25 · https://youtu.be/Z5c3hqKoFt8
+**الشرح:** إعادة تصنيع فيديو قديم في صيغة أقصر وأبسط جابت ترتيب ومشاهدات. المكتبة بتتحوّل لمادة جديدة مش بس أرشيف.
+**الحكم:** نصيحة صانع (ب). **تكملة P123** (الريمكس للشورتس).
+
+---
+
+## ز) الفلوس (P269 – P271)
+
+### P269 — أفلييت قبل المونيتايز
+
+**الحرفي:** "Affiliate programs are a great way to build another revenue stream while your working towards earning monetization on YouTube"
+**المصدر:** Andrew Kan · Make Money on YouTube WITHOUT Monetization · ~1:56 · https://youtu.be/L0LySVzsldE
+**الشرح:** الدخل مش لازم يستنى قبول الشراكة. الأفلييت بيدخل من أول فيديو، وبيختبر إن الجمهور بيشتري.
+**الحكم:** نصيحة صانع (ب). **تكملة P73**.
+
+### P270 — الإفصاح عن الأفلييت شرط جهة تنظيمية
+
+**الحرفي:** "This is a rule set by the Federal Trade Commission (FTC) to ensure transparency with your audience."
+**المصدر:** Andrew Kan · Make Money on YouTube WITHOUT Monetization · ~2:12 · https://youtu.be/L0LySVzsldE
+**الشرح:** الإفصاح مش ذوق، ده التزام من جهة تنظيمية أمريكية. القاعدة نفسها تتقرأ من مصدرها وقت التنفيذ.
+**الحكم:** نصيحة صانع (ب) — الالتزام نفسه مش متحقق عندنا من مصدر FTC في الدفعة دي.
+
+### P271 — بوستات المجتمع فرصة ظهور كل ٣ أيام
+
+**الحرفي:** "each post is another chance for someone to see you and another reason for a viewer to come back between your videos, live streams, and shorts."
+**المصدر:** Andrew Kan · How to Make YouTube Community Posts for FREE! · ~0:21 · https://youtu.be/kEx3vClNqds
+**الشرح:** البوست بيشتغل في الفراغ بين الرفعات، ومش بيحتاج فيديو جديد. ده أرخص مصدر ظهور متكرر.
+**الحكم:** نصيحة صانع (ب). **تكملة P54/P122**.
+
+---
+
+## ح) الفريق والكونسبت (P272 – P274)
+
+### P272 — القناة الجديدة لما الفورمات مش راكب على القناة القديمة
+
+**الحرفي:** "The other channels are mostly started because of like bringing a new format or a new idea to life that wouldn't necessarily fit with the audience of existing channels."
+**المصدر:** Jon Youshaei · Why MKBHD Told Netflix: "Don't Bother" · ~32:39 · https://youtu.be/Df10asLzwlY
+**الشرح:** القناة التانية مش للتكرار، دي للفورمات اللي مش هيتقبل في القناة الأصلية. القرار مرتبط بالجمهور مش بالطاقة.
+**الحكم:** نصيحة صانع (ب). **تكملة P259**.
+
+### P273 — إنت بتكتب للسكربت وانت متصل بالشخص اللي بتكلمه
+
+**الحرفي:** "And then I make sure that as I'm writing my script, I'm in touch with that person because that's the audience."
+**المصدر:** Jon Youshaei · The Rise of Johnny Harris, Explained · ~39:25 · https://youtu.be/Fa1_VWuIElE
+**الشرح:** الكتابة بتتحسن لما تكون بتكلم شخص معين، مش جمهور مجهول. التواصل مع الشخص ده وقت الكتابة جزء من العملية.
+**الحكم:** نصيحة صانع (ب). **تكملة P165**.
+
+### P274 — الكونسبت بيتحسم قبل البحث، مش بعده
+
+**الحرفي:** "Sometimes that's not fully baked because we don't have the concept, you know, baked before um all the research."
+**المصدر:** Jon Youshaei · The Rise of Johnny Harris, Explained · ~45:45 · https://youtu.be/Fa1_VWuIElE
+**الشرح:** البحث بلا كونسبت بيطلّع مادة بلا اتجاه. الكونسبت هو اللي بيحدد إيه اللي يستحق البحث.
+**الحكم:** نصيحة صانع (ب). **تكملة P212**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **قاعدتين طبقة أ** (P237, P248) اتقروا من توثيق يوتيوب النهاردة، والاقتباس حرفي من الصفحة.
+2. **تصحيح**: Andrew Kan قال «أول ٣ هاشتاجات بتظهر» — التوثيق بيقول «الأكثر تفاعلًا». القاعدة المكتوبة اتبنت على التوثيق، والفرق مذكور.
+3. **Matt Koval**: ٨٢ فيديو، اتفحصوا — المحتوى كله ترفيهي قديم، مفيش نصايح يوتيوب. صفر قواعد منه.
+4. **«مشوفتهاش»**: صفر.
+5. **التكرار:** ١٢ «تكملة» + ٢ «مكررة» (P249 مع P53، P260 مع P46) — مسجلين ومش محسوبين كجديد في العدّ الفعلي.
+6. **الإجمالي:** ٢٧٤ قاعدة (P1–P274).
