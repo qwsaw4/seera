@@ -867,3 +867,153 @@
 ---
 
 **تقدّم الشغل:** اتدفّع **٤٣٦٤ فيديو** · اتفرّغ **٤٣٠٢** · قواعد مكتوبة **٢٠** (P1–P20)، منهم **٣ متحققة من مستندات يوتيوب** (P6 · P16 · P17).
+
+
+---
+
+# إضافة على `ops/youtube/official-rules.md` — دفعة ٥ («مشوفتهاش» + فورم البوابة الموسّع)
+
+**بتتضاف في آخر الملف بعد دفعة ٤ (P16–P20). الأقسام القديمة وفورم البوابة القديم مش متلموسين — دي **نسخة موسّعة** إضافية.**
+
+---
+
+# فورم البوابة — إضافة الستة مصادر (P1–P20)
+
+**قاعدة الفورم زي ما هي:** «مش متأكد» في الطبقة أ = ما ينزلش. الطبقة ب بتنطبق وبتتسجل كقرارنا.
+
+## الطبقة أ — إضافات إلزامية من الستة مصادر (٣)
+
+| # | البند | نعم | لا | مش متأكد | إزاي تتأكد | الحكم |
+|---|---|---|---|---|---|---|
+| P16 | الفيلم/الشورت مش قالب متكرر: سرد متصل + زاوية أصلية مختلفة عن اللي قبله | ☐ | ☐ | ☐ | سطر «الزاوية الأصلية» مكتوب في ملف الفيلم | قاعدة يوتيوب متحققة |
+| P17 | الفيلم الطويل ≥ ٨:٠٠ (لو عايزين mid-rolls) — أو مسجل إننا مش عايزين | ☐ | ☐ | ☐ | المدة في الشيك ليست | قاعدة يوتيوب متحققة |
+| P6 | القناة ماشية على مسار ساعات المشاهدة (٨٠٠٠/سنة) مش على أمل مونيتايز الشورتس | ☐ | ☐ | ☐ | تقرير شهري: ساعات المشاهدة التراكمية | قاعدة يوتيوب متحققة |
+
+## الطبقة ب — إضافات تشغيلية (٨) — قرارنا إحنا، مش كلام يوتيوب
+
+| # | البند | نعم | لا | مش متأكد | إزاي تتأكد | مبني على |
+|---|---|---|---|---|---|---|
+| P1 | الهوك متصمم قبل التصوير: ثمبنيل ← فكرة ← أول ٥ ثواني ← أول ٣٠ ثانية | ☐ | ☐ | ☐ | ترتيب ملفات الفيلم | P1 (مستر بيست) |
+| P3 | هوك تاني بحلول ٣٠ ثانية يقول للمشاهد هو مستني إيه | ☐ | ☐ | ☐ | قراءة السكربت | P3 (Colin and Samir) |
+| P8 | أهم ٤ كلمات في العنوان قدام، والوعد بيتحقق في أول ٣٠ ثانية | ☐ | ☐ | ☐ | العنوان + أول ٣٠ ثانية | P8 |
+| P9 | كلمات الثمبنيل أقل من كلمات العنوان، ومفيش تكرار حرفي | ☐ | ☐ | ☐ | عدّ الكلمات | P9 |
+| P15 | مفيش جزء بيقول نتيجته قبل ما يعرضه | ☐ | ☐ | ☐ | مراجعة السكربت | P15 (Film Booth) |
+| P18 | الشورت أول ثانيتين هو الشغل الأساسي، والقياس إعادة التشغيل (١٠٠٪+) | ☐ | ☐ | ☐ | نسبة المشاهدة في ستوديو | P18 |
+| P19 | الشورت بيلفّ نضيف: آخر لحظة ترجع لأول لحظة | ☐ | ☐ | ☐ | فحص آخر/أول ثانية | P19 |
+| P14 | كل مراجعة فيها رقمين بس: CTR + AVD، والقرار بأنهي واحد فيهم واطي | ☐ | ☐ | ☐ | لقطة من ستوديو | P14 |
+
+**شرط النشر بعد الدفعات دي:** صفوف الطبقة أ كلها **☑ نعم** (زي القديمة). صفوف الطبقة ب تتسجل حتى لو «لا»، مع سبب مكتوب.
+
+---
+
+## مشوفتهاش — الفيديوهات اللي مقريناهاش كاملة
+
+**مفيش ولا حرف من محتواهم في القواعد.** كل واحد مكتوب جنبه السبب بالظبط.
+
+### أ) من غير ترانسكريبت خالص (62 فيديو)
+
+| # | القناة | الفيديو | اللينك | السبب |
+|---|---|---|---|---|
+| 1 | Colin and Samir | (بدون عنوان) | https://youtu.be/7kpR5UDALJw | الصفحة رجعت من غير ترانسكريبت |
+| 2 | Colin and Samir | (بدون عنوان) | https://youtu.be/cbBxEmGOfk4 | CRAWL_HTTP_403 |
+| 3 | Colin and Samir | Did you know this? #shorts | https://youtu.be/CWe7L7lfHBw | الصفحة رجعت من غير ترانسكريبت |
+| 4 | Colin and Samir | Help MrBeast #Shorts #MrBeast | https://youtu.be/vDGnnLLXGTo | الصفحة رجعت من غير ترانسكريبت |
+| 5 | Colin and Samir | Help us count to 1,000 #shorts | https://youtu.be/S3thQ6tbN0Q | الصفحة رجعت من غير ترانسكريبت |
+| 6 | Colin and Samir | How Airrack Made $47,830.11 on Snapchat #shorts | https://youtu.be/sAT8i6UKlv8 | الصفحة رجعت من غير ترانسكريبت |
+| 7 | Colin and Samir | How Karl got a job at MrBeast #shorts | https://youtu.be/oWZw3RyS2z4 | الصفحة رجعت من غير ترانسكريبت |
+| 8 | Colin and Samir | How much MrBeast videos cost | https://youtu.be/hnozQz-X950 | الصفحة رجعت من غير ترانسكريبت |
+| 9 | Colin and Samir | How much YouTube paid us in 2021 #shorts | https://youtu.be/JBN3VQrJljw | الصفحة رجعت من غير ترانسكريبت |
+| 10 | Colin and Samir | Lilly Singh's First Brand Deal #shorts | https://youtu.be/8P0JI4aIqKk | الصفحة رجعت من غير ترانسكريبت |
+| 11 | Colin and Samir | Our Biggest YouTube Paycheck #shorts | https://youtu.be/bFyRNmg09xU | الصفحة رجعت من غير ترانسكريبت |
+| 12 | Colin and Samir | The genius strategy behind a Kanye album launch #shorts | https://youtu.be/qC-1cFBNN-A | الصفحة رجعت من غير ترانسكريبت |
+| 13 | Derral Eves | Have you picked up the YouTube Formula 2.0 yet? We may have a few extra…  #vidsu | https://youtu.be/W1iD9eYzVuY | الصفحة رجعت من غير ترانسكريبت |
+| 14 | Derral Eves | Who is Derral Eves? | https://youtu.be/-62xZhZYnYI | الصفحة رجعت من غير ترانسكريبت |
+| 15 | Derral Eves | Who’s ready for another awesome day at ​⁠@V@VidSummit | https://youtu.be/XNfvsVcs9VA | الصفحة رجعت من غير ترانسكريبت |
+| 16 | Derral Eves | YouTube has changed. The question is: has your strategy? | https://youtu.be/ECz-ZCUmD1M | الصفحة رجعت من غير ترانسكريبت |
+| 17 | Film Booth | (بدون عنوان) | https://youtu.be/G9Bxdd5bTog | الصفحة رجعت من غير ترانسكريبت |
+| 18 | Film Booth | Big Mistakes YouTubers Must Stop Making | https://youtu.be/D_Lxbjnywm0 | الصفحة رجعت من غير ترانسكريبت |
+| 19 | Film Booth | Should you delete old YouTube videos? | https://youtu.be/_GITGjNXy8c | الصفحة رجعت من غير ترانسكريبت |
+| 20 | Film Booth | Why video thumbnails are so important | https://youtu.be/0fmdGHUMGKU | الصفحة رجعت من غير ترانسكريبت |
+| 21 | Nick Nimmin | (بدون عنوان) | https://youtu.be/0JUmMURLIdU | الصفحة رجعت من غير ترانسكريبت |
+| 22 | Nick Nimmin | (بدون عنوان) | https://youtu.be/7jYKY86qZDU | الصفحة رجعت من غير ترانسكريبت |
+| 23 | Nick Nimmin | (بدون عنوان) | https://youtu.be/ssyk0dCcoT8 | CRAWL_NOT_FOUND |
+| 24 | Nick Nimmin | (بدون عنوان) | https://youtu.be/NZauBP9whj0 | CRAWL_NOT_FOUND |
+| 25 | Nick Nimmin | (بدون عنوان) | https://youtu.be/YC3Dxeedcgk | CRAWL_NOT_FOUND |
+| 26 | Nick Nimmin | (بدون عنوان) | https://youtu.be/-guX07I0IJM | الصفحة رجعت من غير ترانسكريبت |
+| 27 | Nick Nimmin | FTC Is Coming For YOUtubers! Violate COPPA and Pay $42,530! | https://youtu.be/wZUdsQy1zbI | الصفحة رجعت من غير ترانسكريبت |
+| 28 | Nick Nimmin | If Alexa was a YouTuber #shorts | https://youtu.be/-f5iPfQ_99Q | الصفحة رجعت من غير ترانسكريبت |
+| 29 | Think Media | (بدون عنوان) | https://youtu.be/kwkUJNQGrC4 | الصفحة رجعت من غير ترانسكريبت |
+| 30 | Think Media | (بدون عنوان) | https://youtu.be/lj3sehGhAlg | الصفحة رجعت من غير ترانسكريبت |
+| 31 | Think Media | (بدون عنوان) | https://youtu.be/UVwSi1LOCYs | الصفحة رجعت من غير ترانسكريبت |
+| 32 | Think Media | (بدون عنوان) | https://youtu.be/oHlWbzIFp2w | الصفحة رجعت من غير ترانسكريبت |
+| 33 | Think Media | (بدون عنوان) | https://youtu.be/IwKXaQ6BvX4 | الصفحة رجعت من غير ترانسكريبت |
+| 34 | Think Media | (بدون عنوان) | https://youtu.be/9niHssmfepw | الصفحة رجعت من غير ترانسكريبت |
+| 35 | Think Media | (بدون عنوان) | https://youtu.be/HWF2c_f29hs | الصفحة رجعت من غير ترانسكريبت |
+| 36 | Think Media | (بدون عنوان) | https://youtu.be/qEek_RK6h88 | الصفحة رجعت من غير ترانسكريبت |
+| 37 | Think Media | (بدون عنوان) | https://youtu.be/xYxYGLhCzM8 | الصفحة رجعت من غير ترانسكريبت |
+| 38 | Think Media | 30+ Funny Sound Effects YouTubers Use (Royalty Free) | https://youtu.be/BokT_enrUn0 | الصفحة رجعت من غير ترانسكريبت |
+| 39 | Think Media | 5 EASY & FREE Ways to Shoot Better Video with Your Phone | https://youtu.be/c-pAElYG0B8 | الصفحة رجعت من غير ترانسكريبت |
+| 40 | Think Media | Before You Start a YouTube Channel... WATCH THIS | https://youtu.be/ulwC8u_XiUY | الصفحة رجعت من غير ترانسكريبت |
+| 41 | Think Media | Believing in yourself is honestly the first step. | https://youtu.be/S2H08VMUksU | الصفحة رجعت من غير ترانسكريبت |
+| 42 | Think Media | Camera A: Canon R50V vs Camera B: Sony ZV-E10 II | https://youtu.be/1Dhxs9lsMoA | الصفحة رجعت من غير ترانسكريبت |
+| 43 | Think Media | DJI Pocket 3 vs. DJI Pocket 4 | https://youtu.be/py3p9MYZCw0 | الصفحة رجعت من غير ترانسكريبت |
+| 44 | Think Media | FREE Sound Effects For VIDEO EDITING! | https://youtu.be/ArvzMLLkdYE | الصفحة رجعت من غير ترانسكريبت |
+| 45 | Think Media | How Many Unread Emails Do You Have? | https://youtu.be/VHi_zatjgdU | الصفحة رجعت من غير ترانسكريبت |
+| 46 | Think Media | How much does Youtube ACTUALLY Pay? | https://youtu.be/68g6bq7hiOw | الصفحة رجعت من غير ترانسكريبت |
+| 47 | Think Media | Insta360 Luna Ultra vs Luna Pro! | https://youtu.be/63v4YS-mK40 | الصفحة رجعت من غير ترانسكريبت |
+| 48 | Think Media | Is It Too Late to Start YouTube in 2023? | https://youtu.be/Mxn8n0JpUe4 | الصفحة رجعت من غير ترانسكريبت |
+| 49 | Think Media | Keep Doing What You Love, NEVER GIVE UP | https://youtu.be/-kOojDwmsxQ | الصفحة رجعت من غير ترانسكريبت |
+| 50 | Think Media | Macbook M2 Unboxing 💻 | https://youtu.be/belbvwBUpog | الصفحة رجعت من غير ترانسكريبت |
+| 51 | Think Media | Nick Khoo Interview // Video Editor/Producer @ Hillsong Church // THiNK Media TV | https://youtu.be/PeYtfFJYxeI | الصفحة رجعت من غير ترانسكريبت |
+| 52 | Think Media | WARNING ⚠️YouTube Ad Revenue Crashes 90% | https://youtu.be/bnFJZ3e8drs | الصفحة رجعت من غير ترانسكريبت |
+| 53 | Think Media | Who is a creator you've researched their early videos? Let us know 👇 | https://youtu.be/kKT2IkNZ_4k | الصفحة رجعت من غير ترانسكريبت |
+| 54 | Think Media | Why YouTube is the Best Investment Longterm💰 | https://youtu.be/C0lLCqRuHWs | الصفحة رجعت من غير ترانسكريبت |
+| 55 | Think Media | YouTube is the Best Place to Build Your Brand in 2023 | https://youtu.be/2w4BcsuKV3I | الصفحة رجعت من غير ترانسكريبت |
+| 56 | Think Media | YouTube vs. Social Media 👉🏼 Biggest Opportunity Right Now | https://youtu.be/BJJSMwQFUh8 | الصفحة رجعت من غير ترانسكريبت |
+| 57 | Think Media | ⚠️ Don't Let These 5 Things Hold You Back on YouTube... | https://youtu.be/RXmLV44xVFM | الصفحة رجعت من غير ترانسكريبت |
+| 58 | Think Media | 🎤 Big Mic Energy… Small Mic Price 👀 | https://youtu.be/XWz3KLgsRNg | الصفحة رجعت من غير ترانسكريبت |
+| 59 | Think Media | 🎧 The #1 Mistake Video Editors Make 😬 | https://youtu.be/5EM2OhHPhQo | الصفحة رجعت من غير ترانسكريبت |
+| 60 | Think Media | 💡 Starting a Podcast Is One Of The Biggest Opportunities In 2023 | https://youtu.be/_toy0qRAUNw | الصفحة رجعت من غير ترانسكريبت |
+| 61 | Think Media | 💡 YouTube is the Best Investment You Can Make in Your Business | https://youtu.be/wrrZbMrAP-4 | الصفحة رجعت من غير ترانسكريبت |
+| 62 | Think Media | 📱How To Get The BEST Video Quality on iPhone! | https://youtu.be/3oURb89ZkFI | الصفحة رجعت من غير ترانسكريبت |
+
+### ب) ترانسكريبت مقطوع عند ٥٠ ألف حرف (30 فيديو — الطويل بس)
+
+**دول اتقروا من أولهم لحد نقطة القطع. أي قاعدة منسوبة لهم مبنية على الجزء المقروء بس.**
+
+| # | القناة | الفيديو | المدة | اللينك |
+|---|---|---|---|---|
+| 1 | Colin and Samir | 11 Marketing Rules Every YouTuber Needs to Know | 50:30 | https://youtu.be/Ak-YNIBqEjI |
+| 2 | Colin and Samir | An Eye-Opening Conversation with Podcast Legend Tim Ferriss | - | https://youtu.be/ROymrQKsxSM |
+| 3 | Colin and Samir | Hollywood Offered Him $22M | 1:46:28 | https://youtu.be/cRIuJGHBonk |
+| 4 | Colin and Samir | How Hasan Piker became the most successful (& hated) political streamer | - | https://youtu.be/xflx75VLGqY |
+| 5 | Colin and Samir | How Ludwig Became The Biggest Twitch Streamer…Then Left For Youtube | - | https://youtu.be/z_czmz_bJqk |
+| 6 | Colin and Samir | How SubwayTakes Became the Internet's Favorite Show | 1:36:52 | https://youtu.be/TIqA43EeVLI |
+| 7 | Colin and Samir | How the Try Guys Survived their Biggest Scandal | 1:47:10 | https://youtu.be/nsHR8mtFp2c |
+| 8 | Colin and Samir | How to Make a Show on YouTube | 57:01 | https://youtu.be/CQE2E88QJes |
+| 9 | Colin and Samir | How to Win on Instagram in 2027 | 1:11:39 | https://youtu.be/sxizdQ2hRfk |
+| 10 | Colin and Samir | Inside the Mind of YouTube's Anthony Bourdain | 1:21:46 | https://youtu.be/cjlGBDdQ-qA |
+| 11 | Colin and Samir | Let’s Watch Celebrity Channels and Pick a Winner | 1:18:12 | https://youtu.be/Quxn-nFeKQ8 |
+| 12 | Colin and Samir | Making Content for Yourself vs the Algorithm | 1:19:01 | https://youtu.be/IeNjttIZtzo |
+| 13 | Colin and Samir | Mark Rober's $60 Million Dollar Experiment | 1:16:57 | https://youtu.be/bpWG1fWeG1c |
+| 14 | Colin and Samir | Scott Galloways 4 rules for financial freedom | - | https://youtu.be/a8DqdL9OBis |
+| 15 | Colin and Samir | The Full Story of Michelle Khare (Challenge Accepted) | - | https://youtu.be/7qoe2qhcZ-Y |
+| 16 | Colin and Samir | The Man Behind the Sidemen's $100M Empire | - | https://youtu.be/1pDZ6AN3J8M |
+| 17 | Colin and Samir | The New King of Podcasts | 1:37:50 | https://youtu.be/seWlwD8-5hg |
+| 18 | Colin and Samir | The New Rules of YouTube (2027) | 1:05:25 | https://youtu.be/WyiGFFTnIS4 |
+| 19 | Colin and Samir | We need to talk about the Hank Green situation | 52:27 | https://youtu.be/cVT7MbRBiLY |
+| 20 | Colin and Samir | YouTubers Debate the Future of YouTube | 2:08:03 | https://youtu.be/08uCqRoGtxQ |
+| 21 | Think Media | 7 Social Media Trends YOU Need to Know for 2026 | - | https://youtu.be/dJJ9ESm1ssQ |
+| 22 | Think Media | AMAZING YouTube Studio Setup Ideas For Creators | 42:39 | https://youtu.be/TIpXA8KoSQk |
+| 23 | Think Media | HDSLR 101 Interview with Tony Reale / DSLR Video Training | 1:00:20 | https://youtu.be/ZRUzZsSJZ98 |
+| 24 | Think Media | How to Make a YouTube Video For Beginners (Start to Finish) | - | https://youtu.be/ofHZL9uXT1w |
+| 25 | Think Media | How to START & SETUP a New YouTube Channel (The ULTIMATE Guide) | - | https://youtu.be/_eBACi-WtgE |
+| 26 | Think Media | How to Start a YouTube Channel for Beginners (Free Online Course) | - | https://youtu.be/75jSwuOU2OM |
+| 27 | Think Media | Social Media Gospel / The Significance, The Implications, & How to Respond | 48:06 | https://youtu.be/8_b-Es4ly3U |
+| 28 | Think Media | Work From Home Office Ideas (Desk Setup Tours) | - | https://youtu.be/wwZHIH_ZBkQ |
+| 29 | Think Media | Zero to Full-Time YouTuber: The 18-Month Blueprint | - | https://youtu.be/6IpZjIHVWP0 |
+| 30 | Think Media | iMovie Complete Guide to Getting Started - Editing Tutorial For Beginners | - | https://youtu.be/eyNcc5EpXkM |
+
+---
+
+**تقدّم الشغل:** اتدفّع **٤٣٦٤ فيديو** · اتفرّغ كامل **٤٣٠٢** · قواعد **٢٠** (P1–P20) · متحققة من مستندات يوتيوب **٣** (P6 · P16 · P17) · «مشوفتهاش» **٩٢** صف (٦٢ بدون ترانسكريبت + ٣٠ مقطوع).
