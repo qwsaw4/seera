@@ -599,3 +599,99 @@
 ---
 
 **تقدّم الشغل:** اتدفّع من الستة مصادر **٤٣٦٤ فيديو** · اتفرّغ **٤٣٠٢** · اتصنّفوا موضوعيًا **٤٣٠٢** · اتحوّلوا لقواعد لحد دلوقتي **٥**.
+
+
+---
+
+# إضافة على `ops/youtube/official-rules.md` — دفعة ٢ (الشورتس · الطول · العنوان والثمبنيل)
+
+**بتتضاف في آخر الملف بعد دفعة ١ (P1–P5). الأقسام القديمة (R1–R22 · الطبقات · فورم البوابة) مش متلموسة.**
+**الدفعة دي:** ٥ قواعد — واحدة منها **قاعدة يوتيوب متحققة** (اتأكدت من مستند يوتيوب نفسه)، وأربع نصايح صانعين.
+
+---
+
+## P6 — من ١ فبراير ٢٠٢٧: مونيتايز الشورتس محتاج ١٠ مليون مشاهدة/٩٠ يوم، والدخول لـYPP ٢٠ مليون
+
+**قاعدة يوتيوب متحققة — من مستند يوتيوب نفسه، بالحرف:**
+
+> "To earn each month from the Shorts Creator Pool, creators will now need to maintain 10M qualified Shorts views over the last 90 days. If you miss this threshold, you will not be removed from YPP and this will not impact other YPP earnings, including long-form video."
+> "Starting Feb. 1, 2027, YPP entry thresholds for new creators are changing to 8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days, in addition to still needing 1k subscribers."
+> "Starting February 1, 2027, your channel is considered active if you meet any of the following requirements: 1,000 qualified watch hours in the past 365 days, or 1 million qualified Shorts views in the last 90 days, or 2 long-form videos or 5 Shorts uploaded every 90 days."
+> "There are no changes to the eligibility requirements for fan funding… at 500 subscribers and either 3,000 qualified watch hours in the last year or 3M qualified Shorts views in the last 90 days."
+— **YouTube Help — Changes to the YouTube Partner Program** · https://support.google.com/youtube/answer/12843009 · ونفس الأرقام في مدونة يوتيوب الرسمية: https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/ (١٠ أغسطس ٢٠٢٦)
+
+**اللي قاله الصانع قبل ما نتحقق:** Think Media · **BREAKING: YouTube Just Changed Monetization** (١١ أغسطس ٢٠٢٦) · https://youtu.be/VVNjAQyxOac · ~٦:٠٠ — "you need, starting February 1st, 2027, 20 million views within 90 days to get paid on for ads on your shorts… you then have to continue to get 10 million qualified shorts views every 90 days."
+
+**الشرح:** الشورتس مبقتش طريق سريع للفلوس. من فبراير ٢٠٢٧: **٨٠٠٠ ساعة مشاهدة** أو **٢٠ مليون مشاهدة شورتس** للدخول، وبعد الدخول لازم **١٠ مليون/٩٠ يوم** عشان تستمر تاخد فلوس من الشورتس. ولو نزلت تحت العتبة مش بتتشال من البرنامج — بس الشورتس بتبطّل تجيب فلوس لحد ما تعدّي تاني.
+
+**القياس عندنا:** الأرقام الحقيقية عندنا (٢–٣٦٦ مشاهدة للشورت) = إحنا بعيدين عن ١٠ مليون بـ٤–٥ مراتب. يعني **الشورتس عندنا للوصول مش للفلوس**، والطريق الواقعي للفلوس هو **ساعات مشاهدة الفيلم الطويل** (٨٠٠٠ ساعة/سنة) — وده اللي لازم يتحسب في الأولوية.
+
+**الحكم:** **متحققة** (مستند يوتيوب نفسه). · **الطبقة: أ — قاعدة يوتيوب متحققة (إلزامية في التخطيط).**
+
+---
+
+## P7 — طول الفيديو: «طوله ما يحتاجه بالظبط وما يزيد»
+
+**الحرفي:** "a talking head video needs to be as long as it needs to be and no longer… knowing what not to include is just as important as knowing what stays in."
+— **Film Booth** · **How to make the best talking head videos** (١٢ يونيو ٢٠٢٠) · https://youtu.be/DKLmB26vuwg · ~٢:٤٣
+
+**ومصدر تاني بيحدد رقم:** "How long should a video be? — As long as short as possible, as long as necessary… I'm a fan of five to eight minutes right now."
+— **Think Media** · **Overrated or Underrated: YouTube Shorts, Tags, Camera Gear…** (٨ أغسطس ٢٠٢٢) · https://youtu.be/zk_NfO-UPLw · ~٤:٤٩
+
+**الشرح:** مفيش طول رسمي. القاعدة اللي بيتفقوا عليها: أقصر طول يوصّل الفكرة كاملة، وأي دقيقة زيادة بتخصم من الاحتفاظ. والرقم العملي اللي بيتقال لفيديو الكلام/التعليمي: ٥–٨ دقايق. (ده **مش** معناه إن الفيلم الوثائقي الطويل غلط — ده كلامهم عن فيديوهات الكلام والتوجيه.)
+
+**التحقق:** vidIQ: لسه. · Gemini: لسه.
+**الحكم:** **نصيحة صانع — مش قاعدة يوتيوب.** لو اعتمدناها: **قرار تشغيلي (طبقة ب)**.
+**القياس عندنا:** دقايق الفيلم مقابل احتفاظه، ومقارنة بأقصر نسخة ممكنة من نفس الحكاية.
+
+---
+
+## P8 — العنوان وعد، وأهم كلمة تيجي في أول العنوان
+
+**الحرفي:** "Remember, your YouTube video title makes a promise, and then your goal is to deliver on that promise in the content."
+— **Think Media** · **How to TITLE Your YouTube Videos to Get More Views!** (١٩ ديسمبر ٢٠٢٠) · https://youtu.be/H8Y8asjsg4M · (الفيديو من غير مدة مسجلة في الترانسكريبت، فمفيش دقيقة مضبوطة)
+
+**الحرفي التاني:** "Make sure when you are writing your title, that the thing that is most important for the viewer… make sure that that's as close to the front of your title as possible. And the reason for that is YouTube cuts titles off in different places on YouTube."
+— **Nick Nimmin** · **10 Steps To Make A YouTube Video That Gets Views** (٣ سبتمبر ٢٠٢١) · https://youtu.be/wZAck4pYgYI · ~١٣:٤٣
+
+**الشرح:** العنوان مش وصف — وعد بيتحاسب عليه الفيديو من أول ثانية. وأول ٣–٤ كلمات في العنوان هي اللي بتتشاف، لأن يوتيوب بيقص العنوان في أماكن مختلفة (موبايل، هوم، اقتراحات) — فالمهم يبقى قدام.
+
+**التحقق:** vidIQ: لسه. · Gemini: لسه.
+**الحكم:** **نصيحة صانع — مش قاعدة يوتيوب.** لو اعتمدناها: **قرار تشغيلي (طبقة ب)**.
+**القياس عندنا:** أول ٤ كلمات في كل عنوان = الموضوع نفسه؟ والوعد بيتحقق في أول ٣٠ ثانية؟
+
+---
+
+## P9 — الثمبنيل والعنوان فريق واحد، وكلام الثمبنيل أقل من كلام العنوان
+
+**الحرفي:** "thumbnails and titles, they work together. So they're kind of like a team trying to win the click."
+— **Nick Nimmin** · **Get More YouTube Views With These Thumbnail Tips** (١٧ أبريل ٢٠٢٠) · https://youtu.be/is4Ly64MrhI · ~٠:٥٢
+
+**الحرفي التاني:** "You wanna make sure you have fewer words in your thumbnail than you have in your title. You want it to be supportive… You need the title, you need the topic, you need the thumbnail. You need all three of those things to work holistically."
+— **Think Media** · **How to Make a YouTube Thumbnail (FREE & Easy Tutorial)** (٢ يناير ٢٠٢١) · https://youtu.be/wEiLpTZJR0A · ~١١:٢٠
+
+**الشرح:** الثمبنيل مش لوحة إعلانات لوحده ولا تكرار للعنوان. شغلته يكمّل العنوان: كلمات أقل، ومعنى مش مكرر. الاتنين بيتقروا كوحدة واحدة قبل الكليك.
+
+**التحقق:** vidIQ: لسه. · Gemini: لسه.
+**الحكم:** **نصيحة صانع — مش قاعدة يوتيوب.** لو اعتمدناها: **قرار تشغيلي (طبقة ب)**.
+**القياس عندنا:** عدّ كلمات الثمبنيل أقل من كلمات العنوان، ومفيش جملة مكررة حرفيًا بينهم.
+
+---
+
+## P10 — الشورتس للوصول؛ والجسر للفيلم الطويل مش بيحصل لأنك عايزه
+
+**الحرفي:** "If you want to bring things over to your long form, the most important thing is people won't click through because you want them to. Same way they won't click your thumbnail because you want them to. You have to make them want to. And that's a subtle difference, but it's everything."
+— **Think Media** · **YouTube Employee: THIS Is Why You're Not Getting Views** (١٨ يونيو ٢٠٢٥) · https://youtu.be/ETvOch_78pQ · ~١٧:٤٣
+**ملاحظة:** المتكلم موظف يوتيوب في مقابلة — **مش مستند رسمي**، فالكلام هنا «كلام موظف» مش قاعدة منشورة.
+
+**وفي نفس الفيديو (~١٧:٠٠):** "there are some people who only watch shorts. So if you don't make shorts they will just never know that you exist… making shorts is more about brand awareness, general reach."
+
+**الشرح:** فايدة الشورتس الحقيقية = إن حد يعرفك. لكن التحويل للفيلم الطويل مش تلقائي: المشاهد بيسحب في الفيد ومش هيسيب الفيد ويدوس على فيلم ١٥ دقيقة إلا لو الحاجة نفسها بتستهويه. (ده بيتوافق مع R8 اللي عندنا: لينك الفيديو المرتبط مش أداة تحويل.)
+
+**التحقق:** vidIQ: لسه. · Gemini: لسه.
+**الحكم:** **كلام موظف يوتيوب في مقابلة — مش قاعدة منشورة.** لو اعتمدناها: **قرار تشغيلي (طبقة ب)**.
+**القياس عندنا:** نسبة اللي بيدخلوا الفيلم من الشورتس (ترافيك) — بتتقاس، مش بتفترض.
+
+---
+
+**تقدّم الشغل:** اتدفّع **٤٣٦٤ فيديو** · اتفرّغ **٤٣٠٢** · قواعد اتكتبت **١٠** (P1–P10)، منهم **١ متحققة من مستند يوتيوب** (P6) و**٩ نصايح صانعين** لسه من غير تحقق خارجي.
