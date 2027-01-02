@@ -1,8 +1,8 @@
-# فهرس كل القواعد — P1 → P993
+# فهرس كل القواعد — P1 → P1011
 
-**الإجمالي:** 993 قاعدة · **الطبقة أ:** 16 · **ب:** 977
+**الإجمالي:** 1011 قاعدة · **الطبقة أ:** 16 · **ب:** 995
 
-**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٦٦ (P501–P993). الطبقة أ بتتحسب بالسكربت من سطر «الحكم».
+**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٦٩ (P501–P1011). الطبقة أ بتتحسب بالسكربت من سطر «الحكم».
 
 | # | القاعدة | الطبقة | القناة | الدقيقة | اللينك |
 |---|---|---|---|---|---|
@@ -999,3 +999,21 @@
 | P991 | من غير «ليه» واضح، القناة بتقف | ب | Nick Nimmin | ~1:43 | https://youtu.be/ii5x53qS1rw |
 | P992 | «أبقى مشهور» مش هدف تشغيلي | ب | Nick Nimmin | ~1:50 | https://youtu.be/ii5x53qS1rw |
 | P993 | المنصة لسه بتكبر | ب | Nick Nimmin | ~2:53 | https://youtu.be/ii5x53qS1rw |
+| P994 | الرهبة من المونتاج طبيعية | ب | Think Media | ~0:04 | https://youtu.be/Df7E9EntBIc |
+| P995 | نفس الخطوات على أي برنامج | ب | Think Media | ~1:21 | https://youtu.be/Df7E9EntBIc |
+| P996 | أعِد التصوير بدل ما تحاول تصلّح | ب | Think Media | ~1:50 | https://youtu.be/Df7E9EntBIc |
+| P997 | اتفرج على فيديوك كمشاهد | ب | Think Media | ~2:18 | https://youtu.be/Df7E9EntBIc |
+| P998 | مفيش طول صح للفيديو | ب | Think Media | ~2:37 | https://youtu.be/Df7E9EntBIc |
+| P999 | ٣٠ فريم في الثانية كافية للبداية | ب | Think Media | ~1:54 | https://youtu.be/jY5oHN7vBMs |
+| P1000 | الصورة مش من الريزوليوشن | ب | Think Media | ~5:37 | https://youtu.be/jY5oHN7vBMs |
+| P1001 | الأداة اللي بتترشح دايمًا هي اللي بتشتغل | ب | Nick Nimmin | ~0:22 | https://youtu.be/keoHrB-s8VU |
+| P1002 | مش محتاج فوتوشوب للثمبنيل | ب | Nick Nimmin | ~0:52 | https://youtu.be/keoHrB-s8VU |
+| P1003 | متعتمدش على أداة واحدة في الأرقام | ب | Nick Nimmin | ~2:22 | https://youtu.be/keoHrB-s8VU |
+| P1004 | خلّي الأداة على مقاسك | ب | Nick Nimmin | ~2:43 | https://youtu.be/keoHrB-s8VU |
+| P1005 | «مش عارف أقدر» سؤال قديم | ب | Nick Nimmin | ~1:06 | https://youtu.be/i-ByDTsdcME |
+| P1006 | جرّب لحد ما تظبط | ب | Nick Nimmin | ~5:33 | https://youtu.be/i-ByDTsdcME |
+| P1007 | فيديوك الأول كان فكرة، مش معيار | ب | Nick Nimmin | ~6:43 | https://youtu.be/i-ByDTsdcME |
+| P1008 | معيار الجودة: تعرضه على أصحابك؟ | ب | Think Media | ~11:55 | https://youtu.be/uTC6uz5gI3s |
+| P1009 | الجودة معيار داخلي، مش مقارنة | ب | Think Media | ~12:45 | https://youtu.be/uTC6uz5gI3s |
+| P1010 | لو مش عارف تعملها، ده مش عذر | ب | Think Media | ~8:29 | https://youtu.be/uTC6uz5gI3s |
+| P1011 | البداية كانت من مكان مش متوقع | ب | Think Media | ~2:54 | https://youtu.be/uTC6uz5gI3s |

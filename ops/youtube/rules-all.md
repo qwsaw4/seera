@@ -10202,7 +10202,7 @@
 ### P984 — امتلك نتيجتك
 
 **الحرفي:** "The very first thing that you need to make sure that you do is own your results."
-**المثال من نفس الفيديو:** "Tons of content creators last year crushed it... instead of getting caught up in all of these things that don't really matter" (0:39)
+**المثال من نفس الفيديو:** "instead of getting caught up in all of these things that don't really matter, they were focused on crushing it." (0:39)
 **المصدر:** Nick Nimmin · Get Subscribers on YouTube · ~0:21 · https://youtu.be/vACQ-OWInaE
 **الشرح:** الملكية بتحوّل الشكوى لسؤال قابل للتنفيذ. اللي بيلوم المنصة مش بيعدّل حاجة.
 **الحكم:** نصيحة صانع (ب). **دمج مع P814**.
@@ -10319,3 +10319,231 @@
 3. **P993 رأي** مش إحصائية.
 4. **٥ «دمج مع»**.
 5. **التغطية بعد الدفعة:** Nick Nimmin ١٩٩ → **٢٠٥** من ٢٦٨ · الإجمالي **٥١٢** من ٦٤١ = **٧٩٫٩٪** · فاضل ١٢٩.
+
+
+---
+
+# الدفعة الكبيرة ٤٥ — @thinkmediatv: المونتاج الأول · إعدادات أساسية (٧ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Think Media · **فيديوهين ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٧ قواعد · P994 → P1000.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | How to Edit Your FIRST YouTube Video (Step-by-Step) | https://youtu.be/Df7E9EntBIc |
+| ٢ | YOUTUBE VIDEO BASICS in 10 MINUTES | https://youtu.be/jY5oHN7vBMs |
+
+---
+
+## أ) المونتاج الأول (P994 – P998)
+
+### P994 — الرهبة من المونتاج طبيعية
+
+**الحرفي:** "You're not sure where to start, and you might be dreading it a little bit."
+**المثال من نفس الفيديو:** الفيديو مبني على نفس الإحساس ده كبداية (0:04).
+**المصدر:** Think Media · How to Edit Your FIRST YouTube Video · ~0:04 · https://youtu.be/Df7E9EntBIc
+**الشرح:** الرهبة مش علامة على صعوبة، هي علامة على إن مفيش ترتيب. الترتيب بيتعلم مرة واحدة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P965**.
+
+### P995 — نفس الخطوات على أي برنامج
+
+**الحرفي:** "don't leave yet if you use something else because all of these tips are going to apply to you no matter what editing software you use."
+**المثال من نفس الفيديو:** القناة بتشرح خطوات عامة، والأسماء بتتغير حسب البرنامج (1:21).
+**المصدر:** Think Media · How to Edit Your FIRST YouTube Video · ~1:21 · https://youtu.be/Df7E9EntBIc
+**الشرح:** تعلّم العملية أنفع من تعلّم أزرار برنامج. العملية بتتنقل، والأزرار بتتغير.
+**الحكم:** نصيحة صانع (ب). **دمج مع P771**.
+
+### P996 — أعِد التصوير بدل ما تحاول تصلّح
+
+**الحرفي:** "If I mess up and I have to restart, I'm gonna cut all that part out and just start doing that over and over again until what's left is all of the good stuff and no mess ups."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: تكرار الجملة لحد ما تطلع صح، وبعدها قص.
+**المصدر:** Think Media · How to Edit Your FIRST YouTube Video · ~1:50 · https://youtu.be/Df7E9EntBIc
+**الشرح:** إعادة الجملة أسرع من محاولة إخفاء الغلطة بالمونتاج. النتيجة أنضف والوقت أقل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P768**.
+
+### P997 — اتفرج على فيديوك كمشاهد
+
+**الحرفي:** "As you start watching the video as a viewer, start to think to yourself, you know, is this a little bit slow?"
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: سؤال السرعة من موقع المشاهد.
+**المصدر:** Think Media · How to Edit Your FIRST YouTube Video · ~2:18 · https://youtu.be/Df7E9EntBIc
+**الشرح:** انت مش هتحس بالبطء لأنك عارف اللي جاي. المشاهد مش عارف، فحكمه هو المرجع.
+**الحكم:** نصيحة صانع (ب). **دمج مع P885**.
+
+### P998 — مفيش طول صح للفيديو
+
+**الحرفي:** "if you're down there already typing out a comment and you're asking how long should my video be, don't worry about that because every single video is gonna be completely different."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: الطول بيتحدد من المحتوى، مش من رقم ثابت.
+**المصدر:** Think Media · How to Edit Your FIRST YouTube Video · ~2:37 · https://youtu.be/Df7E9EntBIc
+**الشرح:** الطول نتيجة، مش هدف. الطول الصح هو أقصر طول بيوصّل الوعد كامل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P921**.
+
+---
+
+## ب) إعدادات أساسية (P999 – P1000)
+
+### P999 — ٣٠ فريم في الثانية كافية للبداية
+
+**الحرفي:** "if you just don't even wanna think about anything, just choose 30 frames per second on whatever camera you're using."
+**المثال من نفس الفيديو:** القناة بتدّي اختيار افتراضي يمنع التردد (1:54).
+**المصدر:** Think Media · YOUTUBE VIDEO BASICS · ~1:54 · https://youtu.be/jY5oHN7vBMs
+**الشرح:** القرار الافتراضي بيوفر تفكير. ٣٠ فريم كفاية للمحتوى العادي، والتغيير لاحقًا سهل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P687**.
+
+### P1000 — الصورة مش من الريزوليوشن
+
+**الحرفي:** "So, don't always think that it's the camera's resolution that's gonna create the look you want."
+**المثال من نفس الفيديو:** القناة بتربط الشكل بالإضاءة والفتحة مش بالدقة (5:14).
+**المصدر:** Think Media · YOUTUBE VIDEO BASICS · ~5:37 · https://youtu.be/jY5oHN7vBMs
+**الشرح:** الدقة بتحدد التفاصيل، والشكل بيتحدد من الضوء والعدسة. تحسين المكان أرخص من كاميرا.
+**الحكم:** نصيحة صانع (ب). **دمج مع P674**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **فيديوهين Think Media ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **قواعد الإعدادات البصرية التفصيلية (شتر سبيد · فتحة العدسة · الإضاءة) اتشالت** — بصرية/تقنية مش قواعد سلوك.
+3. **الملف وصل ١٠٠٠ قاعدة.**
+4. **٦ «دمج مع»**.
+5. **التغطية بعد الدفعة:** Think Media ٢٢٩ → **٢٣٦** من ٣١٧ · الإجمالي **٥١٩** من ٦٤١ = **٨٠٫٩٪** · فاضل ١٢٢.
+
+
+---
+
+# الدفعة الكبيرة ٤٦ — @nicknimmin: أدوات مجانية · بداياتك القديمة (٧ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Nick Nimmin · **فيديوهين ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٧ قواعد · P1001 → P1007.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | 10 Free Tools for YouTubers | https://youtu.be/keoHrB-s8VU |
+| ٢ | Reacting To My First YouTube Video... | https://youtu.be/i-ByDTsdcME |
+
+---
+
+## أ) أدوات مجانية (P1001 – P1004)
+
+### P1001 — الأداة اللي بتترشح دايمًا هي اللي بتشتغل
+
+**الحرفي:** "These are all of the things that when people on my live streams are asking me, "Hey, Nick, what is that I use for this particular thing?" These are the things that I'm always pointing people to."
+**المثال من نفس الفيديو:** القناة بتبني القايمة من أسئلة متكررة في اللايف (0:22).
+**المصدر:** Nick Nimmin · 10 Free Tools for YouTubers · ~0:22 · https://youtu.be/keoHrB-s8VU
+**الشرح:** الأداة المستخدمة فعلًا أسهل في الشرح والاستمرار. القايمة الطويلة بتخلي الاختيار صعب.
+**الحكم:** نصيحة صانع (ب). **دمج مع P963**.
+
+### P1002 — مش محتاج فوتوشوب للثمبنيل
+
+**الحرفي:** "Number one on this list is for making thumbnails because a lot of people are like, "Hey, I want to make awesome thumbnails "but I don't know Photoshop."
+**المثال من نفس الفيديو:** القناة بتحط أداة تصميم مجانية كأول أداة في القايمة (0:52).
+**المصدر:** Nick Nimmin · 10 Free Tools for YouTubers · ~0:52 · https://youtu.be/keoHrB-s8VU
+**الشرح:** العائق التقني مش العائق الحقيقي. الثمبنيل بيتعمل بأدوات بسيطة، والمهم القرار البصري.
+**الحكم:** نصيحة صانع (ب). **دمج مع P110**.
+
+### P1003 — متعتمدش على أداة واحدة في الأرقام
+
+**الحرفي:** "it's important that you know one bad part about the Creator Studio app is don't get dependent on that solely for your stats because the stats are limited."
+**المثال من نفس الفيديو:** القناة بتوضح الحد ده في نفس القايمة (2:22).
+**المصدر:** Nick Nimmin · 10 Free Tools for YouTubers · ~2:22 · https://youtu.be/keoHrB-s8VU
+**الشرح:** أداة محدودة بتدي صورة ناقصة. القرار على بيانات ناقصة بيبقى تخمين.
+**الحكم:** نصيحة صانع (ب). **دمج مع P886**.
+
+### P1004 — خلّي الأداة على مقاسك
+
+**الحرفي:** "But, you can add all these additional notes to it to make it really personalized to make sure that everything works around how you like to do things."
+**المثال من نفس الفيديو:** القناة بتوري إضافة ملاحظات للأداة (2:43).
+**المصدر:** Nick Nimmin · 10 Free Tools for YouTubers · ~2:43 · https://youtu.be/keoHrB-s8VU
+**الشرح:** الأداة اللي مظبوطة على شغلك بتستخدم أكتر. التخصيص هو اللي بيحوّلها لعادة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1001**.
+
+---
+
+## ب) مراجعة البدايات (P1005 – P1007)
+
+### P1005 — «مش عارف أقدر» سؤال قديم
+
+**الحرفي:** "But if you are somebody that is looking at YouTube, and you're like, hey, I want to do this, but I just don't know if I can?"
+**المثال من نفس الفيديو:** القناة بتراجع فيديوها الأول، والجملة دي هي اللي بتفتح الفيديو (1:06).
+**المصدر:** Nick Nimmin · Reacting To My First YouTube Video · ~1:06 · https://youtu.be/i-ByDTsdcME
+**الشرح:** الشك في القدرة بييجي قبل التجربة. الفيديو الأول هو اللي بيجاوب على السؤال ده.
+**الحكم:** نصيحة صانع (ب). **دمج مع P698**.
+
+### P1006 — جرّب لحد ما تظبط
+
+**الحرفي:** "And remember, you can do this as many times as you like, until you get it right."
+**المثال من نفس الفيديو:** القناة بتحكي إنها ضاعت منها ١٠ فيديوهات وبدأت من الأول (4:56).
+**المصدر:** Nick Nimmin · Reacting To My First YouTube Video · ~5:33 · https://youtu.be/i-ByDTsdcME
+**الشرح:** عدد المحاولات مش محدود. اللي بيوقف الناس إنهم بيعتبروا المحاولة الأولى حكم نهائي.
+**الحكم:** نصيحة صانع (ب). **دمج مع P683**.
+
+### P1007 — فيديوك الأول كان فكرة، مش معيار
+
+**الحرفي:** "It was more of a, this is going to be something that people might find funny, so I gotta work this joke in here, and try to make it sound funny."
+**المثال من نفس الفيديو:** القناة بتراجع نية الفيديو القديم، مش جودة تنفيذه (6:43).
+**المصدر:** Nick Nimmin · Reacting To My First YouTube Video · ~6:43 · https://youtu.be/i-ByDTsdcME
+**الشرح:** النية بتفضل، والتنفيذ بيتحسن. الحكم على البدايات القديمة بمعايير النهاردة بيوقف الاستمرار.
+**الحكم:** نصيحة صانع (ب). **دمج مع P861**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **فيديوهين Nick Nimmin ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **قواعد الأدوات مكتوبة كعملية** (إيه اللي بيتعمل)، مش كإعلان لأداة معينة — الأسماء اتشالت عمدًا.
+3. **٦ «دمج مع»**.
+4. **التغطية بعد الدفعة:** Nick Nimmin ٢٠٥ → **٢١٢** من ٢٦٨ · الإجمالي **٥٢٦** من ٦٤١ = **٨٢٫١٪** · فاضل ١١٥.
+
+
+---
+
+# الدفعة الكبيرة ٤٧ — @thinkmediatv: الجودة كمعيار شخصي (٤ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Think Media · **فيديو ما اتحفرش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٤ قواعد · P1008 → P1011.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | Nick Khoo from Hillsong Church (interview) | https://youtu.be/uTC6uz5gI3s |
+
+---
+
+### P1008 — معيار الجودة: تعرضه على أصحابك؟
+
+**الحرفي:** "you just got to kind of go, well, is this really something that I'd be proud of showing to my friends or to my neighbors, to people who don't know anything about Jesus, that kind of thing."
+**المثال من نفس الفيديو:** الضيف بيستخدم المعيار ده قبل ما ينشر أي شغل (11:55).
+**المصدر:** Think Media · Nick Khoo from Hillsong Church · ~11:55 · https://youtu.be/uTC6uz5gI3s
+**الشرح:** معيار «أعرضه على صاحبي؟» أبسط من أي مقياس تقني. بيقيس الجودة من ناحية المشاهد.
+**الحكم:** نصيحة صانع (ب). **دمج مع P885**.
+
+### P1009 — الجودة معيار داخلي، مش مقارنة
+
+**الحرفي:** "I think it's probably one of the key elements of sort of pushing our I guess for us anyway, pushing our stuff forward."
+**المثال من نفس الفيديو:** الفيديو بيفصل بين معيارهم الداخلي ومقارنة قنوات تانية (12:45).
+**المصدر:** Think Media · Nick Khoo from Hillsong Church · ~12:45 · https://youtu.be/uTC6uz5gI3s
+**الشرح:** المعيار الداخلي بيستمر لما المقارنة تخلص. المقارنة بتخليك تتحسن بسرعة، وبتوقفك بسرعة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P750**.
+
+### P1010 — لو مش عارف تعملها، ده مش عذر
+
+**الحرفي:** "one that particular weekend we were just like, wow, I don't know how we're going to get this done."
+**المثال من نفس الفيديو:** الضيف بيحكي موقف مش عارفين فيه إزاي ينفذوا، وبعدها اتعمل (8:29).
+**المصدر:** Think Media · Nick Khoo from Hillsong Church · ~8:29 · https://youtu.be/uTC6uz5gI3s
+**الشرح:** «مش عارف إزاي» مرحلة في كل مشروع. القرار بيتم بعدها، مش عندها.
+**الحكم:** نصيحة صانع (ب). **دمج مع P942**.
+
+### P1011 — البداية كانت من مكان مش متوقع
+
+**الحرفي:** "And so I was actually in youth and um, I remember looking up at one of the videos in youth."
+**المثال من نفس الفيديو:** الضيف بيحكي إن شغله في الفيديو بدأ من ملاحظة في اجتماع شباب (2:54).
+**المصدر:** Think Media · Nick Khoo from Hillsong Church · ~2:54 · https://youtu.be/uTC6uz5gI3s
+**الشرح:** البدايات بتيجي من مكان موجود، مش من خطة كبيرة. الملاحظة البسيطة بتفتح مسار.
+**الحكم:** نصيحة صانع (ب). **دمج مع P660**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **فيديو واحد ما اتحفرش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **الدفعة صغيرة (٤) عن قصد:** الفيديو مقابلة ٣٣ دقيقة في سياق كنسي، ومعظمه حكاية مش قاعدة. مسجلت اللي عنده معيار قابل للتطبيق بس.
+3. **٤ «دمج مع»**.
+4. **التغطية بعد الدفعة:** Think Media ٢٣٦ → **٢٤٠** من ٣١٧ · الإجمالي **٥٣٠** من ٦٤١ = **٨٢٫٧٪** · فاضل ١١١.
