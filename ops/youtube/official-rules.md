@@ -2469,3 +2469,440 @@
 4. **«مشوفتهاش»:** صفر في الدفعة دي — مفيش قاعدة بتعتمد على حاجة بتتشاف.
 5. **الفيديوهات المستخدمة (١٥):** gmsakb5dnU0 · q3777Qph4a4 · p9mUityO3pQ · vxUNSuB439o · i1kvV3faqEY · Ab7RArMfCuQ · zL0x06pM-d4 · q8Kvji3N0tI · i2yB3lyqawM · LXJ8RRq54nA · TZQKXyE04mE · n-cIL7F5cA0 · ba_mfSbwUt4 · yPgl1yaYClg · lqAnNi8_Irc · rcFqyWYT1xY · QB26WVge0s8
 6. **الفجوة الباقية:** ٣٠١٣ فيديو في القناة، الدفعة دي من ١٧. الباقي فيدفعات جاية بنفس الطريقة.
+
+
+---
+
+# الدفعة الكبيرة ٢ — @thinkmediatv (٥٠ قاعدة)
+
+**المصدر:** Think Media — الدفعة التانية من نفس القناة. ١٠ فيديوهات جديدة (مش مستخدمة في الدفعة الأولى).
+**التاريخ:** ٢ يناير ٢٠٢٧.
+
+**الطبقة:** كل القواعد دي **ب — نصيحة صانع**. صفر قاعدة مقدَّمة كإن يوتيوب قالها.
+**الدقايق:** تقديرية من موضع الجملة في الترانسكريبت، متعلّمة بـ«~». الفيديوهات اللي مدتها مش مسجّلة عندنا مكتوب مكانها «~؟».
+**العدد:** ٥٠ قاعدة · P125 → P174 · + ٣ بنود معرفة مسجّلة (N1–N3) مش داخلة العدّ.
+
+**الفيديوهات (١٠):**
+| الفيديو | المدة | القواعد |
+|---|---|---|
+| How to Get More Views on YouTube: Complete Masterclass · y-UHAKYpT7s | 53:53 | P125–P129 |
+| Genius YouTube Advice for 30 Minutes Straight · e20l16WP1ZU | 30:04 | P130–P131, P173–P174 |
+| The Biggest YouTubers in The World Gave Us Advice · wzi0RWy_zts | 27:09 | P132, P171–P172 |
+| They Make MILLIONS on YouTube Without Creating Videos · YmJb79Hdkq0 | 44:27 | P133–P134, P166–P170 |
+| How YouTube Works (AI, SEO, and The New Rules) · 3MKArMiScaA | 27:52 | P135–P141 |
+| How YouTube Search Works! 4 Tips · 56GXqIeolqY | 36:49 | P142–P143, P145 |
+| YouTube Employee: THIS Is Why You're Not Getting Views · ETvOch_78pQ | 33:04 | P147–P150, P159–P161 |
+| YouTube Employee Reveals New Secrets · UXm6hew7s54 | 34:15 | P144, P146, P151–P152, P162 |
+| YouTube Shorts Explained: 21 NEW Things · -JenawHLWDU | 31:39 | P153–P158 |
+| YouTube Algorithm Hacks: 3 Tips · CqitsEf2T5Q | ~؟ | P163–P165 |
+
+---
+
+## أ) الفكرة الكبيرة والطلب (P125 – P134)
+
+### P125 — الفيديو من غير «العناصر» مش بياخد مشاهدات
+
+**الحرفي:** "The reason why 98% of YouTube videos don't get any views is because they don't implement the 10 key elements that go into making a viral video."
+**المصدر:** Think Media · How to Get More Views on YouTube: Complete Masterclass · ~0:53 · https://youtu.be/y-UHAKYpT7s
+**الشرح:** الفيديو مش عنصر واحد (عنوان حلو أو مونتاج حلو)، ده مجموعة عناصر لازم تتحقق مع بعض. لو واحد ناقص، الباقي مش بينفع.
+**الحكم:** نصيحة صانع (ب). رقم «٩٨٪» و«١٠ عناصر» كلام القناة، مش إحصائية موثقة عندنا.
+
+### P126 — فيه حاجة قبل الثمبنيل والعنوان: الفكرة الكبيرة
+
+**الحرفي:** "Yes, you need a great thumbnail and title, but there's something that comes before that that a lot of YouTubers overlook, and that's the big idea."
+**المصدر:** Think Media · How to Get More Views on YouTube: Complete Masterclass · ~1:28 · https://youtu.be/y-UHAKYpT7s
+**الشرح:** التغليف بيبيع فكرة موجودة. لو الفكرة نفسها ضعيفة، أحسن عنوان وثمبنيل بيبقوا وعد بلا بضاعة.
+**الحكم:** نصيحة صانع (ب). **تكملة P36** (العنوان والثمبنيل قبل التصوير) — دي بتضيف إن الفكرة سابقة للاتنين.
+
+### P127 — مفيش بحث ورا التوبيك = مفيش مشاهدات
+
+**الحرفي:** "one of the reasons that your videos are not getting any views is because there's not a lot of search behind that topic."
+**المصدر:** Think Media · How to Get More Views on YouTube: Complete Masterclass · ~5:37 · https://youtu.be/y-UHAKYpT7s
+**الشرح:** التوبيك اللي محدش بيدوّر عليه بيفضل مدفون، مهما كانت الجودة. البحث هو دليل الطلب قبل التصوير.
+**الحكم:** نصيحة صانع (ب). **قريبة من P13** (الترتيب من وقت المشاهدة) — دي عن وجود الطلب، مش عن الترتيب.
+
+### P128 — الفكرة الكبيرة تخص أغلبية جمهورك
+
+**الحرفي:** "Some of our big idea topics are gonna be best camera for YouTube, or how to grow on YouTube, because those are topics that are applicable to the mass majority of our audience."
+**المصدر:** Think Media · How to Get More Views on YouTube: Complete Masterclass · ~6:26 · https://youtu.be/y-UHAKYpT7s
+**الشرح:** الفكرة الكبيرة بتلمس أغلبية الجمهور، مش شريحة صغيرة متخصصة. ده الفرق بين فيديو بياخد مشاهدات وفيديو بيرضي ٢٠ واحد.
+**الحكم:** نصيحة صانع (ب).
+
+### P129 — عناصر الفكرة لازم تبان في العنوان والثمبنيل
+
+**الحرفي:** "these are gonna show up in your title and thumbnail as well, which is gonna help you get the click."
+**المصدر:** Think Media · How to Get More Views on YouTube: Complete Masterclass · ~7:02 · https://youtu.be/y-UHAKYpT7s
+**الشرح:** الفكرة الكبيرة مش حاجة في دماغك؛ لازم تتترجم لكلام وصورة على الشاشة. لو مش قادرة تبان في العنوان والثمبنيل، تبقى مش واضحة كفاية.
+**الحكم:** نصيحة صانع (ب).
+
+### P130 — المشاهد مش شايف الفيديو، شايف عنوان وثمبنيل
+
+**الحرفي:** "Look, your viewers don't see the great video behind the click, all they see is a title and thumbnail."
+**المصدر:** Think Media · Genius YouTube Advice for 30 Minutes Straight · ~4:45 · https://youtu.be/e20l16WP1ZU
+**الشرح:** قبل الكليك مفيش فيديو، فيه بس عنوان وصورة. الجودة الداخلية مش بتشتغل إلا بعد ما الكليك يحصل.
+**الحكم:** نصيحة صانع (ب).
+
+### P131 — أحسن الصانعين بيعملوا العنوان والثمبنيل الأول
+
+**الحرفي:** "Whereas most of us creators will create our title and thumbnail, the very last part, the best creators in the world do it very first."
+**المصدر:** Think Media · Genius YouTube Advice for 30 Minutes Straight · ~4:59 · https://youtu.be/e20l16WP1ZU
+**الشرح:** الترتيب هو الفرق: العنوان والثمبنيل قرار، مش لمسة أخيرة. لو اتعملوا في الآخر، الفيديو اتصوّر على وعد ملوش علاقة باللي هيتباع.
+**الحكم:** نصيحة صانع (ب). **تكملة P36**.
+
+### P132 — ابدأ بالكم في الأفكار، وبعدين اختار الأحسن
+
+**الحرفي:** "the point is ideas matter so much on YouTube and so start with volume and then work your way in to the best ones."
+**المصدر:** Think Media · The Biggest YouTubers in The World Gave Us Advice · ~16:03 · https://youtu.be/wzi0RWy_zts
+**الشرح:** الأفكار هي المادة اللي بتحدد كل حاجة بعدها. فلترتها محتاجة عدد كبير الأول، وبعدين تختار منه.
+**الحكم:** نصيحة صانع (ب). **تكملة P76** (معظم الأفكار مش كويسة).
+
+### P133 — اهتمام موجود مسبقًا، مش اهتمام بتبنيه
+
+**الحرفي:** "you don't really try to build interest around yourself, but you go to topics where there is existing interest and you attach yourself to that topic."
+**المصدر:** Think Media · They Make MILLIONS on YouTube Without Creating Videos · ~2:52 · https://youtu.be/YmJb79Hdkq0
+**الشرح:** الأسهل إنك تدخل على توبيك الناس مهتمة بيه بالفعل وتضيف نفسك، بدل ما تحاول تخلق اهتمام من الصفر.
+**الحكم:** نصيحة صانع (ب).
+
+### P134 — طلب عالي وعرض قليل
+
+**الحرفي:** "the most important thing is that you build your channel If we're talking about faceless channels, you build your channel around an area of like really high demand, low supply."
+**المصدر:** Think Media · They Make MILLIONS on YouTube Without Creating Videos · ~17:43 · https://youtu.be/YmJb79Hdkq0
+**الشرح:** الصيغة: ناس بتطلب بكتير، ومفيش قنوات كفاية بتخدم الطلب ده. التوبيكات اللي العرض فيها مشبع بتخلّيك تنافس مئات.
+**الحكم:** نصيحة صانع (ب).
+
+---
+
+## ب) السيو والبحث (P135 – P144)
+
+### P135 — «السيو مات» عنوان مش نتيجة
+
+**الحرفي:** "there's headlines everywhere right now that say SEO is dead, AI is replacing search, keywords don't matter anymore."
+**المصدر:** Think Media · How YouTube Works (AI, SEO, and The New Rules) · ~0:15 · https://youtu.be/3MKArMiScaA
+**الشرح:** العنوان اللي بيقول إن السيو انتهى هو الفكرة اللي الفيديو بيرد عليها. اللي اتغير شكل الإشارات، مش وجود البحث.
+**الحكم:** نصيحة صانع (ب).
+
+### P136 — يوتيوب مش بيبص على العنوان والوصف والتاجز بس
+
+**الحرفي:** "Because YouTube doesn't just pay attention to your title, your description, and your tags."
+**المصدر:** Think Media · How YouTube Works (AI, SEO, and The New Rules) · ~1:57 · https://youtu.be/3MKArMiScaA
+**الشرح:** الميتاداتا جزء من الصورة. لو بنيت السيو على التاجز بس، بتبني على أضعف إشارة.
+**الحكم:** نصيحة صانع (ب). **تكملة P40** (التاجز مش الرافعة).
+
+### P137 — الكلام اللي بتقوله في الفيديو جزء من السيو
+
+**الحرفي:** "The words and phrases you use in your video are super important, and they help the YouTube AI understand your content, what the topic is, what the intent is, and the relationship between ideas."
+**المصدر:** Think Media · How YouTube Works (AI, SEO, and The New Rules) · ~3:17 · https://youtu.be/3MKArMiScaA
+**الشرح:** الترانسكريبت هو اللي بيقول ليوتيوب الفيديو عن إيه. الكلمات في الكلام بتتقرأ زي الميتاداتا، فالتسمية الواضحة جوه الفيديو شغل سيو.
+**الحكم:** نصيحة صانع (ب).
+
+### P138 — المقياس الأعلى هو رضا المشاهد
+
+**الحرفي:** "this comes internally from YouTube with them revealing what they value most, and it's this term, viewer satisfaction."
+**المصدر:** Think Media · How YouTube Works (AI, SEO, and The New Rules) · ~3:53 · https://youtu.be/3MKArMiScaA
+**الشرح:** الرضا هو اللي يوتيوب بيقول إنه بيقيسه، والكليك مجرد بوابة للرضا. فيديو بياخد كليك عالي ورضا واطي بيقفل نفسه.
+**الحكم:** نصيحة صانع (ب) — القناة بتنقل المصطلح عن يوتيوب، ومفيش عندنا توثيق حرفي ليه في الدفعة دي، فمش بتتقدم كقاعدة رسمية.
+
+### P139 — الكليك مش رضا
+
+**الحرفي:** "CTR does not equal satisfaction, but if nobody ever clicks on your video, then they never have a chance to be satisfied."
+**المصدر:** Think Media · How YouTube Works (AI, SEO, and The New Rules) · ~4:52 · https://youtu.be/3MKArMiScaA
+**الشرح:** الكليك شرط مش نتيجة. الرقم العالي في الكليك مع رضا واطي = الفيديو وعد كدّاب؛ والكليك الواطي معناه إن حد مش هيشوف أصلًا.
+**الحكم:** نصيحة صانع (ب). **تكملة P14** (رقمان في الأنالتكس).
+
+### P140 — الأوتوكومبليت أداة بحث مجانية
+
+**الحرفي:** "YouTube autocomplete is still one of the best free tools for keyword research."
+**المصدر:** Think Media · How YouTube Works (AI, SEO, and The New Rules) · ~8:48 · https://youtu.be/3MKArMiScaA
+**الشرح:** الاقتراحات اللي بتطلع وانت بتكتب هي كلام الناس الفعلي. بتديك صياغة الطلب من غير أي أداة مدفوعة.
+**الحكم:** نصيحة صانع (ب).
+
+### P141 — كلمات البحث جزء واحد من السيو
+
+**الحرفي:** "keyword research is just one part of YouTube SEO."
+**المصدر:** Think Media · How YouTube Works (AI, SEO, and The New Rules) · ~11:51 · https://youtu.be/3MKArMiScaA
+**الشرح:** البحث جزء، والفيديو نفسه والتفاعل جزء. الاعتماد على البحث بس بيخلّي القناة رهينة كلمة.
+**الحكم:** نصيحة صانع (ب).
+
+### P142 — التاجز بقت أقل أهمية (كلام القناة عن يوتيوب)
+
+**الحرفي:** "And YouTube has also said they don't matter nearly as much as they did."
+**المصدر:** Think Media · How YouTube Search Works! 4 Tips · ~9:53 · https://youtu.be/56GXqIeolqY
+**الشرح:** القناة بتقول إن يوتيوب نفسه قال إن التاجز مابقتش بنفس الوزن. معناها: التاجز للتنظيم، مش للترتيب.
+**الحكم:** نصيحة صانع (ب). **تكملة P40** — نفس الاتجاه، من مصدر تاني.
+
+### P143 — الترتيب في البحث بييجي من التفاعل
+
+**الحرفي:** "If you want your videos to show up in the top of search you need people engaging with your content."
+**المصدر:** Think Media · How YouTube Search Works! 4 Tips · ~17:47 · https://youtu.be/56GXqIeolqY
+**الشرح:** البحث مش باب مفتوح بالكلمات بس؛ لازم اللي دخل يتفاعل. الكلمة بتفتح الباب، والتفاعل بيرفع الترتيب.
+**الحكم:** نصيحة صانع (ب).
+
+### P144 — البحث حوالين ١٥٪ من الترافيك
+
+**الحرفي:** "YouTube search is only about 15% of the traffic on YouTube."
+**المصدر:** Think Media · YouTube Employee Reveals New Secrets · ~20:02 · https://youtu.be/UXm6hew7s54
+**الشرح:** البحث جزء معتبر بس مش الأغلبية؛ الباقي توصية. الاستراتيجية اللي بتبني على البحث بس بتغطي سدس الصورة.
+**الحكم:** نصيحة صانع (ب). رقم «١٥٪» كلام القناة، مش إحصائية موثقة عندنا.
+
+---
+
+## ج) الأنالتكس والمقاييس (P145 – P152)
+
+### P145 — أهم إشارتين: الكليك ووقت المشاهدة
+
+**الحرفي:** "the biggest engagement signals are things like click through rate and watch time or average view iteration."
+**المصدر:** Think Media · How YouTube Search Works! 4 Tips · ~15:47 · https://youtu.be/56GXqIeolqY
+**الشرح:** من كل الإشارات، الاتنين دول اللي بيقيسوا: هل دخل؟ وهل قعد؟ الباقي تفاصيل حواليهم.
+**الحكم:** نصيحة صانع (ب). **تكملة P14**.
+
+### P146 — قايمة الإشارات كاملة: كليك، وقت، لايك، شير، not interested
+
+**الحرفي:** "if you want your videos to rank and show up and you want to beat the algorithm, then things like click-through rate, the watch time of your video, likes and dislikes, shares, not interested feedback."
+**المصدر:** Think Media · YouTube Employee Reveals New Secrets · ~10:33 · https://youtu.be/UXm6hew7s54
+**الشرح:** «مش مهتم» إشارة سلبية صريحة بتتسجل. يعني فيه عداد بيتحرك ضد الفيديو، مش بس عدادات إيجابية.
+**الحكم:** نصيحة صانع (ب).
+
+### P147 — مقاييس الفانيتي مش خطة
+
+**الحرفي:** "those vanity metrics are important, but I wouldn't like plan your channel strategy around them."
+**المصدر:** Think Media · YouTube Employee: THIS Is Why You're Not Getting Views · ~10:24 · https://youtu.be/ETvOch_78pQ
+**الشرح:** أرقام الشكل (عدد المشتركين، الإعجابات) مفيدة للعرض بس مش أساس القرار. القرار يتبني على الكليك والوقت والرضا.
+**الحكم:** نصيحة صانع (ب).
+
+### P148 — الانطباعات = ظهور في الفيد، مش مشاهدة
+
+**الحرفي:** "you'll be able to look in uh YouTube Studio and see like the raw view count, which is how often you appeared in the feed"
+**المصدر:** Think Media · YouTube Employee: THIS Is Why You're Not Getting Views · ~12:53 · https://youtu.be/ETvOch_78pQ
+**الشرح:** رقم الظهور في الفيد مختلف عن رقم المشاهدة. الخلط بينهم بيخليك تظن إن الفيديو اتشاف وهو اتعرّض بس.
+**الحكم:** نصيحة صانع (ب). الصياغة هنا منقولة حرفيًا، والكلام فيه تلعثم المتحدث.
+
+### P149 — بركة الجمهور بتنضب
+
+**الحرفي:** "They recommend it to them and that sort of pocket grows of like, yay, we found a new audience and that that audience pool depletes and they don't get those views anymore."
+**المصدر:** Think Media · YouTube Employee: THIS Is Why You're Not Getting Views · ~1:25 · https://youtu.be/ETvOch_78pQ
+**الشرح:** التوصية بتوسّع دايرة الجمهور لفترة، وبعدين البركة بتخلص. الفيديو اللي عاش على بركة واحدة بيهدى لو مفيش فيديو جديد يوسّعها.
+**الحكم:** نصيحة صانع (ب). **تكملة P34** (قاعدة الـ٤٨ ساعة).
+
+### P150 — «الخوارزمية اتغيرت» مش تفسير
+
+**الحرفي:** "The algorithm must have changed as like a blanket statement." That's not always true."
+**المصدر:** Think Media · YouTube Employee: THIS Is Why You're Not Getting Views · ~1:06 · https://youtu.be/ETvOch_78pQ
+**الشرح:** التفسير العام بيمنع التشخيص. لو الفيديو وقع، فيه سبب مقاس (كليك، احتفاظ، توبيك)، والحكم بـ«الخوارزمية» بيقفل البحث عن السبب.
+**الحكم:** نصيحة صانع (ب). الاقتباس فيه علامة تنصيص من كلام متحدث تاني جوه الفيديو، منقولة زي ما هي.
+
+### P151 — ١٪ أحسن مع كل فيديو
+
+**الحرفي:** "get 1% better with every video, because as you improve your content, YouTube builds momentum."
+**المصدر:** Think Media · YouTube Employee Reveals New Secrets · ~5:42 · https://youtu.be/UXm6hew7s54
+**الشرح:** التحسين التدريجي هو اللي بيبني، مش فيديو واحد مثالي. القناة بتتحسن بتراكم.
+**الحكم:** نصيحة صانع (ب). **تكملة P74** (التكرار بالتحسين).
+
+### P152 — يوتيوب عارف اللي بتتفرج عليه واللي مش بتتفرج عليه
+
+**الحرفي:** "YouTube knows more about you, not just from what you actually watch, but what you don't watch."
+**المصدر:** Think Media · YouTube Employee Reveals New Secrets · ~9:28 · https://youtu.be/UXm6hew7s54
+**الشرح:** التخطي إشارة، مش فراغ. التوصية بتتبني على اللي اتشاف واللي اتعرض واتساب، فالفيديو اللي بيتبص وبيتساب بيعلّم النظام حاجة.
+**الحكم:** نصيحة صانع (ب).
+
+---
+
+## د) الشورتس (P153 – P158)
+
+### P153 — مش محتاج كاميرا الشورتس
+
+**الحرفي:** "you actually don't need the Shorts camera to use Shorts."
+**المصدر:** Think Media · YouTube Shorts Explained: 21 NEW Things · ~1:40 · https://youtu.be/-JenawHLWDU
+**الشرح:** الشورت بيتعمل برفع فيديو عادي، مش لازم التصوير من جوه التطبيق. القيد مش تقني.
+**الحكم:** نصيحة صانع (ب).
+
+### P154 — أول مصدر مشاهدات للشورت: رف الشورتس
+
+**الحرفي:** "the first way you can get views on your Shorts is what's called the Shorts shelf."
+**المصدر:** Think Media · YouTube Shorts Explained: 21 NEW Things · ~6:26 · https://youtu.be/-JenawHLWDU
+**الشرح:** الرف هو مكان العرض الأساسي، والمنافسة فيه مع شورتات تانية مش مع فيديوهاتك الطويلة.
+**الحكم:** نصيحة صانع (ب). **تكملة P44** (الشورتس: الصلة والتوقيت).
+
+### P155 — الرف بيخلط مشتركين وغير مشتركين
+
+**الحرفي:** "The first couple are maybe from channels I've subscribed to then it'll lead me to channels I have not subscribed to."
+**المصدر:** Think Media · YouTube Shorts Explained: 21 NEW Things · ~7:21 · https://youtu.be/-JenawHLWDU
+**الشرح:** الرف بيعرض لقناة صغيرة جنب قنوات متابعها، فحجم القناة مش شرط دخول. الملاحظة دي من تجربة المتحدث على الرف نفسه.
+**الحكم:** نصيحة صانع (ب).
+
+### P156 — الشورت بياخد مشاهدات من المقترحات كمان
+
+**الحرفي:** "14% from suggested videos because a short is uploaded at this time to your main channel or whatever YouTube channel"
+**المصدر:** Think Media · YouTube Shorts Explained: 21 NEW Things · ~9:24 · https://youtu.be/-JenawHLWDU
+**الشرح:** فيه نسبة من مشاهدات الشورت بتيجي من «فيديوهات مقترحة»، يعني الشورت بيسحب من مكتبتك مش من الرف بس. الرقم ده قراءة من أنالتكس قناة واحدة.
+**الحكم:** نصيحة صانع (ب). الرقم مش عتبة، ده مثال قناة.
+
+### P157 — الأغلبية بتتفرج من الديسكتوب (قناة كبيرة)
+
+**الحرفي:** "A lot of people, the majority because Think Media is established and has subscribers are actually watching Shorts just on desktop, you know, black on the side of it."
+**المصدر:** Think Media · YouTube Shorts Explained: 21 NEW Things · ~9:47 · https://youtu.be/-JenawHLWDU
+**الشرح:** الشورت مش بالضرورة بيتشاف من الموبايل. القناة اللي جمهورها مكتبي بتشوف الشورتس على الشاشة الكبيرة، وده بيغيّر قرارات التصميم (نص على الشاشة، مقاس).
+**الحكم:** نصيحة صانع (ب). الملاحظة مربوطة بقناة بعينها ومش قابلة للتعميم.
+
+### P158 — الشورتس مش طريق الفلوس، بس مش معناها متعملهاش
+
+**الحرفي:** "Shorts is really not the way to go but it doesn't mean you shouldn't use them."
+**المصدر:** Think Media · YouTube Shorts Explained: 21 NEW Things · ~12:54 · https://youtu.be/-JenawHLWDU
+**الشرح:** الوظيفة الأساسية للشورت هي الوصول، مش الإيراد. لو المطلوب فلوس، الشورت مش الأداة الأولى.
+**الحكم:** نصيحة صانع (ب). **تكملة P10** (الشورتس للوصول).
+
+---
+
+## هـ) المشاهد والجمهور (P159 – P165)
+
+### P159 — كل فيديو باب دخول محتمل
+
+**الحرفي:** "there'll be videos that sell products for you, but you want to think of like someone found my channel through this video."
+**المصدر:** Think Media · YouTube Employee: THIS Is Why You're Not Getting Views · ~4:20 · https://youtu.be/ETvOch_78pQ
+**الشرح:** الفيديو مش بس للمشتركين الحاليين؛ هو مدخل لقناة كاملة. التخطيط بيتغير لما تسأل: مين هيدخل من هنا؟
+**الحكم:** نصيحة صانع (ب).
+
+### P160 — عرّف اللي بيميّزك
+
+**الحرفي:** "You want to figure out what they like about you, what they love about you, what is distinct about you that they're getting that they're not getting from any other channel because attention is hugely competitive."
+**المصدر:** Think Media · YouTube Employee: THIS Is Why You're Not Getting Views · ~7:04 · https://youtu.be/ETvOch_78pQ
+**الشرح:** التميّز لازم يكون حاجة الجمهور بياخدها منك مش من قناة تانية. لو مش قادر تقولها، الجمهور مش هيعرف يختارك.
+**الحكم:** نصيحة صانع (ب). **تكملة P47** (فورمات وشخصية ثابتين).
+
+### P161 — التوصية مش بتتحقق لو الكليك مش مستحق
+
+**الحرفي:** "If you want to bring things over to your long form, the most important thing is people won't click through because you want them to."
+**المصدر:** Think Media · YouTube Employee: THIS Is Why You're Not Getting Views · ~17:39 · https://youtu.be/ETvOch_78pQ
+**الشرح:** الشورت/الفيديو مش بيدفع الناس للفيديو الطويل بمجرد الطلب؛ لازم يخلق الرغبة. الطلب المباشر بلا سبب مش بيمشي.
+**الحكم:** نصيحة صانع (ب). **تكملة P10/P68**.
+
+### P162 — اعرف اللي جمهورك بيكرهه
+
+**الحرفي:** "You understand the viewer you're trying to reach to a greater degree when you not only know what they like, but you know what they don't like."
+**المصدر:** Think Media · YouTube Employee Reveals New Secrets · ~9:34 · https://youtu.be/UXm6hew7s54
+**الشرح:** صورة المشاهد ناقصة لو فيها إعجابات بس. الكراهية والرفض بيحددوا الحدود، والحدود بتمنع محتوى بيطرد الجمهور.
+**الحكم:** نصيحة صانع (ب).
+
+### P163 — جمهورك عند قنوات تانية، اعرفها
+
+**الحرفي:** "You need to understand like what other channels is your audience subscribed to."
+**المصدر:** Think Media · YouTube Algorithm Hacks: 3 Tips · ~؟ · https://youtu.be/CqitsEf2T5Q
+**الشرح:** القنوات التانية اللي جمهورك متابعها بتحدد اللي بيتعرض له واللي متوقع منك. دي خريطة منافسة حقيقية.
+**الحكم:** نصيحة صانع (ب).
+
+### P164 — الفيديوهات اللي يوتيوب بيكرر توصيتها = مادة دراسة
+
+**الحرفي:** "once you start seeing certain videos, you can study the ones that actually have the most juice on them because YouTube keeps recommending them."
+**المصدر:** Think Media · YouTube Algorithm Hacks: 3 Tips · ~؟ · https://youtu.be/CqitsEf2T5Q
+**الشرح:** الفيديو اللي بيفضل يظهر لك أسابيع هو إشارة على إنه شغال مع النظام. ده أوتلاير حقيقي متاح للدراسة.
+**الحكم:** نصيحة صانع (ب). **تكملة P79** (العكس من قناة أصغر).
+
+### P165 — المشاهد المستهدف، مش كل المشاهدين
+
+**الحرفي:** "You wanna hack the YouTube algorithm you got to understand the viewer of your target audience. Not all viewers but the viewer that you want to reach with your content"
+**المصدر:** Think Media · YouTube Algorithm Hacks: 3 Tips · ~؟ · https://youtu.be/CqitsEf2T5Q
+**الشرح:** الفهم مش لـ«الناس» بشكل عام، لشخص واحد محدد انت بتكلمه. ده اللي بيحدد الكلام والوعد.
+**الحكم:** نصيحة صانع (ب). **تكملة P83** (القناة مش لكل الناس).
+
+---
+
+## و) القنوات بلا وجه (P166 – P170)
+
+### P166 — التوبيك اللي فيه اهتمام موجود، مش بناء شخصية
+
+**الحرفي:** "you don't really try to build interest around yourself, but you go to topics where there is existing interest and you attach yourself to that topic."
+**المصدر:** Think Media · They Make MILLIONS on YouTube Without Creating Videos · ~2:52 · https://youtu.be/YmJb79Hdkq0
+**الشرح:** القناة بلا وجه بتشتري الطلب من التوبيك، مش من الشخص. معناها إن التوبيك لازم يكون جاذب بنفسه.
+**الحكم:** نصيحة صانع (ب). **مكررة جزئيًا مع P133** — نفس الفكرة من نفس الفيديو، مسجّلة هنا لتغطية موضوع القنوات بلا وجه.
+
+### P167 — سقف القناة بلا وجه أقل من قناة بشخصية
+
+**الحرفي:** "the market cap for a faceless channel is definitely smaller than an creator cuz people obviously naturally bond to characters and you don't really have a character on faceless channels."
+**المصدر:** Think Media · They Make MILLIONS on YouTube Without Creating Videos · ~3:50 · https://youtu.be/YmJb79Hdkq0
+**الشرح:** الناس بترتبط بشخص، فالقناة اللي بلا شخص بتبني وصول أسهل وارتباط أضعف. القرار له تكلفة معروفة مقدمًا.
+**الحكم:** نصيحة صانع (ب).
+
+### P168 — صوت AI بيقلل الارتباط
+
+**الحرفي:** "the voice over becomes a little bit harder because people still hear it's an AI voiceover, so they're less attached to the channel because they genuinely know there's no real person behind it."
+**المصدر:** Think Media · They Make MILLIONS on YouTube Without Creating Videos · ~16:58 · https://youtu.be/YmJb79Hdkq0
+**الشرح:** الصوت المولّد بيدّي إشارة إن مفيش حد حقيقي، والارتباط بيقل. ده اختيار بتدفع تمنه في العلاقة مع الجمهور.
+**الحكم:** نصيحة صانع (ب). **قريبة من P45** (نسخة AI من نفس المحتوى) — دي عن الصوت مش عن إعادة النشر.
+
+### P169 — التوبيك المزدحم = منافسة مئات
+
+**الحرفي:** "But as soon as you start going in the MBA niche or basketball niche, like you have to compete with hundreds of other channels."
+**المصدر:** Think Media · They Make MILLIONS on YouTube Without Creating Videos · ~18:42 · https://youtu.be/YmJb79Hdkq0
+**الشرح:** النيتشات المشبعة بتخليك واحد من مئات. الاختيار مش عن الاهتمام الشخصي، عن كثافة العرض.
+**الحكم:** نصيحة صانع (ب). **تكملة P134**.
+
+### P170 — النقل خطوة خطوة رفع الاحتفاظ
+
+**الحرفي:** "Sure enough, the retention went up, the views went up because of the quality and I just every little step until the entire thing was outsourced was like for me."
+**المصدر:** Think Media · They Make MILLIONS on YouTube Without Creating Videos · ~16:13 · https://youtu.be/YmJb79Hdkq0
+**الشرح:** تجربة القناة: كل خطوة اتبرّدت (اتسلّمت لطرف تاني) اتقاست لوحدها، والاحتفاظ كان الحكم. النقل الكامل مرة واحدة بيمنع معرفة إيه اللي نفع.
+**الحكم:** نصيحة صانع (ب).
+
+---
+
+## ز) الشابترز والنصيحة العامة (P171 – P174)
+
+### P171 — الشابترز بتقلل الاحتفاظ وترفع الرضا
+
+**الحرفي:** "if chapters can hurt video retention because people are skipping through, but it also increases viewer satisfaction."
+**المصدر:** Think Media · The Biggest YouTubers in The World Gave Us Advice · ~12:04 · https://youtu.be/wzi0RWy_zts
+**الشرح:** الشابترز بتخلي الناس تقفز، فرسم الاحتفاظ بينزل، وفي نفس الوقت المشاهد بيلاقي اللي عايزه. الاتنين مش تناقض، دول مقاييس مختلفة.
+**الحكم:** نصيحة صانع (ب). **تكملة P4** (الاحتفاظ).
+
+### P172 — لو الإيديت بيحافظ على الانتباه، الشابترز مش لازمة
+
+**الحرفي:** "But if you have great editing and it's moving along and it keeps reengaging an audience or a viewer, then maybe you can take away the chapters because the viewer satisfaction is there in the edit."
+**المصدر:** Think Media · The Biggest YouTubers in The World Gave Us Advice · ~14:16 · https://youtu.be/wzi0RWy_zts
+**الشرح:** الشابترز حل لمشكلة (ملل)، مش واجب. لو الفيديو مش ممل، الحل بيبقى زيادة تقطيع.
+**الحكم:** نصيحة صانع (ب).
+
+### P173 — نصيحة صانع مش بتتطبق على كل نوع فيديو
+
+**الحرفي:** "But that bit of advice might not work if you're trying to review a product, for example, and you have to talk to the person considering buying the thing immediately."
+**المصدر:** Think Media · Genius YouTube Advice for 30 Minutes Straight · ~14:44 · https://youtu.be/e20l16WP1ZU
+**الشرح:** كل نصيحة ليها نوع فيديو بتنفع فيه. المراجعة محتاجة تدخل في الموضوع فورًا، والحكاية محتاجة بناء. تطبيق نصيحة في غير محلها بيضر.
+**الحكم:** نصيحة صانع (ب).
+
+### P174 — العملية لازم تدخل في نمط حياتك
+
+**الحرفي:** "what you have to do is you have to figure out how to work the process of creating and uploading videos into your lifestyle."
+**المصدر:** Think Media · Genius YouTube Advice for 30 Minutes Straight · ~8:24 · https://youtu.be/e20l16WP1ZU
+**الشرح:** الاستمرارية مش مسألة إرادة، مسألة إن العملية بقت جزء من اليوم. لو محتاجة ظروف خاصة، مش هتحصل.
+**الحكم:** نصيحة صانع (ب). **تكملة P12** (التكرار بالإنتاج بالدفعات).
+
+---
+
+## معرفة مسجّلة — مش قواعد (N1 – N3)
+
+### N1 — «مشاهدات الشورتس المونيتايزة هي الديسكتوب بس»
+
+**الحرفي:** "So that is not super impressive because the only views that are "a" monetized are gonna be the desktop views and "b" the video shot so short, it may be is not gonna make a ton of money."
+**المصدر:** Think Media · YouTube Shorts Explained: 21 NEW Things · ~11:47 · https://youtu.be/-JenawHLWDU
+**الحكم:** **معرفة مسجّلة (ج) — قديمة ومتعارضة مع الوضع الحالي.** قواعد مونيتايز الشورتس عندنا متحققة في P6 من توثيق يوتيوب، ومفيش فيها شرط «ديسكتوب». البند ده اتسجل عشان مايتحولش لقاعدة بالغلط.
+
+### N2 — «هاشتاج Shorts في العنوان»
+
+**الحرفي:** "YouTube Shorts has been testing and like does the algorithm, does the platform see it, hey, make sure to add hashtag Shorts to the title."
+**المصدر:** Think Media · YouTube Shorts Explained: 21 NEW Things · ~13:09 · https://youtu.be/-JenawHLWDU
+**الحكم:** **معرفة مسجّلة (ج) — إرشاد قديم.** يوتيوب بيتعرف على الشورت من المقاس والمدة، والهاشتاج في العنوان مش شرط. القاعدة الرسمية عن الهاشتاجات عندنا في P53 (من توثيق يوتيوب).
+
+### N3 — «الشورتس بتزعج المشاهدين»
+
+**الحرفي:** "Can they annoy your viewers and everything else you need to know when it comes to YouTube Shorts You gotta just press record."
+**المصدر:** Think Media · YouTube Shorts Explained: 21 NEW Things · ~0:25 · https://youtu.be/-JenawHLWDU
+**الحكم:** **معرفة مسجّلة (ج) — سؤال مطروح في الفيديو، مش نتيجة.** مفيش دليل عندنا على «إزعاج»، ومش بتتحول لقاعدة.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **مفيش قاعدة هنا من توثيق يوتيوب.** كلها ب — نصيحة صانع. الطبقة أ عندنا لسه P6, P16, P17, P21–P24, P35, P53.
+2. **الأرقام داخل الاقتباسات** (٩٨٪ · ١٠ عناصر · ١٥٪ · ١٤٪) كلام القناة، مكتوب جنبها إنها مش عتبات موثقة.
+3. **التكرار:** ٩ قواعد متعلّمة «تكملة» (P4, P10, P12, P14, P34, P36, P40, P44, P47, P68, P74, P76, P79, P83) وواحدة «مكررة جزئيًا» (P166 مع P133).
+4. **متعارض/قديم:** ٣ بنود (N1–N3) اتسجلت كمعرفة مسجّلة ومش داخلة العدّ ولا البوابة.
+5. **«مشوفتهاش»:** صفر — مفيش قاعدة هنا بتعتمد على حاجة بتتشاف.
+6. **إجمالي القواعد بعد الدفعة:** ١٢٤ قاعدة (P1–P124) + الطبقة أ (R1–R22 في الملف القديم).
