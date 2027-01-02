@@ -1730,3 +1730,79 @@
 ---
 
 **تقدّم الشغل:** قواعد **٥٦** (P1–P56) · متحققة من مستندات يوتيوب **٩** (P6 · P16 · P17 · P21 · P22 · P23 · P24 · P35 · P53) · من المصادر الأربعة الجديدة **٢٢ قاعدة**.
+
+
+---
+
+# إضافة على `ops/youtube/official-rules.md` — دفعة ١٧ (التغليف: توتر · تعرّف · سؤال — Colin and Samir)
+
+**بتتضاف بعد دفعة ١٦.** كلها نصايح صانعين بالحرف من مقابلات Colin and Samir.
+
+---
+
+## P57 — العنوان والثمبنيل لازم فيهم **توتر أو صراع**
+
+**الحرفي:** «you have to sort of frame things unfortunately sometimes through a more… I don't want to say provocative lens but it has to have some kind of tension or has to have some kind of uh conflict in the title and the thumbnail that makes you want to watch it.»
+— **Colin and Samir** · **Inside the Mind of YouTube's Anthony Bourdain** (٢٣ سبتمبر ٢٠٢٦) · https://youtu.be/cjlGBDdQ-qA · ~٨:١٣
+
+**الحكم:** **نصيحة صانع.** · **الطبقة: ب.**
+
+---
+
+## P58 — الثمبنيل لازم يتعرّف عليه وهو **صغير** (اختبار تضييق العين)
+
+**الحرفي:** «commit to one format and make sure at a glance if I look at your thumbnails and I'm squinting and I make it really small, I know it's Brie Larson.»
+— **Colin and Samir** · **Let's Watch Celebrity Channels and Pick a Winner** (١٧ سبتمبر ٢٠٢٦) · https://youtu.be/Quxn-nFeKQ8 · ~٤٢:٣٦
+
+**الشرح:** اختبار عملي: صغّر الثمبنيل لحد ما يبقى صغير جدًا — لو مش عارف مين/إيه من غير ما تقرأ، الثمبنيل مش نافع. (وده يفسر ليه P9 بيمنع زحمة الكلام.)
+**الحكم:** **نصيحة صانع.** · **الطبقة: ب.**
+
+---
+
+## P59 — لو الثمبنيل سؤال، اطرح سؤال جديد **جوه** الفيديو
+
+**الحرفي:** «now that they're inside of the video, you have to really respect the fact that they gave you that time and essentially introduce — if the thumbnail is a question, you now have to introduce a new question that allows them to stay until the end.»
+— **Colin and Samir** · **The New Rules of YouTube (2025)** (٩ أبريل ٢٠٢٥) · https://youtu.be/L9CO1FcRHCM · ~٢٨:٣١
+
+**الشرح:** الثمبنيل بيفتح سؤال، والفيديو لازم يفتح سؤال تاني بعد ما المشاهد يدخل — وإلا يخرج بعد ما يلاقي إجابة الأول.
+**الحكم:** **نصيحة صانع** (وبيتوافق مع P3: هوك تاني بحلول ٣٠ ثانية). · **الطبقة: ب.**
+
+---
+
+## P60 — الفيديو التعليمي: عنوان + ثمبنيل + **ليستة**
+
+**الحرفي:** «But as a educational YouTuber, all you need is a title, a thumbnail, and a list.» · «all you need is a idea, thumbnail, or you say title, thumbnail, and a list.»
+— **Colin and Samir** · **The YouTube Playbook in 37 Minutes** (٢٣ أغسطس ٢٠٢٥) · https://youtu.be/8XSssH3B_Dk · ~١٠:٤١ · ١١:٠٦
+
+**الحكم:** **نصيحة صانع.** · **الطبقة: ب.**
+
+---
+
+## P61 — الثمبنيل لازم يورّي حاجة **عمرها ما اتشافت**
+
+**الحرفي:** «every time I look at one of your thumbnails, it's something I've never seen before.»
+— **Colin and Samir** · **Inside the Mind of YouTube's Anthony Bourdain** · ~٨١:٢٧
+
+**الحكم:** **نصيحة صانع.** · **الطبقة: ب.**
+
+---
+
+## P62 — الثمبنيل لازم يطابق النيتش
+
+**الحرفي:** «You have formats that matter, thumbnails that matter, thumbnails that match the niche.»
+— **Colin and Samir** · **Let's Watch Celebrity Channels and Pick a Win** · ~٣٠:٥٥
+
+**الحكم:** **نصيحة صانع.** · **الطبقة: ب.**
+
+---
+
+## P63 — لو التغليف والفيديو كويسين، القناة الصغيرة بتاخد مضاعف أكبر من أي وقت
+
+**الحرفي:** «if you can deliver a really interesting title, thumbnail, and video, the kind of multiplier effect of YouTube algorithm and how far that can reach even as a small channel has never been greater.»
+— **Colin and Samir** · **The New Rules of YouTube (2025)** · ~١٣:٥٠
+
+**الحكم:** **نصيحة صانع.** · **الطبقة: ب.**
+
+---
+
+**تقدّم الشغل:** قواعد **٦٣** (P1–P63) · متحققة من مستندات يوتيوب **٩**.
