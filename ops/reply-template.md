@@ -7,12 +7,12 @@ Rules that override everything below:
 - If you are not certain whether something works: "هسأل وأرد عليك" and ask main. Never guess a yes.
 - Which demo you send follows what he asked about, never the other way round: a menu enquiry gets section M and never a software demo, a clinic or gym enquiry gets the app in demo mode with a fake business (clinic: /clinic/?demo=1, gym: /gym/?demo=1, store: /store/?demo=1). Use it when he asks a product question. The buyer page is for price and screens only.
 
-## M. منيو مطبوع (450 للصفحة، 250 لكل زيادة)
+## M. منيو مطبوع (550 للصفحة · QR 1200 · كارت أفراح 450)
 
 **قاعدة فوق القسم كله:** قسم المنيو ميبعتش أي لينك ديمو. الديمو بتاعنا منيو، وبيتبعت صورة أو مش بيتبعت.
 
 **أول رد** (لراجل بعت «عايز منيو لمطعمي من سيرة»):
-> أهلاً. المنيو المطبوع 450 للصفحة الأولى، و250 لكل صفحة زيادة، والتسليم في يوم للصفحة.
+> أهلاً. المنيو المطبوع 550 للصفحة، والتسليم في يوم للصفحة.
 > ابعتلي صورة المنيو اللي عندك دلوقتي، بالموبايل عادي، أو حتى ورقة مكتوبة بإيدك.
 > وأنا أعملك أول صفحة تشوفها قبل ما تدفع.
 
@@ -28,7 +28,7 @@ Rules that override everything below:
 
 **«بكام»:**
 > المنيو بيوصلك جاهز للمطبعة، مقسّم بالأقسام وبالأسعار.
-> صفحة واحدة 450، وكل صفحة زيادة 250، والطباعة مش داخلة، بتطبع عند مطبعتك.
+> المنيو الورقي 550 للصفحة، ومنيو الـQR 1200، وكارت الأفراح 450. الطباعة مش داخلة، بتطبع عند مطبعتك.
 > وبتشوف التصميم قبل ما تدفع. ابعتلي صورة منيوك وأنا أعملك أول صفحة.
 
 **«مين انتو؟»:**
