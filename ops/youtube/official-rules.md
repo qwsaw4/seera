@@ -3721,3 +3721,410 @@
 4. **«مشوفتهاش»**: صفر.
 5. **التكرار:** ١٢ «تكملة» + ٢ «مكررة» (P249 مع P53، P260 مع P46) — مسجلين ومش محسوبين كجديد في العدّ الفعلي.
 6. **الإجمالي:** ٢٧٤ قاعدة (P1–P274).
+
+
+---
+
+# الدفعة الكبيرة ٥ — @thinkmediatv: الفلوس · الشورتس · العنوان · السكربت (٥٠ قاعدة)
+
+**المصدر:** Think Media — ١٠ فيديوهات جديدة (مش مستخدمة في الدفعات ١ و٢)، + ٤ صفحات من توثيق يوتيوب اتقروا النهاردة.
+**التاريخ:** ٢ يناير ٢٠٢٧.
+
+**الطبقة:** **٥ قواعد أ متحققة من توثيق يوتيوب** (P275–P279) · **٤٥ قاعدة ب — نصيحة صانع**.
+**الدقايق:** تقديرية، متعلّمة بـ«~».
+**العدد:** ٥٠ قاعدة · P275 → P324.
+
+**الفيديوهات:** 8riSzz7r7yc (Monetization Explained 57د) · VVNjAQyxOac (Monetization Changed 20د) · fQVmvQWV8XA ($1000 19د) · 9Ldxq4Zgilg (Get Monetized 2027 11د) · XcTzxw9JAnM (Shorts 20د) · pgrMDBEbjQE (Titles 7د) · h-kJ1vlcK6k (Title 14د) · 3AybgtzmIug (Script 22د) · dAwU48Uubrk (Demonetization 21د) · NimTQxY_DCk (Thumbnails 8د) + rC4qRNR8hKA · laKS2LpyPlw · gmsakb5dnU0 · rcFqyWYT1xY · wZsXFNVGW7Y · _h7AH6TFaH0 · i1kvV3faqEY.
+
+---
+
+## أ) الفلوس — قواعد متحققة من توثيق يوتيوب (P275 – P279)
+
+### P275 — العتبة الحالية: ١٠٠٠ مشترك + ٤٠٠٠ ساعة أو ١٠ مليون مشاهدة شورتس
+
+**الحرفي:** "Get 1,000 subscribers with 4,000 qualified watch hours in the last 12 months, or 2. Get 1,000 subscribers with 10 million qualified Shorts views in the last 90 days."
+**المصدر:** **توثيق يوتيوب** · YouTube Partner Program overview & eligibility · https://support.google.com/youtube/answer/72851 (اتقرأ ٢ يناير ٢٠٢٧)
+**الشرح:** دي العتبة السارية **دلوقتي** (قبل ١ فبراير ٢٠٢٧): ألف مشترك + ٤٠٠٠ ساعة مشاهدة مؤهلة في ١٢ شهر، أو ألف مشترك + ١٠ مليون مشاهدة شورتس في ٩٠ يوم.
+**الحكم:** **قاعدة أ — متحققة.** **تكملة P6**: P6 بيحكي عن العتبة الجديدة اللي بتبدأ ١ فبراير ٢٠٢٧ (٨٠٠٠ ساعة / ٢٠ مليون)، والصفحة دي بتأكد إن العتبة الحالية لسه ٤٠٠٠/١٠ مليون. يعني فيه **فترة انتقال** والرقم بيتغير في فبراير.
+
+### P276 — ساعات مشاهدة الشورتس في الفيد مش بتتحسب في الـ٤٠٠٠
+
+**الحرفي:** "Keep in mind that any qualified watch hours from Shorts views in the Shorts Feed won’t count towards the 4,000 qualified public watch hours threshold."
+**المصدر:** **توثيق يوتيوب** · نفس الصفحة · answer/72851
+**الشرح:** عدّادين منفصلين. الشورتس بتتبني في مسارها، والفيديو الطويل في مساره، ومش بيتحولوا لبعض. القرار العملي: لو الطريق هو ٤٠٠٠ ساعة، الشورتس مش هتساعد فيه.
+**الحكم:** **قاعدة أ — متحققة.**
+
+### P277 — شرط إضافي: تحقق بخطوتين + ميزات متقدمة + AdSense
+
+**الحرفي:** "Have one active AdSense for YouTube account linked to your channel, or be ready to set one up in YouTube Studio if you don’t already have one"
+**المصدر:** **توثيق يوتيوب** · نفس الصفحة · answer/72851
+**الشرح:** الصفحة بتشترط ٦ حاجات: اتباع سياسات المونيتايز · بلد متاح فيها البرنامج · مفيش سترايكس نشطة · **التحقق بخطوتين شغال** · **الميزات المتقدمة مفعّلة** · حساب AdSense نشط مرتبط. العتبات لوحدها مش كفاية.
+**الحكم:** **قاعدة أ — متحققة.**
+
+### P278 — الشروط الجديدة لازم تتقبل قبل ٣١ يناير ٢٠٢٧
+
+**الحرفي:** "Starting February 1, 2027, we are introducing updates to the YouTube Partner Program (YPP). To continue fully monetizing your content, review and accept the updated terms in YouTube Studio by January 31, 2027."
+**المصدر:** **توثيق يوتيوب** · answer/72851 (ونفس التنبيه في answer/72857)
+**الشرح:** ده تاريخ محدد باقي عليه أقل من شهر من النهاردة. اللي مش هيقبل الشروط في استوديو يوتيوب قبل ٣١ يناير معرّض إنه مايكملش مونيتايز بالكامل.
+**الحكم:** **قاعدة أ — متحققة.** **إجراء عاجل**: يتنفذ على قنواتنا قبل ٣١ يناير.
+
+### P279 — طرق الكسب الرسمية في البرنامج
+
+**الحرفي:** "Advertising revenue: Earn revenue from Watch Page ads and Shorts Feed ads."
+**المصدر:** **توثيق يوتيوب** · How to earn money on YouTube · https://support.google.com/youtube/answer/72857 (اتقرأ ٢ يناير ٢٠٢٧)
+**الشرح:** الصفحة بتسمّي: إعلانات صفحة المشاهدة وإعلانات فيد الشورتس · التسوق (متجرك أو أفلييت YouTube Shopping) · حصة من اشتراك Premium · عضوية القناة. اللي مش في القايمة دي مش دخل من البرنامج.
+**الحكم:** **قاعدة أ — متحققة.**
+
+---
+
+## ب) الفلوس — نصايح صانع (P280 – P289)
+
+### P280 — الإعلانات محتاجة حجم مشاهدات ضخم
+
+**الحرفي:** "If you're gonna make money with YouTube ads, you needs tons and tons of views."
+**المصدر:** Think Media · How to Make $1000 on YouTube · ~5:03 · https://youtu.be/fQVmvQWV8XA
+**الشرح:** الإعلانات دخل بالحجم، مش بالجودة لوحدها. لو الخطة دخل من الإعلانات، الخطة لازم تشمل كمية مشاهدات كبيرة.
+**الحكم:** نصيحة صانع (ب).
+
+### P281 — الراعي بيجي من ملاءمة التوبيك
+
+**الحرفي:** "And, because he loves barbecue, and it's a barbecue channel, he actually has a meat sponsor, he gets free meat."
+**المصدر:** Think Media · How to Make $1000 on YouTube · ~8:55 · https://youtu.be/fQVmvQWV8XA
+**الشرح:** الراعي مش بيدفع لأكبر قناة، بيدفع للقناة اللي جمهورها هو عميله. تضييق التوبيك بيوسّع فرص الرعاية.
+**الحكم:** نصيحة صانع (ب). **تكملة P192**.
+
+### P282 — صفحتك ورقة بيضا كل مرة
+
+**الحرفي:** "Keep in mind, you always have a blank slate for what shows, what videos, what episodes you're doing on your YouTube channel."
+**المصدر:** Think Media · How to Make $1000 on YouTube · ~12:20 · https://youtu.be/fQVmvQWV8XA
+**الشرح:** مفيش التزام بفورمات قديم. القناة اللي مش شغالة في اتجاه تقدر تغيّره من الفيديو الجاي — بس التغيير ليه تكلفة جمهور (P259).
+**الحكم:** نصيحة صانع (ب).
+
+### P283 — نموذج البيزنس بيتنفذ، مش بيتخطط
+
+**الحرفي:** "if you want to build a business model around your YouTube channel, you just got to actually do it."
+**المصدر:** Think Media · How to Make $1000 on YouTube · ~13:32 · https://youtu.be/fQVmvQWV8XA
+**الشرح:** التخطيط بلا تنفيذ مش بيولّد دخل. أول نسخة من المنتج/الخدمة بتعلّم أكتر من دراسة السوق.
+**الحكم:** نصيحة صانع (ب). **تكملة P73/P190**.
+
+### P284 — المونيتايز مش محتاج مشاهدات بس، محتاج وقت مشاهدة
+
+**الحرفي:** "to get monetized, you don't just need views, you also need really long watch time."
+**المصدر:** Think Media · How to Get Monetized on YouTube in 2027! · ~6:00 · https://youtu.be/9Ldxq4Zgilg
+**الشرح:** الشرط مركّب: عدد مشاهدات + ساعات. فيديو قصير بمشاهدات كتير ممكن مايوصّلش للعتبة.
+**الحكم:** نصيحة صانع (ب). **تكملة P275**.
+
+### P285 — فوق ٨ دقايق = أكتر من موضع إعلاني
+
+**الحرفي:** "why we say 8 minutes minimum is because YouTube really loves videos that are over 8 minutes in length because you can actually run multiple ad spots on videos that are longer than 8 minutes."
+**المصدر:** Think Media · How to Get Monetized on YouTube in 2027! · ~6:21 · https://youtu.be/9Ldxq4Zgilg
+**الشرح:** الـ٨ دقايق عتبة إعلانية، مش عتبة جودة. الفيديو الأطول بيفتح مواضع إعلان إضافية، والطول الزيادة بلا سبب بيخسر احتفاظ.
+**الحكم:** نصيحة صانع (ب). **تكملة P17** (إعلانات منتصف الفيديو بتبدأ من ٨ دقايق — متحققة في P17).
+
+### P286 — الشورتس: ٢٠ مليون للدخول و١٠ مليون للاستمرار
+
+**الحرفي:** "you need to get 20 million to get in, and then you need to maintain 10 million qualified shorts views every 90 days to keep getting paid."
+**المصدر:** Think Media · BREAKING: YouTube Just Changed Monetization · ~6:14 · https://youtu.be/VVNjAQyxOac
+**الشرح:** رقمين مش رقم واحد: عتبة دخول أعلى، وعتبة استمرار أقل. ده يخص التغيير اللي بيبدأ ١ فبراير ٢٠٢٧.
+**الحكم:** نصيحة صانع (ب). **تكملة P6** — P6 فيه الاقتباس الرسمي بنفس الأرقام، فالرقم متحقق من هناك مش من الفيديو.
+
+### P287 — اللي جوه البرنامج مش مطالب يعيد التأهيل
+
+**الحرفي:** "if you're already in the YouTube Partner Program, you don't have to re-qualify for the 8,000 hours."
+**المصدر:** Think Media · BREAKING: YouTube Just Changed Monetization · ~3:40 · https://youtu.be/VVNjAQyxOac
+**الشرح:** القواعد الجديدة على الداخلين الجدد. القنوات اللي جوه البرنامج مابتترجعش للصفر — بس عليها تقبل الشروط الجديدة (P278).
+**الحكم:** نصيحة صانع (ب). **تكملة P278**.
+
+### P288 — العتبة اتحركت، والدخول بقى أصعب
+
+**الحرفي:** "if you want to get your channel monetized, you know, it's going to be a lot harder February 1st, 2027, the goal post is moved."
+**المصدر:** Think Media · BREAKING: YouTube Just Changed Monetization · ~4:02 · https://youtu.be/VVNjAQyxOac
+**الشرح:** التخطيط للوصول للمونيتايز لازم يحسب العتبة الجديدة، مش الحالية. القناة اللي بتبني على ٤٠٠٠ ساعة هتوصل وتلاقي المطلوب اتضاعف.
+**الحكم:** نصيحة صانع (ب).
+
+### P289 — القناة + AdSense: الاتنين قبل أي كلام عن الفلوس
+
+**الحرفي:** "So, the two different things you need to set up is a YouTube channel and then you also need to set up a Google AdSense account."
+**المصدر:** Think Media · YouTube Monetization Explained · ~6:41 · https://youtu.be/8riSzz7r7yc
+**الشرح:** الإعداد التقني بيسبق الاستراتيجية: قناة + حساب AdSense. من غيره، العتبة مش بتتحول لفلوس حتى لو اتحققت.
+**الحكم:** نصيحة صانع (ب). **تكملة P277**.
+
+---
+
+## ج) الشورتس — القياس (P290 – P295)
+
+### P290 — يوتيوب بيختبر الشورت في أول ٢٤–٤٨ ساعة
+
+**الحرفي:** "YouTube is actually testing your video, your short in the first 24 to 48 hours."
+**المصدر:** Think Media · How YouTube Wants You to Make Shorts · ~0:54 · https://youtu.be/XcTzxw9JAnM
+**الشرح:** أول يومين هما نافذة الاختبار. الحكم على الشورت قبل كده حكم على مرحلة مش مكتملة.
+**الحكم:** نصيحة صانع (ب). **تكملة P34**.
+
+### P291 — الاختبار بموجة جمهور أولى صغيرة
+
+**الحرفي:** "It's not much, but YouTube is testing this with an initial wave of audience."
+**المصدر:** Think Media · How YouTube Wants You to Make Shorts · ~1:09 · https://youtu.be/XcTzxw9JAnM
+**الشرح:** الموجة الأولى صغيرة، وممكن تشمل مشتركين وغير مشتركين. النتيجة عليها مش حكم نهائي.
+**الحكم:** نصيحة صانع (ب). **تكملة P5**.
+
+### P292 — مقياسين للشورت: السحب ونسبة المشاهدة
+
+**الحرفي:** "The first is swipe away rate and the second is average percentage viewed."
+**المصدر:** Think Media · How YouTube Wants You to Make Shorts · ~1:50 · https://youtu.be/XcTzxw9JAnM
+**الشرح:** نفس المقياسين اللي قالهم يوتيوب في R2 (سحب مقابل مشاهدة) + نسبة المشاهدة. مش CTR ومش ثمبنيل.
+**الحكم:** نصيحة صانع (ب). **تكملة R2** (المقياس الرسمي في ملف الشورتس).
+
+### P293 — الشورتس بتدفع سنتات، والحجم هو اللي بيفرق
+
+**الحرفي:** "And within the first 24 hours, it did 10,000 views, got 13 subscribers and 36 cents in ad revenue."
+**المصدر:** Think Media · How YouTube Wants You to Make Shorts · ~1:32 · https://youtu.be/XcTzxw9JAnM
+**الشرح:** مثال القناة: ١٠ آلاف مشاهدة = ٣٦ سنت. الأرقام بتوضح إن دخل الشورتس بيتحسب بملايين، مش بآلاف.
+**الحكم:** نصيحة صانع (ب). مثال قناة، مش معدل عام.
+
+### P294 — «انفجار» الشورتس مش من مقياس واحد
+
+**الحرفي:** "These are absolutely the two most important metrics you need to know about if you want your shorts to go viral."
+**المصدر:** Think Media · How YouTube Wants You to Make Shorts · ~1:54 · https://youtu.be/XcTzxw9JAnM
+**الشرح:** القناة بتحصر النجاح في مقياسين. ده تبسيط مفيد للترتيب، مش قانون — والملاحظة إن الرقمين بيقيسوا حاجة واحدة تقريبًا (هل المشاهد كمّل).
+**الحكم:** نصيحة صانع (ب).
+
+### P295 — قِسْ، راجع، حسّن: دورة الشورت
+
+**الحرفي:** "I'm going to show you exactly what you should measure, monitor, and improve to make your shorts go viral."
+**المصدر:** Think Media · How YouTube Wants You to Make Shorts · ~0:12 · https://youtu.be/XcTzxw9JAnM
+**الشرح:** الدورة تلات خطوات: قياس، مراقبة، تحسين. الشورت الجاي هو نتيجة قراءة الشورت اللي فات.
+**الحكم:** نصيحة صانع (ب). **تكملة P67**.
+
+---
+
+## د) العنوان (P296 – P301)
+
+### P296 — العنوان لازم يتفهم قبل الكليك
+
+**الحرفي:** "you want the person to actually understand your title and what it is that they are going to click on."
+**المصدر:** Think Media · How to Write a Perfect YouTube Title That GETS CLICKS · ~1:19 · https://youtu.be/pgrMDBEbjQE
+**الشرح:** الفهم شرط قبل الإغراء. العنوان اللي محتاج شرح مش عنوان.
+**الحكم:** نصيحة صانع (ب). **تكملة P101**.
+
+### P297 — مش «تريك»، وعد بيتحقق
+
+**الحرفي:** "You want someone to click on your video, knowing what they're going to get, not click on their video and trick them into getting into the video, and then not giving them what they wanted."
+**المصدر:** Think Media · How to Write a Perfect YouTube Title That GETS CLICKS · ~2:46 · https://youtu.be/pgrMDBEbjQE
+**الشرح:** الفرق بين الإثارة والخداع إن الأول بيتحقق في الفيديو. الخداع بيجيب كليك وبيقتل الاحتفاظ والثقة.
+**الحكم:** نصيحة صانع (ب). **تكملة P112**.
+
+### P298 — العنوان بيتكتب من كلام البحث الفعلي
+
+**الحرفي:** "But artists obviously are searching this because Allison from Video Ranking Academy made this video and 6,000 people have searched that."
+**المصدر:** Think Media · How to Title Your YouTube Videos to Get More Views · ~؟ · https://youtu.be/h-kJ1vlcK6k
+**الشرح:** الرقم بيوضح المنطق: العنوان اللي مبني على استعلام موجود بيتولد وهو عنده طلب. الاختيار من البيانات، مش من الذوق.
+**الحكم:** نصيحة صانع (ب). الرقم مثال من الفيديو.
+
+### P299 — العنوان أداة بحث، مش شعار
+
+**الحرفي:** "This is a powerful title because you're able to really hone in on what your audience is asking for."
+**المصدر:** Think Media · How to Title Your YouTube Videos to Get More Views · ~؟ · https://youtu.be/h-kJ1vlcK6k
+**الشرح:** قوة العنوان إنه بيطابق السؤال اللي في دماغ الجمهور. العنوان اللي بيوصف الفيديو بدقة من غير السؤال بيبقى أقل فايدة.
+**الحكم:** نصيحة صانع (ب). **تكملة P105**.
+
+### P300 — بلاش «أهلاً بيكم في القناة» في الأول
+
+**الحرفي:** «We've all seen it when you click on a video, it's like, "Hey guys, welcome back to my channel." And then they just keep rambling and you're never really addressing what this video is about.»
+**المصدر:** Think Media · How to Script Videos That Actually Get VIEWS! · ~6:13 · https://youtu.be/3AybgtzmIug
+**الشرح:** المقدمة الاجتماعية بتأجل الوعد، والمشاهد بيقرر في الثواني الأولى. الافتتاحية لازم تدخل في الموضوع.
+**الحكم:** نصيحة صانع (ب). **تكملة P31** (احذف أول ٩٠ ثانية مقدمة).
+
+### P301 — الهدف: «لازم أسمع ده»
+
+**الحرفي:** "Bottom line is you want to make the viewers think like, I need to hear this."
+**المصدر:** Think Media · How to Script Videos That Actually Get VIEWS! · ~6:40 · https://youtu.be/3AybgtzmIug
+**الشرح:** المعيار في أول الفيديو إن المشاهد يحس إن ده يخصه. لو الافتتاحية عن الفيديو نفسه، الإحساس ده مش بيحصل.
+**الحكم:** نصيحة صانع (ب).
+
+---
+
+## هـ) السكربت (P302 – P309)
+
+### P302 — ضعف المشاهدات سببه غالبًا مفيش سكربت
+
+**الحرفي:** "If your videos aren't getting views, it's probably because you're not scripting them or at least not the right way."
+**المصدر:** Think Media · How to Script Videos That Actually Get VIEWS! · ~0:00 · https://youtu.be/3AybgtzmIug
+**الشرح:** السكربت مش رفاهية إنتاج، ده اللي بيربط الوعد بالتنفيذ. الفيديو المرتجل بيضيع الوعد في نص الطريق.
+**الحكم:** نصيحة صانع (ب). **تكملة P71**.
+
+### P303 — السكربت المظبوط بيرفع الكليك والاحتفاظ مع بعض
+
+**الحرفي:** "a well-written script helps you clarify your message, which leads to better click-through rate because your title and intro actually align, and stronger watch time because people stick around."
+**المصدر:** Think Media · How to Script Videos That Actually Get VIEWS! · ~0:13 · https://youtu.be/3AybgtzmIug
+**الشرح:** السكربت مش بس بيحسّن الفيديو، بيحسّن العنوان كمان لأن الاتنين بقوا من نفس المصدر. ده أعلى مردود لأقل مجهود.
+**الحكم:** نصيحة صانع (ب).
+
+### P304 — اكتب وعنوانك قدامك
+
+**الحرفي:** "Whenever I'm starting to script out a video, you got to have that title in mind."
+**المصدر:** Think Media · How to Script Videos That Actually Get VIEWS! · ~3:31 · https://youtu.be/3AybgtzmIug
+**الشرح:** العنوان مرجع للسكربت، مش نتيجة له. الكتابة بلا عنوان بتطلّع فيديو بيوصف نفسه.
+**الحكم:** نصيحة صانع (ب). **تكملة P131**.
+
+### P305 — نقاط الألم مدخل السكربت
+
+**الحرفي:** "what are the pain points of a viewers of the video and I'll just drop in my title and it will spit these out."
+**المصدر:** Think Media · How to Script Videos That Actually Get VIEWS! · ~5:56 · https://youtu.be/3AybgtzmIug
+**الشرح:** السكربت بيتبني على وجع محدد عند المشاهد، والعنوان هو اللي بيحدد الوجع ده. الأداة (AI) بتنفّذ، مش بتختار.
+**الحكم:** نصيحة صانع (ب).
+
+### P306 — الفيديو مش عنك
+
+**الحرفي:** "we think about it that it's about us when it's not."
+**المصدر:** Think Media · How to Script Videos That Actually Get VIEWS! · ~8:19 · https://youtu.be/3AybgtzmIug
+**الشرح:** القناة بتتكلم عن حاجة المشاهد عايزها، مش عن صاحبها. الافتتاحية اللي بتبدأ بالشخص بتخسر قبل ما توصل.
+**الحكم:** نصيحة صانع (ب). **تكملة P220**.
+
+### P307 — أول ثواني بعد الكليك هي اللي بتحسم
+
+**الحرفي:** "what's the first few seconds people actually see once they decided, oh, I like that title."
+**المصدر:** Think Media · How to Script Videos That Actually Get VIEWS! · ~2:29 · https://youtu.be/3AybgtzmIug
+**الشرح:** العنوان بيجيب القرار، والثواني الأولى بتثبته. الاشتغال على العنوان بلا اشتغال على الافتتاحية بيضيّع النتيجة.
+**الحكم:** نصيحة صانع (ب). **تكملة P204**.
+
+### P308 — تحسين السكربت يبدأ من الوعد مش من المعلومات
+
+**الحرفي:** "But here's the thing, a well-written script helps you clarify your message"
+**المصدر:** Think Media · How to Script Videos That Actually Get VIEWS! · ~0:13 · https://youtu.be/3AybgtzmIug
+**الشرح:** أول وظيفة للسكربت توضيح الرسالة، مش تجميع المعلومات. الوضوح بيخلّي كل جزء يعرف وظيفته.
+**الحكم:** نصيحة صانع (ب).
+
+### P309 — السكربت هو المكان اللي الفيديو بيتقص فيه
+
+**الحرفي:** "I needed to find a story to make a point and that I needed titles under 50 characters"
+**المصدر:** Film Booth · Insane Chat GPT Tricks · ~6:48 · https://youtu.be/P1BusWrlwSA
+**الشرح:** القرارات الصغيرة (قصة توصل نقطة، عنوان قصير) بتتاخد وقت الكتابة. لما توصل للمونتاج، بتبقى إصلاح.
+**الحكم:** نصيحة صانع (ب). **تكملة P258**.
+
+---
+
+## و) إلغاء المونيتايز والمحتوى غير الأصيل (P310 – P314)
+
+### P310 — القرار بيتبني على نمط القناة، مش فيديو واحد
+
+**الحرفي:** "This didn't happen because of one video, it happened because of the pattern of the channel."
+**المصدر:** Think Media · The YouTube Demonetization Purge Has Begun · ~3:48 · https://youtu.be/dAwU48Uubrk
+**الشرح:** التقييم على التكرار. فيديو واحد ممكن يعدي، والنمط هو اللي بيتقرأ — وده معناه إن المراجعة لازم تكون على مستوى المكتبة.
+**الحكم:** نصيحة صانع (ب). **تكملة P16**.
+
+### P311 — الاختبار: ينفع تتبدّل بقناة تانية؟
+
+**الحرفي:** "if it could just be swapped out, I don't even know what channel that made that."
+**المصدر:** Think Media · The YouTube Demonetization Purge Has Begun · ~6:58 · https://youtu.be/dAwU48Uubrk
+**الشرح:** معيار عملي للأصالة: لو المحتوى ينفع ينشر على أي قناة تانية بنفس الشكل، يبقى مالوش هوية. الهوية هي اللي بتمنع الاستبدال.
+**الحكم:** نصيحة صانع (ب).
+
+### P312 — اللي بلا وجه مسموح لو فيه حكاية ومساعد بالـAI مش سكام
+
+**الحرفي:** "faceless, narrative-driven, AI-assisted AI-assisted but not AI spam, fully demonetized, and here's the reason: inauthentic and mass-produced content."
+**المصدر:** Think Media · The YouTube Demonetization Purge Has Begun · ~3:32 · https://youtu.be/dAwU48Uubrk
+**الشرح:** الوصف من القناة لحالة اتشالت: بلا وجه + حكاية + AI كمساعد، وبرضه اتشالت بسبب «غير أصيل ومُنتَج بكميات». يعني الشكل مش الحماية؛ الحماية في التميّز.
+**الحكم:** نصيحة صانع (ب) — القناة بتحكي حالة، والسبب الرسمي في P16 (متحقق).
+
+### P313 — إشارات الخطر الخمسة
+
+**الحرفي:** "the quick hits are if it's repetition, low effort, mass production, viewer trust, and advertiser trust."
+**المصدر:** Think Media · The YouTube Demonetization Purge Has Begun · ~2:24 · https://youtu.be/dAwU48Uubrk
+**الشرح:** التكرار، الجهد القليل، الإنتاج بالجملة، ثقة المشاهد، ثقة المعلن. الخمسة دول بيقيسوا «إيه اللي بيتشاف» مش «إيه اللي اتقال».
+**الحكم:** نصيحة صانع (ب). **تكملة P16**.
+
+### P314 — إزالة ٤.٧ مليار مشاهدة = الرسالة مش نظرية
+
+**الحرفي:** "as far as channels being deleted, over 4.7 billion lifetime views were just erased off the platform."
+**المصدر:** Think Media · The YouTube Demonetization Purge Has Begun · ~0:33 · https://youtu.be/dAwU48Uubrk
+**الشرح:** الرقم بيقول إن الخطر مش على القنوات الصغيرة بس. المشاهدات مش حماية، والالتزام بالسياسة بيبقى شرط وجود.
+**الحكم:** نصيحة صانع (ب). الرقم من الفيديو، مش متحقق عندنا من مصدر يوتيوب.
+
+---
+
+## ز) الثمبنيل (P315 – P319)
+
+### P315 — ابحث عن الثمبنيل قبل ما تصوّره
+
+**الحرفي:** "it is so important that number one you research your thumbnail before you actually start taking your thumbnail images."
+**المصدر:** Think Media · How To Make YouTube Thumbnails on Your iPad · ~0:46 · https://youtu.be/NimTQxY_DCk
+**الشرح:** البحث قبل التصوير بيحدد إيه اللي محتاج يظهر في الكادر. التصوير بلا مرجع بيطلّع صور مش بتخدم الفكرة.
+**الحكم:** نصيحة صانع (ب). **تكملة P36**.
+
+### P316 — صوّر كذا صورة في نفس الجلسة
+
+**الحرفي:** "The next power tip when it comes to shooting and editing your thumbnails, is simply to just take multiple photos."
+**المصدر:** Think Media · How To Make YouTube Thumbnails on Your iPad · ~2:18 · https://youtu.be/NimTQxY_DCk
+**الشرح:** الاختيار بيبقى من مجموعة، مش من صورة واحدة. الجلسة الواحدة أرخص من إعادة التصوير بعد المونتاج.
+**الحكم:** نصيحة صانع (ب).
+
+### P317 — التصوير بيخلص قبل المونتاج يبدأ
+
+**الحرفي:** "You don't wanna go into the editing flow of things when it comes to your thumbnail, and then you wish you took more photos."
+**المصدر:** Think Media · How To Make YouTube Thumbnails on Your iPad · ~2:42 · https://youtu.be/NimTQxY_DCk
+**الشرح:** الندم بيجي في المونتاج، والتكلفة وقتها أعلى. الوفرة في التصوير بتقلل إعادة الشغل.
+**الحكم:** نصيحة صانع (ب).
+
+### P318 — الميزات المتقدمة هي اللي بتفتح ثمبنيل مخصص وفيديو فوق ١٥ دقيقة
+
+**الحرفي:** "Intermediate features allow us to create custom thumbnails for our videos, start live streaming, and upload videos longer than 15 minutes."
+**المصدر:** Think Media · How to Create a YouTube Channel in 2027 · ~3:01 · https://youtu.be/laKS2LpyPlw
+**الشرح:** التحقق مش إجراء إداري، ده بوابة ميزات. من غيره، ثمبنيل مخصص وفيديو طويل مش متاحين.
+**الحكم:** نصيحة صانع (ب). **تكملة P277** (التوثيق بيشترط الميزات المتقدمة لدخول البرنامج).
+
+### P319 — ٣ ثمبنيلات بتتعرض على أنواع مختلفة من المشاهدين
+
+**الحرفي:** "You upload three thumbnails and YouTube shows different ones to different types of viewers."
+**المصدر:** Think Media · BREAKING: YouTube Just Announced Huge Changes · ~10:36 · https://youtu.be/rcFqyWYT1xY
+**الشرح:** التوزيع بيقيس كل نسخة على جمهور، فالمقارنة أقرب لظروف حقيقية من اختبار على مجموعة واحدة.
+**الحكم:** نصيحة صانع (ب). **تكملة P35/P237** (المتحقق: حتى ٣، والفايز بوقت المشاهدة).
+
+---
+
+## ح) أساسيات القناة (P320 – P324)
+
+### P320 — كليك ريت = كم واحد كان قدامه واختار يدخل
+
+**الحرفي:** "Your click-through rate measures how many people have the opportunity to click on that video and actually do click."
+**المصدر:** Think Media · How to Use YouTube Studio in 2027 · ~7:59 · https://youtu.be/rC4qRNR8hKA
+**الشرح:** الكليك نسبة، مش عدد. الرقم من غير مقامه (الانطباعات) مالوش معنى.
+**الحكم:** نصيحة صانع (ب). **تكملة P188**.
+
+### P321 — موبايل + مايك لاسلكي + ترايبود كفاية للبداية
+
+**الحرفي:** "If you have a good smartphone, a decent wireless mic, and maybe a smartphone tripod, that's all you need to start a YouTube channel."
+**المصدر:** Think Media · If I Started a YouTube Channel in 2027, I'd Do This · ~12:56 · https://youtu.be/gmsakb5dnU0
+**الشرح:** الحد الأدنى التقني تلات حاجات. الباقي تحسينات، والبداية مش محتاجة استثمار كبير.
+**الحكم:** نصيحة صانع (ب). **تكملة P86**.
+
+### P322 — الصوت قبل الكاميرا
+
+**الحرفي:** "upgrade my audio before I upgrade my camera because by far the best camera to start your YouTube channel with is going to be whatever smartphone you already have."
+**المصدر:** Think Media · If I Started a YouTube Channel in 2027, I'd Do This · ~9:22 · https://youtu.be/gmsakb5dnU0
+**الشرح:** الصوت الوحش بيطرد المشاهد أسرع من الصورة العادية. أول استثمار في الإنتاج يروح للصوت.
+**الحكم:** نصيحة صانع (ب).
+
+### P323 — فيديوهات «أفضل X» بتتجدد كل سنة
+
+**الحرفي:** "Every year, we'll make a best camera for YouTube, and we'll go through, scour all the cameras, find the best options, and put it together in a video."
+**المصدر:** Think Media · 20 Videos Every YouTuber Should Make · ~3:33 · https://youtu.be/wZsXFNVGW7Y
+**الشرح:** فورمات متجدد بيبني مكتبة قابلة للتحديث، والجمهور بيرجع له كل سنة. التحديث بيدّي الفيديو القديم عمر جديد.
+**الحكم:** نصيحة صانع (ب). **تكملة P268**.
+
+### P324 — التوبيكات اللي بتاخد مشاهدات دلوقتي مؤشر للطلب
+
+**الحرفي:** "So you need to make videos on the topics that are getting views on YouTube right now."
+**المصدر:** Think Media · 5 Tips For Beating The YouTube Algorithm! · ~2:39 · https://youtu.be/_h7AH6TFaH0
+**الشرح:** التوبيك اللي بيشتغل دلوقتي بيقول فين الطلب حاليًا. ده مؤشر، مش أمر — والنقل منه يكون بزاوية مختلفة مش بنفس الفيديو.
+**الحكم:** نصيحة صانع (ب). **تكملة P77**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **٥ قواعد أ** (P275–P279) اتقروا من توثيق يوتيوب النهاردة: العتبات الحالية (٤٠٠٠/١٠ مليون)، ساعات الشورتس مش بتتحسب، شروط الدخول الستة، **قبول الشروط الجديدة قبل ٣١ يناير ٢٠٢٧**، طرق الكسب الرسمية.
+2. **تصحيح مهم**: الفيديوهات بتقول ٨٠٠٠ ساعة / ٢٠ مليون كإنها الوضع الحالي — التوثيق بيقول دي عتبة **تبدأ ١ فبراير ٢٠٢٧**، والحالي ٤٠٠٠/١٠ مليون. القاعدتين P275 و P286 موضحين الفرق.
+3. **إجراء عاجل**: قبول شروط YPP الجديدة في استوديو يوتيوب قبل ٣١ يناير ٢٠٢٧ (P278).
+4. **«مشوفتهاش»**: صفر.
+5. **التكرار:** ١٩ «تكملة» لقواعد قديمة — مفيش نسخة.
+6. **الإجمالي:** ٣٢٤ قاعدة (P1–P324). باقي ١٧٦ للهدف.
