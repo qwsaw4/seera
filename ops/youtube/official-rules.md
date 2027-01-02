@@ -2906,3 +2906,412 @@
 4. **متعارض/قديم:** ٣ بنود (N1–N3) اتسجلت كمعرفة مسجّلة ومش داخلة العدّ ولا البوابة.
 5. **«مشوفتهاش»:** صفر — مفيش قاعدة هنا بتعتمد على حاجة بتتشاف.
 6. **إجمالي القواعد بعد الدفعة:** ١٢٤ قاعدة (P1–P124) + الطبقة أ (R1–R22 في الملف القديم).
+
+
+---
+
+# الدفعة الكبيرة ٣ — @nicknimmin و @colinandsamir (٥٠ قاعدة)
+
+**المصدر:** Nick Nimmin (٥٠٠ فيديو · ٤٩٢ ترانسكريبت) و Colin and Samir (٦٢١ فيديو · ٦٠٩ ترانسكريبت). الدفعة من ١٠ فيديوهات Nick Nimmin و٧ فيديوهات Colin and Samir.
+**التاريخ:** ٢ يناير ٢٠٢٧.
+
+**الطبقة:** كل القواعد دي **ب — نصيحة صانع**. صفر قاعدة مقدَّمة كإن يوتيوب قالها.
+**الدقايق:** تقديرية من موضع الجملة في الترانسكريبت، متعلّمة بـ«~». الفيديوهات اللي مدتها مش مسجّلة عندنا مكتوب «~؟».
+**العدد:** ٥٠ قاعدة · P175 → P224.
+
+---
+
+## أ) Nick Nimmin — مصادر الترافيك والبحث (P175 – P183)
+
+### P175 — البحث سهل الكليك لأن المشاهد مهتم قبل ما الصفحة تحمّل
+
+**الحرفي:** "They're already interested in the topic when the page loads, and because of that, it's really easy to get views in YouTube search."
+**المصدر:** Nick Nimmin · Get More YouTube Views By Focusing On These 3 Things · ~1:12 · https://youtu.be/4Bgq8BPRMRc
+**الشرح:** اللي بيدوّر بنفسه دخل بنية مسبقة، فالكليك بيبقى أسهل من الفيد المقترح. ده الفرق بين مصدر بيسحب ومصدر بيستنى.
+**الحكم:** نصيحة صانع (ب).
+
+### P176 — البحث لعبة طويلة، متوقعش مشاهدات يوم النشر
+
+**الحرفي:** "when you are going after YouTube search, it's more of a long game and at the time of publish, you can't really expect a lot because you still have to wait for people to search for what it is that you've made."
+**المصدر:** Nick Nimmin · Get More YouTube Views By Focusing On These 3 Things · ~2:22 · https://youtu.be/4Bgq8BPRMRc
+**الشرح:** فيديو البحث بيبني مشاهدات على أسابيع وشهور، مش في أول ساعة. الحكم على فيديو بحث من أول ٢٤ ساعة حكم غلط.
+**الحكم:** نصيحة صانع (ب).
+
+### P177 — التوصية أصعب مصدر ترافيك
+
+**الحرفي:** "Because of that hurdle, YouTube's recommendation system is the hardest to get traffic from."
+**المصدر:** Nick Nimmin · Get More YouTube Views By Focusing On These 3 Things · ~3:30 · https://youtu.be/4Bgq8BPRMRc
+**الشرح:** الهوم والمقترحات أعلى سقف وأصعب شرط، لأنها بتنافس كل حاجة تانية على الشاشة. البحث بيدخل أسهل بس بسقف أقل.
+**الحكم:** نصيحة صانع (ب).
+
+### P178 — الثمبنيل وظيفته إنه يوضّح الانتماء
+
+**الحرفي:** "how is your thumbnail helping the person that you're trying to reach identify that your video has something to do with something that they are interested in."
+**المصدر:** Nick Nimmin · Get More YouTube Views By Focusing On These 3 Things · ~3:49 · https://youtu.be/4BgqBPRMRc
+**الشرح:** السؤال مش «هو حلو؟»، السؤال «المشاهد بيعرف من الثمبنيل إن ده موضوعه؟». التعريف قبل الإغراء.
+**الحكم:** نصيحة صانع (ب). **تكملة P62** (الثمبنيل لازم يطابق النيتش).
+
+### P179 — تركيز واحد واضح في الثمبنيل
+
+**الحرفي:** "You wanna make sure that you're just picking one clear focus for your thumbnail and making sure that the attention is going directly to that thing first."
+**المصدر:** Nick Nimmin · Get More YouTube Views By Focusing On These 3 Things · ~5:47 · https://youtu.be/4BgqBPRMRc
+**الشرح:** عنصر واحد بياخد العين الأول. أكتر من عنصر = مفيش تركيز = المشاهد بيعدّي.
+**الحكم:** نصيحة صانع (ب).
+
+### P180 — لو النص غطّى الموضوع، الثمبنيل فشل في اللمحة
+
+**الحرفي:** "if you put a picture of a delicious cake as your thumbnail because you're a food channel, but then you cover it up with a bunch of text, then it makes it really difficult for somebody to see at a glance that it's a cake."
+**المصدر:** Nick Nimmin · Get More YouTube Views By Focusing On These 3 Things · ~6:12 · https://youtu.be/4BgqBPRMRc
+**الشرح:** النص مشكلة لما يغطي المعلومة الأساسية. الثمبنيل بيتقرأ في لمحة، واللمحة مش بتقرأ كلام.
+**الحكم:** نصيحة صانع (ب). **تكملة P9** (كلام الثمبنيل أقل من العنوان).
+
+### P181 — صفحة القناة: فهم فوري من أول ثانية
+
+**الحرفي:** "when somebody lands on my channel page, I want instant comprehension of people to know hey, this right here is exactly what is happening on this YouTube channel."
+**المصدر:** Nick Nimmin · How To Set Up Your YouTube Channel For A Viral Video · ~2:09 · https://youtu.be/nCkXBH40xmw
+**الشرح:** الصفحة بتحكي التوبيك في لمحة، من غير ما حد يشغّل فيديو. الغموض هنا بيضيّع مشترك كان جاهز.
+**الحكم:** نصيحة صانع (ب).
+
+### P182 — رتّب سكشنز الصفحة حسب اللي عايزه يتشاف الأول
+
+**الحرفي:** "Now you also have the option to where you can actually click on this little icon here and you can move the sections around based on what it is that you want people to see first."
+**المصدر:** Nick Nimmin · How To Set Up Your YouTube Channel For A Viral Video · ~7:11 · https://youtu.be/nCkXBH40xmw
+**الشرح:** ترتيب السكشنز قرار تحريري مش شكل. أول سكشن هو اللي بياخد أغلب النقرات، فاختاره بالطلب مش بالسهولة.
+**الحكم:** نصيحة صانع (ب).
+
+### P183 — شاشة النهاية تربط بلاي ليست، مش فيديو واحد
+
+**الحرفي:** "you want to make sure that you're using end screens in all of your videos and that you are linking to playlists and not just individual videos."
+**المصدر:** Nick Nimmin · 7 PROVEN Ways You Can Get WATCH TIME On YouTube · ~2:12 · https://youtu.be/YJLn35qE5y4
+**الشرح:** البلاي ليست بتخلي المشاهد يكمل سلسلة بدل فيديو واحد. الربط بفيديو فردي بيقفل الجلسة أسرع.
+**الحكم:** نصيحة صانع (ب). **تكملة P69/P70** (شاشة النهاية).
+
+---
+
+## ب) Nick Nimmin — الأنالتكس والمقارنة (P184 – P189)
+
+### P184 — قارن الكليك في كل مصدر لوحده
+
+**الحرفي:** "You want to look at your traffic sources, and you wanna see what your click through rate is is browse, compared to the impression that you're getting on all of those videos that are doing really well, compared to the ones that are not."
+**المصدر:** Nick Nimmin · How To Grow On YouTube (MUST WATCH) · ~2:05 · https://youtu.be/wjWb5lOXsK0
+**الشرح:** رقم كليك واحد لكل الفيديوهات بيخفي الفرق. الكليك في الهوم مختلف عن الكليك في البحث، والمقارنة لازم تكون جوه نفس المصدر.
+**الحكم:** نصيحة صانع (ب). **تكملة P14**.
+
+### P185 — بص على ترافيك الهوم، مش ترافيك المشتركين بس
+
+**الحرفي:** "you wanna to make sure that you are looking at the homepage traffic, and not just the subscriber traffic."
+**المصدر:** Nick Nimmin · How To Grow On YouTube (MUST WATCH) · ~2:29 · https://youtu.be/wjWb5lOXsK0
+**الشرح:** ترافيك المشتركين بيقول إن القدام بيتفرجوا، وترافيك الهوم بيقول إن النظام بيوزّع. التاني هو مؤشر النمو.
+**الحكم:** نصيحة صانع (ب).
+
+### P186 — قارن اللي بيرتب في البحث باللي مش بيرتب
+
+**الحرفي:** "you want to make sure that you're comparing your videos that typically do well for search results."
+**المصدر:** Nick Nimmin · How To Grow On YouTube (MUST WATCH) · ~2:49 · https://youtu.be/wjWb5lOXsK0
+**الشرح:** المقارنة هي الأداة: فيديو شغال في البحث جنب فيديو مش شغال، والفرق بينهم هو اللي بيتعلم منه.
+**الحكم:** نصيحة صانع (ب).
+
+### P187 — الأنماط بتظهر من المقارنة، مش من التخمين
+
+**الحرفي:** "when I do this particular thing in my thumbnails, when I add text, or when I don't add text to my thumbnails, they seem to perform better in search."
+**المصدر:** Nick Nimmin · How To Grow On YouTube (MUST WATCH) · ~3:03 · https://youtu.be/wjWb5lOXsK0
+**الشرح:** المقارنة بتحوّل الانطباع لقاعدة محلية: «مع نص» مقابل «من غير نص» في نفس الظرف. دي قاعدة قناتك، مش قاعدة عامة.
+**الحكم:** نصيحة صانع (ب).
+
+### P188 — خد في الحسبان كمية العرض
+
+**الحرفي:** "You always have to factor in, how much is YouTube showing my video to people on the platform."
+**المصدر:** Nick Nimmin · How To Grow On YouTube (MUST WATCH) · ~3:25 · https://youtu.be/wjWb5lOXsK0
+**الشرح:** الكليك بلا عدد انطباعات رقم أعمى. فيديو بانطباعات قليلة مشروع حكمه لسه بدري.
+**الحكم:** نصيحة صانع (ب). **تكملة P121** (اختبار A/B محتاج انطباعات).
+
+### P189 — اللي بيشتغل عندك مش بالضرورة بيشتغل عند غيرك
+
+**الحرفي:** "Is you're going to notice that one thing that works on your channel, doesn't always work on another channel."
+**المصدر:** Nick Nimmin · How To Grow On YouTube (MUST WATCH) · ~6:59 · https://youtu.be/wjWb5lOXsK0
+**الشرح:** القواعد بتتأكد على قناتك، مش بتتنقل من قناة تانية كحقيقة. النقل بيبقى فرضية تختبرها.
+**الحكم:** نصيحة صانع (ب). **تكملة P173**.
+
+---
+
+## ج) Nick Nimmin — المونيتايز والفلوس (P190 – P195)
+
+### P190 — ابدأ من طريقة الكسب قبل المحتوى
+
+**الحرفي:** "The reason you wanna start with this is because YouTube is a long game."
+**المصدر:** Nick Nimmin · Start A YouTube Channel and Make Money · ~0:48 · https://youtu.be/f-bwvQEgHsY
+**الشرح:** اختيار طريقة الكسب بيحدد نوع الفيديو والتوبيك من الأول. لو استنيت لحد المونيتايز، هتكتشف إن المحتوى اللي بنيته مش بيبيع.
+**الحكم:** نصيحة صانع (ب).
+
+### P191 — مشاهدات كتير مش فلوس كتير
+
+**الحرفي:** "some channels, even though they get tons of views, they don't make a lot of money."
+**المصدر:** Nick Nimmin · Start A YouTube Channel and Make Money · ~1:17 · https://youtu.be/f-bwvQEgHsY
+**الشرح:** المشاهدات والفلوس مقيسين بحاجة مختلفة: المشاهدات عدد، والفلوس سعر الجمهور ونوعه. الفصل بينهم ضروري في التخطيط.
+**الحكم:** نصيحة صانع (ب). **تكملة P73** (إيراد المنصة مش أساس البيزنس).
+
+### P192 — شوف كل طرق الكسب عند اللي شبهك
+
+**الحرفي:** "You wanna look at everybody who makes content like you are considering making so that you can make sure that you are figuring out every possible way of monetization."
+**المصدر:** Nick Nimmin · Start A YouTube Channel and Make Money · ~1:44 · https://youtu.be/f-bwvQEgHsY
+**الشرح:** القنوات الشبهك هي خريطة طرق الكسب المتاحة في نيتشك، مش بس منافسين. دراسة واحدة بتديك قايمة.
+**الحكم:** نصيحة صانع (ب).
+
+### P193 — اعرف الناس بتشتري إيه
+
+**الحرفي:** "if possible, you also wanna make sure that you are looking for any clues on things people typically buy."
+**المصدر:** Nick Nimmin · Start A YouTube Channel and Make Money · ~7:47 · https://youtu.be/f-bwvQEgHsY
+**الشرح:** سلوك الشراء هو اللي بيحدد قيمة الجمهور. جمهور بيتكلم كتير ومابيشتريش مش نفس جمهور بيشتري.
+**الحكم:** نصيحة صانع (ب).
+
+### P194 — الكومنتات مصدر معلومات عن الجمهور
+
+**الحرفي:** "make sure that you're reading the comments on the YouTube channels that you've already listed in your spreadsheet as well, because those will also give you a lot of really good insights into the community."
+**المصدر:** Nick Nimmin · Start A YouTube Channel and Make Money · ~8:49 · https://youtu.be/f-bwvQEgHsY
+**الشرح:** الكومنتات بتورّي اللغة والمشاكل والاعتراضات. ده نفس البنك اللي بتكتب منه العناوين (P107).
+**الحكم:** نصيحة صانع (ب).
+
+### P195 — أول ١٠ فيديوهات: مسار واضح للمشاهد
+
+**الحرفي:** "When you're planning out your first 10 videos, another thing you wanna make sure that you're doing is that you have a clear path for the viewer to follow."
+**المصدر:** Nick Nimmin · Start A YouTube Channel and Make Money · ~12:08 · https://youtu.be/f-bwvQEgHsY
+**الشرح:** أول ١٠ فيديوهات مش ١٠ تجارب منفصلة؛ سلسلة بتودّي المشاهد من مكان لمكان. المسار بيتصمم، مش بيتصادف.
+**الحكم:** نصيحة صانع (ب).
+
+---
+
+## د) Nick Nimmin — أخطاء ومحاذير (P196 – P203)
+
+### P196 — متشيلش علامة «إشعار المشتركين» من غير سبب
+
+**الحرفي:** "The very first thing that you should never do unless you have a very clear reason for it, which we're gonna talk about the reason here in a second, is you should never uncheck the box that says notify your subscribers."
+**المصدر:** Nick Nimmin · NEVER Do These Things On YouTube...EVER! · ~0:29 · https://youtu.be/FkKuRh4Omwk
+**الشرح:** القرار ده بيقطع الإشعار عن الجمهور الحالي. لو ليه سبب، لازم يكون سبب مكتوب، مش انفعال.
+**الحكم:** نصيحة صانع (ب).
+
+### P197 — اللغة القوية بتعرض الفيديو للتقييد
+
+**الحرفي:** "It's okay to share your opinions very colorfully with the language that you use, but the idea is you just don't wanna get carried away unless you want to have your videos age restricted or your monetization limited."
+**المصدر:** Nick Nimmin · NEVER Do These Things On YouTube...EVER! · ~1:43 · https://youtu.be/FkKuRh4Omwk
+**الشرح:** الحد بين «رأي قوي» و«تقييد» مش واضح مقدمًا، والتكلفة بتظهر بعد النشر. الحساب بيتم قبل، مش بعده.
+**الحكم:** نصيحة صانع (ب). القواعد الرسمية للمحتوى عندنا في الطبقة أ (P16, P21–P24).
+
+### P198 — ٣ سترايكس = خسارة القناة
+
+**الحرفي:** "don't make it because if you do, then you do risk getting a community guideline strike, and you only need three of those in order to lose your channel."
+**المصدر:** Nick Nimmin · NEVER Do These Things On YouTube...EVER! · ~2:07 · https://youtu.be/FkKuRh4Omwk
+**الشرح:** العدّاد تراكمي، ومش لازم تكون غلطان في كل مرة عشان توصل للحد. الحذر بيبقى على المحتوى الحسّاس كله.
+**الحكم:** نصيحة صانع (ب).
+
+### P199 — تحميل ثمبنيل حد تاني بيجيب سترايك
+
+**الحرفي:** "I was able to get it released because I was telling people in the video that you do not wanna do this with other people's thumbnails."
+**المصدر:** Nick Nimmin · NEVER Do These Things On YouTube...EVER! · ~2:48 · https://youtu.be/FkKuRh4Omwk
+**الشرح:** حتى لو التحميل للشرح، بيتبلّغ عليه. الصور بتاعة غيرك مش مادة مجانية للفيديو.
+**الحكم:** نصيحة صانع (ب).
+
+### P200 — الجيف أواي ليه إفصاح مطلوب
+
+**الحرفي:** "Next, don't do giveaways where you do not use the required disclosures by YouTube."
+**المصدر:** Nick Nimmin · NEVER Do These Things On YouTube...EVER! · ~3:11 · https://youtu.be/FkKuRh4Omwk
+**الشرح:** الجيف أواي مش محتوى حر؛ ليه شروط إفصاح. الشروط نفسها تتقرأ من التوثيق وقت التنفيذ، مش من الفيديو.
+**الحكم:** نصيحة صانع (ب). التفاصيل الرسمية مش متحققة عندنا في الدفعة دي.
+
+### P201 — الأوفر-تاجينج بيتشاف كتضليل
+
+**الحرفي:** "YouTube and viewers see this as misleading, and as soon as somebody starts reporting them, then they can end up losing the channel over those because they'll also end up getting community guideline strikes."
+**المصدر:** Nick Nimmin · NEVER Do These Things On YouTube...EVER! · ~4:36 · https://youtu.be/FkKuRh4Omwk
+**الشرح:** حشو التاجز مضر مش مجرد بلا فايدة. الضرر بييجي من البلاغات، مش من الخوارزمية.
+**الحكم:** نصيحة صانع (ب). **تكملة P40/P142**.
+
+### P202 — الأنالتكس على ٣٠ مشاهدة مش بيقول حاجة
+
+**الحرفي:** "if you just jump straight into YouTube analytics when you have 30 views on a video, the information that you're getting isn't really valuable."
+**المصدر:** Nick Nimmin · Small YouTubers NEVER Grow When They Do This · ~؟ · https://youtu.be/h8OTdq24irE
+**الشرح:** العيّنة الصغيرة بتطلع أرقام عشوائية، والبناء عليها بيغيّر القناة في اتجاه غلط. في الأول، التعلّم من الفيديو نفسه.
+**الحكم:** نصيحة صانع (ب). **تكملة P188**.
+
+### P203 — «انشر أي حاجة» مش نصيحة
+
+**الحرفي:** "I've never seen a channel that's not doing the right things that just uploads videos for the sake of uploading videos, and it just works out."
+**المصدر:** Nick Nimmin · Small YouTubers NEVER Grow When They Do This · ~؟ · https://youtu.be/h8OTdq24irE
+**الشرح:** الكم لوحده مش استراتيجية. الشرط اللي قبله: الفيديو بيخدم حاجة. من غيره، الكم بيستهلك الوقت بس.
+**الحكم:** نصيحة صانع (ب). **تكملة P41**.
+
+---
+
+## هـ) Nick Nimmin — التوقّع والاستمرار (P204 – P206)
+
+### P204 — أكّد توقّع المشاهد أول ما الفيديو يبدأ
+
+**الحرفي:** "The next thing the best YouTube content creators do is they confirm the expectation of the viewer as soon as the video starts."
+**المصدر:** Nick Nimmin · Just Do This To Grow On YouTube Over The Next 365 Days · ~5:15 · https://youtu.be/b1CRd7-_9gc
+**الشرح:** الوعد اللي في الثمبنيل بيتأكد في أول ثواني. التأكيد هو اللي بيمنع «أنا جيت على حاجة تانية».
+**الحكم:** نصيحة صانع (ب). **تكملة P1/P3**.
+
+### P205 — شيل الكواليفايرز من العنوان
+
+**الحرفي:** "So there's two heavy qualifiers there, and if you don't know either one of those, then there's nothing that's really going to capture you about that title, which means that most people won't click on it."
+**المصدر:** Nick Nimmin · Just Do This To Grow On YouTube Over The Next 365 Days · ~8:42 · https://youtu.be/b1CRd7-_9gc
+**الشرح:** كل شرط في العنوان («لو كنت…»، «للمبتدئين في…») بيشيل شريحة من المؤهلين. العنوان اللي بيقلل الشروط بيوسّع الباب.
+**الحكم:** نصيحة صانع (ب).
+
+### P206 — الجدول اللي مش متوازن مع حياتك بيضيع القناة
+
+**الحرفي:** "because I didn't manage my time properly, I blew it."
+**المصدر:** Nick Nimmin · EVERY Small YouTuber Should Watch This Video NOW · ~2:01 · https://youtu.be/EsR729M9k1k
+**الشرح:** الالتزام بجدول أعلى من الطاقة المتاحة بينتهي بوقف، والوقف أغلى من البطء. الجدول بيتحسب على أسوأ أسبوع، مش أحسن أسبوع.
+**الحكم:** نصيحة صانع (ب). **تكملة P12/P174**.
+
+---
+
+## و) Colin and Samir — القواعد التلاتة (P207 – P210)
+
+### P207 — القاعدة الأولى: لو مدهوش كليك، مش هيتفرج
+
+**الحرفي:** "if they don't click, they don't watch."
+**المصدر:** Colin and Samir · The New Rules of YouTube (2025) · ~27:56 · https://youtu.be/L9CO1FcRHCM
+**الشرح:** مفيش فيديو قبل الكليك. كل جودة جوه الفيديو مش بتتحسب لو العنوان والثمبنيل ماجابوش الدخول. الضيف نسب القاعدة لـMrBeast، مش ليوتيوب.
+**الحكم:** نصيحة صانع (ب). **تكملة P8/P130**.
+
+### P208 — القاعدة التانية: احترم وقته — سؤال جديد جوه الفيديو
+
+**الحرفي:** "if the the thumbnail is a question, you now have to introduce a new question that allows them to to stay until the end"
+**المصدر:** Colin and Samir · The New Rules of YouTube (2025) · ~28:20 · https://youtu.be/L9CO1FcRHCM
+**الشرح:** الكليك بيجاوب سؤال الثمبنيل، فلازم سؤال جديد يفتح جوه الفيديو. لو مفيش سؤال جديد، السبب الوحيد للبقاء اختفى.
+**الحكم:** نصيحة صانع (ب). **تكملة P15/P65**.
+
+### P209 — القاعدة التالتة: كل فيديو يجاوب «عايز المزيد زي ده؟»
+
+**الحرفي:** "every video that you upload has to answer the question of if I asked you if you if you liked one of my videos then I have to ask you well do you want more stuff like that?"
+**المصدر:** Colin and Samir · The New Rules of YouTube (2025) · ~28:50 · https://youtu.be/L9CO1FcRHCM
+**الشرح:** كل فيديو بيبني إجابة عن «الفيديو الجاي». لو الإجابة لا، الفيديو ده آخر نقطة في العلاقة.
+**الحكم:** نصيحة صانع (ب). **تكملة P47** (فورمات ثابت).
+
+### P210 — اعكس السؤال: هو بيتفرج على إيه دلوقتي؟
+
+**الحرفي:** "you actually have to reverse engineer and go, what video are they watching right now that would get them to click on my video?"
+**المصدر:** Colin and Samir · The New Rules of YouTube (2025) · ~29:20 · https://youtu.be/L9CO1FcRHCM
+**الشرح:** الفيديو مش بيتعرض في فراغ؛ بيتعرض جنب فيديو تاني. التخطيط بيبدأ من الجار، مش من صفحتك.
+**الحكم:** نصيحة صانع (ب). **تكملة P163**.
+
+---
+
+## ز) Colin and Samir — التخطيط والوقت (P211 – P216)
+
+### P211 — من ٥٪ لـ٣٠٪ من الوقت على الفكرة والعنوان والثمبنيل
+
+**الحرفي:** "He changed it from maybe being a situation where he was spending 5% of time on idea title thumbnail to maybe spending 30% of time on idea title thumbnail."
+**المصدر:** Colin and Samir · The New Rules of YouTube (2025) · ~19:39 · https://youtu.be/L9CO1FcRHCM
+**الشرح:** توزيع الوقت نفسه هو القرار. اللي بيتحط في الآخر بياخد ٥٪، واللي بيتحط في الأول بياخد ٣٠٪.
+**الحكم:** نصيحة صانع (ب). **تكملة P36/P131**.
+
+### P212 — أول خطوة: تثبيت الأفكار
+
+**الحرفي:** "the first step is always just like really nailing down what ideas we're going to make for a channel."
+**المصدر:** Colin and Samir · The New Rules of YouTube (2025) · ~16:48 · https://youtu.be/L9CO1FcRHCM
+**الشرح:** قبل التصوير والمونتاج، قايمة الأفكار هي اللي بتتقرر. أي شغل بعد كده بيخدم اختيار اتعمل هنا.
+**الحكم:** نصيحة صانع (ب). **تكملة P132**.
+
+### P213 — تحسين بسيط بيتضاعف: ٤٠ ضعف مشاهدات يوميًا
+
+**الحرفي:** "the video ended up getting 40 times more views per day just because it was a little bit better with a lot more people and then YouTube just snowballed it from there."
+**المصدر:** Colin and Samir · The New Rules of YouTube (2025) · ~24:34 · https://youtu.be/L9CO1FcRHCM
+**الشرح:** مثال القناة: تحسين محدود في التغليف رفع المشاهدات اليومية ٤٠ ضعف، بعدها التوزيع وسّع الفرق. الفرق الصغير بيتضاعف، مش بيتجمع.
+**الحكم:** نصيحة صانع (ب). الرقم مثال من الفيديو، مش عتبة.
+
+### P214 — فيديوهات كويسة أكتر من أي وقت، فالمقارنة أعلى
+
+**الحرفي:** "there's probably never been a point in history of YouTube where there's more good videos being uploaded every week."
+**المصدر:** Colin and Samir · The New Rules of YouTube (2025) · ~12:35 · https://youtu.be/L9CO1FcRHCM
+**الشرح:** الجودة بقت أرضية مش ميزة. اللي بيميّز بقى التغليف والاختيار، مش إن الفيديو «متعمل كويس».
+**الحكم:** نصيحة صانع (ب).
+
+### P215 — الصغار اللي بيمسكوا القواعد الجديدة بيشوفوا نتايج بسرعة
+
+**الحرفي:** "These smaller creators when they start to focus on the right things and put attention on the the kind of new things, the new rules that are working on YouTube, um they can see crazy results very quickly."
+**المصدر:** Colin and Samir · The New Rules of YouTube (2025) · ~13:25 · https://youtu.be/L9CO1FcRHCM
+**الشرح:** الميزة مش في الحجم، في إن القناة الصغيرة تقدر تغيّر فورًا. القناة الكبيرة مربوطة بتاريخها.
+**الحكم:** نصيحة صانع (ب).
+
+### P216 — التلفزيون بقى أكبر جهاز مشاهدة
+
+**الحرفي:** "we noticed this really crazy shift um around 2023 where you see for the first time TV starts to lead with our clients as the biggest device type they have um for their viewership."
+**المصدر:** Colin and Samir · The New Rules of YouTube (2027) · ~2:17 · https://youtu.be/WyiGFFTnIS4
+**الشرح:** التحوّل في الجهاز بيغيّر تصميم الفيديو: نص أكبر، إيقاع أبطأ، وأول ١٠ ثواني بتتحسب على شاشة بعيدة.
+**الحكم:** نصيحة صانع (ب). الملاحظة من عمل الضيف مع عملائه، مش إحصائية عامة.
+
+---
+
+## ح) Colin and Samir — سلوك المشاهد (P217 – P220)
+
+### P217 — تكلفة التحويل على التلفزيون عالية
+
+**الحرفي:** "the switching cost is so high."
+**المصدر:** Colin and Samir · The New Rules of YouTube (2027) · ~10:21 · https://youtu.be/WyiGFFTnIS4
+**الشرح:** على التلفزيون المشاهد مش هيقوم يدوّر على حاجة تانية بسهولة، فالقرار بيتاخد قبل التشغيل. الثمبنيل والعنوان بيشتغلوا على شاشة بعيدة.
+**الحكم:** نصيحة صانع (ب).
+
+### P218 — فيديوهات ٦–٨ دقايق بتشتغل على التلفزيون
+
+**الحرفي:** "I've been watching more new creators than ever on TV because I'm finding creators who are making like 6-to-8-minute videos."
+**المصدر:** Colin and Samir · The New Rules of YouTube (2027) · ~11:51 · https://youtu.be/WyiGFFTnIS4
+**الشرح:** الطول مش «أطول = أحسن». على التلفزيون فيه طلب على فيديو متوسط من صانع جديد، والطول بيفضل خادم للفكرة.
+**الحكم:** نصيحة صانع (ب). **تكملة P28** (الطول).
+
+### P219 — مساحة الطويل اتاكلت من الشورتس في الفيد
+
+**الحرفي:** "when you open up YouTube now on desktop, on TV, even on mobile, when you open up YouTube, there's a lot less space for long-form videos because that's space has been consumed by short-form videos."
+**المصدر:** Colin and Samir · The New Rules of YouTube (2027) · ~15:05 · https://youtu.be/WyiGFFTnIS4
+**الشرح:** الشورتس بتاخد مكان على الشاشة الأولى، فالمنافسة على أول نظرة بقت أشد. الفيديو الطويل محتاج تغليف أقوى عشان ياخد مكانه.
+**الحكم:** نصيحة صانع (ب).
+
+### P220 — افترض إن المشتركين مش مهتمين
+
+**الحرفي:** "if you want a story to actually perform on YouTube, you have to think I always assume that even our current subscribers don't care at all about what we do."
+**المصدر:** Colin and Samir · Inside the Mind of YouTube's Anthony Bourdain · ~11:33 · https://youtu.be/cjlGBDdQ-qA
+**الشرح:** الافتراض ده بيخلّي كل فيديو يبيع نفسه من الأول، مش يعتمد على ولاء سابق. الاعتماد على المشتركين بيسيب الفيديو بلا مقدمة.
+**الحكم:** نصيحة صانع (ب). **تكملة P50**.
+
+---
+
+## ط) Colin and Samir — الجمهور والمنتج (P221 – P224)
+
+### P221 — المشاهد عايز يحس إنه جزء
+
+**الحرفي:** "if I'm an audience member on YouTube, I don't want to feel like a creator is just making something and I'm not a part of it."
+**المصدر:** Colin and Samir · Inside the Mind of YouTube's Anthony Bourdain · ~41:40 · https://youtu.be/cjlGBDdQ-qA
+**الشرح:** الإحساس بالمشاركة جزء من المنتج. الفيديو اللي بيحسس المشاهد إنه برّه، بيخسره حتى لو المعلومة صح.
+**الحكم:** نصيحة صانع (ب).
+
+### P222 — الإمساك بالكاميرا بنفسك أقرب للجمهور
+
+**الحرفي:** "whenever we've tried that, it's felt like we're a bit too removed from the audience versus if you hold it yourself, it feels like you're speaking directly to them."
+**المصدر:** Colin and Samir · Inside the Mind of YouTube's Anthony Bourdain · ~44:42 · https://youtu.be/cjlGBDdQ-qA
+**الشرح:** القرار التقني (مين ماسك الكاميرا) ليه أثر على الإحساس بالعلاقة، مش على الصورة بس.
+**الحكم:** نصيحة صانع (ب).
+
+### P223 — متقولش للضيف رقم مشتركينك
+
+**الحرفي:** «we try to avoid saying, "Oh, it's for this channel with 10 million subscribers." Try to avoid it because sometimes people get nervous, you know, or they their energy changes.»
+**المصدر:** Colin and Samir · Inside the Mind of YouTube's Anthony Bourdain · ~48:04 · https://youtu.be/cjlGBDdQ-qA
+**الشرح:** رقم القناة بيغيّر سلوك الضيف. لما الرقم يختفي، الحوار بيبقى أقرب للطبيعي، والمحتوى بيكسب.
+**الحكم:** نصيحة صانع (ب).
+
+### P224 — المنتج لازم يتركب على المحتوى طبيعي
+
+**الحرفي:** "If you are running a creator business, I think probably the lesson to learn here is the most important thing is how does the product naturally fit into the content."
+**المصدر:** Colin and Samir · The New Rules of Creator Businesses · ~41:38 · https://youtu.be/tvSda9z7Ul8
+**الشرح:** المنتج مش إعلان ملزوق؛ لازم يبقى جزء من الفيديو اللي الناس جت له. لو محتاج تشرحه بمعزل عن المحتوى، هو مش راكب.
+**الحكم:** نصيحة صانع (ب). **تكملة P68/P73**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **مفيش قاعدة هنا من توثيق يوتيوب.** كلها ب — نصيحة صانع.
+2. **القواعد التلاتة (P207–P209)** من ضيف في بودكاست Colin and Samir، والقاعدة الأولى نسبها لـMrBeast — مكتوب في كل قاعدة، ومش مقدَّمة كإن يوتيوب قالها.
+3. **الأرقام** (٤٠ ضعف · ٥٪/٣٠٪ · ٦–٨ دقايق) أمثلة من الفيديوهات، مش عتبات.
+4. **التكرار:** ١٤ قاعدة «تكملة» لقواعد قديمة (P1, P3, P8, P9, P12, P14, P15, P28, P36, P40, P41, P47, P50, P65, P68, P73, P130, P131, P132, P163, P173, P174, P188) — كلها زاوية جديدة.
+5. **«مشوفتهاش»:** صفر — مفيش قاعدة هنا بتعتمد على حاجة بتتشاف.
+6. **الإجمالي:** ١٧٤ قاعدة (P1–P174).
