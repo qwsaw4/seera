@@ -1,8 +1,8 @@
-# فهرس كل القواعد — P1 → P1011
+# فهرس كل القواعد — P1 → P1031
 
-**الإجمالي:** 1011 قاعدة · **الطبقة أ:** 16 · **ب:** 995
+**الإجمالي:** 1031 قاعدة · **الطبقة أ:** 16 · **ب:** 1015
 
-**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٦٩ (P501–P1011). الطبقة أ بتتحسب بالسكربت من سطر «الحكم».
+**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٧٢ (P501–P1031). الطبقة أ بتتحسب بالسكربت من سطر «الحكم».
 
 | # | القاعدة | الطبقة | القناة | الدقيقة | اللينك |
 |---|---|---|---|---|---|
@@ -1017,3 +1017,23 @@
 | P1009 | الجودة معيار داخلي، مش مقارنة | ب | Think Media | ~12:45 | https://youtu.be/uTC6uz5gI3s |
 | P1010 | لو مش عارف تعملها، ده مش عذر | ب | Think Media | ~8:29 | https://youtu.be/uTC6uz5gI3s |
 | P1011 | البداية كانت من مكان مش متوقع | ب | Think Media | ~2:54 | https://youtu.be/uTC6uz5gI3s |
+| P1012 | فيه حاجة لازم تتشال الأول | ب | Think Media | ~0:46 | https://youtu.be/Ihlhn16vBf4 |
+| P1013 | اللايف مش محتاج مونتاج | ب | Think Media | ~2:06 | https://youtu.be/Ihlhn16vBf4 |
+| P1014 | محادثات على الكاميرا = محتوى | ب | Think Media | ~4:15 | https://youtu.be/Ihlhn16vBf4 |
+| P1015 | الموبايل كفاية | ب | Think Media | ~1:20 | https://youtu.be/gsRErfRop9U |
+| P1016 | صوّر وانت شغال | ب | Think Media | ~2:34 | https://youtu.be/gsRErfRop9U |
+| P1017 | أسئلة العملاء هي قايمة الأفكار | ب | Think Media | ~3:43 | https://youtu.be/gsRErfRop9U |
+| P1018 | البداية صعبة لسبب معروف | ب | Nick Nimmin | ~1:15 | https://youtu.be/ZLBCerAlk8I |
+| P1019 | الثمبنيل بيتقارن بالمنافسين | ب | Nick Nimmin | ~2:59 | https://youtu.be/ZLBCerAlk8I |
+| P1020 | قناة جديدة = مكتبة فاضية | ب | Nick Nimmin | ~3:34 | https://youtu.be/ZLBCerAlk8I |
+| P1021 | مش بالعدد الغاشم | ب | Nick Nimmin | ~4:38 | https://youtu.be/ZLBCerAlk8I |
+| P1022 | «١٠ ثواني مسموحة» أسطورة | ب | Nick Nimmin | ~1:33 | https://youtu.be/fVXKrm8vxwc |
+| P1023 | لو اتطالب بحق، راجع قبل ما تسلّم | ب | Nick Nimmin | ~2:23 | https://youtu.be/fVXKrm8vxwc |
+| P1024 | النسبة المطلوبة في الوصف | ب | Nick Nimmin | ~2:45 | https://youtu.be/fVXKrm8vxwc |
+| P1025 | النسبة في المكان اللي الشرط بيقوله | ب | Nick Nimmin | ~3:40 | https://youtu.be/fVXKrm8vxwc |
+| P1026 | ابدأ بالبحث عن موضوع الفيديو | ب | Nick Nimmin | ~0:49 | https://youtu.be/dui4buTRx5o |
+| P1027 | لو مفيش نتايج، حدّث الصفحة | ب | Nick Nimmin | ~1:10 | https://youtu.be/dui4buTRx5o |
+| P1028 | الاقتراحات التلقائية بتكشف الطلب | ب | Nick Nimmin | ~3:02 | https://youtu.be/dui4buTRx5o |
+| P1029 | الكلمة اللي بترتب عليها في العنوان | ب | Nick Nimmin | ~8:32 | https://youtu.be/dui4buTRx5o |
+| P1030 | ابدأ بالـA-roll | ب | Think Media | ~5:48 | https://youtu.be/gGacbsvm7Hc |
+| P1031 | الإمبريشن/البمبر في مكانه الثابت | ب | Think Media | ~7:21 | https://youtu.be/gGacbsvm7Hc |

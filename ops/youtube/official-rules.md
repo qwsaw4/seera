@@ -11060,3 +11060,255 @@
 2. **الدفعة صغيرة (٤) عن قصد:** الفيديو مقابلة ٣٣ دقيقة في سياق كنسي، ومعظمه حكاية مش قاعدة. مسجلت اللي عنده معيار قابل للتطبيق بس.
 3. **٤ «دمج مع»**.
 4. **التغطية بعد الدفعة:** Think Media ٢٣٦ → **٢٤٠** من ٣١٧ · الإجمالي **٥٣٠** من ٦٤١ = **٨٢٫٧٪** · فاضل ١١١.
+
+
+---
+
+# الدفعة الكبيرة ٤٨ — @thinkmediatv: لو بتكره المونتاج · محتوى من شغلك اليومي (٦ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Think Media · **فيديوهين ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٦ قواعد · P1012 → P1017.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | If You HATE Editing Videos, Watch This! | https://youtu.be/Ihlhn16vBf4 |
+| ٢ | 10 Video Marketing Ideas for Real Estate Agents | https://youtu.be/gsRErfRop9U |
+
+---
+
+## أ) لو بتكره المونتاج (P1012 – P1014)
+
+### P1012 — فيه حاجة لازم تتشال الأول
+
+**الحرفي:** "Before I get into those four videos I wanna bring up something that you need to kill right now."
+**المثال من نفس الفيديو:** القناة بتقولها قبل ما تعرض البدائل الأربعة (0:46).
+**المصدر:** Think Media · If You HATE Editing Videos, Watch This! · ~0:46 · https://youtu.be/Ihlhn16vBf4
+**الشرح:** الكره للمونتاج مشكلة قرار مش مشكلة مهارة. لازم يتشال السبب الأول قبل تعلم أي حل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P965**.
+
+### P1013 — اللايف مش محتاج مونتاج
+
+**الحرفي:** "You know, you don't have to edit a livestream after the fact."
+**المثال من نفس الفيديو:** القناة بتحط اللايف كأول بديل للناس اللي بتكره المونتاج (2:06).
+**المصدر:** Think Media · If You HATE Editing Videos, Watch This! · ~2:06 · https://youtu.be/Ihlhn16vBf4
+**الشرح:** الفورمات بتقلل الشغل بعد التصوير. اختيار الفورمات الصح بيحل مشكلة المونتاج من الأصل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P660**.
+
+### P1014 — محادثات على الكاميرا = محتوى
+
+**الحرفي:** "This is one of the most untapped, you know, opportunities that you could start by just having conversations on camera and being able to use that as your content."
+**المثال من نفس الفيديو:** القناة بتسمي المحادثات «أقل الفرص استخدامًا» (4:15).
+**المصدر:** Think Media · If You HATE Editing Videos, Watch This! · ~4:15 · https://youtu.be/Ihlhn16vBf4
+**الشرح:** المحادثة بتنتج محتوى بلا سكريبت وبلا مونتاج معقد. الفكرة موجودة، والتنفيذ بسيط.
+**الحكم:** نصيحة صانع (ب). **دمج مع P637**.
+
+---
+
+## ب) محتوى من شغلك اليومي (P1015 – P1017)
+
+### P1015 — الموبايل كفاية
+
+**الحرفي:** "your smartphone's good enough."
+**المثال من نفس الفيديو:** القناة بتقولها رد على سؤال «أصوّر بإيه» في سياق محتوى عقاري (1:20).
+**المصدر:** Think Media · 10 Video Marketing Ideas · ~1:20 · https://youtu.be/gsRErfRop9U
+**الشرح:** الجهاز مش العائق في محتوى الخدمات. اللي بيمنع هو غياب فكرة واضحة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P968**.
+
+### P1016 — صوّر وانت شغال
+
+**الحرفي:** "And you could just always be ready to capture those during your day-to-day business."
+**المثال من نفس الفيديو:** القناة بتوصي بتصوير لحظات الشغل اليومي (2:34).
+**المصدر:** Think Media · 10 Video Marketing Ideas · ~2:34 · https://youtu.be/gsRErfRop9U
+**الشرح:** المحتوى بيطلع من الشغل الموجود، مش من جلسة تصوير منفصلة. ده بيقلل التكلفة والوقت.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1014**.
+
+### P1017 — أسئلة العملاء هي قايمة الأفكار
+
+**الحرفي:** "Just stuff that you don't even really need to prep for it."
+**المثال من نفس الفيديو:** القناة بتعدّد أسئلة حقيقية زي «إيه اللي تدور عليه في بيت» و«ليه تحتاج فحص» (3:30).
+**المصدر:** Think Media · 10 Video Marketing Ideas · ~3:43 · https://youtu.be/gsRErfRop9U
+**الشرح:** السؤال المتكرر من العميل هو فيديو جاهز. التجهيز بيبقى صفر لأن المحتوى موجود في الشغل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P632**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **فيديوهين Think Media ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **قواعد التصوير البصرية من فيديو المونتاج اتشالت** — بصرية.
+3. **فيديو العقارات متخصص** — القواعد مسجلة كـ«ب» ومحمولة على أي محتوى خدمات.
+4. **٦ «دمج مع»**.
+5. **التغطية بعد الدفعة:** Think Media ٢٤٠ → **٢٤٦** من ٣١٧ · الإجمالي **٥٣٦** من ٦٤١ = **٨٣٫٦٪** · فاضل ١٠٥.
+
+
+---
+
+# الدفعة الكبيرة ٤٩ — @nicknimmin: النمو البطيء · الموسيقى والحقوق (٨ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Nick Nimmin · **فيديوهين ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٨ قواعد · P1018 → P1025.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | Why YOUR YouTube Channel is Growing Slowly | https://youtu.be/ZLBCerAlk8I |
+| ٢ | Royalty Free Music For YouTube Videos | https://youtu.be/fVXKrm8vxwc |
+
+---
+
+## أ) النمو البطيء (P1018 – P1021)
+
+### P1018 — البداية صعبة لسبب معروف
+
+**الحرفي:** "I'm gonna tell you some things that you need to keep in mind in terms of why it's tough when you're first getting started."
+**المثال من نفس الفيديو:** القناة بتبدأ بالصعوبة قبل الحلول (1:15).
+**المصدر:** Nick Nimmin · Why YOUR YouTube Channel is Growing Slowly · ~1:15 · https://youtu.be/ZLBCerAlk8I
+**الشرح:** الصعوبة في البداية بنيوية مش شخصية. فهم السبب بيمنع الحكم على نفسك.
+**الحكم:** نصيحة صانع (ب). **دمج مع P719**.
+
+### P1019 — الثمبنيل بيتقارن بالمنافسين
+
+**الحرفي:** "You have to make sure that your thumbnails are at least as good as the people that you are competing against."
+**المثال من نفس الفيديو:** القناة بتربط المعيار بالموضوع اللي بتتكلم فيه (2:47).
+**المصدر:** Nick Nimmin · Why YOUR YouTube Channel is Growing Slowly · ~2:59 · https://youtu.be/ZLBCerAlk8I
+**الشرح:** المعيار مش «حلو»، هو «أحسن من اللي جنبك». المقارنة بتحدد الحد الأدنى.
+**الحكم:** نصيحة صانع (ب). **دمج مع P810**.
+
+### P1020 — قناة جديدة = مكتبة فاضية
+
+**الحرفي:** "that means that you don't have a lot of videos on your channel yet that are driving traffic into your videos."
+**المثال من نفس الفيديو:** القناة بتربط البطء بقلة المكتبة مش بضعف الفيديو (3:34).
+**المصدر:** Nick Nimmin · Why YOUR YouTube Channel is Growing Slowly · ~3:34 · https://youtu.be/ZLBCerAlk8I
+**الشرح:** المكتبة هي اللي بتغذي الفيديوهات الجديدة. القناة الجديدة بتبدأ من غير رصيد.
+**الحكم:** نصيحة صانع (ب). **دمج مع P923**.
+
+### P1021 — مش بالعدد الغاشم
+
+**الحرفي:** "I'm not trying to just go brute force and just upload thousands and thousands of videos."
+**المثال من نفس الفيديو:** القناة بتحط دي كبديل خاطئ للتركيز (4:38).
+**المصدر:** Nick Nimmin · Why YOUR YouTube Channel is Growing Slowly · ~4:38 · https://youtu.be/ZLBCerAlk8I
+**الشرح:** الكمية بلا تعلّم بتكرر نفس الغلط. الكمية المفيدة هي اللي بتحسّن كل مرة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P929**.
+
+---
+
+## ب) الموسيقى والحقوق (P1022 – P1025)
+
+### P1022 — «١٠ ثواني مسموحة» أسطورة
+
+**الحرفي:** "there's a common myth flying around that it's okay to use 10 seconds or five seconds or three seconds of a song in your videos."
+**المثال من نفس الفيديو:** القناة بتسميها «myth» صريحة (1:33).
+**المصدر:** Nick Nimmin · Royalty Free Music For YouTube Videos · ~1:33 · https://youtu.be/fVXKrm8vxwc
+**الشرح:** مفيش مدة آمنة. الحقوق مبنية على الاستخدام مش على عدد الثواني.
+**الحكم:** نصيحة صانع (ب). **قاعدة أمان — مرتبطة بالبند ١٣-أ**.
+
+### P1023 — لو اتطالب بحق، راجع قبل ما تسلّم
+
+**الحرفي:** "But as long as you're playing by the rules, then you should be able to dispute it and get your video back live again and not have ant other problems."
+**المثال من نفس الفيديو:** القناة بتحكي إن الاعتراض ممكن لو الاستخدام سليم (2:23).
+**المصدر:** Nick Nimmin · Royalty Free Music For YouTube Videos · ~2:23 · https://youtu.be/fVXKrm8vxwc
+**الشرح:** الاعتراض أداة للاستخدام السليم، مش لكل حالة. المطالبة بتتحل بالحقوق مش بالجدال.
+**الحكم:** نصيحة صانع (ب). **قاعدة أمان — مرتبطة بالبند ١٣-أ**.
+
+### P1024 — النسبة المطلوبة في الوصف
+
+**الحرفي:** "If you see it, it means that you need to give the artist credit in your video description."
+**المثال من نفس الفيديو:** القناة بتشرح إن فيه علامة بمعناها في المكتبات (2:45).
+**المصدر:** Nick Nimmin · Royalty Free Music For YouTube Videos · ~2:45 · https://youtu.be/fVXKrm8vxwc
+**الشرح:** النسبة شرط استخدام في مكتبات كتير. من غيرها الاستخدام مش مكتمل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1025**.
+
+### P1025 — النسبة في المكان اللي الشرط بيقوله
+
+**الحرفي:** "Just make sure when you use these tracks in your videos that you give proper attribution where necessary."
+**المثال من نفس الفيديو:** "make sure that you give this guy proper attribution if you use his music in your videos." (3:49)
+**المصدر:** Nick Nimmin · Royalty Free Music For YouTube Videos · ~3:40 · https://youtu.be/fVXKrm8vxwc
+**الشرح:** الشرط بيتقرا من المكتبة نفسها. النسبة العشوائية مش بديل عن شرط مكتوب.
+**الحكم:** نصيحة صانع (ب). **دمج مع P937**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **فيديوهين Nick Nimmin ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **٣ قواعد حقوق (P1022 · P1023 · P1024)** — مرتبطة بالبند ١٣-أ (حقوق الموسيقى) اللي اعتمدته.
+3. **٧ «دمج مع»**.
+4. **التغطية بعد الدفعة:** Nick Nimmin ٢١٢ → **٢٢٠** من ٢٦٨ · الإجمالي **٥٤٤** من ٦٤١ = **٨٤٫٩٪** · فاضل ٩٧.
+
+
+---
+
+# الدفعة الكبيرة ٥٠ — بحث الكلمات · ترتيب المونتاج (٦ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **قناتين** · **فيديوهين ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٦ قواعد · P1026 → P1031.
+
+| # | الفيديو | القناة | اللينك |
+|---|---|---|---|
+| ١ | TubeBuddy - The Tool to Get Views on YouTube | Nick Nimmin | https://youtu.be/dui4buTRx5o |
+| ٢ | How to Edit YouTube Videos Fast! | Think Media | https://youtu.be/gGacbsvm7Hc |
+
+---
+
+## أ) بحث الكلمات (P1026 – P1029)
+
+### P1026 — ابدأ بالبحث عن موضوع الفيديو
+
+**الحرفي:** "the very first thing that you wanna do when you are trying to do some tag research, is you want to first start typing in the topic of the video that you wanna talk about."
+**المثال من نفس الفيديو:** القناة بتوري كتابة الموضوع في أداة البحث كأول خطوة (0:49).
+**المصدر:** Nick Nimmin · TubeBuddy - The Tool to Get Views · ~0:49 · https://youtu.be/dui4buTRx5o
+**الشرح:** البحث بيبدأ من موضوع الفيديو، مش من كلمة عشوائية. الموضوع هو اللي بيحدد الكلمات.
+**الحكم:** نصيحة صانع (ب). **دمج مع P987**.
+
+### P1027 — لو مفيش نتايج، حدّث الصفحة
+
+**الحرفي:** "if you don't see anything here, what you wanna do is you wanna go and you actually wanna refresh the page."
+**المثال من نفس الفيديو:** القناة بتوري إن الأداة أحيانًا بترجع فاضية وبتتحل بالتحميل التاني (1:10).
+**المصدر:** Nick Nimmin · TubeBuddy - The Tool to Get Views · ~1:10 · https://youtu.be/dui4buTRx5o
+**الشرح:** النتيجة الفاضية مش دليل على غياب الطلب. جرّب تاني قبل ما تستنتج.
+**الحكم:** نصيحة صانع (ب). **دمج مع P982**.
+
+### P1028 — الاقتراحات التلقائية بتكشف الطلب
+
+**الحرفي:** "This is telling me that in Google when people start typing in YouTube tips, Google autofills YouTube tips and tricks."
+**المثال من نفس الفيديو:** القناة بتستخدم الاقتراحات كمصدر كلمات (3:02).
+**المصدر:** Nick Nimmin · TubeBuddy - The Tool to Get Views · ~3:02 · https://youtu.be/dui4buTRx5o
+**الشرح:** الإكمال التلقائي هو اللي الناس بتكتبه فعلًا. ده أقرب من تخمين الصياغة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P987**.
+
+### P1029 — الكلمة اللي بترتب عليها في العنوان
+
+**الحرفي:** "you wanna take whatever term it is you're trying to rank for, you wanna make sure that that term is in your title somewhere."
+**المثال من نفس الفيديو:** القناة بتحكي عن هدفها «Best Video Editing App» وإنها حطت المصطلح في العنوان (8:32).
+**المصدر:** Nick Nimmin · TubeBuddy - The Tool to Get Views · ~8:32 · https://youtu.be/dui4buTRx5o
+**الشرح:** المصطلح في العنوان بيربط الفيديو بالسؤال. من غيره الفيديو ممكن يكون هو الصح ومش بيتلاقى.
+**الحكم:** نصيحة صانع (ب). **دمج مع P626**.
+
+---
+
+## ب) ترتيب المونتاج (P1030 – P1031)
+
+### P1030 — ابدأ بالـA-roll
+
+**الحرفي:** "what I'm gonna do is start with the A-roll, the audio here."
+**المثال من نفس الفيديو:** القناة بتبدأ بالكلام الأساسي وبعدها تحط الباقي (5:48).
+**المصدر:** Think Media · How to Edit YouTube Videos Fast! · ~5:48 · https://youtu.be/gGacbsvm7Hc
+**الشرح:** الترتيب بيمنع الشغل على حاجة ممكن تتشال. الأساس الأول، والتزيين بعده.
+**الحكم:** نصيحة صانع (ب). **دمج مع P766**.
+
+### P1031 — الإمبريشن/البمبر في مكانه الثابت
+
+**الحرفي:** "I'm actually gonna drop in from my file folder the bumper and if you've got one of these created, what you can do is just have it start right after your intro ends."
+**المثال من نفس الفيديو:** القناة بتحط البمبر بعد نهاية الإنترو (7:21).
+**المصدر:** Think Media · How to Edit YouTube Videos Fast! · ~7:21 · https://youtu.be/gGacbsvm7Hc
+**الشرح:** المكان الثابت بيقلل القرارات كل مرة. العنصر المتكرر بيتحط في نفس النقطة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P852**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **فيديوهين ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **الدفعة صغيرة (٦)** لأن الاتنين نصهم شرح واجهة أدوات؛ مسجلت القواعد القابلة للنقل بس.
+3. **أسماء الأدوات اتشالت** من القواعد عمدًا — القاعدة عملية، مش إعلان.
+4. **٦ «دمج مع»**.
+5. **التغطية بعد الدفعة:** Think Media ٢٤٦ → **٢٤٨** · Nick Nimmin ٢٢٠ → **٢٢٤** · الإجمالي **٥٥٠** من ٦٤١ = **٨٥٫٨٪** · فاضل ٩١.
