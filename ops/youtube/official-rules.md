@@ -6078,3 +6078,264 @@
 3. **أقوى حاجة في الدفعة:** P543/P544 — اعتراف صانع إن فيديو بإحصائيات وحشة (احتفاظ ١٩٪) كان من أفضل فيديوهاته. ده دليل على إن الأرقام مش معادلة.
 4. **«مشوفتهاش»:** صفر. كل مثال من كلام الفيديو.
 5. **التغطية:** Nick Nimmin ١٣ → **٢٠** من ٢٦٨ · الإجمالي **١٢٥** من ٦٤١ = **١٩٫٥٪**.
+
+
+---
+
+# الدفعة الكبيرة ١٢ — @thinkmediatv: الأفكار · البحث · الإحياء · الاسم (٢٦ قاعدة)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Think Media · **٧ فيديوهات ما اتحفرتش قبل كده**.
+**الصيغة:** كل قاعدة + مثال من نفس الفيديو + رقم الفيديو والدقيقة واللينك.
+**الطبقة:** كلها **ب — نصيحة صانع**.
+**العدد:** ٢٦ قاعدة · P553 → P578.
+
+| # | الفيديو | المدة | اللينك |
+|---|---|---|---|
+| ١ | How to Revive Dead YouTube Videos & Trigger Massive Views | 22:11 | https://youtu.be/9Dyg3suBSCE |
+| ٢ | 3 Easy (and Free) Ways to Get More Views on YouTube | 20:21 | https://youtu.be/_6U-4L4apoY |
+| ٣ | How to Get More Views on YouTube — 4 Tips | 8:41 | https://youtu.be/RFAT16AJXk8 |
+| ٤ | How to Come Up with a YouTube Name — 3 Tips | 14:40 | https://youtu.be/WN-GnOM3oHw |
+| ٥ | How to Come Up with Good Video Ideas | 18:43 | https://youtu.be/ZuUOWFfk7kk |
+| ٦ | How to Find Video Ideas That Actually Get Views | 7:48 | https://youtu.be/IAXSTyQ6eNM |
+| ٧ | Why 98% of YouTube Videos DON'T Get Views | 9:41 | https://youtu.be/RB07zxDBUaU |
+
+---
+
+## أ) البحث قبل التسجيل (P553 – P558)
+
+### P553 — ابحث قبل ما تسجّل (قانون القناة الأول)
+
+**الحرفي:** "Three laws, simple laws, number one, if you're gonna create a YouTube video, you want to research before you record."
+**المثال من نفس الفيديو:** القناة بتحكي إنها كانت في Artisan Summit بتتكلم عن «إزاي تنمو أسرع وتجيب أفكار بتاخد مشاهدات» (1:12) — يعني البحث ده هو موضوع المحاضرة نفسها.
+**المصدر:** Think Media · 3 Easy (and Free) Ways to Get More Views · ~1:56 · https://youtu.be/_6U-4L4apoY
+**الشرح:** البحث بيتحط كقانون قبل التنفيذ، مش نصيحة اختيارية. أي فيديو بدون بحث بيبقى تجربة عشوائية.
+**الحكم:** نصيحة صانع (ب). **دمج مع P84**.
+
+### P554 — ترافيك الريل تايم بييجي من البحث، مش من الجديد
+
+**الحرفي:** "That's realtime traffic and that's because, not of putting out new content, but because of putting out videos that rank in search."
+**المثال من نفس الفيديو:** القناة بتقول إنها بتشوف الترافيك في الريل تايم بعد فيديوهات بترتب في البحث، مش بعد رفع جديد (1:35).
+**المصدر:** Think Media · 3 Easy (and Free) Ways to Get More Views · ~1:35 · https://youtu.be/_6U-4L4apoY
+**الشرح:** فيه نوع ترافيك مستقل عن الرفع: فيديو قديم بيرتب بيجيب مشاهدات النهاردة. ده اللي بيخلي المكتبة أصل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P439**.
+
+### P555 — قِس حجم البحث قبل ما تختار التوبيك
+
+**الحرفي:** "I have a tool installed that, next to those predictions that you can see on the screens, it shows the keyword volume, or the search volume of those terms per month based on Google numbers."
+**المثال من نفس الفيديو:** "So, how to make wood signs, 490 people search that a month." — مثال الرقم اللي القناة قرأته على الشاشة.
+**المصدر:** Think Media · 3 Easy (and Free) Ways to Get More Views · ~4:52 · https://youtu.be/_6U-4L4apoY
+**الشرح:** الرقم بيحوّل التوبيك من إحساس لقياس. التوبيك اللي محدش بيدوّر عليه بيبان في الرقم قبل التصوير.
+**الحكم:** نصيحة صانع (ب). **دمج مع P266**.
+
+### P556 — التحديد بيطابق نيّة الباحث
+
+**الحرفي:** "when you get more specific, now you're creating like exact right video for the intent of the person that's searching."
+**المثال من نفس الفيديو:** "How to make concrete countertops look like wood." — مثال على تحديد النيّة بدقة.
+**المصدر:** Think Media · 3 Easy (and Free) Ways to Get More Views · ~6:58 · https://youtu.be/_6U-4L4apoY
+**الشرح:** التحديد مش تضييق للجمهور، هو مطابقة للنية. الباحث المحدد بيدوس بثقة أعلى.
+**الحكم:** نصيحة صانع (ب). **دمج مع P92**.
+
+### P557 — الفيديو بيترتب في جوجل كمان
+
+**الحرفي:** "So you can see my video talking about cheap cameras for YouTube, or affordable cameras for YouTube, is ranking on the first page of Google!"
+**المثال من نفس الفيديو:** نفس الجملة: فيديو عن «كاميرات رخيصة» ظاهر في الصفحة الأولى على جوجل.
+**المصدر:** Think Media · 3 Easy (and Free) Ways to Get More Views · ~10:26 · https://youtu.be/_6U-4L4apoY
+**الشرح:** البحث مش على يوتيوب بس. الفيديو اللي بيرتب في يوتيوب بيرتب في جوجل أحيانًا، فالعائد بيتضاعف.
+**الحكم:** نصيحة صانع (ب). **دمج مع P557/P251** — إضافة: قناة توزيع تانية.
+
+### P558 — حط عبارة البحث في كلامك
+
+**الحرفي:** "when you jump on that topic, what are people looking for, secondly, you want to actually include that search phrase."
+**المثال من نفس الفيديو:** "It could be the coffee bean epoxy table" — مثال توبيك محدد بتُستخدم عبارته جوه الفيديو.
+**المصدر:** Think Media · 3 Easy (and Free) Ways to Get More Views · ~14:17 · https://youtu.be/_6U-4L4apoY
+**الشرح:** العبارة اللي في الترانسكريبت بتقرأها الخوارزمية. نطقها بوضوح بيوصّل الموضوع للنظام.
+**الحكم:** نصيحة صانع (ب). **دمج مع P137**.
+
+---
+
+## ب) الدقايق مش المشاهدات (P559 – P562)
+
+### P559 — المشاهدات سهلة التلاعب، الدقايق لأ
+
+**الحرفي:** "What YouTube realized a couple years ago, was that, well, views are important, but you can game views."
+**المثال من نفس الفيديو:** "If someone only watches for 1 or 10 seconds, that is meaningless." — مثال القناة على مشاهدة مش بتضيف.
+**المصدر:** Think Media · How to Get More Views on YouTube — 4 Tips · ~2:18 · https://youtu.be/RFAT16AJXk8
+**الشرح:** أي مقياس بيتعدّ بسهولة بيقل وزنه. الدقايق أصعب في التلاعب، فبقت هي المرجع.
+**الحكم:** نصيحة صانع (ب).
+
+### P560 — الدقايق هي اللي بتفرق
+
+**الحرفي:** "it's really important to know the new rules on YouTube is that minutes matter most on YouTube."
+**المثال من نفس الفيديو:** القناة بتربطها بالسؤال «إزاي تزوّد وقت المشاهدة» (3:09) كأول استراتيجية.
+**المصدر:** Think Media · How to Get More Views on YouTube — 4 Tips · ~3:03 · https://youtu.be/RFAT16AJXk8
+**الشرح:** الوزن على الدقايق، مش على عدد الدوسات. فيديو بمشاهدات أقل ودقايق أكتر بيفيد القناة أكتر.
+**الحكم:** نصيحة صانع (ب). **دمج مع P4**.
+
+### P561 — الترتيب: ثمبنيل ← عنوان ← هوك
+
+**الحرفي:** "So people are gonna look at your thumbnail first, but then you need a great title, master that skill, but then you need the hook."
+**المثال من نفس الفيديو:** "You want to take the first 5 to 10 seconds to, and sometimes I take maybe 20 minutes to actually think about, write, script the first 5 to 10 seconds of my videos because it matters that much."
+**المصدر:** Think Media · How to Get More Views on YouTube — 4 Tips · ~5:16 · https://youtu.be/RFAT16AJXk8
+**الشرح:** الترتيب هو ترتيب نظر المشاهد: صورة، كلام، أول ثواني. الاشتغال على واحدة بس بيسيب الباقي يهدمها.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1**.
+
+### P562 — ٢٠ دقيقة على ١٠ ثواني
+
+**الحرفي:** "sometimes I take maybe 20 minutes to actually think about, write, script the first 5 to 10 seconds of my videos because it matters that much."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: ٢٠ دقيقة كتابة لأول ٥–١٠ ثواني.
+**المصدر:** Think Media · How to Get More Views on YouTube — 4 Tips · ~5:16 · https://youtu.be/RFAT16AJXk8
+**الشرح:** نسبة الوقت للثواني غير متكافئة عن قصد. لو الافتتاحية بتحدد المصير، وقتها لازم يكون كبير.
+**الحكم:** نصيحة صانع (ب). **دمج مع P211**.
+
+---
+
+## ج) الأفكار (P563 – P567)
+
+### P563 — المشكلة في الأفكار مش في التنفيذ
+
+**الحرفي:** "The reason you're not getting any views on YouTube is because you're not coming up with the right video ideas."
+**المثال من نفس الفيديو:** "this is "Things every small YouTuber does."" — مثال فكرة محددة القناة عرضتها كنموذج.
+**المصدر:** Think Media · How to Find Video Ideas That Actually Get Views · ~0:00 · https://youtu.be/IAXSTyQ6eNM
+**الشرح:** التشخيص بيتنقل من «الفيديو مش حلو» لـ«الفكرة مش مطلوبة». ده يغيّر نوع الإصلاح بالكامل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P77**.
+
+### P564 — التقط الأفكار ٢٤/٧
+
+**الحرفي:** "Tip number one is always be capturing ideas, so that you have them when you need them and so I mean, 24/7, like always be ready to capture your video ideas."
+**المثال من نفس الفيديو:** "It's free to use Google Docs and I have shoot lists and I do research and I just have all these different video ideas" (1:37) — الأداة اللي القناة بتستخدمها.
+**المصدر:** Think Media · How to Come Up with Good Video Ideas · ~0:47 · https://youtu.be/ZuUOWFfk7kk
+**الشرح:** الفكرة بتيجي في وقت مش متوقع، فالتسجيل الفوري هو الفرق بين بنك أفكار ومفيش أفكار.
+**الحكم:** نصيحة صانع (ب).
+
+### P565 — ١٠ أفكار في اليوم، مش ١٠ أفكار كويسة
+
+**الحرفي:** "you should write 10 ideas down a day, not necessarily 10 good ideas, just 10 ideas, and that out of that discipline, that you can then start finding the great ones and those stand out to you."
+**المثال من نفس الفيديو:** "You'll be like, "Whoa, that one really stands out."" — علامة الفكرة الجيدة عند القناة إنها بتبان لوحدها من وسط العشرة.
+**المصدر:** Think Media · How to Come Up with Good Video Ideas · ~2:55 · https://youtu.be/ZuUOWFfk7kk
+**الشرح:** الرقم بيفصل التوليد عن الحكم. لو حكمت أثناء التوليد، هتكتب واحدة وخلصت.
+**الحكم:** نصيحة صانع (ب). **دمج مع P76**.
+
+### P566 — الفكرة الحلوة بتيجي من كتير وحش
+
+**الحرفي:** "I think the key to having really great video ideas is having a ton of mediocre and bad ones"
+**المثال من نفس الفيديو:** القناة بتشرح الطريقة (10 أفكار يوميًا) وبعدها بتقول إن الأفكار الحلوة هي اللي بتطلع من العدد (3:08).
+**المصدر:** Think Media · How to Come Up with Good Video Ideas · ~2:13 · https://youtu.be/ZuUOWFfk7kk
+**الشرح:** الأفكار الوحشة مش فشل، هي المادة الخام. تقليلها بيقلل فرصة ظهور الحلوة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P565**.
+
+### P567 — قايمة أفكار مكتوبة = أصل شغال
+
+**الحرفي:** "So, always be looking around, positioning yourself for ideas and inspiration and make sure to write it down or type it down with some sort of device."
+**المثال من نفس الفيديو:** القناة بتستخدم Google Docs وقوايم تصوير (1:37) كأداة التنفيذ.
+**المصدر:** Think Media · How to Come Up with Good Video Ideas · ~2:02 · https://youtu.be/ZuUOWFfk7kk
+**الشرح:** الالتقاط بلا مكان للتسجيل بيضيع. البنك المكتوب هو اللي بيشتغل وقت الحاجة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P107** (بنك لغة الجمهور).
+
+---
+
+## د) الإحياء والمنصات (P568 – P571)
+
+### P568 — فيسبوك بيقلل وصول لينكات يوتيوب
+
+**الحرفي:** "when you post a YouTube link on Facebook, it doesn't get much organic reach at all"
+**المثال من نفس الفيديو:** "Facebook, Mark Zuckerberg, doesn't want anyone to leave the Metaverse and go to the YouTube-verse." — تفسير القناة لسبب القلة.
+**المصدر:** Think Media · How to Revive Dead YouTube Videos · ~2:20 · https://youtu.be/9Dyg3suBSCE
+**الشرح:** نشر اللينك على منصة تانية مش توزيع مضمون. كل منصة بتحمي وقتها. (التفسير هنا رأي القناة، والسلوك نفسه ملاحظة عملية).
+**الحكم:** نصيحة صانع (ب). **دمج مع P99**.
+
+### P569 — بوست المجتمع أداة إحياء
+
+**الحرفي:** "one of the best things you could do is you could do a YouTube community tab post because at least it's on the YouTube community tab."
+**المثال من نفس الفيديو:** "I was telling you this story about this video that wasn't doing very well, and here's how we revived it." (3:28) — الحالة اللي القناة بتحكيها.
+**المصدر:** Think Media · How to Revive Dead YouTube Videos · ~3:28 · https://youtu.be/9Dyg3suBSCE
+**الشرح:** الإحياء جوه يوتيوب أولى من بره. البوست بيعيد الفيديو لجمهور موجود بالفعل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P122/P271**.
+
+### P570 — اتعلّم من استراتيجية ثمبنيل نيتفليكس
+
+**الحرفي:** "learning from Netflix's thumbnail strategy is very relevant to helping you with your thumbnail strategy"
+**المثال من نفس الفيديو:** القناة بتحيل على فيديو مخصوص عن الموضوع (10:39) بدل ما تلخصه.
+**المصدر:** Think Media · How to Revive Dead YouTube Videos · ~10:39 · https://youtu.be/9Dyg3suBSCE
+**الشرح:** المنصات التانية بتحل نفس المشكلة (اختيار صورة وسط صف). الاستعارة من برّه يوتيوب مصدر أفكار للتغليف.
+**الحكم:** نصيحة صانع (ب).
+
+### P571 — فيه إحساس لازم تشيله من الفيديو القديم
+
+**الحرفي:** "Like man, more people need to know about this and again, you might have that emotion."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: الإحساس إن الفيديو يستاهل ناس أكتر — وهو الدافع للإحياء.
+**المصدر:** Think Media · How to Revive Dead YouTube Videos · ~10:39 · https://youtu.be/9Dyg3suBSCE
+**الشرح:** الإحياء مش تكرار نشر أعمى. بتبدأ من فيديو انت متأكد إنه كويس ومحدش شافه.
+**الحكم:** نصيحة صانع (ب). **دمج مع P349** (إعادة تحسين المكتبة).
+
+---
+
+## هـ) الاسم (P572 – P575)
+
+### P572 — فكر في اسم البراند مش اسم القناة
+
+**الحرفي:** "Because I know this video is about coming up with a YouTube name but I really encourage you to be thinking about your brand name."
+**المثال من نفس الفيديو:** "Thinking about a website, your social media the overall brand that you want to build online and not just your YouTube channel." (1:06)
+**المصدر:** Think Media · How to Come Up with a YouTube Name · ~0:59 · https://youtu.be/WN-GnOM3oHw
+**الشرح:** الاسم بيفضل معاك بره يوتيوب. اختياره على أساس منصة واحدة بيضيّق المستقبل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P499**.
+
+### P573 — اسم = توبيك + صفة
+
+**الحرفي:** "You're doing a YouTube channel with real estate tips, you can do something like Rocking Real Estate."
+**المثال من نفس الفيديو:** "Rocking Real Estate" — مثال القناة على توبيك + صفة.
+**المصدر:** Think Media · How to Come Up with a YouTube Name · ~3:23 · https://youtu.be/WN-GnOM3oHw
+**الشرح:** التركيبة دي بتقول الموضوع وبتضيف طاقة. الاسم اللي فيه الاتنين بيعرّف وبيشد في نفس الوقت.
+**الحكم:** نصيحة صانع (ب). **دمج مع P499**.
+
+### P574 — قلّد الماسترز في الأسماء
+
+**الحرفي:** "And then the last tip on picking out your name is model the masters."
+**المثال من نفس الفيديو:** "So if you like that Charisma on Command vibe, what words could you plug in there for your name that's your topic" — مثال القناة على النمذجة.
+**المصدر:** Think Media · How to Come Up with a YouTube Name · ~4:35 · https://youtu.be/WN-GnOM3oHw
+**الشرح:** الأسماء الناجحة ليها أنماط. النمذجة بتاخد النمط مش الاسم نفسه.
+**الحكم:** نصيحة صانع (ب). **دمج مع P509**.
+
+### P575 — شوف الاسم متاخد ولا لأ قبل ما تختاره
+
+**الحرفي:** "type it in the Google, type it into YouTube, you're gonna see that a lot of market share, a lot of ranked videos are taken around that name."
+**المثال من نفس الفيديو:** القناة بتقول لو دوّرت على «ThinkMedia» هتلاقي حصة سوقية كبيرة محجوزة حوالين الاسم (7:08).
+**المصدر:** Think Media · How to Come Up with a YouTube Name · ~7:08 · https://youtu.be/WN-GnOM3oHw
+**الشرح:** البحث قبل الاختيار بيوريك المنافسة على الاسم وعلى نتايج البحث. اسم محجوز = بداية متعبة.
+**الحكم:** نصيحة صانع (ب).
+
+---
+
+## و) تكرارات مسجلة كدمج (P576 – P578)
+
+### P576 — الطلب على التوبيك هو الفرق بين عنوانين
+
+**الحرفي:** "There's clearly more demand for vlog camera versus Sony A7C, a very specific camera."
+**المثال من نفس الفيديو:** المقارنة اللي عرضتها القناة على الشاشة بين «vlog camera» و«Sony A7C» (3:08).
+**المصدر:** Think Media · Why 98% of YouTube Videos DON'T Get Views · ~3:08 · https://youtu.be/RB07zxDBUaU
+**الشرح:** الفرق مش في صياغة العنوان، في حجم الطلب على المصطلح. ده نفس منطق P127 من فيديو تاني.
+**الحكم:** نصيحة صانع (ب). **مكررة مع P127** — نفس الفكرة بمثال مختلف.
+
+### P577 — الفكرة الكبيرة تخص الأغلبية
+
+**الحرفي:** "Some of our big idea topics are gonna be best camera for YouTube or how to grow on YouTube, because those are topics that are applicable to the mass majority of our audience."
+**المثال من نفس الفيديو:** نفس الأمثلة: «best camera for YouTube» و«how to grow on YouTube» (4:14).
+**المصدر:** Think Media · Why 98% of YouTube Videos DON'T Get Views · ~4:14 · https://youtu.be/RB07zxDBUaU
+**الشرح:** نفس قاعدة P128 بنفس الأمثلة تقريبًا، من نسخة أقصر من نفس الفيديو.
+**الحكم:** نصيحة صانع (ب). **مكررة مع P128**.
+
+### P578 — ابحث عن عناصر الفكرة الكبيرة في توبيكات تانية
+
+**الحرفي:** "So what you need to do is find other ideas and topics that have these key elements and implement them into your video."
+**المثال من نفس الفيديو:** "Now, Jake Thomas on Twitter actually recorded 200 plus videos into this database." (4:28) — مصدر الأفكار اللي القناة بتشاور عليه.
+**المصدر:** Think Media · Why 98% of YouTube Videos DON'T Get Views · ~4:28 · https://youtu.be/RB07zxDBUaU
+**الشرح:** العناصر بتتنقل بين التوبيكات. الحل مش نسخ الفيديو، هو نقل العناصر اللي خلت الفيديو يشتغل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P132**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **٧ فيديوهات ما اتحفرتش قبل كده** · صفر vidIQ · صفر «مشوفتهاش».
+2. **٢٣ قاعدة بزاوية جديدة** (منهم ١٣ «دمج مع» قاعدة قديمة كإضافة) · **٣ قواعد مكررة صريحة** (P576–P578) مسجلة كتكرار عشان مايتحسبوش جديد.
+3. **التحقق:** كل الاقتباسات الأساسية واقتباسات الأمثلة مطابقة حرفيًا على الترانسكريبت.
+4. **التغطية:** Think Media ٧٦ → **٨٣** من ٣١٧ · الإجمالي **١٣٢** من ٦٤١ = **٢٠٫٦٪**.

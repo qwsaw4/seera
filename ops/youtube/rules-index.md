@@ -1,6 +1,6 @@
 # فهرس الـ٥٠٠ قاعدة — قواعد يوتيوب (qwsaw4/seera)
 
-**التاريخ:** ٢ يناير ٢٠٢٧ · **الإجمالي:** ٥٥٢ قاعدة (P1–P552) · **الملفات:** ٣٣ دفعة (batch1–batch33).
+**التاريخ:** ٢ يناير ٢٠٢٧ · **الإجمالي:** ٥٧٨ قاعدة (P1–P578) · **الملفات:** ٣٤ دفعة (batch1–batch34).
 
 **الطبقة أ** = متحققة من توثيق يوتيوب · **ب** = نصيحة صانع · **ج** = معرفة مسجلة (مش قاعدة، مش بتدخل البوابة).
 
@@ -558,10 +558,38 @@
 | P550 | فيه سبب ورا كل رقم بتطلبه | ب | Nick Nimmin |  |  |
 | P551 | قلّل المخاطرة بالخطوات الصح | ب | Nick Nimmin |  |  |
 | P552 | الأخطاء المتكررة سبب توقف النمو | ب | Nick Nimmin | 0:07 | https://youtu.be/NcBQSrz-x1s |
+| P553 | ابحث قبل ما تسجّل (قانون القناة الأول) | ب | Think Media | 1:56 | https://youtu.be/_6U-4L4apoY |
+| P554 | ترافيك الريل تايم بييجي من البحث، مش من الجديد | ب | Think Media | 1:35 | https://youtu.be/_6U-4L4apoY |
+| P555 | قِس حجم البحث قبل ما تختار التوبيك | ب | Think Media | 4:52 | https://youtu.be/_6U-4L4apoY |
+| P556 | التحديد بيطابق نيّة الباحث | ب | Think Media | 6:58 | https://youtu.be/_6U-4L4apoY |
+| P557 | الفيديو بيترتب في جوجل كمان | ب | Think Media | 10:26 | https://youtu.be/_6U-4L4apoY |
+| P558 | حط عبارة البحث في كلامك | ب | Think Media | 14:17 | https://youtu.be/_6U-4L4apoY |
+| P559 | المشاهدات سهلة التلاعب، الدقايق لأ | ب | Think Media | 2:18 | https://youtu.be/RFAT16AJXk8 |
+| P560 | الدقايق هي اللي بتفرق | ب | Think Media | 3:03 | https://youtu.be/RFAT16AJXk8 |
+| P561 | الترتيب: ثمبنيل ← عنوان ← هوك | ب | Think Media | 5:16 | https://youtu.be/RFAT16AJXk8 |
+| P562 | ٢٠ دقيقة على ١٠ ثواني | ب | Think Media | 5:16 | https://youtu.be/RFAT16AJXk8 |
+| P563 | المشكلة في الأفكار مش في التنفيذ | ب | Think Media | 0:00 | https://youtu.be/IAXSTyQ6eNM |
+| P564 | التقط الأفكار ٢٤/٧ | ب | Think Media | 0:47 | https://youtu.be/ZuUOWFfk7kk |
+| P565 | ١٠ أفكار في اليوم، مش ١٠ أفكار كويسة | ب | Think Media | 2:55 | https://youtu.be/ZuUOWFfk7kk |
+| P566 | الفكرة الحلوة بتيجي من كتير وحش | ب | Think Media | 2:13 | https://youtu.be/ZuUOWFfk7kk |
+| P567 | قايمة أفكار مكتوبة = أصل شغال | ب | Think Media | 2:02 | https://youtu.be/ZuUOWFfk7kk |
+| P568 | فيسبوك بيقلل وصول لينكات يوتيوب | ب | Think Media | 2:20 | https://youtu.be/9Dyg3suBSCE |
+| P569 | بوست المجتمع أداة إحياء | ب | Think Media | 3:28 | https://youtu.be/9Dyg3suBSCE |
+| P570 | اتعلّم من استراتيجية ثمبنيل نيتفليكس | ب | Think Media | 10:39 | https://youtu.be/9Dyg3suBSCE |
+| P571 | فيه إحساس لازم تشيله من الفيديو القديم | ب | Think Media | 10:39 | https://youtu.be/9Dyg3suBSCE |
+| P572 | فكر في اسم البراند مش اسم القناة | ب | Think Media | 0:59 | https://youtu.be/WN-GnOM3oHw |
+| P573 | اسم = توبيك + صفة | ب | Think Media | 3:23 | https://youtu.be/WN-GnOM3oHw |
+| P574 | قلّد الماسترز في الأسماء | ب | Think Media | 4:35 | https://youtu.be/WN-GnOM3oHw |
+| P575 | شوف الاسم متاخد ولا لأ قبل ما تختاره | ب | Think Media | 7:08 | https://youtu.be/WN-GnOM3oHw |
+| P576 | الطلب على التوبيك هو الفرق بين عنوانين | ب | Think Media | 3:08 | https://youtu.be/RB07zxDBUaU |
+| P577 | الفكرة الكبيرة تخص الأغلبية | ب | Think Media | 4:14 | https://youtu.be/RB07zxDBUaU |
+| P578 | ابحث عن عناصر الفكرة الكبيرة في توبيكات تانية | ب | Think Media | 4:28 | https://youtu.be/RB07zxDBUaU |
 
 ---
 
 ## ملاحظات على الفهرس
+
+0. **الدفعة ٣٤ (P553–P578)** — Think Media، ٢٦ قاعدة، طبقة ب.
 
 0. **الدفعة ٣٣ (P527–P552)** — Nick Nimmin، ٧ فيديوهات، كلها **طبقة ب**، مع مثال من نفس الفيديو لكل قاعدة.
 
