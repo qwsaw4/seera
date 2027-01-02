@@ -1462,3 +1462,122 @@
 ---
 
 **تقدّم الشغل:** قواعد **٣٤** · متحققة بالعين: **P1 · P9 (اتعدلت) · P30 (اتشالت)** · «مشوفتهاش»: **P18 · P19 · P26** (بالإضافة لـP1 قبل المراجعة).
+
+
+---
+
+# إضافة على `ops/youtube/official-rules.md` — دفعة ١٤ (اختبار الثمبنيل · التغليف · الشورتس — من المصادر الأربعة الجديدة)
+
+**بتتضاف بعد دفعة ١٣.** المصادر الجديدة: Jon Youshaei · Andrew Kan (@andrewk) · Matt Koval · Creator Dynamics. القاعدة الأولى في الدفعة **متحققة من مستند يوتيوب**، والباقي نصائح صانعين بالحرف.
+
+---
+
+## P35 — يوتيوب بيسمح باختبار A/B للعنوان والثمبنيل — بس **مش على الشورتس ولا على محتوى الأطفال**
+
+**قاعدة يوتيوب متحققة — الحرفي:**
+> "Creators can test and compare up to 3 different titles and thumbnails. At the end of the test, the title or combination of title and thumbnail with the highest watch time will be shown to all viewers."
+> "You are not able to A/B test Shorts, Scheduled Lives, and Premiere videos at this time. However, you can A/B test Live Archives."
+> "You cannot use this feature on videos that are made for kids, mature audiences, or are private."
+> "Desktop only: This feature is currently only available on computers through YouTube Studio."
+> "Your test should be completed within two weeks." · "If a video's title or thumbnail is changed during the test, the test will automatically stop."
+— **YouTube Help — A/B test titles & thumbnails** · https://support.google.com/youtube/answer/16391400
+
+**الشرح:** الأداة موجودة ومجانية، والفايز هو **أعلى وقت مشاهدة** مش أعلى كليك. بس فيه حدود لازم تتقال:
+- **الشورتس مش مؤهلة** للاختبار — يعني كل قواعد الثمبنيل عندنا على الشورتس مالهاش اختبار A/B رسمي.
+- **قناة حكايات الغابة (made for kids) مش مؤهلة** للاختبار خالص.
+- **الأفلام الطويلة** هي اللي نفعّل فيها الاختبار (عنوان/ثمبنيل، لحد ٣ نسخ).
+
+**القياس عندنا:** على الأفلام الطويلة بس: اختبار عنوان/ثمبنيل، والنتيجة بعد أسبوعين.
+
+**الحكم:** **متحققة** (مستند يوتيوب). · **الطبقة: أ.**
+
+---
+
+## P36 — العنوان والثمبنيل يتخطّطوا **قبل** التصوير
+
+**الحرفي:** "Your title and thumbnail are the first things people see, so you need to plan and think of those before you even start recording a normal video, short, or livestream."
+— **Andrew Kan** · **Why you're NOT getting views on YouTube & How to GET Views on YouTube!** (١٤ نوفمبر ٢٠٢٤) · https://youtu.be/b2a04-iutto · ~٣:٠٧
+
+**الشرح:** التغليف مش آخر خطوة بعد المونتاج — هو أول قرار، وبعديه يتكتب الفيديو نفسه.
+**الحكم:** **نصيحة صانع.** · **الطبقة: ب** (وده بيتوافق مع P1 عند مستر بيست).
+
+---
+
+## P37 — مقياس الشورت في الأنالتكس = **Swipe Away Rate**
+
+**الحرفي:** "Here's what you should be watching for all content types: -Shorts: Focus on improving your Swipe Away Rate."
+— **Andrew Kan** · نفس الفيديو · ~٦:١٩
+
+**الشرح:** نفس اللي قاله Todd Sherman عند يوتيوب (R2 عندنا): مقياس الشورت هو السحب مش الكليك.
+**الحكم:** **نصيحة صانع** (ومتوافقة مع R2 المتحققة). · **الطبقة: ب.**
+
+---
+
+## P38 — الثمبنيل الأحسن هو اللي **الجمهور** بيحبه، فاختبر ٢–٣ ومتشابهوش
+
+**الحرفي:** "The best thumbnail isn't always the one you like, it's the one your audience likes, and the only way to know it is to test it." · "You don't need 50 thumbnails, but you might need more than one." · "YouTube even says testing thumbnails that are too similar can cause the test to run longer because there's not enough difference to pick a winner." · "If there wasn't enough data on an existing video you're testing, consider switching to the new thumbnail and study the results in about a week."
+— **Andrew Kan** · **A/B Test YOUR YouTube Thumbnails For FREE!** (٣١ يناير ٢٠٢٦) · https://youtu.be/U0S-TuEaLwE · ~٠:٣٣ · ٠:٥٣ · ٣:٣٦ · ٥:٢٠
+
+**الشرح:** ٢–٣ نسخ مختلفة **بشكل واضح** مش نسخ متشابهة، والقرار بعد أسبوع على الأقل.
+**الحكم:** **نصيحة صانع** (وبيتوافق مع P35 المتحققة). · **الطبقة: ب.**
+
+---
+
+## P39 — الثمبنيل شغلته إنه **يوضّح** الفيديو، مش بس يشد
+
+**الحرفي:** "Great YouTube thumbnails don't just get people to click, they help viewers understand what the video is about so they don't waste time clicking on the wrong video."
+— **Andrew Kan** · نفس الفيديو · ~١:٢٨
+
+**الحكم:** **نصيحة صانع.** · **الطبقة: ب.**
+
+---
+
+## P40 — التاجز مش الرافعة؛ المواضيع والعنوان والثمبنيل هم
+
+**الحرفي:** "Instead of worrying about tags, spend time on your topics, title, thumbnail, and SEO practices."
+— **Andrew Kan** · **Are YouTube Tags Worth it OR Worthless?** · (الفيديو من غير مدة مسجلة، فمفيش دقيقة)
+
+**الحكم:** **نصيحة صانع.** · **الطبقة: ب.**
+
+---
+
+## P41 — الثبات لوحده مش كفاية: ثبات على الغلط = تعلّم الغلط
+
+**الحرفي:** "There are times and places where you should focus on being consistent… but if you're consistently making the same mistakes on YouTube with bad thumbnails, bad titles, bad openings, only thing you're learning how to do consistently is the wrong thing."
+— **Andrew Kan** · **Being CONSISTENT is NOT enough to grow on YouTube…** (١٨ نوفمبر ٢٠٢٦) · https://youtu.be/1aA4vRQGtQM · ~٠:٠٠
+
+**الشرح:** ده **يخالف** نصايح «الثبات» اللي في P12 — الثبات لوحده مش ميزة لو العناصر الأساسية غلط.
+**الحكم:** **نصيحة صانع.** · **الطبقة: ب.**
+
+---
+
+## P42 — كلمات العنوان تتكرر في الوصف والتاجز، والعنوان يتقال في أول ٣٠ ثانية
+
+**الحرفي:** "make sure you're doing these three things when it comes to your videos: one make sure whatever you title your video is also being used in the description and tags; two make sure your transcript has what you've titled the video within that first 30 seconds; and three make sure you follow through with the promise of your title."
+— **Andrew Kan** · **I Improved My YouTube Videos With These 3 Tricks** (١٠ يوليو ٢٠٢٤) · https://youtu.be/VPoFIk0cqPk · ~٠:٠٠
+
+**الحكم:** **نصيحة صانع** (وبيتوافق مع P8 «العنوان وعد»). · **الطبقة: ب.**
+
+---
+
+## P43 — رأي مخالف: **متعملش الهوك في أول ٣٠ ثانية**، لأن المشاهد لسه مش عارفك
+
+**الحرفي:** "the answer tends to be you don't do it in the first 30 seconds because the viewer is probably saying to themselves, I don't know you yet."
+— **Creator Dynamics** (Rob Wilson من vidIQ) · **Succeed as a Creator — for a Company** (٢٤ مايو ٢٠٢٥) · https://youtu.be/1s9eGRg30s4 · ~٢٣:٠٠
+
+**الشرح:** ده **يخالف** P2 (Nick Nimmin) وP26 (vidIQ) اللي بيقولوا الهوك في أول ثانية–٣٠ ثانية. الرأي هنا: الأول تعرّف المشاهد بمين إنت، بعدين الهوك. **مش هنحسمه من كلام** — يتحسم بأرقامنا.
+**الحكم:** **رأي صانع مخالف — مسجل كخلاف، مش قاعدة.** · **الطبقة: ج (معرفة مسجلة).**
+
+---
+
+## P44 — الشورتس: الصلة والتوقيت، مش الكم
+
+**الحرفي:** "When it comes to Shorts, make sure you're focusing on relevance and timeliness."
+— **Andrew Kan** · **Why you're NOT getting views on YouTube…** · ~٨:٤٠
+
+**الشرح:** الشورت الناجح مرتبط باللحظة وبالموضوع اللي الناس بتدور عليه دلوقتي، مش شورت عشوائي من بنك قديم.
+**الحكم:** **نصيحة صانع.** · **الطبقة: ب.**
+
+---
+
+**تقدّم الشغل:** قواعد **٤٤** (P1–P44) · متحققة من مستندات يوتيوب **٨** (P6 · P16 · P17 · P21 · P22 · P23 · P24 · P35) · من المصادر الجديدة: **١٠ قواعد**.
