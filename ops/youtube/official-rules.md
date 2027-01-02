@@ -695,3 +695,80 @@
 ---
 
 **تقدّم الشغل:** اتدفّع **٤٣٦٤ فيديو** · اتفرّغ **٤٣٠٢** · قواعد اتكتبت **١٠** (P1–P10)، منهم **١ متحققة من مستند يوتيوب** (P6) و**٩ نصايح صانعين** لسه من غير تحقق خارجي.
+
+
+---
+
+# إضافة على `ops/youtube/official-rules.md` — دفعة ٣ (التكرار · الخوارزمية · الأنالتكس · الكتابة)
+
+**بتتضاف في آخر الملف بعد دفعة ٢ (P6–P10). الأقسام القديمة مش متلموسة.**
+**الدفعة دي:** ٥ قواعد — كلها نصايح صانعين، مفيش قاعدة يوتيوب رسمية فيها.
+
+---
+
+## P11 — وقت الرفع: قبل بداية صعود الـRealtime، مش وقت تحبه
+
+**الحرفي:** "you want to go into your Analytics… Realtime reports… you're gonna see highs and you're gonna see lows. What you want to do… when you see the ramps going up, you want to upload right before that ramp starts going up… think of yourself like a surfer."
+— **Nick Nimmin** · **How Often Should You Upload YouTube Videos** (٢٦ مايو ٢٠١٨) · https://youtu.be/16YCmyJUUig · ~٦:٣٣
+
+**الشرح:** مفيش «وقت سعيد» ثابت ليوتيوب. الطريقة اللي بيقولها: تفتح تقرير الـ٤٨ ساعة في الأنالتكس وتشوف ساعات الصعود عند جمهورك، وتنزّل قبل بداية الصعود. (الفيديو قديم — التقارير لسه موجودة، بس القاعدة نفسها مش موثقة عند يوتيوب.)
+
+**التحقق:** vidIQ: لسه. · Gemini: لسه.
+**الحكم:** **نصيحة صانع — مش قاعدة يوتيوب.** لو اعتمدناها: **قرار تشغيلي (طبقة ب)**.
+**القياس عندنا:** مشاهدات أول ٤٨ ساعة لكل رفعة، ومقارنتها بساعات النشر.
+
+---
+
+## P12 — التكرار بيتظبط بالإنتاج بالدُفعات، مش بالنية
+
+**الحرفي:** "batch your content. Now, YouTube is hungry, it needs feeding over time… you need to batch. Batching is researching, planning, filming, editing and setting up and scheduling distribution all in one go. So, we want to try and release three videos a week, so we're going to shoot our content quarterly."
+— **Film Booth** · **8 Super Important things you need to consider, before you start a YouTube channel** (١٨ يناير ٢٠١٩) · https://youtu.be/kPuUIT3saiE · ~٤:٣٨
+
+**الشرح:** الثبات مش قرار يومي، هو نتيجة إنتاج مجمّع: بحث وكتابة وتصوير ومونتاج وجدولة في دفعة واحدة، والناتج ٣ فيديوهات في الأسبوع بتصوير ربع سنوي.
+
+**التحقق:** vidIQ: لسه. · Gemini: لسه.
+**الحكم:** **نصيحة صانع — مش قاعدة يوتيوب.** لو اعتمدناها: **قرار تشغيلي (طبقة ب)**.
+**القياس عندنا:** عدد الفيديوهات الجاهزة في البنك قبل الأسبوع (لو صفر = الإنتاج مش مجمّع).
+
+---
+
+## P13 — الترتيب بييجي من وقت المشاهدة، مش من السيو
+
+**الحرفي:** "videos don't rank because of seo they rank because of the amount of time people spend watching them which is known as watch time and audience retention."
+— **Film Booth** · **Why your YouTube videos DON'T SHOW UP in search** (٩ ديسمبر ٢٠٢٠) · https://youtu.be/5ISavpwr_6A · ~١:١١
+
+**الشرح:** الكلمات المفتاحية مش اللي بترفع الفيديو. اللي بيرفعه هو إن الناس تتفرج مدة. (وده بيتوافق مع R21/R2 اللي متحققتين عندنا: القياس على المشاهدة الفعلية.)
+
+**التحقق:** vidIQ: لسه. · Gemini: لسه.
+**الحكم:** **نصيحة صانع — مش قاعدة يوتيوب** (وقريبة جدًا من R2/R21 المتحققتين). لو اعتمدناها: **قرار تشغيلي (طبقة ب)**.
+**القياس عندنا:** مفيش قرار يتبني على «تحسين كلمات» لو الاحتفاظ واطي.
+
+---
+
+## P14 — رقمان بس في الأنالتكس: نسبة الكليك والاحتفاظ (AVD)
+
+**الحرفي:** "make sure you're paying a lot of attention to your click-through rate on your thumbnail, also make sure that you're paying a lot of attention to your audience retention, your average view duration on YouTube, it's super important. Because if people are clicking, but they're not watching your videos for a fair amount of time, then the video is not gonna do well."
+— **Nick Nimmin** · **Get MONETIZED on YouTube FAST** (١١ يونيو ٢٠٢٠) · https://youtu.be/r7vRl945OBQ · ~١٢:٥٥
+
+**الشرح:** قرار التحسين عنده رقمين مش أكتر: نسبة الكليك (الثمبنيل/العنوان) والاحتفاظ (AVD). لو الكليك عالي والاحتفاظ واطي = المشكلة في الفيديو نفسه، ولو العكس = المشكلة في التغليف.
+
+**التحقق:** vidIQ: لسه. · Gemini: لسه.
+**الحكم:** **نصيحة صانع — مش قاعدة يوتيوب.** لو اعتمدناها: **قرار تشغيلي (طبقة ب)**.
+**القياس عندنا:** في كل مراجعة: CTR + AVD، والقرار بيتحدد بأنهي واحد فيهم واطي.
+
+---
+
+## P15 — أكبر خطأ كتابة: تقول خلاصة الجزء قبل ما تعرضه
+
+**الحرفي:** "the mistake i made was i just told everyone the point of the entire section of the video that means the viewers don't need the content that comes after… you have to make sure your viewers anticipate something because when they don't they get bored or leave and it's one of the biggest writing mistakes going."
+— **Film Booth** · **I Wish I'd Known This About YouTube Sooner** (٣٠ أغسطس ٢٠٢٢) · https://youtu.be/OHOJFv4iaMc · ~٣:١٧
+
+**الشرح:** لو قلت للمشاهد الخلاصة في أول الجزء، مش هيبقى محتاج يكمل — فيسحب. السكربت لازم يبني توقّع، وبعدين يدفع الثمن (النتيجة) في الآخر.
+
+**التحقق:** vidIQ: لسه. · Gemini: لسه.
+**الحكم:** **نصيحة صانع — مش قاعدة يوتيوب.** لو اعتمدناها: **قرار تشغيلي (طبقة ب)**.
+**القياس عندنا:** في السكربت: هل كل جزء بيقول نتيجته قبل ما يعرضها؟ (مراجعة سكربت قبل التصوير)
+
+---
+
+**تقدّم الشغل:** اتدفّع **٤٣٦٤ فيديو** · اتفرّغ **٤٣٠٢** · قواعد مكتوبة **١٥** (P1–P15)، منهم **١ متحققة من مستند يوتيوب** (P6).
