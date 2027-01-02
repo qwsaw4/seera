@@ -1673,3 +1673,60 @@
 ---
 
 **تقدّم الشغل:** قواعد **٥٢** (P1–P52) · متحققة من مستندات يوتيوب **٨** · من المصادر الأربعة الجديدة **١٨ قاعدة**.
+
+
+---
+
+# إضافة على `ops/youtube/official-rules.md` — دفعة ١٦ (الهاشتاجات · البوستات · النص على الشاشة · السرد)
+
+**بتتضاف بعد دفعة ١٥.** الأولى متحققة من مستند يوتيوب، والتلاتة اللي بعدها نصايح صانعين.
+
+---
+
+## P53 — الهاشتاجات: فوق ٦٠ هاشتاج يوتيوب **يتجاهلهم كلهم**، والمضللة بتشيل الفيديو
+
+**قاعدة يوتيوب متحققة — الحرفي:**
+> "Over-tagging: Don't add too many tags in a single video or playlist… **If a video or playlist has more than 60 hashtags, we'll ignore each hashtag on that content. Over-tagging may result in the removal of your video from your uploads or from search.**"
+> "Misleading content: Don't add hashtags that are not directly related to the video or playlist. **Misleading or unrelated hashtags may result in the removal of your video or playlist.**"
+> "Out of all the hashtags you add to the video's description, **up to three hashtags** that are considered most engaging will appear by your video title."
+— **YouTube Help — Find playlists & videos using hashtags** · https://support.google.com/youtube/answer/6390658
+
+**الشرح:** ده بيكمّل R20 عندنا (٣–٤ هاشتاجات تنظيم). الجديد: **سقف ٦٠** ولو عدّيته يوتيوب **يتجاهل كل الهاشتاجات** (مش بياخد أول ٦٠)، والهاشتاج اللي مش متعلق بالفيديو **ممكن يشيل الفيديو**. واللي بيظهر جنب العنوان **٣ بس**.
+
+**القياس عندنا:** عدّ الهاشتاجات قبل الرفع (٣–٤)، وكل هاشتاج لازم يكون موضوع الفيديو نفسه.
+
+**الحكم:** **متحققة** (مستند يوتيوب). · **الطبقة: أ.**
+
+---
+
+## P54 — بوستات المجتمع: بوست كل ٣ أيام
+
+**الحرفي:** "Now, once every 3 days is my rule of thumb, so use what works best for you when it comes to community posts." · "each post is another chance for someone to see you and another reason for a viewer to come back between your videos, live streams, and shorts."
+— **Andrew Kan** · **How to Make YouTube Community Posts for FREE!** (١٠ ديسمبر ٢٠٢٦) · https://youtu.be/kEx3vClNqds · ~٤:٠٣ · ٠:٢١
+
+**الشرح:** البوستات بتفضل الفرصة الوحيدة للظهور **بين** الرفعات — بس **مش على قناة أطفال**: يوتيوب بيقفل «Posts» على قنوات «made for kids» (P21).
+**الحكم:** **نصيحة صانع.** · **الطبقة: ب** (وممنوعة على حكايات الغابة بحكم P21).
+
+---
+
+## P55 — الكلام المكتوب على الشاشة لازم يكون مضبوط — ناس كتير بتتفرج من غير صوت
+
+**الحرفي:** "If someone is scrolling with their sound off, your words are still showing up onscreen, so you want them to be accurate."
+— **Andrew Kan** · **3 Free AI Tools That Fix Your YouTube SEO!** (١٣ مارس ٢٠٢٦) · https://youtu.be/zdspPycVi0s · ~١:١٦
+
+**الشرح:** النص على الشاشة (كابشن/تتر) بيتقري من غير صوت، فأي غلطة فيه بتتشاف. وده كمان بيفسر ليه «نص كبير في أول ثانية» لازم يكون **صح** مش أي كلام.
+**الحكم:** **نصيحة صانع.** · **الطبقة: ب.**
+
+---
+
+## P56 — خلّي القصة «through story»، متحطّش الحكاية كلها في الآخر
+
+**الحرفي:** "And so, uh, that was a big one is just having it be like more of a through story instead of just jamming it at the end."
+— **Jon Youshaei** · **MrBeast confronts Beast Games finalists (Season 2 Reunion)** (٢٩ مارس ٢٠٢٦) · https://youtu.be/nYD8khZdY6Q · ~٤١:٢٥
+
+**الشرح:** الحكاية تتوزّع على الفيديو كله، مش تتحطّ كلها في الآخر. (وده بيتوافق مع P15: متقولش الخلاصة قبل ما تعرضها، ومع P31: ابدأ من لحظة القرار.)
+**الحكم:** **نصيحة صانع.** · **الطبقة: ب.**
+
+---
+
+**تقدّم الشغل:** قواعد **٥٦** (P1–P56) · متحققة من مستندات يوتيوب **٩** (P6 · P16 · P17 · P21 · P22 · P23 · P24 · P35 · P53) · من المصادر الأربعة الجديدة **٢٢ قاعدة**.
