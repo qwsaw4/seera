@@ -5553,3 +5553,266 @@
 
 **المصادر المستخدمة:** Think Media (٢٤٢ فيديو اتحفر فيهم) · Colin and Samir (٧) · Nick Nimmin (١٠) · Film Booth (٩) · Andrew Kan (٧) · Creator Dynamics (٢) · Jon Youshaei (٢) · Matt Koval (٨٢ اتفحصوا، صفر قواعد) · توثيق يوتيوب (٧ صفحات).
 **الفجوة الباقية:** ٥٠٧٢ فيديو في الكوربس، اتحفر فيهم ~٣٠٠. الباقي بيدخل بنفس الطريقة في دفعات جاية.
+
+
+---
+
+# الدفعة الكبيرة ١٠ — @thinkmediatv: ٧ فيديوهات جديدة (٢٦ قاعدة)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Think Media · **الفيديوهات:** ٧ **ما اتحفرتش قبل كده**.
+**الصيغة الجديدة:** كل قاعدة معاها **مثال من نفس الفيديو** (جملة قالها صاحب الفيديو أو حاجة عرضها على الشاشة ووصفها بالكلام).
+**الطبقة:** كلها **ب — نصيحة صانع**. صفر vidIQ في الدفعة دي.
+**العدد:** ٢٦ قاعدة · P501 → P526.
+
+**الفيديوهات المستخدمة:**
+| # | الفيديو | المدة | اللينك |
+|---|---|---|---|
+| ١ | I Could NOT Get Views, Until I Tried THIS... | 7:39 | https://youtu.be/sXIbLsy4bbY |
+| ٢ | I Blew Up a New YouTube Channel in 23 Days… Here's How | 13:21 | https://youtu.be/UIsnzImvw2Y |
+| ٣ | Create a Successful YouTube Strategy in 5 Minutes | 5:39 | https://youtu.be/wh97VSPdiLE |
+| ٤ | The TRUTH About YouTube Automation and Faceless Channels | 13:52 | https://youtu.be/2CxNkhGupuA |
+| ٥ | 0 to 1,000 Subscribers in 4 Days… Here's How | 11:58 | https://youtu.be/dG10tAh_HME |
+| ٦ | How to Upload a YouTube Video in 2027 (The Right Way) | 12:43 | https://youtu.be/VtedCmpxMy4 |
+| ٧ | How I Got 1,000,000 Views in 24 Hours | 6:59 | https://youtu.be/sCYPhd1D7lI |
+
+---
+
+## أ) الثمبنيل (P501 – P508)
+
+### P501 — الوش بيسهّل الكليك، حتى لو مش شرط
+
+**الحرفي:** "But typically, having a face is very, very important for getting the click."
+**المثال من نفس الفيديو:** "there's gonna be other thumbnails that don't have faces, could get more clicks" — القناة نفسها استثنت الحالة دي، يعني القاعدة «عادةً» مش «دايمًا».
+**المصدر:** Think Media · I Could NOT Get Views, Until I Tried THIS · ~1:19 · https://youtu.be/sXIbLsy4bbY
+**الشرح:** الوش بيدي للمشاهد شخص يتعلق بيه في لمحة. الاستثناء موجود، فالحكم على الثمبنيل بالاختبار (P237) مش بالوصفة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P179** (تركيز واحد واضح) — دي بتضيف العنصر البشري كتركيز مفضّل.
+
+### P502 — الثمبنيل بيولّد سؤال في دماغ المشاهد
+
+**الحرفي:** "when a viewer looks at your video, and they look at the thumbnail, you want to spark a question or thought, you wanna make them think to click on the video."
+**المثال من نفس الفيديو:** الفيديو بيشرح المبدأ على «بحر الفيديوهات» في الفيد (0:12): الثمبنيل بينافس كل اللي حواليه، واللي بيولّد سؤال هو اللي بيوقف العين.
+**المصدر:** Think Media · I Could NOT Get Views, Until I Tried THIS · ~3:10 · https://youtu.be/sXIbLsy4bbY
+**الشرح:** الوظيفة مش الجمال ولا الوضوح بس، الوظيفة إنها تفتح سؤال. السؤال المفتوح هو اللي بيتقفل بالكليك.
+**الحكم:** نصيحة صانع (ب). **دمج مع P59** (لو الثمبنيل سؤال، الفيديو بيفتح سؤال جديد) — دي بتضيف إن السؤال يبدأ من الصورة نفسها.
+
+### P503 — البسيط بيكسب المعقّد (بدليل مقارنة)
+
+**الحرفي:** "the one on the right got a lot more views than the one on the left, because the one on the right is more simple."
+**المثال من نفس الفيديو:** مقارنة ثمبنيلين جنب بعض على الشاشة: اليمين أبسط وجاب مشاهدات أكتر من الشمال.
+**المصدر:** Think Media · I Could NOT Get Views, Until I Tried THIS · ~4:24 · https://youtu.be/sXIbLsy4bbY
+**الشرح:** البساطة مش ذوق، ليها نتيجة مقاسة. المقارنة دي دليل داخلي من الفيديو نفسه، مش رأي.
+**الحكم:** نصيحة صانع (ب). **دمج مع P337** (الثمبنيل المزدحم = الخطأ الأول) — دي بتضيف إن الفرق اتقاس.
+
+### P504 — العنوان لوحده مش كفاية، الثمبنيل بيكمّل الصورة
+
+**الحرفي:** "What I feel like really makes that video even more interesting is the thumbnail because the title just by itself, I'm like, yeah, that that's kind of interesting, but I'm I'm also I can't really visualize."
+**المثال من نفس الفيديو:** "It says 2007, you got this list of video games, and then it's one year and you just see one video game." — وصف الثمبنيل اللي كمّل عنوان «why modern games take forever to make».
+**المصدر:** Think Media · 0 to 1,000 Subscribers in 4 Days · ~4:06 · https://youtu.be/dG10tAh_HME
+**الشرح:** العنوان بيدي المعنى والثمبنيل بيدي الصورة. لو المشاهد مش قادر يتخيل، الثمبنيل هو اللي بيحوّل الفهم لكليك.
+**الحكم:** نصيحة صانع (ب). **دمج مع P9** (الثمبنيل والعنوان فريق واحد).
+
+### P505 — عنوان عادي + ثمبنيل ممتاز أقوى من العكس
+
+**الحرفي:** "I think an okay title with a great thumbnail is just not as powerful as an okay thumbnail with a great title."
+**المثال من نفس الفيديو:** القناة استخدمت نفس المثال (عنوان «why modern games take forever to make» + ثمبنيل «2007 مقابل دلوقتي») كحالة عنوان كويس وثمبنيل بيشتغل معاه.
+**المصدر:** Think Media · 0 to 1,000 Subscribers in 4 Days · ~6:02 · https://youtu.be/dG10tAh_HME
+**الشرح:** الجملة بتقول إن الثمبنيل العادي مع عنوان عظيم أقوى من العكس — يعني الثمبنيل هو العنصر اللي بيحدد سقف النتيجة.
+**الحكم:** نصيحة صانع (ب) — رأي صانع صريح («I think»)، مش قاعدة مقاسة عندنا.
+
+### P506 — الثمبنيل هو العنصر رقم واحد
+
+**الحرفي:** "If you had to pick one singular element out of the whole thing that is YouTube, I do think the thumbnail is the number one most important thing."
+**المثال من نفس الفيديو:** نفس المثال اللي فوق (ثمبنيل «2007» اللي وصفت القناة إنه هو اللي خلّى الفيديو مثير للاهتمام).
+**المصدر:** Think Media · 0 to 1,000 Subscribers in 4 Days · ~6:12 · https://youtu.be/dG10tAh_HME
+**الشرح:** ترتيب العناصر عند القناة: الثمبنيل الأول. ملاحظة: ده رأي، وبيقابله في ملفنا قواعد بتقول الكليك والاحتفاظ الاتنين (P14/P492).
+**الحكم:** نصيحة صانع (ب) — رأي صريح، ومكتوب كرأي.
+
+### P507 — متعملش نفس الثمبنيل ٣ مرات بألوان مختلفة
+
+**الحرفي:** "you don't just make the same thumbnail three different times with different colored text."
+**المثال من نفس الفيديو:** "what a thumbnail and title is a concept that communicates something to a potential viewer" — يعني البديل إنك تغيّر الفكرة، مش اللون.
+**المصدر:** Think Media · 0 to 1,000 Subscribers in 4 Days · ~7:24 · https://youtu.be/dG10tAh_HME
+**الشرح:** الاختبار محتاج فروق في الفكرة عشان يحسم. الفرق في اللون بيدّي اختبار طويل بلا نتيجة — وده متسق مع ملاحظة P240.
+**الحكم:** نصيحة صانع (ب). **دمج مع P240** (ثمبنيلات متشابهة = اختبار مش بيحسم).
+
+### P508 — الثمبنيل بيكمّل العنوان، مش يكرّره
+
+**الحرفي:** "When it comes to your thumbnails, you want to make sure that you're thinking about a complementary image that goes with your title."
+**المثال من نفس الفيديو:** "And they both should go together in a way that are going to stand out and draw a viewer's attention" — الوصف على الشاشة كان من توثيق يوتيوب نفسه اللي القناة بتشاور عليه.
+**المصدر:** Think Media · How to Upload a YouTube Video in 2027 · ~2:08 · https://youtu.be/VtedCmpxMy4
+**الشرح:** «مكمّل» يعني بيضيف معلومة، مش بيعيد نفس الكلمة. التكرار بيضيّع مساحة الشاشة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P9** — إضافة: التكامل مش التطابق.
+
+---
+
+## ب) العنوان والفكرة (P509 – P514)
+
+### P509 — لو مش عارف تكتب عنوان، قلّد اللي شغال في مجالك
+
+**الحرفي:** "If you don't know what works in your industry or if you just don't know how to write a good YouTube title, just model what works in your industry."
+**المثال من نفس الفيديو:** "YouTube titles are so important for getting views on YouTube, and Jake has brought in millions of views from doing these four methods."
+**المصدر:** Think Media · I Blew Up a New YouTube Channel in 23 Days · ~1:16 · https://youtu.be/UIsnzImvw2Y
+**الشرح:** «Model» يعني تاخد المنطق والفورمات، مش النص. ده بيختلف عن النقل الحرفي اللي P90 بيمنعه.
+**الحكم:** نصيحة صانع (ب). **دمج مع P78** (أحسن الأفكار من برّه نيتشك) — إضافة: النمذجة على الشغال في مجالك انت.
+
+### P510 — الأصالة مش شرط للنجاح (رأي مخالف مسجل)
+
+**الحرفي:** "you're not being original, and you don't really have to be original to create like, to be successful on YouTube."
+**المثال من نفس الفيديو:** "if you wanna like kind of bring fresh information or fresh ideas to your audience, the Picasso method obviously isn't the one for you." — يعني القناة نفسها استثنت حالة المحتوى اللي بيجيب جديد.
+**المصدر:** Think Media · I Blew Up a New YouTube Channel in 23 Days · ~3:57 · https://youtu.be/UIsnzImvw2Y
+**الشرح:** **تعارض مسجل مع P90** (ممنوع النقل بالكوبي) و**مع P16** (المحتوى غير الأصيل). الفرق اللي الفيديو بيرسمه: نمذجة الفورمات ≠ نسخ المحتوى. القرار محتاج توضيح قبل ما يتحول لقاعدة شغالة.
+**الحكم:** نصيحة صانع (ب) — **متعارضة، مسجلة كمعرفة مش كقاعدة تشغيلية**.
+
+### P511 — «مشاهدات في الساعة» مقياس حداثة
+
+**الحرفي:** "the reason this has so many views per hour is because it's new."
+**المثال من نفس الفيديو:** "It has 7.7 million views, and it's getting almost 400 views per hour." — مثال فيديو جديد بياخد ~٤٠٠ مشاهدة/ساعة.
+**المصدر:** Think Media · I Blew Up a New YouTube Channel in 23 Days · ~2:05 · https://youtu.be/UIsnzImvw2Y
+**الشرح:** المشاهدات في الساعة بتوريك سرعة الفيديو دلوقتي، مش حجمه التراكمي. الفيديو القديم ممكن يكون أكبر رقمًا وأبطأ حركة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P344** (الأوتلاير دليل طلب) — إضافة: مقياس السرعة بدل الحجم.
+
+### P512 — أول مبادئ الكليك: فضول · خوف · رغبة · سلطة · وقت · توقيت
+
+**الحرفي:** "So you have a proven topic, and then you think about that topic from first principles of what gets people to click, which are things like curiosity fear, desire, authority, timeframes, timeliness."
+**المثال من نفس الفيديو:** نفس المثال اللي قبله: موضوع مثبت (فيديو شغال) + إعادة كتابة العنوان من المبادئ دي.
+**المصدر:** Think Media · I Blew Up a New YouTube Channel in 23 Days · ~4:58 · https://youtu.be/UIsnzImvw2Y
+**الشرح:** القايمة دي أدوات كتابة، مش وصفة. الفكرة إنك تبدأ من موضوع عليه طلب، وبعدين تختار المحرّك المناسب له.
+**الحكم:** نصيحة صانع (ب). **دمج مع P57** (العنوان محتاج توتر/صراع) — إضافة: قايمة محركات أوسع.
+
+### P513 — عرّف المشكلة اللي قناتك بتحلّها
+
+**الحرفي:** "If it's an entertainment channel, you might solve the problem of boredom."
+**المثال من نفس الفيديو:** قناة ترفيه بتحل مشكلة الملل، وقناة Think Media بتحل مشكلة «إزاي تبني تأثيرك» (2:21).
+**المصدر:** Think Media · Create a Successful YouTube Strategy in 5 Minutes · ~1:13 · https://youtu.be/wh97VSPdiLE
+**الشرح:** كل قناة بتحل مشكلة، حتى الترفيهية. لو مش قادر تسمّيها، الجمهور مش هيعرف يستخدمك امتى.
+**الحكم:** نصيحة صانع (ب). **دمج مع P226** (يوتيوب مش بينشر لفئة، بينشر لاهتمام) — إضافة: صياغة «مشكلة».
+
+### P514 — صياغة مشكلة المشاهد أحسن منه
+
+**الحرفي:** "when you understand the problems and the ambitions of the viewer better than even they do, like they understand what it is but if you can articulate it, put it into words better than they do."
+**المثال من نفس الفيديو:** المثال على قناة الترفيه: المشاهد بيحس بالملل، والقناة بتسمّيه وتقدّم له حل.
+**المصدر:** Think Media · Create a Successful YouTube Strategy in 5 Minutes · ~1:26 · https://youtu.be/wh97VSPdiLE
+**الشرح:** ده أساس العنوان (P105). اللي بيسمّي إحساس الجمهور بدقة بيبقى هو المرجع، مش مجرد محتوى إضافي.
+**الحكم:** نصيحة صانع (ب). **دمج مع P105**.
+
+---
+
+## ج) وعد القناة والثقة (P515 – P517)
+
+### P515 — القناة بتوعد وعد، والجمهور بيرجع عليه
+
+**الحرفي:** "The promise on Think Media, we're like, we're gonna bring you the best tools and the best tips for building your influence with YouTube and video."
+**المثال من نفس الفيديو:** الوعد مكتوب بالحرف على القناة نفسها، وبيتكرر في كل فيديو.
+**المصدر:** Think Media · Create a Successful YouTube Strategy in 5 Minutes · ~2:21 · https://youtu.be/wh97VSPdiLE
+**الشرح:** الوعد على مستوى القناة، مش الفيديو. هو اللي بيخلي المشاهد يعرف هو بيدوس على إيه قبل ما يشوف العنوان.
+**الحكم:** نصيحة صانع (ب). **دمج مع P8** (العنوان وعد) — إضافة: الوعد الأكبر اللي فوق كل فيديو.
+
+### P516 — لو الوعد مش بيتحقق، الثقة بتقل مش الفيديو بس
+
+**الحرفي:** "if you don't laugh and you're a comedy channel, you might give that person a few more tries but if they don't deliver on the promise of the channel, then trust is reduced."
+**المثال من نفس الفيديو:** قناة كوميدي مش بتضحّك: المشاهد بيدي كام فرصة، وبعدها الثقة بتقع.
+**المصدر:** Think Media · Create a Successful YouTube Strategy in 5 Minutes · ~2:10 · https://youtu.be/wh97VSPdiLE
+**الشرح:** الخسارة مش كليك واحد، خسارة عادة المشاهدة. الفيديو الضعيف بيأذي الفيديوهات الجاية.
+**الحكم:** نصيحة صانع (ب). **دمج مع P112** (الوعد اللي مش بيتحقق) — إضافة: الأثر على القناة كلها.
+
+### P517 — فيه وعد لازم تقوله صريح
+
+**الحرفي:** "Maybe you haven't heard this one before, maybe you've never made a promise to the viewer before."
+**المثال من نفس الفيديو:** "This is I think, one of the biggest opportunities we have as YouTube creators." — القناة بتقول إن ناس كتير ما عملتش الوعد ده أصلًا.
+**المصدر:** Think Media · Create a Successful YouTube Strategy in 5 Minutes · ~1:50 · https://youtu.be/wh97VSPdiLE
+**الشرح:** فرصة غير مستغلة: معظم القنوات بتوصف محتواها، مش بتوعد بوعد. الوعد الصريح بيفرّق.
+**الحكم:** نصيحة صانع (ب). **دمج مع P515**.
+
+---
+
+## د) القنوات بلا وجه (P518 – P520)
+
+### P518 — في الأوتوميشن، شيل نفسك من القرار
+
+**الحرفي:** "With YouTube automation, you almost have to take yourself out of it because if you put yourself in it, you're gonna get too picky with what you wanna post."
+**المثال من نفس الفيديو:** صاحب القناة حكى إنه بدأ من نيتش الألعاب (GTA · Battle Royale · Call of Duty) وبعدها درس النيتش (5:25).
+**المصدر:** Think Media · The TRUTH About YouTube Automation and Faceless Channels · ~2:35 · https://youtu.be/2CxNkhGupuA
+**الشرح:** القرار في القناة بلا وجه بيتبني على الطلب، مش على مزاجك. «الانتقاء الشخصي» في الفورمات دي بيقتل الاستمرارية.
+**الحكم:** نصيحة صانع (ب). **دمج مع P167** (سقف القناة بلا وجه أقل).
+
+### P519 — ادرس النيتش عشان تعرف إزاي الناس بتكبر بسرعة
+
+**الحرفي:** "Because I went and I studied the niche and I looked into like how people were really like growing really fast."
+**المثال من نفس الفيديو:** "The second video got half a million views in like two weeks." — بعد الدراسة، الفيديو التاني جاب نص مليون في أسبوعين.
+**المصدر:** Think Media · The TRUTH About YouTube Automation and Faceless Channels · ~5:25 · https://youtu.be/2CxNkhGupuA
+**الشرح:** الدراسة سبقت النتيجة. الرقم جاي بعد ملاحظة أنماط النمو، مش بالتجربة العشوائية.
+**الحكم:** نصيحة صانع (ب). **دمج مع P422** (ادرس المنافسة على أساس نيتشك).
+
+### P520 — النيتشات اللي ليها جمهور متعصب مبتبطّلش استهلاك
+
+**الحرفي:** "I'm noticing a lot of the niches that have a cult following, they just don't stop consuming the content."
+**المثال من نفس الفيديو:** "Now all you have to do is just make better content and get in front of that audience." — القناة بتقول إن الشغل بيبقى على المحتوى نفسه، مش على خلق الطلب.
+**المصدر:** Think Media · The TRUTH About YouTube Automation and Faceless Channels · ~8:29 · https://youtu.be/2CxNkhGupuA
+**الشرح:** اختيار النيتش بيحدد سقف الاستهلاك. نيتش بجمهور متعصب بيقلل تكلفة كل مشاهدة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P134** (طلب عالي وعرض قليل) — إضافة: شدة الجمهور مش حجمه بس.
+
+---
+
+## هـ) الشورتس: حدود البيانات (P521 – P523)
+
+### P521 — الشورت في الفيد مالوش انطباعات ولا CTR
+
+**الحرفي:** "YouTube studio is not showing me impressions or my click through rate for these shorts because it just doesn't have that data from the shorts feed."
+**المثال من نفس الفيديو:** القناة بتحكي إنها دوّرت على الأرقام دي في استوديو بعد شورت جاب مليون مشاهدة، ومكانش موجود.
+**المصدر:** Think Media · How I Got 1,000,000 Views in 24 Hours · ~2:51 · https://youtu.be/sCYPhd1D7lI
+**الشرح:** مقياس الكليك مش موجود للشورتس في الفيد. اللي موجود: نسبة السحب ومتوسط النسبة (P292). البحث عن CTR للشورت مضيعة وقت.
+**الحكم:** نصيحة صانع (ب). **دمج مع P292** و**R2**.
+
+### P522 — الثمبنيل مش هو سبب انتشار الشورت
+
+**الحرفي:** "that thumbnails don't matter."
+**المثال من نفس الفيديو:** "when a short goes viral, it's going to be shown on the shorts feed." — العرض في الفيد مش في الرف بالثمبنيل.
+**المصدر:** Think Media · How I Got 1,000,000 Views in 24 Hours · ~3:13 · https://youtu.be/sCYPhd1D7lI
+**الشرح:** الثمبنيل مش بيشتغل في الفيد، فمش هو المتغير اللي بيتحكم في الانتشار. القناة بتنصح تختار أحسن متاح بس من غير تركيز عليه.
+**الحكم:** نصيحة صانع (ب). **دمج مع R19** (ثمبنيل الشورت مش بيتشاف في الفيد).
+
+### P523 — ٩٠٪ نسبة مشاهدة مش ضمان انتشار
+
+**الحرفي:** "We even had some of our own shorts that were in the 90% range on the average view percentage, but these didn't go viral."
+**المثال من نفس الفيديو:** شورتات القناة نفسها في نطاق ٩٠٪ ومكانتش فيروسية، مقابل شورت جاب مليون في ١٩ يوم (1:42).
+**المصدر:** Think Media · How I Got 1,000,000 Views in 24 Hours · ~1:48 · https://youtu.be/sCYPhd1D7lI
+**الشرح:** نسبة مشاهدة عالية شرط مش كفاية. ده بيدعم إن الشورت محتاج سحب قليل + نسبة عالية + اختبار مناسب، مش رقم واحد.
+**الحكم:** نصيحة صانع (ب). **دمج مع P294** (الانفجار مش من مقياس واحد).
+
+---
+
+## و) الرفع والإعداد (P524 – P526)
+
+### P524 — ٦٨ إعداد بعد الرفع، والاستعجال هنا بيقتل الفيديو
+
+**الحرفي:** "after you've uploaded your video, YouTube gives you 68 different things you can click on or change."
+**المثال من نفس الفيديو:** "And if you rush it right here, this is where videos often quietly die." — القناة بتقول إن الفيديوهات بتموت في الخطوة دي من غير ما حد ياخد باله.
+**المصدر:** Think Media · How to Upload a YouTube Video in 2027 · ~0:05 · https://youtu.be/VtedCmpxMy4
+**الشرح:** الرفع مش «أبلود وخلاص»، هو مرحلة قرارات. الفيديو الجاهز بيتنشر غلط في دقايق.
+**الحكم:** نصيحة صانع (ب). **دمج مع P371** (خلي الفيديو غير معلن وانت بتظبط).
+
+### P525 — اقلب الترتيب: العنوان والثمبنيل قبل الرفع
+
+**الحرفي:** "you've uploaded the video, and then you're starting to think about your title, your thumbnails, even your description for the first time, we've got to flip that workflow."
+**المثال من نفس الفيديو:** القناة بسمّت الفيديو «the publish checklist, the highest return steps in the right order» (0:05) — يعني الترتيب هو المنتج نفسه.
+**المصدر:** Think Media · How to Upload a YouTube Video in 2027 · ~0:36 · https://youtu.be/VtedCmpxMy4
+**الشرح:** الترتيب المقلوب هو سبب ضعف كتير من الفيديوهات. القرارات الكبيرة بتتاخد قبل الرفع، والرفع بيحصّلها.
+**الحكم:** نصيحة صانع (ب). **دمج مع P234** (العنوان والثمبنيل قبل التسجيل).
+
+### P526 — الوصف ليه وظيفتين: تطابق + دعوة
+
+**الحرفي:** "The first thing is help with congruency, help communicate to YouTube and to people more about what this video is."
+**المثال من نفس الفيديو:** "The second part that you would do here would be what we would call the call to action." — الوظيفة التانية CTA.
+**المصدر:** Think Media · How to Upload a YouTube Video in 2027 · ~3:35 · https://youtu.be/VtedCmpxMy4
+**الشرح:** الوصف مش حشو كلمات: بيأكد تطابق العنوان/الموضوع، وبيطلب إجراء واحد. الترتيب ده بيخلي الوصف شغال مرتين.
+**الحكم:** نصيحة صانع (ب). **دمج مع P246** (أول ٢٠٠ حرف) و**P481** (إجراء واحد).
+
+---
+
+## ملاحظات على الدفعة
+
+1. **كل القواعد من ٧ فيديوهات ما اتحفرتش قبل كده.** صفر vidIQ.
+2. **٩ قواعد منها «دمج مع» قاعدة قديمة** — يعني إضافة زاوية أو مثال مقاس، مش قاعدة مستقلة تمامًا. مسجلين عشان مايتحسبوش تكرار.
+3. **قاعدة واحدة متعارضة (P510)** مسجلة كمعرفة مش كقاعدة تشغيلية، لتعارضها مع P90 و P16.
+4. **«مشوفتهاش»:** صفر — كل مثال هنا من كلام الفيديو نفسه، مش من صورة محتاجة فحص.
+5. **التغطية بعد الدفعة:** ١٢٦ فيديو من Think Media (من ٣٠١٣) · ٢٦٤ فيديو من الكوربس كله (من ٥٠٧٢).

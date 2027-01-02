@@ -1,6 +1,6 @@
 # فهرس الـ٥٠٠ قاعدة — قواعد يوتيوب (qwsaw4/seera)
 
-**التاريخ:** ٢ يناير ٢٠٢٧ · **الإجمالي:** ٥٠٠ قاعدة (P1–P500) · **الملفات:** ٣١ دفعة (batch1–batch31).
+**التاريخ:** ٢ يناير ٢٠٢٧ · **الإجمالي:** ٥٢٦ قاعدة (P1–P526) · **الملفات:** ٣٢ دفعة (batch1–batch32).
 
 **الطبقة أ** = متحققة من توثيق يوتيوب · **ب** = نصيحة صانع · **ج** = معرفة مسجلة (مش قاعدة، مش بتدخل البوابة).
 
@@ -506,10 +506,38 @@
 | P498 | الريأكشن بيوصّلك لجمهور جديد | ب | Think Media | 3:04 | https://youtu.be/bulcOIY5o5o |
 | P499 | اسم القناة يقول انت بتعمل إيه | ب | Think Media | 2:30 | https://youtu.be/8EPZ8ndasMg |
 | P500 | الاسم والحاندل بيتغيروا، فمتجمّدش | ب | Think Media | 0:06 | https://youtu.be/8EPZ8ndasMg |
+| P501 | الوش بيسهّل الكليك، حتى لو مش شرط | ب | Think Media | 1:19 | https://youtu.be/sXIbLsy4bbY |
+| P502 | الثمبنيل بيولّد سؤال في دماغ المشاهد | ب | Think Media | 3:10 | https://youtu.be/sXIbLsy4bbY |
+| P503 | البسيط بيكسب المعقّد (بدليل مقارنة) | ب | Think Media | 4:24 | https://youtu.be/sXIbLsy4bbY |
+| P504 | العنوان لوحده مش كفاية، الثمبنيل بيكمّل الصورة | ب | Think Media | 4:06 | https://youtu.be/dG10tAh_HME |
+| P505 | عنوان عادي + ثمبنيل ممتاز أقوى من العكس | ب | Think Media | 6:02 | https://youtu.be/dG10tAh_HME |
+| P506 | الثمبنيل هو العنصر رقم واحد | ب | Think Media | 6:12 | https://youtu.be/dG10tAh_HME |
+| P507 | متعملش نفس الثمبنيل ٣ مرات بألوان مختلفة | ب | Think Media | 7:24 | https://youtu.be/dG10tAh_HME |
+| P508 | الثمبنيل بيكمّل العنوان، مش يكرّره | ب | Think Media | 2:08 | https://youtu.be/VtedCmpxMy4 |
+| P509 | لو مش عارف تكتب عنوان، قلّد اللي شغال في مجالك | ب | Think Media | 1:16 | https://youtu.be/UIsnzImvw2Y |
+| P510 | الأصالة مش شرط للنجاح (رأي مخالف مسجل) | ب | Think Media | 3:57 | https://youtu.be/UIsnzImvw2Y |
+| P511 | «مشاهدات في الساعة» مقياس حداثة | ب | Think Media | 2:05 | https://youtu.be/UIsnzImvw2Y |
+| P512 | أول مبادئ الكليك: فضول · خوف · رغبة · سلطة · وقت · توقيت | ب | Think Media | 4:58 | https://youtu.be/UIsnzImvw2Y |
+| P513 | عرّف المشكلة اللي قناتك بتحلّها | ب | Think Media | 1:13 | https://youtu.be/wh97VSPdiLE |
+| P514 | صياغة مشكلة المشاهد أحسن منه | ب | Think Media | 1:26 | https://youtu.be/wh97VSPdiLE |
+| P515 | القناة بتوعد وعد، والجمهور بيرجع عليه | ب | Think Media | 2:21 | https://youtu.be/wh97VSPdiLE |
+| P516 | لو الوعد مش بيتحقق، الثقة بتقل مش الفيديو بس | ب | Think Media | 2:10 | https://youtu.be/wh97VSPdiLE |
+| P517 | فيه وعد لازم تقوله صريح | ب | Think Media | 1:50 | https://youtu.be/wh97VSPdiLE |
+| P518 | في الأوتوميشن، شيل نفسك من القرار | ب | Think Media | 2:35 | https://youtu.be/2CxNkhGupuA |
+| P519 | ادرس النيتش عشان تعرف إزاي الناس بتكبر بسرعة | ب | Think Media | 5:25 | https://youtu.be/2CxNkhGupuA |
+| P520 | النيتشات اللي ليها جمهور متعصب مبتبطّلش استهلاك | ب | Think Media | 8:29 | https://youtu.be/2CxNkhGupuA |
+| P521 | الشورت في الفيد مالوش انطباعات ولا CTR | ب | Think Media | 2:51 | https://youtu.be/sCYPhd1D7lI |
+| P522 | الثمبنيل مش هو سبب انتشار الشورت | ب | Think Media | 3:13 | https://youtu.be/sCYPhd1D7lI |
+| P523 | ٩٠٪ نسبة مشاهدة مش ضمان انتشار | ب | Think Media | 1:48 | https://youtu.be/sCYPhd1D7lI |
+| P524 | ٦٨ إعداد بعد الرفع، والاستعجال هنا بيقتل الفيديو | ب | Think Media | 0:05 | https://youtu.be/VtedCmpxMy4 |
+| P525 | اقلب الترتيب: العنوان والثمبنيل قبل الرفع | ب | Think Media | 0:36 | https://youtu.be/VtedCmpxMy4 |
+| P526 | الوصف ليه وظيفتين: تطابق + دعوة | ب | Think Media | 3:35 | https://youtu.be/VtedCmpxMy4 |
 
 ---
 
 ## ملاحظات على الفهرس
+
+0. **الدفعة ٣٢ (P501–P526)** — Think Media، ٧ فيديوهات، كلها **طبقة ب**، ومعاها مثال من نفس الفيديو. صفر vidIQ في الدفعة دي.
 
 1. **P30 اتشالت** — الفحص بالعين أثبت إن وصف الثمبنيل مش مطابق للصورة، فالقاعدة مش قائمة.
 2. **P68 معرفة مسجلة (ج)** — مش قاعدة، مش بتدخل البوابة.
