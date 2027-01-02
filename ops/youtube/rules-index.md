@@ -1,0 +1,517 @@
+# فهرس الـ٥٠٠ قاعدة — قواعد يوتيوب (qwsaw4/seera)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **الإجمالي:** ٥٠٠ قاعدة (P1–P500) · **الملفات:** ٣١ دفعة (batch1–batch31).
+
+**الطبقة أ** = متحققة من توثيق يوتيوب · **ب** = نصيحة صانع · **ج** = معرفة مسجلة (مش قاعدة، مش بتدخل البوابة).
+
+| # | القاعدة | الطبقة | القناة | الدقيقة | اللينك |
+|---|---|---|---|---|---|
+| P1 | الهوك بيتصمم قبل التصوير، ومقسّم: ثمبنيل ← فيديو ← ٥ ثواني ← ٣٠ ثانية | ب | Think Media | ٥:٣٢ | https://youtu.be/9DBJXRy5dvk |
+| P2 | أول ٣٠ ثانية لحد دقيقة هي «القفل»: راقب أول ٣٠ ثانية عند الناجحين في مجالك | ب | Nick Nimmin | ١٤:٣٨ | https://youtu.be/YJLn35qE5y4 |
+| P3 | هوك جديد لازم ييجي بحلول ٣٠ ثانية (أو ١٥)، والوش + النص مش كفاية لوحدهم | ب | Colin and Samir | ٨:٢٥ | https://youtu.be/8XSssH3B_Dk |
+| P4 | الاحتفاظ: مفيش رقم سحري، المقياس إنك تكسر رقمك السابق | ب | Film Booth | ١:١٧ | https://youtu.be/YwbPVcGQT5s |
+| P5 | ٥٠٪ احتفاظ على فيديو ٣٠ دقيقة إنجاز نادر، حتى لفريق كامل | ب | Colin and Samir | ١٣:٠٩ | https://youtu.be/d18ud-4epP8 |
+| P6 | من ١ فبراير ٢٠٢٧: مونيتايز الشورتس محتاج ١٠ مليون مشاهدة/٩٠ يوم، والدخول لـYPP ٢٠ مليون | أ | YouTube Help — Changes to the YouTube Pa | ٦:٠٠ | https://support.google.com/youtube/answer/12843009 |
+| P7 | طول الفيديو: «طوله ما يحتاجه بالظبط وما يزيد» | ب | Film Booth | ٢:٤٣ | https://youtu.be/DKLmB26vuwg |
+| P8 | العنوان وعد، وأهم كلمة تيجي في أول العنوان | ب | Think Media | ١٣:٤٣ | https://youtu.be/H8Y8asjsg4M |
+| P9 | الثمبنيل والعنوان فريق واحد، وكلام الثمبنيل أقل من كلام العنوان | ب | Nick Nimmin | ٠:٥٢ | https://youtu.be/is4Ly64MrhI |
+| P10 | الشورتس للوصول؛ والجسر للفيلم الطويل مش بيحصل لأنك عايزه | ب | Think Media | ١٧:٤٣ | https://youtu.be/ETvOch_78pQ |
+| P11 | وقت الرفع: قبل بداية صعود الـRealtime، مش وقت تحبه | ب | Nick Nimmin | ٦:٣٣ | https://youtu.be/16YCmyJUUig |
+| P12 | التكرار بيتظبط بالإنتاج بالدُفعات، مش بالنية | ب | Film Booth | ٤:٣٨ | https://youtu.be/kPuUIT3saiE |
+| P13 | الترتيب بييجي من وقت المشاهدة، مش من السيو | ب | Film Booth | ١:١١ | https://youtu.be/5ISavpwr_6A |
+| P14 | رقمان بس في الأنالتكس: نسبة الكليك والاحتفاظ (AVD) | ب | Nick Nimmin | ١٢:٥٥ | https://youtu.be/r7vRl945OBQ |
+| P15 | أكبر خطأ كتابة: تقول خلاصة الجزء قبل ما تعرضه | ب | Film Booth | ٣:١٧ | https://youtu.be/OHOJFv4iaMc |
+| P16 | سياسة «المحتوى غير الأصيل»: يوتيوب بيسمح بالـAI لو أصيل، وبيمنع القوالب والشرائح المتكررة | أ | YouTube Help — YouTube channel monetizat | — | https://support.google.com/youtube/answer/1311392 |
+| P17 | إعلانات منتصف الفيديو بتبدأ من ٨ دقايق | أ | YouTube Help — Manage mid-roll ad breaks | — | https://support.google.com/youtube/answer/6175006 |
+| P18 | في الشورتس: ١٠٠٪ احتفاظ مش الهدف — الهدف إن المشاهد يرجع يشوف تاني | ب | Film Booth | ٤:٠٥ | https://youtu.be/A1Ss7K7l3Tk |
+| P19 | الشورت بيلفّ: اعمله بحيث آخر لحظة ترجع لأول لحظة | ب | Think Media | ١٨:٥٢ | https://youtu.be/ReYsGTwHHcw |
+| P20 | ساعات مشاهدة البث المباشر بتتحسب لو سيبت البث عام | ب | Nick Nimmin | ١٩:٢٠ | https://youtu.be/YJLn35qE5y4 |
+| P21 | «made for kids» إلزامي قانونًا، وبيشيل من القناة ٤ حاجات و١٢ حاجة من الفيديو | أ | Set your channel or video's audience | — | https://support.google.com/youtube/answer/9527654 |
+| P22 | محتوى الأطفال «منخفض الجودة» بيوقف المونيتايزيشن حتى لو مش مخالف | أ | YouTube channel monetization policies | — | https://support.google.com/youtube/answer/1311392 |
+| P23 | محتوى الأطفال «عالي الجودة»: ٥ حاجات يوتيوب بيرفعها في التوصيات | أ | Andrew Kan | — |  |
+| P24 | محتوى الأطفال «منخفض الجودة»: ٦ أشكال، ومنها «مش مفهوم» و«حشو كلمات» | أ | Colin and Samir | — |  |
+| P25 | اللوب: النهاية ترجّع للبداية، والدليل رقم في الاستوديو | ب | Film Booth | — |  |
+| P26 | الهوك في أول ١–٢ ثانية: ابدأ بالنهاية أو بسؤال، وممنوع «كان يا ما كان» | ب |  | — |  |
+| P27 | الاحتفاظ في الشورت: ٧٠٪+ ممتاز | ب | Andrew Kan | — |  |
+| P28 | الطول: ٨–١٢ دقيقة لقصة واحدة، و«الطول الزايد وقّعنا» | ب |  | — |  |
+| P29 | العنوان: اسم + مفارقة/سؤال، وممنوع تبدأ بـ«قصة» أو «حكاية» | ب |  | — |  |
+| P30 | ~~الثمبنيل: شخص واحد كبير + كلمتين~~ **اتشالت بالعين** (الوصف مش مطابق للصورة) | — | — | — | — |
+| P31 | السرد: احذف أول ٩٠ ثانية مقدمة، وابدأ من لحظة القرار | ب |  | — |  |
+| P32 | الأنالتكس: ٣ أرقام للشورتس و٣ للطويل، والحاكم «المتفاعلة + متوسط المدة» مش المشتركين | ب |  | — |  |
+| P33 | التكرار: ٣–٤ شورتس + ١ طويل أسبوعيًا، والنشر المتكرر بيدفن اللي قبله | ب |  | — |  |
+| P34 | الشورت نفسه ولا التوزيع؟ قاعدة الـ٤٨ ساعة | ب |  | — |  |
+| P35 | يوتيوب بيسمح باختبار A/B للعنوان والثمبنيل — بس **مش على الشورتس ولا على محتوى الأطفال** | أ | YouTube Help — A/B test titles & thumbna | — | https://support.google.com/youtube/answer/16391400 |
+| P36 | العنوان والثمبنيل يتخطّطوا **قبل** التصوير | ب | Andrew Kan | ٣:٠٧ | https://youtu.be/b2a04-iutto |
+| P37 | مقياس الشورت في الأنالتكس = **Swipe Away Rate** | ب | Andrew Kan | ٦:١٩ |  |
+| P38 | الثمبنيل الأحسن هو اللي **الجمهور** بيحبه، فاختبر ٢–٣ ومتشابهوش | ب | Andrew Kan | ٠:٣٣ | https://youtu.be/U0S-TuEaLwE |
+| P39 | الثمبنيل شغلته إنه **يوضّح** الفيديو، مش بس يشد | ب | Andrew Kan | ١:٢٨ |  |
+| P40 | التاجز مش الرافعة؛ المواضيع والعنوان والثمبنيل هم | ب | Andrew Kan | — |  |
+| P41 | الثبات لوحده مش كفاية: ثبات على الغلط = تعلّم الغلط | ب | Andrew Kan | ٠:٠٠ | https://youtu.be/1aA4vRQGtQM |
+| P42 | كلمات العنوان تتكرر في الوصف والتاجز، والعنوان يتقال في أول ٣٠ ثانية | ب | Andrew Kan | ٠:٠٠ | https://youtu.be/VPoFIk0cqPk |
+| P43 | رأي مخالف: **متعملش الهوك في أول ٣٠ ثانية**، لأن المشاهد لسه مش عارفك | ج | Creator Dynamics | ٢٣:٠٠ | https://youtu.be/1s9eGRg30s4 |
+| P44 | الشورتس: الصلة والتوقيت، مش الكم | ب | Andrew Kan | ٨:٤٠ |  |
+| P45 | النسخة المولّدة بالـAI من نفس المحتوى مش بتشتغل — الجمهور عايز «إنت» | ب | Creator Dynamics (Matt Koval) | ٠:٤٠ | https://youtu.be/-7M9ieU0IYI |
+| P46 | تعدد الفورمات بيخلي المشاهدين ينفضّوا | ب | Creator Dynamics | ١:١٢ | https://youtu.be/D2IgpXph_AM |
+| P47 | فورمات وشخصية ثابتين = الخوارزمية بتبقى آخر همّك | ب | Creator Dynamics | ٣:٢٣ |  |
+| P48 | التخطي المتكرر بيشيل القناة من الهوم | ب | Creator Dynamics | ٣:٠٥ |  |
+| P49 | الرجوع بعد انقطاع = حفرة محتاجة إنعاش | ب | Creator Dynamics | ١:٤٣ | https://youtu.be/32bDB8FBXSA |
+| P50 | قناة جديدة: النظام ميعرفش حاجة، ومحتاجة فيديوهات كتير قبل ما «يثق» | ب | Creator Dynamics | ٦:٢٩ | https://youtu.be/5vdBa-HsO0w |
+| P51 | السكربت بيتكتب شهور، وأول سطر ممكن يبقى سؤال غريب بيتقفل في الآخر | ب | Jon Youshaei | ١:٥٧ | https://youtu.be/s0yq_9meV_4 |
+| P52 | بث ساعة = مصدر لحد ٣٠ شورت | ب | Andrew Kan | ٠:٠٠ | https://youtu.be/a42rvGSe5wQ |
+| P53 | الهاشتاجات: فوق ٦٠ هاشتاج يوتيوب **يتجاهلهم كلهم**، والمضللة بتشيل الفيديو | أ | YouTube Help — Find playlists & videos u | — | https://support.google.com/youtube/answer/6390658 |
+| P54 | بوستات المجتمع: بوست كل ٣ أيام | ب | Andrew Kan | ٤:٠٣ | https://youtu.be/kEx3vClNqds |
+| P55 | الكلام المكتوب على الشاشة لازم يكون مضبوط — ناس كتير بتتفرج من غير صوت | ب | Andrew Kan | ١:١٦ | https://youtu.be/zdspPycVi0s |
+| P56 | خلّي القصة «through story»، متحطّش الحكاية كلها في الآخر | ب | Jon Youshaei | ٤١:٢٥ | https://youtu.be/nYD8khZdY6Q |
+| P57 | العنوان والثمبنيل لازم فيهم **توتر أو صراع** | ب | Colin and Samir | ٨:١٣ | https://youtu.be/cjlGBDdQ-qA |
+| P58 | الثمبنيل لازم يتعرّف عليه وهو **صغير** (اختبار تضييق العين) | ب | Colin and Samir | ٤٢:٣٦ | https://youtu.be/Quxn-nFeKQ8 |
+| P59 | لو الثمبنيل سؤال، اطرح سؤال جديد **جوه** الفيديو | ب | Colin and Samir | ٢٨:٣١ | https://youtu.be/L9CO1FcRHCM |
+| P60 | الفيديو التعليمي: عنوان + ثمبنيل + **ليستة** | ب | Colin and Samir | ١٠:٤١ | https://youtu.be/8XSssH3B_Dk |
+| P61 | الثمبنيل لازم يورّي حاجة **عمرها ما اتشافت** | ب | Colin and Samir | ٨١:٢٧ |  |
+| P62 | الثمبنيل لازم يطابق النيتش | ب | Colin and Samir | ٣٠:٥٥ |  |
+| P63 | لو التغليف والفيديو كويسين، القناة الصغيرة بتاخد مضاعف أكبر من أي وقت | ب | Colin and Samir | ١٣:٥٠ |  |
+| P64 | الشورتس اللي بتنزل ورا بعضها في نفس اليوم بتخنق بعضها | ب |  | — |  |
+| P65 | الهوك إما بيحرق الحكاية أو بيغمّضها — والفورمولا: شخص + فعل صادم + «مين/ليه؟» | ب |  | — |  |
+| P66 | «شلت البطل» — الشورتس الميتة مفيهاش شخص يتعلّق بيه | ب |  | — |  |
+| P67 | التعديلات التلاتة في الشورت الجاي (بالظبط) | ب |  | — |  |
+| P68 | الـCTA لازم يكون جديد على الدماغ، مش «ورق حيطة» | ج | Colin and Samir | ٤١:٥٦ | https://youtu.be/hbZbPHjE8NE |
+| P69 | شاشة النهاية تشاور على فيديو **قريب** من اللي بيتفرج عليه | ب | Film Booth | ٦:٢٣ | https://youtu.be/2FOZfpaU2BY |
+| P70 | دايماً فيه استراتيجية شاشة نهاية، حتى في الفيديو الطويل | ب | Film Booth | ٢:٥٦ | https://youtu.be/wMllNndVurk |
+| P71 | ابدأ بالنص: لو الـstorytelling مظبوط في الكتابة، كل حاجة بعده تبقى أسهل | ب | Colin and Samir | ١٥:٤٩ | https://youtu.be/Ak-YNIBqEjI |
+| P72 | كل فيديو جديد يتشارك بره يوتيوب | ب | Film Booth | ٢:٥٦ | https://youtu.be/0F2LyCjrcFo |
+| P73 | إيراد المنصة مش أساس البيزنس | ب | Colin and Samir | ٢١:٢٣ | https://youtu.be/v-U35n9L3h4 |
+| P74 | التكرار بالتحسين: خد اللي شغال، عدّله، انشره، شوف | ب | Colin and Samir | ٣٧:٠٧ | https://youtu.be/Ak-YNIBqEjI |
+| P75 | «الاستراتيجية» هي اللي بتفرّق، مش الكاميرا | ب | Think Media | — | https://youtu.be/i1kvV3faqEY |
+| P76 | افترض إن معظم أفكارك مش كويسة | ب | Think Media | — | https://youtu.be/i1kvV3faqEY |
+| P77 | ممنوع تخمّن إيه تنشر | ب | Think Media | 1:13 | https://youtu.be/q3777Qph4a4 |
+| P78 | أحسن الأفكار بتيجي من برّه نيتشك | ب | Think Media | 2:15 | https://youtu.be/q3777Qph4a4 |
+| P79 | العلامة اللي تستحق العكس: قناة ١٠ آلاف بتجيب ٣٠٠ ألف | ب | Think Media | 2:47 | https://youtu.be/q3777Qph4a4 |
+| P80 | الفيروسي مش عشوائي | ب | Think Media | 3:05 | https://youtu.be/q3777Qph4a4 |
+| P81 | الأوتلاير هو الشاذ عن عادة القناة | ب | Think Media | 4:37 | https://youtu.be/q3777Qph4a4 |
+| P82 | النيتش يبدأ ضيق ويتوسّع بعدين | ب | Think Media | 2:41 | https://youtu.be/gmsakb5dnU0 |
+| P83 | القناة مش لكل الناس | ب | Think Media | 0:38 | https://youtu.be/i2yB3lyqawM |
+| P84 | ابحث قبل ما تسجّل، مش بعد | ب | Think Media | 4:22 | https://youtu.be/i2yB3lyqawM |
+| P85 | كل معركة تُكسب قبل التسجيل | ب | Think Media | 1:19 | https://youtu.be/LXJ8RRq54nA |
+| P86 | الكمال بيأجّل أول فيديو لشهور | ب | Think Media | 0:32 | https://youtu.be/Ab7RArMfCuQ |
+| P87 | أول فيديو هو أسوأ فيديو | ب | Think Media | 0:49 | https://youtu.be/Ab7RArMfCuQ |
+| P88 | وجود منافسين ميزة مش عقبة | ب | Think Media | 0:25 | https://youtu.be/zL0x06pM-d4 |
+| P89 | التوبيك لازم يكون واضح وجمهوره متحمّس | ب | Think Media | 1:08 | https://youtu.be/zL0x06pM-d4 |
+| P90 | ممنوع نقل الفورمات بالكوبي | أ | Think Media | 6:08 | https://youtu.be/Ab7RArMfCuQ |
+| P91 | يوتيوب محرك بحث رقم ٢، فالعنوان لازم يتلاقى بالبحث | ب | Think Media | 0:07 | https://youtu.be/p9mUityO3pQ |
+| P92 | الفيديو الضيق بيظهر، والعريض بيغرق | ب | Think Media | 1:02 | https://youtu.be/p9mUityO3pQ |
+| P93 | جاوب سؤال محدد = أسرع طريق لقناة صغيرة | ب | Think Media | 1:16 | https://youtu.be/p9mUityO3pQ |
+| P94 | أول شهور: أسئلة محددة ومراجعات منتجات | ب | Think Media | 4:11 | https://youtu.be/gmsakb5dnU0 |
+| P95 | متعدّش المشاهدات والسبسكرايب في البداية | ب | Think Media | 1:24 | https://youtu.be/gmsakb5dnU0 |
+| P96 | متتلهّاش بالمونيتايز في أول شهور | ب | Think Media | 13:31 | https://youtu.be/gmsakb5dnU0 |
+| P97 | فيديو بيجيب مشاهدات بعد ٥ سنين = أصل دخل | ب | Think Media | 7:12 | https://youtu.be/i2yB3lyqawM |
+| P98 | أحسن مصدر مشاهدات ليوتيوب هو يوتيوب | ب | Think Media | 7:57 | https://youtu.be/i2yB3lyqawM |
+| P99 | منصة تانية مش خطة توزيع | ب | Think Media | 12:10 | https://youtu.be/QB26WVge0s8 |
+| P100 | العنوان هو فن أخد الكليك | ب | Think Media | 0:07 | https://youtu.be/LXJ8RRq54nA |
+| P101 | العنوان لازم يعدّي «اختبار الوضوح» | ب | Think Media | 8:18 | https://youtu.be/LXJ8RRq54nA |
+| P102 | أقل حمل ذهني ممكن | ب | Think Media | 11:29 | https://youtu.be/LXJ8RRq54nA |
+| P103 | العنوان مش في عزلة | ب | Think Media | 10:00 | https://youtu.be/LXJ8RRq54nA |
+| P104 | فرق بينك وبين المشاهد: هو مش شايف اللي انت شايفه | ب | Think Media | 0:38 | https://youtu.be/TZQKXyE04mE |
+| P105 | المشاهد عارف إحساسه، مش اسم الحاجة | ب | Think Media | 0:43 | https://youtu.be/TZQKXyE04mE |
+| P106 | عنوان مش مفهوم غير بعد الدرس = طلب كبير | ب | Think Media | 2:19 | https://youtu.be/TZQKXyE04mE |
+| P107 | اعمل بنك من لغة الجمهور | ب | Think Media | 4:10 | https://youtu.be/TZQKXyE04mE |
+| P108 | فيه ناس لسه ما سمّتش المشكلة | ب | Think Media | 1:49 | https://youtu.be/TZQKXyE04mE |
+| P109 | اكتب ٣٠ عنوان واختار من آخرهم | ب | Think Media | 6:20 | https://youtu.be/n-cIL7F5cA0 |
+| P110 | الثمبنيل سيكولوجي مش جمالي | ب | Think Media | 0:53 | https://youtu.be/q8Kvji3N0tI |
+| P111 | الثمبنيل لازم يوصّل تجربة المشاهد | ب | Think Media | 2:12 | https://youtu.be/q8Kvji3N0tI |
+| P112 | الوعد اللي مش بيتحقق أسوأ من عنوان ضعيف | ب | Think Media | 3:11 | https://youtu.be/i2yB3lyqawM |
+| P113 | «التغليف» = توبيك + عنوان + ثمبنيل | ب | Think Media | 2:44 | https://youtu.be/i2yB3lyqawM |
+| P114 | صحّة الإملاء والـcase جزء من الاحتراف | ب | Think Media | 1:38 | https://youtu.be/q8Kvji3N0tI |
+| P115 | قاعدة الـ٨ ثواني | ب | Think Media | 2:02 | https://youtu.be/ba_mfSbwUt4 |
+| P116 | ١٠ دقايق: ٨ حكاية و٢ محتوى = مرفوض | ب | Think Media | 6:54 | https://youtu.be/ba_mfSbwUt4 |
+| P117 | متغطّيش كل حاجة | ب | Think Media | 2:04 | https://youtu.be/yPgl1yaYClg |
+| P118 | لو مفيش مشهد، انت مش مستغل الفيديو | ب | Think Media | 12:14 | https://youtu.be/yPgl1yaYClg |
+| P119 | مونتاج أكتر مش بيصلّح فيديو محدش عايزه | ب | Think Media | 0:00 | https://youtu.be/yPgl1yaYClg |
+| P120 | أول ٣٠ ثانية يوتيوب بيقيسها | ب | Think Media | 5:48 | https://youtu.be/p9mUityO3pQ |
+| P121 | اختبار A/B مش بيقول حاجة لو المشاهدات قليلة | ب | Think Media | 6:16 | https://youtu.be/rcFqyWYT1xY |
+| P122 | بوستات المجتمع متاحة من ٥٠٠ سبسكرايب | ب | Think Media | 0:00 | https://youtu.be/lqAnNi8_Irc |
+| P123 | ريمكس الطويل لشورتس أول حاجة تعملها | ب | Think Media | 0:16 | https://youtu.be/vxUNSuB439o |
+| P124 | سبايك الساعة الأولى وبعدها هدوء = طبيعي | ب | Think Media | 1:28 | https://youtu.be/vxUNSuB439o |
+| P125 | الفيديو من غير «العناصر» مش بياخد مشاهدات | ب | Think Media | 0:53 | https://youtu.be/y-UHAKYpT7s |
+| P126 | فيه حاجة قبل الثمبنيل والعنوان: الفكرة الكبيرة | ب | Think Media | 1:28 | https://youtu.be/y-UHAKYpT7s |
+| P127 | مفيش بحث ورا التوبيك = مفيش مشاهدات | ب | Think Media | 5:37 | https://youtu.be/y-UHAKYpT7s |
+| P128 | الفكرة الكبيرة تخص أغلبية جمهورك | ب | Think Media | 6:26 | https://youtu.be/y-UHAKYpT7s |
+| P129 | عناصر الفكرة لازم تبان في العنوان والثمبنيل | ب | Think Media | 7:02 | https://youtu.be/y-UHAKYpT7s |
+| P130 | المشاهد مش شايف الفيديو، شايف عنوان وثمبنيل | ب | Think Media | 4:45 | https://youtu.be/e20l16WP1ZU |
+| P131 | أحسن الصانعين بيعملوا العنوان والثمبنيل الأول | ب | Think Media | 4:59 | https://youtu.be/e20l16WP1ZU |
+| P132 | ابدأ بالكم في الأفكار، وبعدين اختار الأحسن | ب | Think Media | 16:03 | https://youtu.be/wzi0RWy_zts |
+| P133 | اهتمام موجود مسبقًا، مش اهتمام بتبنيه | ب | Think Media | 2:52 | https://youtu.be/YmJb79Hdkq0 |
+| P134 | طلب عالي وعرض قليل | ب | Think Media | 17:43 | https://youtu.be/YmJb79Hdkq0 |
+| P135 | «السيو مات» عنوان مش نتيجة | ب | Think Media | 0:15 | https://youtu.be/3MKArMiScaA |
+| P136 | يوتيوب مش بيبص على العنوان والوصف والتاجز بس | ب | Think Media | 1:57 | https://youtu.be/3MKArMiScaA |
+| P137 | الكلام اللي بتقوله في الفيديو جزء من السيو | ب | Think Media | 3:17 | https://youtu.be/3MKArMiScaA |
+| P138 | المقياس الأعلى هو رضا المشاهد | ب | Think Media | 3:53 | https://youtu.be/3MKArMiScaA |
+| P139 | الكليك مش رضا | ب | Think Media | 4:52 | https://youtu.be/3MKArMiScaA |
+| P140 | الأوتوكومبليت أداة بحث مجانية | ب | Think Media | 8:48 | https://youtu.be/3MKArMiScaA |
+| P141 | كلمات البحث جزء واحد من السيو | ب | Think Media | 11:51 | https://youtu.be/3MKArMiScaA |
+| P142 | التاجز بقت أقل أهمية (كلام القناة عن يوتيوب) | ب | Think Media | 9:53 | https://youtu.be/56GXqIeolqY |
+| P143 | الترتيب في البحث بييجي من التفاعل | ب | Think Media | 17:47 | https://youtu.be/56GXqIeolqY |
+| P144 | البحث حوالين ١٥٪ من الترافيك | ب | Think Media | 20:02 | https://youtu.be/UXm6hew7s54 |
+| P145 | أهم إشارتين: الكليك ووقت المشاهدة | ب | Think Media | 15:47 | https://youtu.be/56GXqIeolqY |
+| P146 | قايمة الإشارات كاملة: كليك، وقت، لايك، شير، not interested | ب | Think Media | 10:33 | https://youtu.be/UXm6hew7s54 |
+| P147 | مقاييس الفانيتي مش خطة | ب | Think Media | 10:24 | https://youtu.be/ETvOch_78pQ |
+| P148 | الانطباعات = ظهور في الفيد، مش مشاهدة | ب | Think Media | 12:53 | https://youtu.be/ETvOch_78pQ |
+| P149 | بركة الجمهور بتنضب | ب | Think Media | 1:25 | https://youtu.be/ETvOch_78pQ |
+| P150 | «الخوارزمية اتغيرت» مش تفسير | ب | Think Media | 1:06 | https://youtu.be/ETvOch_78pQ |
+| P151 | ١٪ أحسن مع كل فيديو | ب | Think Media | 5:42 | https://youtu.be/UXm6hew7s54 |
+| P152 | يوتيوب عارف اللي بتتفرج عليه واللي مش بتتفرج عليه | ب | Think Media | 9:28 | https://youtu.be/UXm6hew7s54 |
+| P153 | مش محتاج كاميرا الشورتس | ب | Think Media | 1:40 | https://youtu.be/-JenawHLWDU |
+| P154 | أول مصدر مشاهدات للشورت: رف الشورتس | ب | Think Media | 6:26 | https://youtu.be/-JenawHLWDU |
+| P155 | الرف بيخلط مشتركين وغير مشتركين | ب | Think Media | 7:21 | https://youtu.be/-JenawHLWDU |
+| P156 | الشورت بياخد مشاهدات من المقترحات كمان | ب | Think Media | 9:24 | https://youtu.be/-JenawHLWDU |
+| P157 | الأغلبية بتتفرج من الديسكتوب (قناة كبيرة) | ب | Think Media | 9:47 | https://youtu.be/-JenawHLWDU |
+| P158 | الشورتس مش طريق الفلوس، بس مش معناها متعملهاش | ب | Think Media | 12:54 | https://youtu.be/-JenawHLWDU |
+| P159 | كل فيديو باب دخول محتمل | ب | Think Media | 4:20 | https://youtu.be/ETvOch_78pQ |
+| P160 | عرّف اللي بيميّزك | ب | Think Media | 7:04 | https://youtu.be/ETvOch_78pQ |
+| P161 | التوصية مش بتتحقق لو الكليك مش مستحق | ب | Think Media | 17:39 | https://youtu.be/ETvOch_78pQ |
+| P162 | اعرف اللي جمهورك بيكرهه | ب | Think Media | 9:34 | https://youtu.be/UXm6hew7s54 |
+| P163 | جمهورك عند قنوات تانية، اعرفها | ب | Think Media | — | https://youtu.be/CqitsEf2T5Q |
+| P164 | الفيديوهات اللي يوتيوب بيكرر توصيتها = مادة دراسة | ب | Think Media | — | https://youtu.be/CqitsEf2T5Q |
+| P165 | المشاهد المستهدف، مش كل المشاهدين | ب | Think Media | — | https://youtu.be/CqitsEf2T5Q |
+| P166 | التوبيك اللي فيه اهتمام موجود، مش بناء شخصية | ب | Think Media | 2:52 | https://youtu.be/YmJb79Hdkq0 |
+| P167 | سقف القناة بلا وجه أقل من قناة بشخصية | ب | Think Media | 3:50 | https://youtu.be/YmJb79Hdkq0 |
+| P168 | صوت AI بيقلل الارتباط | ب | Think Media | 16:58 | https://youtu.be/YmJb79Hdkq0 |
+| P169 | التوبيك المزدحم = منافسة مئات | ب | Think Media | 18:42 | https://youtu.be/YmJb79Hdkq0 |
+| P170 | النقل خطوة خطوة رفع الاحتفاظ | ب | Think Media | 16:13 | https://youtu.be/YmJb79Hdkq0 |
+| P171 | الشابترز بتقلل الاحتفاظ وترفع الرضا | ب | Think Media | 12:04 | https://youtu.be/wzi0RWy_zts |
+| P172 | لو الإيديت بيحافظ على الانتباه، الشابترز مش لازمة | ب | Think Media | 14:16 | https://youtu.be/wzi0RWy_zts |
+| P173 | نصيحة صانع مش بتتطبق على كل نوع فيديو | ب | Think Media | 14:44 | https://youtu.be/e20l16WP1ZU |
+| P174 | العملية لازم تدخل في نمط حياتك | أ | Think Media | 8:24 | https://youtu.be/e20l16WP1ZU |
+| P175 | البحث سهل الكليك لأن المشاهد مهتم قبل ما الصفحة تحمّل | ب | Nick Nimmin | 1:12 | https://youtu.be/4Bgq8BPRMRc |
+| P176 | البحث لعبة طويلة، متوقعش مشاهدات يوم النشر | ب | Nick Nimmin | 2:22 | https://youtu.be/4Bgq8BPRMRc |
+| P177 | التوصية أصعب مصدر ترافيك | ب | Nick Nimmin | 3:30 | https://youtu.be/4Bgq8BPRMRc |
+| P178 | الثمبنيل وظيفته إنه يوضّح الانتماء | ب | Nick Nimmin | 3:49 | https://youtu.be/4BgqBPRMRc |
+| P179 | تركيز واحد واضح في الثمبنيل | ب | Nick Nimmin | 5:47 | https://youtu.be/4BgqBPRMRc |
+| P180 | لو النص غطّى الموضوع، الثمبنيل فشل في اللمحة | ب | Nick Nimmin | 6:12 | https://youtu.be/4BgqBPRMRc |
+| P181 | صفحة القناة: فهم فوري من أول ثانية | ب | Nick Nimmin | 2:09 | https://youtu.be/nCkXBH40xmw |
+| P182 | رتّب سكشنز الصفحة حسب اللي عايزه يتشاف الأول | ب | Nick Nimmin | 7:11 | https://youtu.be/nCkXBH40xmw |
+| P183 | شاشة النهاية تربط بلاي ليست، مش فيديو واحد | ب | Nick Nimmin | 2:12 | https://youtu.be/YJLn35qE5y4 |
+| P184 | قارن الكليك في كل مصدر لوحده | ب | Nick Nimmin | 2:05 | https://youtu.be/wjWb5lOXsK0 |
+| P185 | بص على ترافيك الهوم، مش ترافيك المشتركين بس | ب | Nick Nimmin | 2:29 | https://youtu.be/wjWb5lOXsK0 |
+| P186 | قارن اللي بيرتب في البحث باللي مش بيرتب | ب | Nick Nimmin | 2:49 | https://youtu.be/wjWb5lOXsK0 |
+| P187 | الأنماط بتظهر من المقارنة، مش من التخمين | ب | Nick Nimmin | 3:03 | https://youtu.be/wjWb5lOXsK0 |
+| P188 | خد في الحسبان كمية العرض | ب | Nick Nimmin | 3:25 | https://youtu.be/wjWb5lOXsK0 |
+| P189 | اللي بيشتغل عندك مش بالضرورة بيشتغل عند غيرك | ب | Nick Nimmin | 6:59 | https://youtu.be/wjWb5lOXsK0 |
+| P190 | ابدأ من طريقة الكسب قبل المحتوى | ب | Nick Nimmin | 0:48 | https://youtu.be/f-bwvQEgHsY |
+| P191 | مشاهدات كتير مش فلوس كتير | ب | Nick Nimmin | 1:17 | https://youtu.be/f-bwvQEgHsY |
+| P192 | شوف كل طرق الكسب عند اللي شبهك | ب | Nick Nimmin | 1:44 | https://youtu.be/f-bwvQEgHsY |
+| P193 | اعرف الناس بتشتري إيه | ب | Nick Nimmin | 7:47 | https://youtu.be/f-bwvQEgHsY |
+| P194 | الكومنتات مصدر معلومات عن الجمهور | ب | Nick Nimmin | 8:49 | https://youtu.be/f-bwvQEgHsY |
+| P195 | أول ١٠ فيديوهات: مسار واضح للمشاهد | ب | Nick Nimmin | 12:08 | https://youtu.be/f-bwvQEgHsY |
+| P196 | متشيلش علامة «إشعار المشتركين» من غير سبب | ب | Nick Nimmin | 0:29 | https://youtu.be/FkKuRh4Omwk |
+| P197 | اللغة القوية بتعرض الفيديو للتقييد | أ | Nick Nimmin | 1:43 | https://youtu.be/FkKuRh4Omwk |
+| P198 | ٣ سترايكس = خسارة القناة | ب | Nick Nimmin | 2:07 | https://youtu.be/FkKuRh4Omwk |
+| P199 | تحميل ثمبنيل حد تاني بيجيب سترايك | ب | Nick Nimmin | 2:48 | https://youtu.be/FkKuRh4Omwk |
+| P200 | الجيف أواي ليه إفصاح مطلوب | ب | Nick Nimmin | 3:11 | https://youtu.be/FkKuRh4Omwk |
+| P201 | الأوفر-تاجينج بيتشاف كتضليل | ب | Nick Nimmin | 4:36 | https://youtu.be/FkKuRh4Omwk |
+| P202 | الأنالتكس على ٣٠ مشاهدة مش بيقول حاجة | ب | Nick Nimmin | — | https://youtu.be/h8OTdq24irE |
+| P203 | «انشر أي حاجة» مش نصيحة | ب | Nick Nimmin | — | https://youtu.be/h8OTdq24irE |
+| P204 | أكّد توقّع المشاهد أول ما الفيديو يبدأ | ب | Nick Nimmin | 5:15 | https://youtu.be/b1CRd7-_9gc |
+| P205 | شيل الكواليفايرز من العنوان | ب | Nick Nimmin | 8:42 | https://youtu.be/b1CRd7-_9gc |
+| P206 | الجدول اللي مش متوازن مع حياتك بيضيع القناة | ب | Nick Nimmin | 2:01 | https://youtu.be/EsR729M9k1k |
+| P207 | القاعدة الأولى: لو مدهوش كليك، مش هيتفرج | ب | Colin and Samir | 27:56 | https://youtu.be/L9CO1FcRHCM |
+| P208 | القاعدة التانية: احترم وقته — سؤال جديد جوه الفيديو | ب | Colin and Samir | 28:20 | https://youtu.be/L9CO1FcRHCM |
+| P209 | القاعدة التالتة: كل فيديو يجاوب «عايز المزيد زي ده؟» | ب | Colin and Samir | 28:50 | https://youtu.be/L9CO1FcRHCM |
+| P210 | اعكس السؤال: هو بيتفرج على إيه دلوقتي؟ | ب | Colin and Samir | 29:20 | https://youtu.be/L9CO1FcRHCM |
+| P211 | من ٥٪ لـ٣٠٪ من الوقت على الفكرة والعنوان والثمبنيل | ب | Colin and Samir | 19:39 | https://youtu.be/L9CO1FcRHCM |
+| P212 | أول خطوة: تثبيت الأفكار | ب | Colin and Samir | 16:48 | https://youtu.be/L9CO1FcRHCM |
+| P213 | تحسين بسيط بيتضاعف: ٤٠ ضعف مشاهدات يوميًا | ب | Colin and Samir | 24:34 | https://youtu.be/L9CO1FcRHCM |
+| P214 | فيديوهات كويسة أكتر من أي وقت، فالمقارنة أعلى | ب | Colin and Samir | 12:35 | https://youtu.be/L9CO1FcRHCM |
+| P215 | الصغار اللي بيمسكوا القواعد الجديدة بيشوفوا نتايج بسرعة | ب | Colin and Samir | 13:25 | https://youtu.be/L9CO1FcRHCM |
+| P216 | التلفزيون بقى أكبر جهاز مشاهدة | ب | Colin and Samir | 2:17 | https://youtu.be/WyiGFFTnIS4 |
+| P217 | تكلفة التحويل على التلفزيون عالية | ب | Colin and Samir | 10:21 | https://youtu.be/WyiGFFTnIS4 |
+| P218 | فيديوهات ٦–٨ دقايق بتشتغل على التلفزيون | ب | Colin and Samir | 11:51 | https://youtu.be/WyiGFFTnIS4 |
+| P219 | مساحة الطويل اتاكلت من الشورتس في الفيد | ب | Colin and Samir | 15:05 | https://youtu.be/WyiGFFTnIS4 |
+| P220 | افترض إن المشتركين مش مهتمين | ب | Colin and Samir | 11:33 | https://youtu.be/cjlGBDdQ-qA |
+| P221 | المشاهد عايز يحس إنه جزء | ب | Colin and Samir | 41:40 | https://youtu.be/cjlGBDdQ-qA |
+| P222 | الإمساك بالكاميرا بنفسك أقرب للجمهور | ب | Colin and Samir | 44:42 | https://youtu.be/cjlGBDdQ-qA |
+| P223 | متقولش للضيف رقم مشتركينك | ب | Colin and Samir | 48:04 | https://youtu.be/cjlGBDdQ-qA |
+| P224 | المنتج لازم يتركب على المحتوى طبيعي | ب | Colin and Samir | 41:38 | https://youtu.be/tvSda9z7Ul8 |
+| P225 | الجمهور المستهدف مستحيل يكون «أي حد» | ب | Film Booth | 0:53 | https://youtu.be/OaRLap_D07I |
+| P226 | يوتيوب مش بينشر لفئة، بينشر لاهتمام | ب | Film Booth | 2:42 | https://youtu.be/OaRLap_D07I |
+| P227 | الصياغة بتغيّر الطلب: «أفضل صنارة» مقابل «اللي هتصطاد بيها ١٠ أضعاف» | ب | Film Booth | 3:12 | https://youtu.be/OaRLap_D07I |
+| P228 | اعرف الأول ليه الفيديو مش بياخد مشاهدات | ب | Andrew Kan | 1:05 | https://youtu.be/b2a04-iutto |
+| P229 | رضا المشاهد هو اللي بيحدد التوصية | ب | Andrew Kan | 0:23 | https://youtu.be/b2a04-iutto |
+| P230 | التخطيط يبدأ من اللي جمهورك بيتفرج عليه فعلًا | ب | Andrew Kan | 4:20 | https://youtu.be/b2a04-iutto |
+| P231 | التخطيط على سلوك الجمهور بيسهّل التوصية | ب | Andrew Kan | 4:33 | https://youtu.be/b2a04-iutto |
+| P232 | تاب الإلهام قبل كل فيديو | ب | Andrew Kan | 4:42 | https://youtu.be/b2a04-iutto |
+| P233 | الفيديو القابل للبحث بيفتح الباب، والمحتوى هو اللي بيمشي المشاهد | ب | Creator Dynamics | 4:47 | https://youtu.be/JxbgrFMvMcc |
+| P234 | العنوان والثمبنيل قبل التسجيل في أي فورمات | ب | Andrew Kan | 3:07 | https://youtu.be/b2a04-iutto |
+| P235 | فكر في اللي جمهورك عايزه، مش اللي انت عايز تقوله | ب | Andrew Kan | 3:24 | https://youtu.be/b2a04-iutto |
+| P236 | الثمبنيل عامل أساسي في قرار الكليك | ب | Andrew Kan | 0:14 | https://youtu.be/U0S-TuEaLwE |
+| P237 | اختبار A/B الرسمي: ٣ عناوين/ثمبنيلات، والفايز أعلى وقت مشاهدة | أ | توثيق يوتيوب | — | https://support.google.com/youtube/answer/16391400 |
+| P238 | الثمبنيل الأحسن هو اللي جمهورك بيحبه، والاختبار هو الطريقة الوحيدة | ب | Andrew Kan | 0:33 | https://youtu.be/U0S-TuEaLwE |
+| P239 | الثمبنيل بيشرح الفيديو، مش بيشد بس | ب | Andrew Kan | 1:28 | https://youtu.be/U0S-TuEaLwE |
+| P240 | الاختبار على ثمبنيلين متشابهين بيطوّل ومش بيحسم | ب | Andrew Kan | 3:36 | https://youtu.be/U0S-TuEaLwE |
+| P241 | الاختبار بيحول الشك لمعرفة | ب | Andrew Kan | 1:56 | https://youtu.be/U0S-TuEaLwE |
+| P242 | من غير كليك، الفيديو مش هيتشاف | ب | Andrew Kan | 7:17 | https://youtu.be/UsTLkANr4vc |
+| P243 | فيديوهاتك «تابلويد» أكتر منها برودشيت | ب | Film Booth | 5:38 | https://youtu.be/P1BusWrlwSA |
+| P244 | عنوان تحت ٥٠ حرف | ب | Film Booth | 6:48 | https://youtu.be/P1BusWrlwSA |
+| P245 | الكلام في الفيديو بيتقرأ كسيو | ب | Andrew Kan | 0:36 | https://youtu.be/zdspPycVi0s |
+| P246 | أول ٢٠٠ حرف من الوصف هي اللي بتتقرأ | ب | Andrew Kan | 2:55 | https://youtu.be/zdspPycVi0s |
+| P247 | الكابشن بيوسّع الجمهور | ب | Andrew Kan | 0:45 | https://youtu.be/zdspPycVi0s |
+| P248 | فوق العنوان بيظهر ٣ هاشتاجات «الأكثر تفاعلًا»، مش أول ٣ | أ | توثيق يوتيوب | — | https://support.google.com/youtube/answer/6390658 |
+| P249 | الهاشتاجات سقفها ٦٠، والحشو ممنوع | ب | Andrew Kan | 3:21 | https://youtu.be/zdspPycVi0s |
+| P250 | السيو محادثات الناس، مش حشو كلمات | ب | Andrew Kan | 0:46 | https://youtu.be/SjkLgTh6TXo |
+| P251 | «السيو مات» سوء فهم، مش خبر | ب | Andrew Kan | 0:00 | https://youtu.be/SjkLgTh6TXo |
+| P252 | الاحتفاظ مش رقم سحري | ب | Film Booth | 0:31 | https://youtu.be/YwbPVcGQT5s |
+| P253 | المقياس: تتغلّب على أفضل رقمك انت | ب | Film Booth | 1:21 | https://youtu.be/YwbPVcGQT5s |
+| P254 | الحكاية هي اللي بتمسك المشاهد | ب | Film Booth | 1:39 | https://youtu.be/YwbPVcGQT5s |
+| P255 | اشتغل على اللي جمهورك بيهتم بيه جوه الفيديو نفسه | ب | Film Booth | 2:26 | https://youtu.be/YwbPVcGQT5s |
+| P256 | أحسن المحتوى بيقص ٧٠٪ من اللي اتصوّر | ب | Film Booth | 4:44 | https://youtu.be/FnxCpMbRY08 |
+| P257 | الخطأ إنك ماتتوقعش إزاي الجمهور هيتفاعل | ب | Film Booth | 4:13 | https://youtu.be/FnxCpMbRY08 |
+| P258 | قرار التقطيع بيتاخد قبل العنوان والكونسبت | ب | Film Booth | 3:59 | https://youtu.be/FnxCpMbRY08 |
+| P259 | فورمات ثابت هو اللي بيخلّي المشاهد يرجع | ب | Creator Dynamics | 0:49 | https://youtu.be/D2IgXph_AM |
+| P260 | الفورمات المتعددة بتحوّل القناة لـ«مقلب محتوى» | ب | Creator Dynamics | 1:12 | https://youtu.be/D2IgXph_AM |
+| P261 | السكب في الفيد إشارة سالبة | ب | Creator Dynamics | 2:26 | https://youtu.be/D2IgXph_AM |
+| P262 | عدد السكيب اللي بيطرد القناة من الهوم مش معلن | ب | Creator Dynamics | 3:05 | https://youtu.be/D2IgXph_AM |
+| P263 | القراءة الصحيحة للأنالتكس: الجمهور مهتم بإيه فعلًا | ب | Creator Dynamics | 11:02 | https://youtu.be/JxbgrFMvMcc |
+| P264 | فيديو بيشتغل وانت نايم | ب | Film Booth | 0:08 | https://youtu.be/k_Yo9o_XEOw |
+| P265 | الفيديو الدائم بينزل مع الوقت بس مابيقفش | ب | Film Booth | 1:37 | https://youtu.be/k_Yo9o_XEOw |
+| P266 | المعادلة: حجم بحث عالي ومنافسة أقل | ب | Film Booth | 2:03 | https://youtu.be/k_Yo9o_XEOw |
+| P267 | الفيديوهات القديمة بقت هي اللي بتجيب المشاهدات | ب | Film Booth | 3:20 | https://youtu.be/Z5c3hqKoVT8 |
+| P268 | الطويل يتقصّر ويتبسّط فيرتب | ب | Film Booth | 4:25 | https://youtu.be/Z5c3hqKoFt8 |
+| P269 | أفلييت قبل المونيتايز | ب | Andrew Kan | 1:56 | https://youtu.be/L0LySVzsldE |
+| P270 | الإفصاح عن الأفلييت شرط جهة تنظيمية | ب | Andrew Kan | 2:12 | https://youtu.be/L0LySVzsldE |
+| P271 | بوستات المجتمع فرصة ظهور كل ٣ أيام | ب | Andrew Kan | 0:21 | https://youtu.be/kEx3vClNqds |
+| P272 | القناة الجديدة لما الفورمات مش راكب على القناة القديمة | ب | Jon Youshaei | 32:39 | https://youtu.be/Df10asLzwlY |
+| P273 | إنت بتكتب للسكربت وانت متصل بالشخص اللي بتكلمه | ب | Jon Youshaei | 39:25 | https://youtu.be/Fa1_VWuIElE |
+| P274 | الكونسبت بيتحسم قبل البحث، مش بعده | ب | Jon Youshaei | 45:45 | https://youtu.be/Fa1_VWuIElE |
+| P275 | العتبة الحالية: ١٠٠٠ مشترك + ٤٠٠٠ ساعة أو ١٠ مليون مشاهدة شورتس | أ | توثيق يوتيوب | — | https://support.google.com/youtube/answer/72851 |
+| P276 | ساعات مشاهدة الشورتس في الفيد مش بتتحسب في الـ٤٠٠٠ | أ | توثيق يوتيوب | — |  |
+| P277 | شرط إضافي: تحقق بخطوتين + ميزات متقدمة + AdSense | أ | توثيق يوتيوب | — |  |
+| P278 | الشروط الجديدة لازم تتقبل قبل ٣١ يناير ٢٠٢٧ | أ | توثيق يوتيوب | — |  |
+| P279 | طرق الكسب الرسمية في البرنامج | أ | توثيق يوتيوب | — | https://support.google.com/youtube/answer/72857 |
+| P280 | الإعلانات محتاجة حجم مشاهدات ضخم | ب | Think Media | 5:03 | https://youtu.be/fQVmvQWV8XA |
+| P281 | الراعي بيجي من ملاءمة التوبيك | ب | Think Media | 8:55 | https://youtu.be/fQVmvQWV8XA |
+| P282 | صفحتك ورقة بيضا كل مرة | ب | Think Media | 12:20 | https://youtu.be/fQVmvQWV8XA |
+| P283 | نموذج البيزنس بيتنفذ، مش بيتخطط | ب | Think Media | 13:32 | https://youtu.be/fQVmvQWV8XA |
+| P284 | المونيتايز مش محتاج مشاهدات بس، محتاج وقت مشاهدة | ب | Think Media | 6:00 | https://youtu.be/9Ldxq4Zgilg |
+| P285 | فوق ٨ دقايق = أكتر من موضع إعلاني | ب | Think Media | 6:21 | https://youtu.be/9Ldxq4Zgilg |
+| P286 | الشورتس: ٢٠ مليون للدخول و١٠ مليون للاستمرار | ب | Think Media | 6:14 | https://youtu.be/VVNjAQyxOac |
+| P287 | اللي جوه البرنامج مش مطالب يعيد التأهيل | ب | Think Media | 3:40 | https://youtu.be/VVNjAQyxOac |
+| P288 | العتبة اتحركت، والدخول بقى أصعب | ب | Think Media | 4:02 | https://youtu.be/VVNjAQyxOac |
+| P289 | القناة + AdSense: الاتنين قبل أي كلام عن الفلوس | ب | Think Media | 6:41 | https://youtu.be/8riSzz7r7yc |
+| P290 | يوتيوب بيختبر الشورت في أول ٢٤–٤٨ ساعة | ب | Think Media | 0:54 | https://youtu.be/XcTzxw9JAnM |
+| P291 | الاختبار بموجة جمهور أولى صغيرة | ب | Think Media | 1:09 | https://youtu.be/XcTzxw9JAnM |
+| P292 | مقياسين للشورت: السحب ونسبة المشاهدة | ب | Think Media | 1:50 | https://youtu.be/XcTzxw9JAnM |
+| P293 | الشورتس بتدفع سنتات، والحجم هو اللي بيفرق | ب | Think Media | 1:32 | https://youtu.be/XcTzxw9JAnM |
+| P294 | «انفجار» الشورتس مش من مقياس واحد | ب | Think Media | 1:54 | https://youtu.be/XcTzxw9JAnM |
+| P295 | قِسْ، راجع، حسّن: دورة الشورت | ب | Think Media | 0:12 | https://youtu.be/XcTzxw9JAnM |
+| P296 | العنوان لازم يتفهم قبل الكليك | ب | Think Media | 1:19 | https://youtu.be/pgrMDBEbjQE |
+| P297 | مش «تريك»، وعد بيتحقق | ب | Think Media | 2:46 | https://youtu.be/pgrMDBEbjQE |
+| P298 | العنوان بيتكتب من كلام البحث الفعلي | ب | Think Media | — | https://youtu.be/h-kJ1vlcK6k |
+| P299 | العنوان أداة بحث، مش شعار | ب | Think Media | — | https://youtu.be/h-kJ1vlcK6k |
+| P300 | بلاش «أهلاً بيكم في القناة» في الأول | ب | Think Media | 6:13 | https://youtu.be/3AybgtzmIug |
+| P301 | الهدف: «لازم أسمع ده» | ب | Think Media | 6:40 | https://youtu.be/3AybgtzmIug |
+| P302 | ضعف المشاهدات سببه غالبًا مفيش سكربت | ب | Think Media | 0:00 | https://youtu.be/3AybgtzmIug |
+| P303 | السكربت المظبوط بيرفع الكليك والاحتفاظ مع بعض | ب | Think Media | 0:13 | https://youtu.be/3AybgtzmIug |
+| P304 | اكتب وعنوانك قدامك | ب | Think Media | 3:31 | https://youtu.be/3AybgtzmIug |
+| P305 | نقاط الألم مدخل السكربت | ب | Think Media | 5:56 | https://youtu.be/3AybgtzmIug |
+| P306 | الفيديو مش عنك | ب | Think Media | 8:19 | https://youtu.be/3AybgtzmIug |
+| P307 | أول ثواني بعد الكليك هي اللي بتحسم | ب | Think Media | 2:29 | https://youtu.be/3AybgtzmIug |
+| P308 | تحسين السكربت يبدأ من الوعد مش من المعلومات | ب | Think Media | 0:13 | https://youtu.be/3AybgtzmIug |
+| P309 | السكربت هو المكان اللي الفيديو بيتقص فيه | ب | Film Booth | 6:48 | https://youtu.be/P1BusWrlwSA |
+| P310 | القرار بيتبني على نمط القناة، مش فيديو واحد | ب | Think Media | 3:48 | https://youtu.be/dAwU48Uubrk |
+| P311 | الاختبار: ينفع تتبدّل بقناة تانية؟ | ب | Think Media | 6:58 | https://youtu.be/dAwU48Uubrk |
+| P312 | اللي بلا وجه مسموح لو فيه حكاية ومساعد بالـAI مش سكام | ب | Think Media | 3:32 | https://youtu.be/dAwU48Uubrk |
+| P313 | إشارات الخطر الخمسة | ب | Think Media | 2:24 | https://youtu.be/dAwU48Uubrk |
+| P314 | إزالة ٤.٧ مليار مشاهدة = الرسالة مش نظرية | ب | Think Media | 0:33 | https://youtu.be/dAwU48Uubrk |
+| P315 | ابحث عن الثمبنيل قبل ما تصوّره | ب | Think Media | 0:46 | https://youtu.be/NimTQxY_DCk |
+| P316 | صوّر كذا صورة في نفس الجلسة | ب | Think Media | 2:18 | https://youtu.be/NimTQxY_DCk |
+| P317 | التصوير بيخلص قبل المونتاج يبدأ | ب | Think Media | 2:42 | https://youtu.be/NimTQxY_DCk |
+| P318 | الميزات المتقدمة هي اللي بتفتح ثمبنيل مخصص وفيديو فوق ١٥ دقيقة | ب | Think Media | 3:01 | https://youtu.be/laKS2LpyPlw |
+| P319 | ٣ ثمبنيلات بتتعرض على أنواع مختلفة من المشاهدين | ب | Think Media | 10:36 | https://youtu.be/rcFqyWYT1xY |
+| P320 | كليك ريت = كم واحد كان قدامه واختار يدخل | ب | Think Media | 7:59 | https://youtu.be/rC4qRNR8hKA |
+| P321 | موبايل + مايك لاسلكي + ترايبود كفاية للبداية | ب | Think Media | 12:56 | https://youtu.be/gmsakb5dnU0 |
+| P322 | الصوت قبل الكاميرا | ب | Think Media | 9:22 | https://youtu.be/gmsakb5dnU0 |
+| P323 | فيديوهات «أفضل X» بتتجدد كل سنة | ب | Think Media | 3:33 | https://youtu.be/wZsXFNVGW7Y |
+| P324 | التوبيكات اللي بتاخد مشاهدات دلوقتي مؤشر للطلب | ب | Think Media | 2:39 | https://youtu.be/_h7AH6TFaH0 |
+| P325 | اللي بيجيب المشاهدات هو الفيديو نفسه | ب | Think Media | 0:41 | https://youtu.be/9DBJXRy5dvk |
+| P326 | مش الخوارزمية، الفيديو وحش | ب | Think Media | 1:21 | https://youtu.be/9DBJXRy5dvk |
+| P327 | ١٠٠ فيديو، وتحسين واحد كل مرة | ب | Think Media | 2:00 | https://youtu.be/9DBJXRy5dvk |
+| P328 | تعلّم نصيحة ثمبنيل جديدة وطبّقها | ب | Think Media | 2:49 | https://youtu.be/9DBJXRy5dvk |
+| P329 | الطول والعنوان لازم يتطابقوا | ب | Think Media | 4:17 | https://youtu.be/9DBJXRy5dvk |
+| P330 | أسوأ نتيجة: المشاهد مش عارف بيدوس على إيه | ب | Think Media | 4:41 | https://youtu.be/9DBJXRy5dvk |
+| P331 | الفيديوهات بتشتغل لوحدها في الفيد | ب | Think Media | 5:27 | https://youtu.be/9DBJXRy5dvk |
+| P332 | التغليف = فكرة + توبيك + عنوان + ثمبنيل | ب | Think Media | 7:32 | https://youtu.be/BPF_bCx7hq0 |
+| P333 | المجهود كله بيروح في التصوير، والتغليف سايب | ب | Think Media | 7:44 | https://youtu.be/BPF_bCx7hq0 |
+| P334 | الفيديو الكويس مش بياخد مشاهدات لوحده، الباكدج بياخد | ب | Think Media | 6:58 | https://youtu.be/AV4r2Qixb1Y |
+| P335 | محدش بيتفرج على فيديو ما داسش عليه | ب | Think Media | 7:22 | https://youtu.be/AV4r2Qixb1Y |
+| P336 | الثمبنيل هو أول حاجة العين بتقع عليها | ب | Think Media | 0:22 | https://youtu.be/sCMMpw8qKRs |
+| P337 | الثمبنيل المزدحم والمستعجل هو الخطأ الأول | ب | Think Media | 0:00 | https://youtu.be/sCMMpw8qKRs |
+| P338 | العنوان «شوكولاتة أكتر وجزرة أقل» | ب | Think Media | 0:53 | https://youtu.be/sCMMpw8qKRs |
+| P339 | الناس عايزة الحل مش عايزة التعب | ب | Think Media | 1:19 | https://youtu.be/sCMMpw8qKRs |
+| P340 | الجمهور الحالي هو اللي بيعلّم النظام الفيديو لمين | ب | Think Media | 1:39 | https://youtu.be/ZAQJHdJZ-EQ |
+| P341 | السؤال الأول: مين أول ناس هتشوف؟ | ب | Think Media | 3:01 | https://youtu.be/ZAQJHdJZ-EQ |
+| P342 | خدمة الجمهور الأساسي بترفع التوزيع كله | ب | Think Media | 3:24 | https://youtu.be/ZAQJHdJZ-EQ |
+| P343 | يوتيوب بيدرس الكليكات والكومنتات والتاريخ ليجيب المشاهد الصح | ب | Think Media | 1:00 | https://youtu.be/ZAQJHdJZ-EQ |
+| P344 | الأوتلاير الموجود دليل طلب قابل للتحقق | ب | Think Media | 5:06 | https://youtu.be/ZAQJHdJZ-EQ |
+| P345 | ابنِ رحلة مشاهد، مش فيديوهات متفرقة | ب | Think Media | 5:58 | https://youtu.be/ZAQJHdJZ-EQ |
+| P346 | أقل من ١٠٠٠ مشاهدة مش دليل إن المحتوى وحش | ب | Think Media | 0:00 | https://youtu.be/kgosp1ZCiEs |
+| P347 | أول إصلاح مالوش علاقة بالمشاهدات | ب | Think Media | 0:20 | https://youtu.be/kgosp1ZCiEs |
+| P348 | الحساب لازم يبان موثوق | ب | Think Media | 0:26 | https://youtu.be/kgosp1ZCiEs |
+| P349 | إعادة تحسين المكتبة القديمة | ب | Think Media | 3:00 | https://youtu.be/kgosp1ZCiEs |
+| P350 | عتبة الكليك: ٣–٥٪ | ب | Think Media | 3:40 | https://youtu.be/kgosp1ZCiEs |
+| P351 | كليك ١٠٪+ = فيه اهتمام قابل للتحقق | ب | Think Media | 3:45 | https://youtu.be/kgosp1ZCiEs |
+| P352 | «متوقعش تفرج على فيديو مادوستش عليه» | ب | Think Media | 0:28 | https://youtu.be/sCMMpw8qKRs |
+| P353 | الفيديوهات اللي بتجاوب أسئلة متكررة | ب | Think Media | 2:08 | https://youtu.be/AV4r2Qixb1Y |
+| P354 | مراجعة منتج محدد بتظهر في البحث | ب | Think Media | 3:12 | https://youtu.be/AV4r2Qixb1Y |
+| P355 | ابدأ بانشر، وبعدين اتعلّم | ب | Think Media | 5:58 | https://youtu.be/AV4r2Qixb1Y |
+| P356 | اتجاه القناة بيتظبط بعدين | ب | Think Media | 1:06 | https://youtu.be/AV4r2Qixb1Y |
+| P357 | اتقان التغليف هو المهارة الأولى | ب | Think Media | 6:52 | https://youtu.be/AV4r2Qixb1Y |
+| P358 | الشورت بياخد مشاهدات في أول ساعة | ب | Think Media | 0:39 | https://youtu.be/pfWA60Whjfo |
+| P359 | الشورتس بتحوّل مشتركين أكتر من الطويل | ب | Think Media | 1:19 | https://youtu.be/pfWA60Whjfo |
+| P360 | الرقم الحقيقي: ١٢٤١ مشترك من مليون مشاهدة | ب | Think Media | 1:34 | https://youtu.be/pfWA60Whjfo |
+| P361 | الشورت لازم يطابق جمهور قناتك | ب | Think Media | 3:14 | https://youtu.be/pfWA60Whjfo |
+| P362 | يوتيوب بيعرض الشورت على اللي بيتفرجوا على قناتك | ب | Think Media | 3:20 | https://youtu.be/pfWA60Whjfo |
+| P363 | خسارة ثانية في الشورت = ٢–٣٪ من الفيديو | ب | Think Media | 7:03 | https://youtu.be/BPF_bCx7hq0 |
+| P364 | أول شورتين مش دايمًا بيدّوا إشارة | ب | Think Media | 1:58 | https://youtu.be/pfWA60Whjfo |
+| P365 | الناس بتستسلم بدري | ب | Think Media | 0:15 | https://youtu.be/BPF_bCx7hq0 |
+| P366 | فكر جمهور، مش خوارزمية | ب | Think Media | 9:49 | https://youtu.be/BPF_bCx7hq0 |
+| P367 | خدمة الجمهور هي اللي بتخلّي النظام يطابقك | ب | Think Media | 10:35 | https://youtu.be/BPF_bCx7hq0 |
+| P368 | الفيديو ممكن يكون كويس والجزء الناقص هو التغليف | ب | Think Media | 7:55 | https://youtu.be/BPF_bCx7hq0 |
+| P369 | السؤال قبل النشر: أول ناس هتتفاعل إزاي؟ | ب | Think Media | 2:56 | https://youtu.be/ZAQJHdJZ-EQ |
+| P370 | اختبر الباكدج بأداة A/B | ب | Think Media | 3:57 | https://youtu.be/IW5J7ckuEvM |
+| P371 | خلي الفيديو غير معلن وانت بتظبط الباك إند | ب | Think Media | 4:22 | https://youtu.be/IW5J7ckuEvM |
+| P372 | فعّل الميزات المتقدمة قبل ما تحتاجها | ب | Think Media | 5:37 | https://youtu.be/IW5J7ckuEvM |
+| P373 | ثمبنيل مخصص من الميزات المتوسطة | ب | Think Media | 5:49 | https://youtu.be/IW5J7ckuEvM |
+| P374 | ملف القناة لازم يبان حقيقي | ب | Think Media | 2:04 | https://youtu.be/kgosp1ZCiEs |
+| P375 | أربعة أسئلة مع كل نظرة على الأنالتكس | ب | Think Media | 0:20 | https://youtu.be/RQwsKUPITz0 |
+| P376 | السؤال الأول: أنهي فيديوهات شغالة؟ | ب | Think Media | 0:30 | https://youtu.be/RQwsKUPITz0 |
+| P377 | السؤال التاني: إيه اللي أوقف؟ | ب | Think Media | 2:06 | https://youtu.be/RQwsKUPITz0 |
+| P378 | ضاعف اللي شغال | ب | Think Media | 5:30 | https://youtu.be/RQwsKUPITz0 |
+| P379 | متحكمش على فيديو من أول يوم ولا أسبوع ولا شهر | ب | Think Media | 7:34 | https://youtu.be/RQwsKUPITz0 |
+| P380 | آخر ٩٠ يوم هي اللي تحدد الفيديوهات الجاية | ب | Think Media | 8:20 | https://youtu.be/RQwsKUPITz0 |
+| P381 | مش كل نجاح = مشاهدات | ب | Think Media | 6:24 | https://youtu.be/RQwsKUPITz0 |
+| P382 | الأنالتكس الرسمي مش بيقطع زي ما انت عايز | ب | Think Media | 6:15 | https://youtu.be/RQwsKUPITz0 |
+| P383 | توب سيرش ترمز = لغة الجمهور الحقيقية | ب | Think Media | 9:06 | https://youtu.be/RQwsKUPITz0 |
+| P384 | ادرس الفيديوهات المقترحة اللي مش بتاعتك | ب | Think Media | 10:35 | https://youtu.be/RQwsKUPITz0 |
+| P385 | شاشة النهاية: فيديو واحد محدد أفضل من قايمة | ب | Think Media | 13:36 | https://youtu.be/RQwsKUPITz0 |
+| P386 | قود المشاهد بالكلام لفيديو معين | ب | Think Media | 13:52 | https://youtu.be/RQwsKUPITz0 |
+| P387 | رقّم محتواك | ب | Think Media | 1:25 | https://youtu.be/9-SfHkf8ZJo |
+| P388 | الترقيم بيسهّل المتابعة | ب | Think Media | 1:44 | https://youtu.be/9-SfHkf8ZJo |
+| P389 | حدد النقاط الأساسية قبل التسجيل | ب | Think Media | 1:57 | https://youtu.be/9-SfHkf8ZJo |
+| P390 | اعرف انت جاي تدّي إيه: نصيحة، ترفيه، ولا تحفيز | ب | Think Media | 0:56 | https://youtu.be/9-SfHkf8ZJo |
+| P391 | التوصيل هو اللي بيخلي المشاهد يكمل | ب | Think Media | 0:15 | https://youtu.be/9-SfHkf8ZJo |
+| P392 | اقطع الحشو | ب | Think Media | 13:34 | https://youtu.be/ME3WOjDKTg4 |
+| P393 | الإيديتنج هو محور المشاهدات | ب | Think Media | 12:05 | https://youtu.be/ME3WOjDKTg4 |
+| P394 | لو شافوا ومدوسوش، انت خسرت | ب | Think Media | 8:28 | https://youtu.be/ME3WOjDKTg4 |
+| P395 | متبدأش بفيديو ٤ ساعات | ب | Think Media | 6:15 | https://youtu.be/ME3WOjDKTg4 |
+| P396 | الأقصر أحسن في البداية | ب | Think Media | 6:28 | https://youtu.be/ME3WOjDKTg4 |
+| P397 | مفيش طريقة تعرف أنهي فيديو هيمشي | ب | Think Media | 2:10 | https://youtu.be/doR2BmAN7EI |
+| P398 | انشر أكبر عدد ممكن في الأول | ب | Think Media | 2:22 | https://youtu.be/doR2BmAN7EI |
+| P399 | الفيديو اللي مكنتش متوقعه هو اللي نجح | ب | Think Media | 2:30 | https://youtu.be/doR2BmAN7EI |
+| P400 | الثبات شرط، مش ميزة | ب | Think Media | 1:55 | https://youtu.be/doR2BmAN7EI |
+| P401 | فيديوهين = مفيش بيانات | ب | Think Media | 3:04 | https://youtu.be/dg_vuvT-YAM |
+| P402 | جدولة النشر ممارسة أساسية | ب | Think Media | 3:47 | https://youtu.be/dg_vuvT-YAM |
+| P403 | الميزات بتطلع على موجات، والقناة بتحتاج وقت | ب | Think Media | 5:23 | https://youtu.be/dg_vuvT-YAM |
+| P404 | متقصّرش في العنوان والثمبنيل | ب | Think Media | 7:49 | https://youtu.be/ME3WOjDKTg4 |
+| P405 | الموضوع جزء من التغليف، مش العنوان بس | ب | Think Media | 10:55 | https://youtu.be/ME3WOjDKTg4 |
+| P406 | لو التوبيك والمعلومة صح، المشاهد بيسامح في الثمبنيل | ب | Think Media | 11:09 | https://youtu.be/ME3WOjDKTg4 |
+| P407 | كورسات بتقول العنوان والثمبنيل أهم من المحتوى | ب | Think Media | 4:35 | https://youtu.be/doR2BmAN7EI |
+| P408 | محتوى كويس + تغليف وحش = أسف | ب | Think Media | 5:02 | https://youtu.be/doR2BmAN7EI |
+| P409 | اللي ناجحين تغليفهم كويس | ب | Think Media | 4:42 | https://youtu.be/doR2BmAN7EI |
+| P410 | رقمين بس على بالك | ب | Think Media | 7:59 | https://youtu.be/ME3WOjDKTg4 |
+| P411 | ١٠+ دقايق مش شرط | ب | Think Media | — | https://youtu.be/dJJ9ESm1ssQ |
+| P412 | يوتيوب بيختبر الجديد ويحطه في أماكن | ب | Think Media | 8:23 | https://youtu.be/ME3WOjDKTg4 |
+| P413 | وقت الذروة في الأنالتكس | ب | Think Media | 1:57 | https://youtu.be/dg_vuvT-YAM |
+| P414 | جدول الرفع بدل الرفع اليدوي | ب | Think Media | 2:46 | https://youtu.be/dg_vuvT-YAM |
+| P415 | عدد المتابعين بقى أقل أهمية | ب | Think Media | — | https://youtu.be/dJJ9ESm1ssQ |
+| P416 | في ناس بتبيع «هاكات» بدل المبدأ | ب | Think Media | — | https://youtu.be/dJJ9ESm1ssQ |
+| P417 | قنوات يوتيوب الرسمية مصدر للميزات الجديدة | ب | Think Media | 2:11 | https://youtu.be/HEB4olyQzmI |
+| P418 | النظام اللي تحت المشاهدات | ب | Think Media | 0:07 | https://youtu.be/nLWDg9fE2TQ |
+| P419 | منتجك أو خدمتك عشان الإيراد يكبر | ب | Think Media | 2:16 | https://youtu.be/nLWDg9fE2TQ |
+| P420 | ابني بيزنس خلفي من الأول | ب | Think Media | 7:15 | https://youtu.be/doR2BmAN7EI |
+| P421 | مش لازم توظّف، تقدر تشارك | ب | Think Media | 5:50 | https://youtu.be/doR2BmAN7EI |
+| P422 | ادرس المنافسة على أساس نيتشك | ب | Think Media | 3:22 | https://youtu.be/doR2BmAN7EI |
+| P423 | البحث نفسه هو اللي بيوصلك للمصادر | ب | Think Media | 3:50 | https://youtu.be/doR2BmAN7EI |
+| P424 | بلاي ليست «Quick Tips from YouTube HQ» | ب | Think Media | 0:29 | https://youtu.be/HEB4olyQzmI |
+| P425 | للخوارزمية وظيفتين بس | ب | Think Media | — | https://youtu.be/v4_s1MQCy1Y |
+| P426 | التخصيص هو الأساس، مش الاستثناء | ب | Think Media | — | https://youtu.be/v4_s1MQCy1Y |
+| P427 | النظام بيبني «شخصية رقمية» لكل مشاهد | ب | Think Media | — | https://youtu.be/v4_s1MQCy1Y |
+| P428 | لكل فيديو، فيه ترتيب لأحسن الفيديوهات اللي بيتفرج عليها جمهوره | ب | Think Media | — | https://youtu.be/v4_s1MQCy1Y |
+| P429 | الموضوعين المختلفين ممكن يتعرضوا لنفس السبب | ب | Think Media | — | https://youtu.be/v4_s1MQCy1Y |
+| P430 | الكليك هو اللي بيفصل بين خيارين | ب | Think Media | — | https://youtu.be/v4_s1MQCy1Y |
+| P431 | النظام بيفضّل التركيز على اللي المشاهد عايزه النهاردة | ب | Think Media | — | https://youtu.be/v4_s1MQCy1Y |
+| P432 | النظام بيقترح مواضيع جديدة كمان | ب | Think Media | — | https://youtu.be/v4_s1MQCy1Y |
+| P433 | اللي بيشرح الخوارزمية بيشرح «هي مهتمة بإيه» | ب | Think Media | — | https://youtu.be/v4_s1MQCy1Y |
+| P434 | الفيديو بيوصّلك لواحد مهتم فعلًا، مش لأي حد | ب | Think Media | 5:20 | https://youtu.be/Asxu7cVIJ8M |
+| P435 | يوتيوب تاني أكبر محرك بحث | ب | Think Media | 2:15 | https://youtu.be/K1deAtYGKOY |
+| P436 | اسأل: جمهوري بيسأل إيه، وأوصّل الفيديو للناحية التانية من السؤال | ب | Think Media | 2:33 | https://youtu.be/K1deAtYGKOY |
+| P437 | الترتيب بيبان في الأنالتكس | ب | Think Media | 2:56 | https://youtu.be/K1deAtYGKOY |
+| P438 | المنصات التانية مش محركات بحث | ب | Think Media | 3:29 | https://youtu.be/K1deAtYGKOY |
+| P439 | فيديو ٤ سنين بيبني بيزنس النهاردة | ب | Think Media | 4:09 | https://youtu.be/K1deAtYGKOY |
+| P440 | الفيديو اللي بيجاوب سؤال أحسن من فيديو «نصايح» | ب | Think Media | 2:10 | https://youtu.be/Asxu7cVIJ8M |
+| P441 | فيديو «X مقابل Y» بيوضّح الفرق | ب | Think Media | 2:34 | https://youtu.be/Asxu7cVIJ8M |
+| P442 | «الحفرة» اللي فيها جمهورك: جروبات فيها أسئلة | ب | Think Media | 9:26 | https://youtu.be/Asxu7cVIJ8M |
+| P443 | جاوب في الكومنت وحط اللينك | ب | Think Media | 16:08 | https://youtu.be/Asxu7cVIJ8M |
+| P444 | الفيديو الممل بيتدفن بسرعة | ب | Think Media | — | https://youtu.be/pHQ_GOl2eIE |
+| P445 | لو الناس وقفت بدري، التوزيع بيقف | ب | Think Media | — | https://youtu.be/pHQ_GOl2eIE |
+| P446 | التوقعات غير الواقعية سبب الانسحاب الأول | ب | Think Media | — | https://youtu.be/pHQ_GOl2eIE |
+| P447 | أسباب التوقف الأربعة | ب | Think Media | — | https://youtu.be/pHQ_GOl2eIE |
+| P448 | السوق زحم بس الفرص أكبر | ب | Think Media | — | https://youtu.be/pHQ_GOl2eIE |
+| P449 | يوتيوب بقى عالمي | ب | Think Media | — | https://youtu.be/pHQ_GOl2eIE |
+| P450 | الفيديو بيشتغل وانت نايم | ب | Think Media | — | https://youtu.be/pHQ_GOl2eIE |
+| P451 | الخطأ الأول: تنشر فيديو واحد وتستنى | ب | Think Media | 0:34 | https://youtu.be/r4JoCKpfLVg |
+| P452 | ابدأ بخمس فيديوهات | ب | Think Media | 1:02 | https://youtu.be/r4JoCKpfLVg |
+| P453 | الفيديو اللي بيخدم بياخد مكافأة | ب | Think Media | 2:40 | https://youtu.be/r4JoCKpfLVg |
+| P454 | حط المشاهد قدامك في كل خطوة | ب | Think Media | 3:31 | https://youtu.be/r4JoCKpfLVg |
+| P455 | «مش عارف أعمل إيه» = مفيش نظام | ب | Think Media | 2:17 | https://youtu.be/r4JoCKpfLVg |
+| P456 | التوزيع مش لازم يكون مستدام عشان يفيد | ب | Think Media | 12:48 | https://youtu.be/Asxu7cVIJ8M |
+| P457 | جواب بلا فيديو لسه جواب | ب | Think Media | 17:52 | https://youtu.be/Asxu7cVIJ8M |
+| P458 | كل جواب بيبني مكتبة تترشح لسنين | ب | Think Media | 18:02 | https://youtu.be/Asxu7cVIJ8M |
+| P459 | أول ١٠ ثواني على أي منصة | ب | Think Media | — | https://youtu.be/x7CZHtEfXDw |
+| P460 | عنوان البث/الوصف بيستهدف جمهور محدد | ب | Think Media | — | https://youtu.be/x7CZHtEfXDw |
+| P461 | الثمبنيل بيتصوّر، مش بيتقص من الفيديو | ب | Think Media | 41:47 | https://youtu.be/foYyeGLf9yU |
+| P462 | صوّر ثمبنيل مخصوص | ب | Think Media | 42:10 | https://youtu.be/foYyeGLf9yU |
+| P463 | مش محتاج كل العدة | ب | Think Media | 11:14 | https://youtu.be/foYyeGLf9yU |
+| P464 | الصوت الأوتوماتيك بيجيب ضوضاء | ب | Think Media | 24:42 | https://youtu.be/foYyeGLf9yU |
+| P465 | نظّم المادة قبل ما تبدأ تحرّر | ب | Think Media | 32:22 | https://youtu.be/foYyeGLf9yU |
+| P466 | الشرح النصي للفيديو مش جزء من التغليف | ب | Think Media | 3:31 | https://youtu.be/r4JoCKpfLVg |
+| P467 | الافتتاحية لازم تدّي سبب للبقاء | ب | Think Media | — | https://youtu.be/x7CZHtEfXDw |
+| P468 | متضيّعش أول لحظات في التعريف بنفسك | ب | Think Media | — | https://youtu.be/x7CZHtEfXDw |
+| P469 | القرار بيتاخد على الوعد، مش على الجهد | ب | Think Media | 2:10 | https://youtu.be/Asxu7cVIJ8M |
+| P470 | ابدأ من السؤال اللي بيتكرر | ب | Think Media | 2:33 | https://youtu.be/K1deAtYGKOY |
+| P471 | الفيديو بيشتغل على المنصة الواحدة | ب | Think Media | — | https://youtu.be/x7CZHtEfXDw |
+| P472 | الأرقام الأولى مش حكم | ب | Think Media | — | https://youtu.be/pHQ_GOl2eIE |
+| P473 | النظام والدعم بيقللوا التوقف | ب | Think Media | — | https://youtu.be/pHQ_GOl2eIE |
+| P474 | الشغل بيتراكم لو المكتبة اتبنت | ب | Think Media | — | https://youtu.be/pHQ_GOl2eIE |
+| P475 | المحتوى الكويس مش التفسير الوحيد | ب | Think Media | 0:50 | https://youtu.be/_9lG8N9Tb-g |
+| P476 | ابدأ من الوجع، مش من الموضوع | ب | Think Media | 1:38 | https://youtu.be/_9lG8N9Tb-g |
+| P477 | السوق مش مشبع، فيه مساحة للترتيب | ب | Think Media | 3:55 | https://youtu.be/_9lG8N9Tb-g |
+| P478 | أول عنوان في دماغك هو اللي بيقتل الفيديو | ب | Think Media | 4:54 | https://youtu.be/_9lG8N9Tb-g |
+| P479 | مش ثمبنيل واحد، كذا ثمبنيل | ب | Think Media | 5:52 | https://youtu.be/_9lG8N9Tb-g |
+| P480 | لو المشاهد مش عارف هياخد إيه، مش هيدوس | ب | Think Media | — | https://youtu.be/KJBEGEH2xwA |
+| P481 | إجراء واحد بس في الفيديو | ب | Think Media | — | https://youtu.be/KJBEGEH2xwA |
+| P482 | الفكرة الضعيفة مش بتتشال بالتغليف | ب | Think Media | — | https://youtu.be/KJBEGEH2xwA |
+| P483 | استهلاك معلومات بدل تنفيذ | ب | Think Media | — | https://youtu.be/WIklOWuEWD8 |
+| P484 | متحطش إحساسك في إيد الآلة | ب | Think Media | — | https://youtu.be/WIklOWuEWD8 |
+| P485 | العلاقة بتخلي حتى الفيديو العادي مهم | ب | Think Media | — | https://youtu.be/WIklOWuEWD8 |
+| P486 | اللي بيعوقك في الأول: مفيش وضوح | ب | Think Media | 1:05 | https://youtu.be/rKW7_-EDSQY |
+| P487 | المهارة الأولى: صناعة الفيديو | ب | Think Media | 1:37 | https://youtu.be/rKW7_-EDSQY |
+| P488 | بعد ١٠٠٠ مشترك بتتفتح المونيتايز | ب | Think Media | 5:23 | https://youtu.be/rKW7_-EDSQY |
+| P489 | ارفع فيديو واحد في الأسبوع على الأقل | ب | Think Media | 2:03 | https://youtu.be/oeQuN3V_bZM |
+| P490 | الهاشتاجات للتنظيم، مش للترتيب | ب | Think Media | 1:04 | https://youtu.be/oeQuN3V_bZM |
+| P491 | وقت النشر مش مهم لو محدش يعرفك | ب | Think Media | 2:26 | https://youtu.be/oeQuN3V_bZM |
+| P492 | رقمين بس: الكليك ومتوسط مدة المشاهدة | ب | Think Media | 5:01 | https://youtu.be/oeQuN3V_bZM |
+| P493 | السيو على يوتيوب حاجة مش موجودة على المنصات التانية | ب | Think Media | 4:22 | https://youtu.be/oeQuN3V_bZM |
+| P494 | متفتكرش إن جمهورك عارف كل حاجة | ب | Think Media | 1:42 | https://youtu.be/bulcOIY5o5o |
+| P495 | يوتيوب بيدفع القنوات الصغيرة | ب | Think Media | 0:00 | https://youtu.be/9FROue4-aN8 |
+| P496 | نفس نوع الفيديو كل مرة = نمو أبطأ | ب | Think Media | 0:00 | https://youtu.be/bulcOIY5o5o |
+| P497 | الهاو-تو دائم الخضرة | ب | Think Media | 0:52 | https://youtu.be/bulcOIY5o5o |
+| P498 | الريأكشن بيوصّلك لجمهور جديد | ب | Think Media | 3:04 | https://youtu.be/bulcOIY5o5o |
+| P499 | اسم القناة يقول انت بتعمل إيه | ب | Think Media | 2:30 | https://youtu.be/8EPZ8ndasMg |
+| P500 | الاسم والحاندل بيتغيروا، فمتجمّدش | ب | Think Media | 0:06 | https://youtu.be/8EPZ8ndasMg |
+
+---
+
+## ملاحظات على الفهرس
+
+1. **P30 اتشالت** — الفحص بالعين أثبت إن وصف الثمبنيل مش مطابق للصورة، فالقاعدة مش قائمة.
+2. **P68 معرفة مسجلة (ج)** — مش قاعدة، مش بتدخل البوابة.
+3. **١٢ صف محتاج استكمال مصدر:** P26 · P28–P34 · P64–P67 — القواعد نفسها كاملة في ملفات الدفعات، بس سطر المصدر في الفهرس فاضي (صيغة قديمة مختلفة). الاستكمال يدوي سريع.
+4. **الطبقة أ = ١٩** (منهم ٧ من صفحات توثيق يوتيوب اتقروا النهاردة: 16391400 · 6390658 · 72851 · 72857 · 12843009 · 1311392 · 6175006).
