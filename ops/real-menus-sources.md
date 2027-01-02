@@ -7,6 +7,8 @@
 | بواتا Büata — الشيخ زايد | egmenus (بيجمع منيو طلبات) `egmenus.com/ar/restaurant/buata` | محدّث يونيو ٢٠٢٦ | ٢١ صنف في ٥ أقسام | ١٦ في ٤ أقسام (بلوندي · براوني · ميني لوف · كوكيز) |
 | روم آرت Room Art Space — وسط البلد | منيو بونبيل الرسمي `roomartspace.bonbell.online/restaurants/735` (متسجل عندنا في `ops/roomart-menu-source.md`) | ٢٨ ديسمبر ٢٠٢٦ | ٩٠ كارت | ١٦ في ٤ أقسام (Hot Coffee · Iced Coffee · Appetizers · Milkshakes) — الأسماء بالإنجليزي زي ما هي عندهم |
 | قهوة ريش Café Riche — وسط البلد | elmenus `elmenus.com/ar/القاهرة/كافيه-ريش-valp` | ٢ يناير ٢٠٢٧ | ٩ أقسام | ١٦ في ٤ أقسام (مقبلات وسلطات · أطباق رئيسية · جانبية · حلويات) |
+| فورناليا Fornalia — الزمالك | egmenus `egmenus.com/ar/restaurant/fornalia` للـ١٢ صنف المشهورين + egmaps `egmaps.com/place?id=fa342ac6…` لـ٤ أصناف (Crookie 185 · Kunafa Pistachio Croissant 225 · Mix cheese sandwich 260 · Mini Croissant 6 pcs 160) | ٢ يناير ٢٠٢٧ | ٨٥ صنف في ١٣ قسم | ١٦ في ٤ أقسام (كرواسون · مخبوزات · قهوة · ساندويتش وحلى) |
+| كرك بوي Karak Boy — القاهرة | **موقعه الرسمي** `karakboy.com/menu` | ٢ يناير ٢٠٢٧ | ١٤ قسم | ١٦ في ٤ أقسام (شاي الكرك · براتا · أطباق الأرز · حلى) |
 
 ## حاجات لازم تتقال لو حد سأل
 - **مفيش QR على الصفحات دي** عن قصد: مفيش لينك رسمي متأكد منه لكل محل، وQR بيروح لمكان غلط أسوأ من مفيش QR. بيرجع أول ما يبقى للعميل صفحة أو رقم مؤكد.
