@@ -4128,3 +4128,408 @@
 4. **«مشوفتهاش»**: صفر.
 5. **التكرار:** ١٩ «تكملة» لقواعد قديمة — مفيش نسخة.
 6. **الإجمالي:** ٣٢٤ قاعدة (P1–P324). باقي ١٧٦ للهدف.
+
+
+---
+
+# الدفعة الكبيرة ٦ — @thinkmediatv: الأساس · التغليف · أول ٤٨ ساعة (٥٠ قاعدة)
+
+**المصدر:** Think Media — ٨ فيديوهات جديدة (منهم فيديو نصايح MrBeast على القناة).
+**التاريخ:** ٢ يناير ٢٠٢٧.
+**الطبقة:** كلها **ب — نصيحة صانع** (نصايح MrBeast منقولة في فيديو Think Media، ومكتوب كده في كل قاعدة).
+**العدد:** ٥٠ قاعدة · P325 → P374.
+
+**الفيديوهات:** 9DBJXRy5dvk (MrBeast Shares His Best YouTube Advice 19د) · ZAQJHdJZ-EQ (2026 Algorithm Explained 11د) · kgosp1ZCiEs (Less Than 1,000 Views 15د) · sCMMpw8qKRs (HUGE Mistakes 10د) · BPF_bCx7hq0 (Genius Advice for Small Channels 22د) · pfWA60Whjfo (0→1000 Subs in 9 Days 9د) · AV4r2Qixb1Y (Grow From Scratch 14د) · IW5J7ckuEvM (Studio for Beginners 18د).
+
+---
+
+## أ) الأساس: فيديو كويس هو السبب، والباقي أدوات (P325 – P331)
+
+### P325 — اللي بيجيب المشاهدات هو الفيديو نفسه
+
+**الحرفي:** "the sooner you learn how to make good, great videos that people actually wanna watch, the sooner you'll get views"
+**المصدر:** Think Media · MrBeast Shares His Best YouTube Advice · ~0:41 · https://youtu.be/9DBJXRy5dvk
+**الشرح:** الترتيب واضح: جودة الفيديو الأول، والمشاهدات نتيجة. كل تحسين في التوزيع بيعمل على فيديو الناس عايزة تشوفه.
+**الحكم:** نصيحة صانع (ب) — كلام MrBeast منقول في فيديو Think Media.
+
+### P326 — مش الخوارزمية، الفيديو وحش
+
+**الحرفي:** "It's not the algorithm, it's not anything, it's just like most, me and most people who are in my position, you just make terrible videos and that's okay because you've gotta make a bunch of videos and improve over time to be great."
+**المصدر:** Think Media · MrBeast Shares His Best YouTube Advice · ~1:21 · https://youtu.be/9DBJXRy5dvk
+**الشرح:** التفسير الافتراضي لفشل الفيديو هو الجودة، مش النظام. و«مش مشكلة» لأن التحسن بييجي بالعدد.
+**الحكم:** نصيحة صانع (ب) — MrBeast.
+
+### P327 — ١٠٠ فيديو، وتحسين واحد كل مرة
+
+**الحرفي:** "all you need to do, and this applies to people who have not uploaded videos but have dreams of being a YouTuber, is make 100 videos and improve something every time."
+**المصدر:** Think Media · MrBeast Shares His Best YouTube Advice · ~2:00 · https://youtu.be/9DBJXRy5dvk
+**الشرح:** الرقم بيحوّل الهدف من «فيديو ناجح» لـ«مئة محاولة بتحسين متكرر». التحسين لازم يكون محدد، واحد كل مرة.
+**الحكم:** نصيحة صانع (ب) — MrBeast. **تكملة P151**.
+
+### P328 — تعلّم نصيحة ثمبنيل جديدة وطبّقها
+
+**الحرفي:** "try to, you know, study a new thumbnail tip and implement it."
+**المصدر:** Think Media · MrBeast Shares His Best YouTube Advice · ~2:49 · https://youtu.be/9DBJXRy5dvk
+**الشرح:** التعلم بلا تطبيق مش بيتقاس. كل فيديو بيبقى تجربة على نصيحة واحدة محددة.
+**الحكم:** نصيحة صانع (ب) — MrBeast.
+
+### P329 — الطول والعنوان لازم يتطابقوا
+
+**الحرفي:** "even nuances of the length of the video based against the title will affect whether people want to click it, 'cause sometimes they just don't add up."
+**المصدر:** Think Media · MrBeast Shares His Best YouTube Advice · ~4:17 · https://youtu.be/9DBJXRy5dvk
+**الشرح:** عنوان بيوعد بحاجة كبيرة وفيديو ٣ دقايق = عدم تطابق. التطابق بين الوعد والطول جزء من قرار الكليك نفسه.
+**الحكم:** نصيحة صانع (ب) — MrBeast. **تكملة P28/P218**.
+
+### P330 — أسوأ نتيجة: المشاهد مش عارف بيدوس على إيه
+
+**الحرفي:** "that's the worst thing because then people don't even know what they're clicking on."
+**المصدر:** Think Media · MrBeast Shares His Best YouTube Advice · ~4:41 · https://youtu.be/9DBJXRy5dvk
+**الشرح:** الغموض مش تشويق. الغموض بيمنع القرار، والتشويق بيدّي سبب للقرار.
+**الحكم:** نصيحة صانع (ب) — MrBeast. **تكملة P101**.
+
+### P331 — الفيديوهات بتشتغل لوحدها في الفيد
+
+**الحرفي:** "I've always thought about the thumbnail, but now on YouTube, videos automatically play."
+**المصدر:** Think Media · MrBeast Shares His Best YouTube Advice · ~5:27 · https://youtu.be/9DBJXRy5dvk
+**الشرح:** التشغيل التلقائي معناه إن أول فريم بقى بيلعب دور الثمبنيل. اللحظة الأولى من الفيديو بقت جزء من التغليف.
+**الحكم:** نصيحة صانع (ب) — MrBeast. **تكملة P10** (الهوك في أول فريم).
+
+---
+
+## ب) التغليف: الفكرة والتوبيك والعنوان والثمبنيل (P332 – P339)
+
+### P332 — التغليف = فكرة + توبيك + عنوان + ثمبنيل
+
+**الحرفي:** "a big part of it came down to the packaging, which if you don't know what packaging is, it's your video idea, it's the topic, it's the title, and it's the thumbnail."
+**المصدر:** Think Media · Genius YouTube Advice for Small Channels · ~7:32 · https://youtu.be/BPF_bCx7hq0
+**الشرح:** التغليف أربع طبقات، وأضعف طبقة هي اللي بتحدد النتيجة. تحسين العنوان بلا تحسين الفكرة بيشتري نتيجة مؤقتة.
+**الحكم:** نصيحة صانع (ب). **تكملة P113**.
+
+### P333 — المجهود كله بيروح في التصوير، والتغليف سايب
+
+**الحرفي:** "A lot of people put all their effort into shooting YouTube videos and what they don't realize is and where they're lacking is their thumbnails aren't good, their titles aren't good, their ideas aren't good."
+**المصدر:** Think Media · Genius YouTube Advice for Small Channels · ~7:44 · https://youtu.be/BPF_bCx7hq0
+**الشرح:** اختلال توزيع المجهود هو المشكلة الشائعة: تصوير كتير وتغليف قليل. النتيجة إن الفيديو الكويس مش بيتشاف.
+**الحكم:** نصيحة صانع (ب). **تكملة P211**.
+
+### P334 — الفيديو الكويس مش بياخد مشاهدات لوحده، الباكدج بياخد
+
+**الحرفي:** "great videos don't even necessarily get views, but instead really great video packages get clicked on and then people watch those videos."
+**المصدر:** Think Media · How to Grow a YouTube Channel From Scratch in 2026 · ~6:58 · https://youtu.be/AV4r2Qixb1Y
+**الشرح:** الجودة شرط داخلي، والكليك شرط خارجي. الفيديو الكويس اللي مش مغلّف كويس مش بيدخل المنافسة أصلًا.
+**الحكم:** نصيحة صانع (ب).
+
+### P335 — محدش بيتفرج على فيديو ما داسش عليه
+
+**الحرفي:** "people can't actually watch a video that they never click on."
+**المصدر:** Think Media · How to Grow a YouTube Channel From Scratch in 2026 · ~7:22 · https://youtu.be/AV4r2Qixb1Y
+**الشرح:** بديهية بس بتتنسى: كل مجهود الاحتفاظ بيتبني على كليك حصل. صفر كليك = صفر احتفاظ مهما كانت الجودة.
+**الحكم:** نصيحة صانع (ب). **تكملة P207**.
+
+### P336 — الثمبنيل هو أول حاجة العين بتقع عليها
+
+**الحرفي:** "When someone opens up YouTube on their phone or on the computer the first thing that they look at is thumbnails."
+**المصدر:** Think Media · HUGE Mistakes SMALL YouTubers Keep Making! · ~0:22 · https://youtu.be/sCMMpw8qKRs
+**الشرح:** الترتيب في الشاشة هو الترتيب في القرار. الثمبنيل بيتشاف قبل العنوان، وقبل أي حكم على القناة.
+**الحكم:** نصيحة صانع (ب).
+
+### P337 — الثمبنيل المزدحم والمستعجل هو الخطأ الأول
+
+**الحرفي:** "The first mistake that small YouTubers are making on their YouTube videos is that their thumbnails are busy and rushed."
+**المصدر:** Think Media · HUGE Mistakes SMALL YouTubers Keep Making! · ~0:00 · https://youtu.be/sCMMpw8qKRs
+**الشرح:** الزحمة والاستعجال وجهين لنفس المشكلة: مفيش قرار واضح في التصميم. الثمبنيل لازم يقول حاجة واحدة.
+**الحكم:** نصيحة صانع (ب). **تكملة P179**.
+
+### P338 — العنوان «شوكولاتة أكتر وجزرة أقل»
+
+**الحرفي:** "another major tip here is to have your title be a little bit more chocolate and less carrot."
+**المصدر:** Think Media · HUGE Mistakes SMALL YouTubers Keep Making! · ~0:53 · https://youtu.be/sCMMpw8qKRs
+**الشرح:** الجزرة هي «لازم تعمل كذا»، والشوكولاتة هي الحاجة اللي المشاهد عايزها فعلًا. العنوان اللي بيبدأ بالواجب بيقلّل الكليك.
+**الحكم:** نصيحة صانع (ب) — استعارة القناة، والشرح توضيح ليها.
+
+### P339 — الناس عايزة الحل مش عايزة التعب
+
+**الحرفي:** "if I had a health and fitness channel the answer that most people need is they need to work out consistently and eat a healthy diet but most people don't want to actually do those things."
+**المصدر:** Think Media · HUGE Mistakes SMALL YouTubers Keep Making! · ~1:19 · https://youtu.be/sCMMpw8qKRs
+**الشرح:** الفرق بين «الإجابة الصح» و«الإجابة اللي هيتدوس عليها». الفيديو بيوعد بالنتيجة، والناس بتقبل التعب بعد ما تدخل.
+**الحكم:** نصيحة صانع (ب). **تكملة P227**.
+
+---
+
+## ج) أول ٢٤–٤٨ ساعة والجمهور الأساسي (P340 – P345)
+
+### P340 — الجمهور الحالي هو اللي بيعلّم النظام الفيديو لمين
+
+**الحرفي:** "in the first 24 to 48 hours, this little short window really does matter because your current viewers are going to teach the algorithm who your video is designed for."
+**المصدر:** Think Media · The 2026 YouTube Algorithm Explained · ~1:39 · https://youtu.be/ZAQJHdJZ-EQ
+**الشرح:** أول يومين هما مرحلة التعريف. لو الجمهور الأول غلط، التعريف بيطلع غلط والتوزيع بيتوجه لمكان مش بتاعك.
+**الحكم:** نصيحة صانع (ب). **تكملة P290**.
+
+### P341 — السؤال الأول: مين أول ناس هتشوف؟
+
+**الحرفي:** "Who are the first people who have the opportunity to watch and are they going to click on this video and even be interested at all."
+**المصدر:** Think Media · The 2026 YouTube Algorithm Explained · ~3:01 · https://youtu.be/ZAQJHdJZ-EQ
+**الشرح:** قبل النشر، حدد الشريحة اللي هتتعرض الأول. لو مش قادر تحددها، الاختبار الأول هيبقى عشوائي.
+**الحكم:** نصيحة صانع (ب).
+
+### P342 — خدمة الجمهور الأساسي بترفع التوزيع كله
+
+**الحرفي:** "you do want to come back to thinking about how can I serve my core audience and my core viewers the best because that's going to help increase the overall distribution of the YouTube algorithm."
+**المصدر:** Think Media · The 2026 YouTube Algorithm Explained · ~3:24 · https://youtu.be/ZAQJHdJZ-EQ
+**الشرح:** فيه تعارض ظاهري بين «وسّع الجمهور» و«اخدم جمهورك». القناة بتقول الترتيب: اخدم الأساسي، والتوسع نتيجة.
+**الحكم:** نصيحة صانع (ب). **تكملة P231**.
+
+### P343 — يوتيوب بيدرس الكليكات والكومنتات والتاريخ ليجيب المشاهد الصح
+
+**الحرفي:** "They're studying everything, clicks, comments, watch history to make sure your content ends up with the right viewer"
+**المصدر:** Think Media · The 2026 YouTube Algorithm Explained · ~1:00 · https://youtu.be/ZAQJHdJZ-EQ
+**الشرح:** المطابقة بين فيديو ومشاهد هي الوظيفة الأساسية. كل إشارة بتغذي التطابق ده، مش بتغذي «ترتيب» مجرد.
+**الحكم:** نصيحة صانع (ب).
+
+### P344 — الأوتلاير الموجود دليل طلب قابل للتحقق
+
+**الحرفي:** "there's proven, verifiable demand for this content because Katie's video did over half a million views in just over a year."
+**المصدر:** Think Media · The 2026 YouTube Algorithm Explained · ~5:06 · https://youtu.be/ZAQJHdJZ-EQ
+**الشرح:** الأوتلاير مش بس فكرة شغالة، هو دليل إن الطلب موجود. الفرق بين «أنا شايف إن ده هيمشي» و«فيه رقم».
+**الحكم:** نصيحة صانع (ب). **تكملة P80**.
+
+### P345 — ابنِ رحلة مشاهد، مش فيديوهات متفرقة
+
+**الحرفي:** "Our fourth tip is to think about building a viewer journey, not just posting random one-off videos."
+**المصدر:** Think Media · The 2026 YouTube Algorithm Explained · ~5:58 · https://youtu.be/ZAQJHdJZ-EQ
+**الشرح:** الرحلة معناها إن كل فيديو بيسلّم اللي بعده. الفيديو المتفرق بيشتغل مرة واحدة، والرحلة بتشتغل على المكتبة كلها.
+**الحكم:** نصيحة صانع (ب). **تكملة P195**.
+
+---
+
+## د) الأنالتكس والأرقام (P346 – P352)
+
+### P346 — أقل من ١٠٠٠ مشاهدة مش دليل إن المحتوى وحش
+
+**الحرفي:** "If your YouTube channel is getting less than a thousand views, it's probably not because your content is bad."
+**المصدر:** Think Media · If Your Videos Get Less Than 1,000 Views... Do This · ~0:00 · https://youtu.be/kgosp1ZCiEs
+**الشرح:** التشخيص الافتراضي غلط في معظم الحالات. المشكلة في التهيئة والتغليف، مش في الجودة الخام.
+**الحكم:** نصيحة صانع (ب). **تكملة P228**.
+
+### P347 — أول إصلاح مالوش علاقة بالمشاهدات
+
+**الحرفي:** "the first fix we almost always start with has nothing to do with views at all."
+**المصدر:** Think Media · If Your Videos Get Less Than 1,000 Views... Do This · ~0:20 · https://youtu.be/kgosp1ZCiEs
+**الشرح:** الترتيب عندهم: الحساب والقناة الأول، بعدين الفيديوهات. إصلاح الفيديو على حساب مش مضبوط بيضيع المجهود.
+**الحكم:** نصيحة صانع (ب).
+
+### P348 — الحساب لازم يبان موثوق
+
+**الحرفي:** "you've got to make sure that your YouTube account itself is properly optimized and even trusted in the first place."
+**المصدر:** Think Media · If Your Videos Get Less Than 1,000 Views... Do This · ~0:26 · https://youtu.be/kgosp1ZCiEs
+**الشرح:** الثقة إشارة على مستوى الحساب، مش الفيديو. حساب مش مكتمل أو مش متحقق بيبدأ متأخر.
+**الحكم:** نصيحة صانع (ب). **تكملة P277**.
+
+### P349 — إعادة تحسين المكتبة القديمة
+
+**الحرفي:** "the next thing you want to do right away to get your view counts up is to re-optimize your titles and thumbnails in your content library."
+**المصدر:** Think Media · If Your Videos Get Less Than 1,000 Views... Do This · ~3:00 · https://youtu.be/kgosp1ZCiEs
+**الشرح:** فيه أصل جاهز: فيديوهات اتعملت ومحدش داس عليها. تغيير العنوان والثمبنيل أرخص من فيديو جديد.
+**الحكم:** نصيحة صانع (ب). **تكملة P267**.
+
+### P350 — عتبة الكليك: ٣–٥٪
+
+**الحرفي:** "you want videos with a click-through rate of at least like 3, 4, 5% click-through rate."
+**المصدر:** Think Media · If Your Videos Get Less Than 1,000 Views... Do This · ~3:40 · https://youtu.be/kgosp1ZCiEs
+**الشرح:** رقم إرشادي من القناة، مش عتبة رسمية. فايدته إنه بيديك مرجع تقارن بيه بدل ما تحكم بالإحساس.
+**الحكم:** نصيحة صانع (ب). الرقم مش متحقق من توثيق.
+
+### P351 — كليك ١٠٪+ = فيه اهتمام قابل للتحقق
+
+**الحرفي:** "if you can get a video with like a 10% click-through rate or higher, that video will absolutely skyrocket because there is that verifiable interest."
+**المصدر:** Think Media · If Your Videos Get Less Than 1,000 Views... Do This · ~3:45 · https://youtu.be/kgosp1ZCiEs
+**الشرح:** الرقم العالي مش مكافأة، هو دليل على طلب. القناة بتقرأه كإشارة إن الفيديو لاقى جمهوره.
+**الحكم:** نصيحة صانع (ب). الرقم إرشادي من القناة.
+
+### P352 — «متوقعش تفرج على فيديو مادوستش عليه»
+
+**الحرفي:** "before you ever even get a view you have to get someone to click on that video."
+**المصدر:** Think Media · HUGE Mistakes SMALL YouTubers Keep Making! · ~0:28 · https://youtu.be/sCMMpw8qKRs
+**الشرح:** الكليك شرط قبلي لكل حاجة. ترتيب التحسين: كليك، بعدين احتفاظ، بعدين تحويل.
+**الحكم:** نصيحة صانع (ب). **تكملة P335**.
+
+---
+
+## هـ) المكتبة والبحث (P353 – P357)
+
+### P353 — الفيديوهات اللي بتجاوب أسئلة متكررة
+
+**الحرفي:** "This is creating videos that answer commonly searched for questions that people are always searching for on the platform."
+**المصدر:** Think Media · How to Grow a YouTube Channel From Scratch in 2026 · ~2:08 · https://youtu.be/AV4r2Qixb1Y
+**الشرح:** الطلب المتكرر بيدي مشاهدات مستمرة بلا حملة. السؤال المتكرر هو أسهل مادة لبداية قناة.
+**الحكم:** نصيحة صانع (ب). **تكملة P93**.
+
+### P354 — مراجعة منتج محدد بتظهر في البحث
+
+**الحرفي:** "They're searching, "What are the best hair clippers for men?" Or "What are the best entrepreneurship books for college students?" Reviewing these specific products are a great way to show up in search results."
+**المصدر:** Think Media · How to Grow a YouTube Channel From Scratch in 2026 · ~3:12 · https://youtu.be/AV4r2Qixb1Y
+**الشرح:** التحديد هو اللي بيخلي الفيديو يظهر: نوع المنتج + الجمهور. العنوان العام مش بيتنافس على استعلام محدد.
+**الحكم:** نصيحة صانع (ب). **تكملة P92**.
+
+### P355 — ابدأ بانشر، وبعدين اتعلّم
+
+**الحرفي:** "you want to launch your channel and actually just start posting videos to begin with."
+**المصدر:** Think Media · How to Grow a YouTube Channel From Scratch in 2026 · ~5:58 · https://youtu.be/AV4r2Qixb1Y
+**الشرح:** النشر الأول هو نقطة البداية، مش نتيجة استعداد كامل. التعلم بيبدأ من أول فيديو منشور.
+**الحكم:** نصيحة صانع (ب). **تكملة P86**.
+
+### P356 — اتجاه القناة بيتظبط بعدين
+
+**الحرفي:** "Don't stress too much about your channel direction because all of those things can be adjusted later."
+**المصدر:** Think Media · How to Grow a YouTube Channel From Scratch in 2026 · ~1:06 · https://youtu.be/AV4r2Qixb1Y
+**الشرح:** التردد في اختيار الاتجاه بيمنع البداية. الاتجاه بيتحسن بالبيانات بعد النشر، مش بالتفكير قبله.
+**الحكم:** نصيحة صانع (ب). **ملاحظة تعارض**: دي بتخفف من P82 (ابدأ نيتش ضيق) — الاتنين بيمشوا لو الاتجاه العام محدد والتضييق بيتظبط بالبيانات.
+
+### P357 — اتقان التغليف هو المهارة الأولى
+
+**الحرفي:** "the first thing that I would focus on during this growth phase is really understanding and mastering video packaging."
+**المصدر:** Think Media · How to Grow a YouTube Channel From Scratch in 2026 · ~6:52 · https://youtu.be/AV4r2Qixb1Y
+**الشرح:** في مرحلة النمو، مهارة واحدة بتفرق أكتر من الباقي. القناة بتسميها التغليف، مش التصوير ولا المونتاج.
+**الحكم:** نصيحة صانع (ب). **تكملة P332**.
+
+---
+
+## و) الشورتس (P358 – P364)
+
+### P358 — الشورت بياخد مشاهدات في أول ساعة
+
+**الحرفي:** "within the first hour of posting this Short, I got 76,000 views."
+**المصدر:** Think Media · From 0 to 1,000 Subscribers in Just 9 Days · ~0:39 · https://youtu.be/pfWA60Whjfo
+**الشرح:** مثال قناة جديدة: القمة في أول ساعة. الرقم بيوضح إن نافذة الحكم على الشورت قصيرة جدًا في البداية.
+**الحكم:** نصيحة صانع (ب). **تكملة P124**.
+
+### P359 — الشورتس بتحوّل مشتركين أكتر من الطويل
+
+**الحرفي:** "what a lot of people don't know is that Shorts actually convert more subscribers than long-form content does."
+**المصدر:** Think Media · From 0 to 1,000 Subscribers in Just 9 Days · ~1:19 · https://youtu.be/pfWA60Whjfo
+**الشرح:** القناة بتقول إن الشورتس بتحوّل أعلى. ده يتعارض مع فكرة إن الشورتس للوصول بس (P10) — الاتنين ممكن يكونوا صح: وصول أوسع وتحويل أعلى من نفس المشاهد.
+**الحكم:** نصيحة صانع (ب) — ملاحظة قناة واحدة، مش معدل عام.
+
+### P360 — الرقم الحقيقي: ١٢٤١ مشترك من مليون مشاهدة
+
+**الحرفي:** "in the first 62 days, it got 1,241 subscribers from those one million views."
+**المصدر:** Think Media · From 0 to 1,000 Subscribers in Just 9 Days · ~1:34 · https://youtu.be/pfWA60Whjfo
+**الشرح:** التحويل حوالي ٠.١٢٪. الرقم بيقول إن مليون مشاهدة مش مليون مشترك، وده لازم يدخل في التوقعات.
+**الحكم:** نصيحة صانع (ب). مثال قناة، والنسبة محسوبة من أرقام الفيديو.
+
+### P361 — الشورت لازم يطابق جمهور قناتك
+
+**الحرفي:** "You really wanna make sure that the Short you're going to make aligns with your channel's viewers."
+**المصدر:** Think Media · From 0 to 1,000 Subscribers in Just 9 Days · ~3:14 · https://youtu.be/pfWA60Whjfo
+**الشرح:** الشورت مش جزيرة. لو جمهوره مختلف عن جمهور القناة، الوصول بيزيد والتحويل بيقل.
+**الحكم:** نصيحة صانع (ب). **تكملة P44**.
+
+### P362 — يوتيوب بيعرض الشورت على اللي بيتفرجوا على قناتك
+
+**الحرفي:** "YouTube is actually going to recommend this Short to the people who are already watching some of the videos on your channel."
+**المصدر:** Think Media · From 0 to 1,000 Subscribers in Just 9 Days · ~3:20 · https://youtu.be/pfWA60Whjfo
+**الشرح:** أول موجة للشورت جاية من جمهورك الحالي. ده يفسر ليه الشورت الغريب بيفشل على قناة ليها توبيك واضح.
+**الحكم:** نصيحة صانع (ب). **تكملة P340**.
+
+### P363 — خسارة ثانية في الشورت = ٢–٣٪ من الفيديو
+
+**الحرفي:** "when you think about it on shorts, like you're not just losing 1 second, you're losing double or even triple because that 1 second accumulates to 2 or 3% of the video."
+**المصدر:** Think Media · Genius YouTube Advice for Small Channels · ~7:03 · https://youtu.be/BPF_bCx7hq0
+**الشرح:** في فيديو ٣٠–٤٥ ثانية، الثانية الواحدة وزنها كبير في النسبة. تسريع الافتتاحية في الشورت بيغيّر الرقم بشكل ملموس.
+**الحكم:** نصيحة صانع (ب). الحساب تقديري من القناة.
+
+### P364 — أول شورتين مش دايمًا بيدّوا إشارة
+
+**الحرفي:** "Let me explain why the first two Shorts did not do as well as my third Short."
+**المصدر:** Think Media · From 0 to 1,000 Subscribers in Just 9 Days · ~1:58 · https://youtu.be/pfWA60Whjfo
+**الشرح:** القناة نفسها بتقول أول تجربتين ضعيفتين والتالتة نجحت. يعني الحكم من أول محاولة غلط، والتحسين هو الفرق.
+**الحكم:** نصيحة صانع (ب). **تكملة P327**.
+
+---
+
+## ز) البداية والاستمرار (P365 – P369)
+
+### P365 — الناس بتستسلم بدري
+
+**الحرفي:** "A lot of people give up too soon because they're not getting enough views."
+**المصدر:** Think Media · Genius YouTube Advice for Small Channels · ~0:15 · https://youtu.be/BPF_bCx7hq0
+**الشرح:** التوقف بيحصل في المرحلة اللي كان المفروض يبدأ فيها التعلم الحقيقي. العدد هو اللي بيفرّق، والاستسلام بيقطعه.
+**الحكم:** نصيحة صانع (ب). **تكملة P327**.
+
+### P366 — فكر جمهور، مش خوارزمية
+
+**الحرفي:** "You gave me this worldview, this perspective of don't think algorithm, think audience."
+**المصدر:** Think Media · Genius YouTube Advice for Small Channels · ~9:49 · https://youtu.be/BPF_bCx7hq0
+**الشرح:** الخوارزمية نتيجة، والجمهور سبب. القرارات اللي بتتبني على «النظام عايز إيه» بتتغير كل شهر، واللي بتتبني على الجمهور ثابتة.
+**الحكم:** نصيحة صانع (ب). **تكملة P233**.
+
+### P367 — خدمة الجمهور هي اللي بتخلّي النظام يطابقك
+
+**الحرفي:** "the more you focus on understanding what your audience wants and finding the best fit with them, the algorithm is going to match that."
+**المصدر:** Think Media · Genius YouTube Advice for Small Channels · ~10:35 · https://youtu.be/BPF_bCx7hq0
+**الشرح:** المطابقة بتتولد من الفهم، مش من التلاعب. ده نفس منطق رضا المشاهد (P138/P229) بصياغة تانية.
+**الحكم:** نصيحة صانع (ب).
+
+### P368 — الفيديو ممكن يكون كويس والجزء الناقص هو التغليف
+
+**الحرفي:** "your videos might be great, you're just not getting any views because this part is lacking."
+**المصدر:** Think Media · Genius YouTube Advice for Small Channels · ~7:55 · https://youtu.be/BPF_bCx7hq0
+**الشرح:** التشخيص بيبقى محدد: المحتوى شغال والتغليف مش شغال. التصحيح في المكان الصح بيوفر شهور.
+**الحكم:** نصيحة صانع (ب). **تكملة P346**.
+
+### P369 — السؤال قبل النشر: أول ناس هتتفاعل إزاي؟
+
+**الحرفي:** "you should always be thinking about serving your audience anytime you make a video."
+**المصدر:** Think Media · The 2026 YouTube Algorithm Explained · ~2:56 · https://youtu.be/ZAQJHdJZ-EQ
+**الشرح:** السؤال بيتكرر في كل فيديو: مين هيشوف ده، وهيدوس ليه، وهيكمل ليه. الإجابة هي خطة الفيديو.
+**الحكم:** نصيحة صانع (ب).
+
+---
+
+## ح) إعدادات وأدوات القناة (P370 – P374)
+
+### P370 — اختبر الباكدج بأداة A/B
+
+**الحرفي:** "There's also a feature called AB testing if you want to test multiple video packages."
+**المصدر:** Think Media · How to Use YouTube Studio for Beginners · ~3:57 · https://youtu.be/IW5J7ckuEvM
+**الشرح:** الأداة موجودة جوه الاستوديو، ومش محتاجة برنامج برّه. التفاصيل المتحققة (٣ نسخ، الفايز بوقت المشاهدة) في P237.
+**الحكم:** نصيحة صانع (ب). **تكملة P237**.
+
+### P371 — خلي الفيديو غير معلن وانت بتظبط الباك إند
+
+**الحرفي:** "If you don't want your video to be live and you're working on the description and the back end and maybe the title and thumbnail a little bit, you want to make sure it's either set to unlisted or private."
+**المصدر:** Think Media · How to Use YouTube Studio for Beginners · ~4:22 · https://youtu.be/IW5J7ckuEvM
+**الشرح:** النشر بيبدأ الاختبار. لو لسه بتظبط التغليف، خلي الفيديو غير معلن عشان أول موجة متتحرقش.
+**الحكم:** نصيحة صانع (ب). **تكملة P340**.
+
+### P372 — فعّل الميزات المتقدمة قبل ما تحتاجها
+
+**الحرفي:** "we need to make sure that all of these advanced features are enabled so that we can actually do a bunch of different things inside of YouTube and not be limited."
+**المصدر:** Think Media · How to Use YouTube Studio for Beginners · ~5:37 · https://youtu.be/IW5J7ckuEvM
+**الشرح:** التأهيل بياخد وقت، وتفعيله متأخر بيأجل ميزات محتاجها. خطوة إعداد، مش خطوة تحسين.
+**الحكم:** نصيحة صانع (ب). **تكملة P318**.
+
+### P373 — ثمبنيل مخصص من الميزات المتوسطة
+
+**الحرفي:** "intermediate features such as creating custom thumbnails, which is really important."
+**المصدر:** Think Media · How to Use YouTube Studio for Beginners · ~5:49 · https://youtu.be/IW5J7ckuEvM
+**الشرح:** الثمبنيل المخصص مش متاح لكل حساب من الأول. التحقق هو اللي بيفتحه، وده بيمس التغليف مباشرة.
+**الحكم:** نصيحة صانع (ب). **مكررة مع P318** (نفس المعلومة من فيديو تاني).
+
+### P374 — ملف القناة لازم يبان حقيقي
+
+**الحرفي:** "it's really important to make sure that your channel profile actually looks legit."
+**المصدر:** Think Media · If Your Videos Get Less Than 1,000 Views... Do This · ~2:04 · https://youtu.be/kgosp1ZCiEs
+**الشرح:** البروفايل إشارة ثقة قبل أي فيديو: صورة، بانر، وصف، لينكات. الحساب اللي بيبان مهمل بيبدأ بخصم.
+**الحكم:** نصيحة صانع (ب). **تكملة P181**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **كلها ب — نصيحة صانع.** نصايح MrBeast منقولة في فيديو Think Media ومكتوب كده في كل قاعدة، مش منسوبة ليوتيوب.
+2. **تعارض مسجل:** P356 (متقلقش من اتجاه القناة، بيتظبط بعدين) مع P82 (ابدأ نيتش ضيق) — الشرح بيوضح إن التضييق بيتظبط بالبيانات، والاتنين مش متناقضين.
+3. **ملاحظة على P359**: «الشورتس بتحوّل مشتركين أكتر» تتعارض ظاهريًا مع P10 (الشورتس للوصول) — مسجلة كملاحظة قناة واحدة.
+4. **أرقام إرشادية** (٣–٥٪ كليك · ١٠٪+ · ١٢٤١ من مليون) كلها من القناة، ومكتوب جنبها إنها مش عتبات رسمية.
+5. **«مشوفتهاش»:** صفر.
+6. **الإجمالي:** ٣٧٤ قاعدة (P1–P374). باقي ١٢٦ للهدف ٥٠٠.
