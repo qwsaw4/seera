@@ -1,8 +1,8 @@
-# فهرس كل القواعد — P1 → P1102
+# فهرس كل القواعد — P1 → P1124
 
-**الإجمالي:** 1102 قاعدة · **الطبقة أ:** 16 · **ب:** 1086
+**الإجمالي:** 1124 قاعدة · **الطبقة أ:** 16 · **ب:** 1108
 
-**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٨٢ (P501–P1102). الطبقة أ بتتحسب بالسكربت من سطر «الحكم».
+**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٨٥ (P501–P1124). الطبقة أ بتتحسب بالسكربت من سطر «الحكم».
 
 | # | القاعدة | الطبقة | القناة | الدقيقة | اللينك |
 |---|---|---|---|---|---|
@@ -1108,3 +1108,25 @@
 | P1100 | تعديل بالـAI جاي | ب | Think Media | ~0:00 | https://youtu.be/E1xNmbRK8i0 |
 | P1101 | تقييم الفيديو بالـAI بيدي أسباب | ب | Think Media | ~0:00 | https://youtu.be/E1xNmbRK8i0 |
 | P1102 | أدوات بتقترح أفكار | ب | Think Media | ~0:00 | https://youtu.be/E1xNmbRK8i0 |
+| P1103 | خطة من أول يوم | ب | Nick Nimmin | ~0:31 | https://youtu.be/68os5fEKzso |
+| P1104 | ركّز على المحتوى نفسه | ب | Nick Nimmin | ~2:04 | https://youtu.be/68os5fEKzso |
+| P1105 | الأرقام قبل الجاهزية بتشتت | ب | Nick Nimmin | ~2:11 | https://youtu.be/68os5fEKzso |
+| P1106 | السؤال الصح بدل سؤال الرقم | ب | Nick Nimmin | ~2:17 | https://youtu.be/68os5fEKzso |
+| P1107 | الصحة النفسية أولوية مش رفاهية | ب | Nick Nimmin | ~1:18 | https://youtu.be/5xehgetJqG8 |
+| P1108 | الإرهاق مش علامة ضعف | ب | Nick Nimmin | ~1:24 | https://youtu.be/5xehgetJqG8 |
+| P1109 | مجموعة أقران بتفهم اللي بتمر بيه | ب | Nick Nimmin | ~4:26 | https://youtu.be/5xehgetJqG8 |
+| P1110 | القناة مش انت | ب | Nick Nimmin | ~6:48 | https://youtu.be/5xehgetJqG8 |
+| P1111 | «لأ» للقليل المهم | ب | Think Media | ~0:16 | https://youtu.be/-r0P9hXlUxg |
+| P1112 | أسئلة قبل ما تسيب | ب | Think Media | ~0:24 | https://youtu.be/-r0P9hXlUxg |
+| P1113 | «الدِب» مش سبب للانسحاب | ب | Think Media | ~0:57 | https://youtu.be/-r0P9hXlUxg |
+| P1114 | متسيبش في النص | ب | Think Media | ~1:43 | https://youtu.be/-r0P9hXlUxg |
+| P1115 | مفيش داعي تكون زي غيرك | ب | Think Media | ~0:31 | https://youtu.be/FqlNMFEwLMY |
+| P1116 | ابدأ من «إزاي» تكون مختلف | ب | Think Media | ~1:52 | https://youtu.be/FqlNMFEwLMY |
+| P1117 | كل حاجة لازم تبقى كويسة | ب | Think Media | ~9:06 | https://youtu.be/FqlNMFEwLMY |
+| P1118 | الناس بتتابع قيم مش محتوى | ب | Think Media | ~10:22 | https://youtu.be/FqlNMFEwLMY |
+| P1119 | مش محتاج كاميرا للبداية | ب | Think Media | ~1:31 | https://youtu.be/_GfKJzkrWXo |
+| P1120 | استخدم الموبايل وابدأ الرفع | ب | Think Media | ~2:14 | https://youtu.be/_GfKJzkrWXo |
+| P1121 | نوع فيديو من اللي بيضايقك | ب | Think Media | ~1:18 | https://youtu.be/_GfKJzkrWXo |
+| P1122 | الترويج للمعدات مش كفاية | ب | Nick Nimmin | ~2:18 | https://youtu.be/86NIBUUV8vg |
+| P1123 | مفيش ميرش شيلف؟ مفيش مشكلة | ب | Nick Nimmin | ~4:50 | https://youtu.be/86NIBUUV8vg |
+| P1124 | الكسب مش محتاج برنامج شراكة | ب | Nick Nimmin | ~0:00 | https://youtu.be/86NIBUUV8vg |

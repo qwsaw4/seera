@@ -11678,3 +11678,269 @@
 3. **الدفعة صغيرة (٥)** عن قصد.
 4. **٥ «دمج مع»**.
 5. **التغطية بالفيديوهات:** +٢ → **٢٦٣ من ٧٠٥ = ٣٧٫٣٪** · فاضل ٤٤٢.
+
+
+---
+
+# الدفعة الكبيرة ٦١ — @nicknimmin: خطة من الأول · الصحة النفسية كأولوية (٨ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Nick Nimmin · **فيديوهين ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٨ قواعد · P1103 → P1110.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | Starting A YouTube Channel - What I Would Have Done Different | https://youtu.be/68os5fEKzso |
+| ٢ | You'll Fail At YouTube If You Don't Take Care Of This | https://youtu.be/5xehgetJqG8 |
+
+---
+
+## أ) اللي كنت هعمله غير (P1103 – P1106)
+
+### P1103 — خطة من أول يوم
+
+**الحرفي:** "So the very first thing that I would tell my past self is to make sure that when I came into YouTube that I had a plan."
+**المثال من نفس الفيديو:** القناة بتقولها كأول حاجة كانت هتعملها بشكل مختلف (0:31).
+**المصدر:** Nick Nimmin · Starting A YouTube Channel · ~0:31 · https://youtu.be/68os5fEKzso
+**الشرح:** الخطة بتوفر سنين من التجربة العشوائية. اللي بيدخل بلا خطة بيتعلم بنفس التكلفة لكن ببطء.
+**الحكم:** نصيحة صانع (ب). **دمج مع P934**.
+
+### P1104 — ركّز على المحتوى نفسه
+
+**الحرفي:** "The next step that I would give myself is to focus on the content itself."
+**المثال من نفس الفيديو:** "focus on learning how to make the content as good as I possibly can." (2:08)
+**المصدر:** Nick Nimmin · Starting A YouTube Channel · ~2:04 · https://youtu.be/68os5fEKzso
+**الشرح:** الجودة هي المتغير الوحيد اللي في إيدك بالكامل. الأرقام نتيجة، مش هدف قابل للتنفيذ.
+**الحكم:** نصيحة صانع (ب). **دمج مع P924**.
+
+### P1105 — الأرقام قبل الجاهزية بتشتت
+
+**الحرفي:** "Before I start worrying about, "How many views is this video getting?"
+**المثال من نفس الفيديو:** القناة بتحط السؤال ده كمثال على الانشغال المبكر (2:11).
+**المصدر:** Nick Nimmin · Starting A YouTube Channel · ~2:11 · https://youtu.be/68os5fEKzso
+**الشرح:** متابعة الرقم في البداية بتاكل الوقت اللي المفروض يروح للمحتوى. الرقم بيتحسن كنتيجة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1104**.
+
+### P1106 — السؤال الصح بدل سؤال الرقم
+
+**الحرفي:** "Instead of worrying about those types of things at first, just focus on, "Hey, how do I make this content better?"
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: سؤال واحد قابل للتنفيذ بدل أسئلة نتايج (2:17).
+**المصدر:** Nick Nimmin · Starting A YouTube Channel · ~2:17 · https://youtu.be/68os5fEKzso
+**الشرح:** «إزاي أحسّن؟» بيطلع قرار. «كام مشاهدة؟» بيطلع قلق. الفرق في النتيجة بعد شهر.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1104**.
+
+---
+
+## ب) الصحة النفسية (P1107 – P1110)
+
+### P1107 — الصحة النفسية أولوية مش رفاهية
+
+**الحرفي:** "I want to share with you the things that I do to make sure that I'm taking care of my mental health as a priority."
+**المثال من نفس الفيديو:** القناة بتحطها كأولوية في الفيديو كله (1:18).
+**المصدر:** Nick Nimmin · You'll Fail At YouTube · ~1:18 · https://youtu.be/5xehgetJqG8
+**الشرح:** الاستمرار مبني على الطاقة. لو الطاقة خلصت، مفيش محتوى ولا خطة بتنفع.
+**الحكم:** نصيحة صانع (ب). **دمج مع P677**.
+
+### P1108 — الإرهاق مش علامة ضعف
+
+**الحرفي:** "help you avoid burning out or other issues if you are a new content creator and you're just starting to walk down this path."
+**المثال من نفس الفيديو:** القناة بتتكلم عن الإرهاق كخطر متوقع للجديد (1:24).
+**المصدر:** Nick Nimmin · You'll Fail At YouTube · ~1:24 · https://youtu.be/5xehgetJqG8
+**الشرح:** التوقع بيقلل المفاجأة. اللي عارف إن ده ممكن بيظبط الوتيرة قبل ما يقع.
+**الحكم:** نصيحة صانع (ب). **دمج مع P746**.
+
+### P1109 — مجموعة أقران بتفهم اللي بتمر بيه
+
+**الحرفي:** "Getting to know other content creators is really helpful because you start to create a peer group of other people who are having similar experiences to what it is that you're having."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: تجربة مشتركة، مش نصيحة عامة (4:26).
+**المصدر:** Nick Nimmin · You'll Fail At YouTube · ~4:26 · https://youtu.be/5xehgetJqG8
+**الشرح:** اللي بيعمل نفس الشغل بيفهم الضغط. المجموعة دي بتقلل الإحساس إنك لوحدك.
+**الحكم:** نصيحة صانع (ب). **دمج مع P985**.
+
+### P1110 — القناة مش انت
+
+**الحرفي:** "always remembering that your YouTube channel and you are two completely separate things."
+**المثال من نفس الفيديو:** القناة بتحطها كخطوة في إدارة الصحة النفسية (6:48).
+**المصدر:** Nick Nimmin · You'll Fail At YouTube · ~6:48 · https://youtu.be/5xehgetJqG8
+**الشرح:** الفصل ده بيحمي القرار من الإحساس الشخصي. الفيديو اللي بيقف مش حكم عليك.
+**الحكم:** نصيحة صانع (ب). **دمج مع P679**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **فيديوهين Nick Nimmin ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **٧ «دمج مع»**.
+3. **التغطية بالفيديوهات:** +٢ → **٢٦٥ من ٧٠٥ = ٣٧٫٦٪** · فاضل ٤٤٠.
+
+
+---
+
+# الدفعة الكبيرة ٦٢ — @thinkmediatv: الانسحاب الاستراتيجي · البراند (٨ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Think Media · **فيديوهين ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٨ قواعد · P1111 → P1118.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | Thinking of Quitting YouTube? WATCH THIS... | https://youtu.be/-r0P9hXlUxg |
+| ٢ | YouTube Branding Secrets That Will Skyrocket Your Views | https://youtu.be/FqlNMFEwLMY |
+
+---
+
+## أ) الانسحاب الاستراتيجي (P1111 – P1114)
+
+### P1111 — «لأ» للقليل المهم
+
+**الحرفي:** "But strategic quitting is when you are saying no to the things that are not the highest value so you could focus on the most important things."
+**المثال من نفس الفيديو:** القناة بتفرّق بين الانسحاب الاستراتيجي والانسحاب العشوائي (0:16).
+**المصدر:** Think Media · Thinking of Quitting YouTube? · ~0:16 · https://youtu.be/-r0P9hXlUxg
+**الشرح:** الانسحاب من حاجة مش أعلى قيمة مش فشل، هو تحرير وقت. الفرق في إيه اللي بتسيب.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1034**.
+
+### P1112 — أسئلة قبل ما تسيب
+
+**الحرفي:** "Here's some questions that you should ask before quitting anything, and how to determine if you should quit."
+**المثال من نفس الفيديو:** الفيديو مبني على الأسئلة دي كأداة قرار (0:24).
+**المصدر:** Think Media · Thinking of Quitting YouTube? · ~0:24 · https://youtu.be/-r0P9hXlUxg
+**الشرح:** القرار المكتوب بأسئلة بيقلل تأثير المزاج. السؤال بيتكرر بعدين، والجواب بيتقارن.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1111**.
+
+### P1113 — «الدِب» مش سبب للانسحاب
+
+**الحرفي:** "And here's the key, proving the dip and reinforcing the dip."
+**المثال من نفس الفيديو:** القناة بتحكي عن مرحلة الهبوط اللي كل مشروع بيمر بيها (0:57).
+**المصدر:** Think Media · Thinking of Quitting YouTube? · ~0:57 · https://youtu.be/-r0P9hXlUxg
+**الشرح:** مرحلة الهبوط جزء من المسار، مش إشارة فشل. اللي بيسيب فيها بيسيب في نفس النقطة اللي الكل بيسيب فيها.
+**الحكم:** نصيحة صانع (ب). **دمج مع P973**.
+
+### P1114 — متسيبش في النص
+
+**الحرفي:** "you don't quit on mile 10 of a half marathon at 13.1 miles, 'cause you go, "I'm tired." Of course you're tired."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: التعب في نص المسافة متوقع (1:43).
+**المصدر:** Think Media · Thinking of Quitting YouTube? · ~1:43 · https://youtu.be/-r0P9hXlUxg
+**الشرح:** التعب مش مؤشر على إن المسافة غلط. القرار في النص بيتأثر بالتعب، والقرار بعد النهاية أوضح.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1113**.
+
+---
+
+## ب) البراند (P1115 – P1118)
+
+### P1115 — مفيش داعي تكون زي غيرك
+
+**الحرفي:** "And the good news is you don't need to, if you use this framework."
+**المثال من نفس الفيديو:** القناة بتعرض إطار عمل للبراند بدل التقليد (0:31).
+**المصدر:** Think Media · YouTube Branding Secrets · ~0:31 · https://youtu.be/FqlNMFEwLMY
+**الشرح:** الإطار بيخلي البراند قرار مش نسخ. النسخ بيشتغل مرة، والإطار بيشتغل على كل فيديو.
+**الحكم:** نصيحة صانع (ب). **دمج مع P637**.
+
+### P1116 — ابدأ من «إزاي» تكون مختلف
+
+**الحرفي:** "this actually is an area that I really want you to you know get a fresh page out and start brainstorming about "How" you can be different on YouTube?"
+**المثال من نفس الفيديو:** القناة بتطلب صفحة جديدة وسؤال واحد واضح (1:52).
+**المصدر:** Think Media · YouTube Branding Secrets · ~1:52 · https://youtu.be/FqlNMFEwLMY
+**الشرح:** السؤال عن «إزاي» بيطلع قرارات، والسؤال عن «إيه» بيطلع قايمة. الفرق في التنفيذ.
+**الحكم:** نصيحة صانع (ب). **دمج مع P638**.
+
+### P1117 — كل حاجة لازم تبقى كويسة
+
+**الحرفي:** "Everything you do should be good and you should have good customer service."
+**المثال من نفس الفيديو:** القناة بتربط البراند بتجربة المشاهد كلها، مش بالفيديو بس (9:06).
+**المصدر:** Think Media · YouTube Branding Secrets · ~9:06 · https://youtu.be/FqlNMFEwLMY
+**الشرح:** البراند هو مجموع التجربة. فيديو قوي مع تعامل ضعيف بيدي انطباع متناقض.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1089**.
+
+### P1118 — الناس بتتابع قيم مش محتوى
+
+**الحرفي:** "And never forget that people follow people with shared beliefs and people connect with people with similar values."
+**المثال من نفس الفيديو:** القناة بتضرب مثال سلسلة مطاعم بتكرر نفس التجربة في كل فرع (9:44).
+**المصدر:** Think Media · YouTube Branding Secrets · ~10:22 · https://youtu.be/FqlNMFEwLMY
+**الشرح:** القيم هي اللي بتخلي المتابع يفضل بعد ما الموضوع يتغير. **رأي القناة**، مش قاعدة موثقة.
+**الحكم:** نصيحة صانع (ب) — **رأي**. **دمج مع P691**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **فيديوهين Think Media ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **P1118 رأي** مسجل صريح.
+3. **٧ «دمج مع»**.
+4. **التغطية بالفيديوهات:** +٢ → **٢٦٧ من ٧٠٥ = ٣٧٫٩٪** · فاضل ٤٣٨.
+
+
+---
+
+# الدفعة الكبيرة ٦٣ — @thinkmediatv + @nicknimmin: تحت ١٠٠٠ مشترك · دخل بلا إعلانات (٦ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **قناتين** · **فيديوهين ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٦ قواعد · P1119 → P1124.
+
+| # | الفيديو | القناة | اللينك |
+|---|---|---|---|
+| ١ | If You're Under 1000 Subscribers... WATCH THIS NEXT! | Think Media | https://youtu.be/_GfKJzkrWXo |
+| ٢ | 6 FREE Ways YOU Can Make Money On YouTube Without Ads | Nick Nimmin | https://youtu.be/86NIBUUV8vg |
+
+---
+
+## أ) تحت ١٠٠٠ مشترك (P1119 – P1121)
+
+### P1119 — مش محتاج كاميرا للبداية
+
+**الحرفي:** "Yes, you don't need a camera to start shooting YouTube videos."
+**المثال من نفس الفيديو:** القناة بتحيل على فيديو الموبايل كخطوة تالية (1:31).
+**المصدر:** Think Media · If You're Under 1000 Subscribers · ~1:31 · https://youtu.be/_GfKJzkrWXo
+**الشرح:** الشرط مش الجهاز، هو البدء. الموبايل بيكفي لحد ما المحتوى يطلب أكتر.
+**الحكم:** نصيحة صانع (ب). **دمج مع P968**.
+
+### P1120 — استخدم الموبايل وابدأ الرفع
+
+**الحرفي:** "So get after it and use your smartphone and start uploading videos to YouTube."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: خطوتين (استخدم · ارفع) (2:14).
+**المصدر:** Think Media · If You're Under 1000 Subscribers · ~2:14 · https://youtu.be/_GfKJzkrWXo
+**الشرح:** الرفع هو اللي بيحوّل الجهاز لمحتوى. التجهيز من غير رفع بيفضل نية.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1119**.
+
+### P1121 — نوع فيديو من اللي بيضايقك
+
+**الحرفي:** "You don't have to be angry, but you could do a rant video talking about something that irritates you in your industry."
+**المثال من نفس الفيديو:** القناة بتقترح الفورمات ده ضمن أهم فيديوهات لقناة صغيرة (1:18).
+**المصدر:** Think Media · If You're Under 1000 Subscribers · ~1:18 · https://youtu.be/_GfKJzkrWXo
+**الشرح:** الفيديو المبني على موقف شخصي بيجيب تفاعل لأن فيه رأي. الرأي هو اللي بيميّز.
+**الحكم:** نصيحة صانع (ب). **دمج مع P895**.
+
+---
+
+## ب) دخل بلا إعلانات (P1122 – P1124)
+
+### P1122 — الترويج للمعدات مش كفاية
+
+**الحرفي:** "if you're doing cooking content, for example, just promoting like the camera gear that you use, I mean, it's a start, but it's not enough."
+**المثال من نفس الفيديو:** القناة بتضرب مثال محتوى طبخ والترويج للمعدات (2:18).
+**المصدر:** Nick Nimmin · 6 FREE Ways To Make Money Without Ads · ~2:18 · https://youtu.be/86NIBUUV8vg
+**الشرح:** الترويج للمعدات مش مرتبط بموضوع القناة. المرتبط بيبيع، وغير المرتبط بيزعج.
+**الحكم:** نصيحة صانع (ب). **دمج مع P703**.
+
+### P1123 — مفيش ميرش شيلف؟ مفيش مشكلة
+
+**الحرفي:** "Now when it comes to merch, a lot of people will instantly think when I say that"
+**المثال من نفس الفيديو:** القناة بترد على الاعتراض ده ضمن طرق الكسب الستة (4:50).
+**المصدر:** Nick Nimmin · 6 FREE Ways To Make Money Without Ads · ~4:50 · https://youtu.be/86NIBUUV8vg
+**الشرح:** الاعتراض على الأداة بيوقف البدء. الطرق الستة دي بتشتغل من غير أدوات المنصة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P701**.
+
+### P1124 — الكسب مش محتاج برنامج شراكة
+
+**الحرفي:** "six free ways that you can make money on YouTube without ads, even if you're a brand new YouTuber."
+**المثال من نفس الفيديو:** عنوان الفيديو نفسه هو الادعاء، والقناة بتشرح الستة بالتفصيل (0:00).
+**المصدر:** Nick Nimmin · 6 FREE Ways To Make Money Without Ads · ~0:00 · https://youtu.be/86NIBUUV8vg
+**الشرح:** الدخل بيبدأ قبل الشراكة. **ملاحظة:** أرقام الدخل مش موجودة في الفيديو، فمسجل إنها طرق مش وعود.
+**الحكم:** نصيحة صانع (ب). **دمج مع P702**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **فيديوهين ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **الدفعة صغيرة (٦)** — الفيديو التاني معظمه شرح أدوات ومنصات دفع، مسجلت القواعد القابلة للنقل بس.
+3. **مفيش أرقام دخل في P1124** — مكتوب صريح إنها طرق مش وعود.
+4. **٥ «دمج مع»**.
+5. **التغطية بالفيديوهات:** +٢ → **٢٦٩ من ٧٠٥ = ٣٨٫٢٪** · فاضل ٤٣٦.
