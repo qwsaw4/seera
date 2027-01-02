@@ -9623,3 +9623,277 @@
 3. **Creator Dynamics قناة عن قنوات الشركات** — القواعد مسجلة كـ«ب» ومتخصصة، مش قواعد لكل قناة شخصية.
 4. **٨ «دمج مع»**.
 5. **التغطية بعد الدفعة:** Nick Nimmin ١٥٥ → **١٥٩** · Creator Dynamics ٦ → **١٠** · Andrew Kan ٢٢ → **٢٤** · الإجمالي **٤١٣** من ٦٤١ = **٦٤٫٤٪** · فاضل ٢٢٨.
+
+
+---
+
+# الدفعة الكبيرة ٣٣ — @colinandsamir: التسعة · وجهة النظر · المسار اللي مش موجود (٨ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Colin and Samir · **فيديوهين ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٨ قواعد · P894 → P901.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | 9 YouTube Rules No One Talks About | https://youtu.be/bZyevFMM8ZU |
+| ٢ | Casey Neistat: The Death of "Art" on YouTube | https://youtu.be/WclA5UTdVBE |
+
+---
+
+## أ) التسعة (P894 – P897)
+
+### P894 — في ٩ حاجات لازم تكون موجودة
+
+**الحرفي:** "If you want to have a successful YouTube channel in a 2026, there are nine things you need to have."
+**المثال من نفس الفيديو:** القناة بتعيد نفس الفكرة في نص الفيديو: "There's a list of nine things that you need to have if you're going to start a YouTube channel and have some success." (1:56)
+**المصدر:** Colin and Samir · 9 YouTube Rules No One Talks About · ~0:00 · https://youtu.be/bZyevFMM8ZU
+**الشرح:** التسعة مش قايمة تقنية، هي شروط بتتكرر عند اللي بيكملوا. الفيديو بيسميها «محدش بيتكلم عنها».
+**الحكم:** نصيحة صانع (ب). **دمج مع P199**.
+
+### P895 — وجهة نظر بقت أهم من أي وقت
+
+**الحرفي:** "And so, I think like right now, it's 100% more important to have a POV than like ever."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: «POV» = رأي واضح، مش معلومة.
+**المصدر:** Colin and Samir · 9 YouTube Rules No One Talks About · ~2:38 · https://youtu.be/bZyevFMM8ZU
+**الشرح:** المعلومة موجودة في كل مكان. الرأي هو اللي بيخلي حد يختارك انت. **رأي القناة** عن ٢٠٢٦، مش قاعدة موثقة.
+**الحكم:** نصيحة صانع (ب) — **رأي**. **دمج مع P749**.
+
+### P896 — القناة اللي نفسك تتفرج عليها
+
+**الحرفي:** "Speed is the YouTube channel that I always wanted to watch and that, selfishly, I always wanted to have myself, but that I didn't think was even possible because of how YouTube [music] works."
+**المثال من نفس الفيديو:** القناة بتحكي إن صاحبها ساب شغل ثابت وبدأ من الصفر (0:55).
+**المصدر:** Colin and Samir · 9 YouTube Rules No One Talks About · ~1:05 · https://youtu.be/bZyevFMM8ZU
+**الشرح:** «نفسي أتفرج عليه» معيار عملي: لو انت مش هتتفرج، الجمهور كمان مش هيتفرج.
+**الحكم:** نصيحة صانع (ب). **دمج مع P607**.
+
+### P897 — خطوة، اتأكد إن الأرض ثابتة، خطوة
+
+**الحرفي:** "We don't know how we're going to do it, but like we'll take a step and okay, this is pretty sound footing right here."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: خطوة + تأكيد، مش خطة كاملة من الأول.
+**المصدر:** Colin and Samir · 9 YouTube Rules No One Talks About · ~6:29 · https://youtu.be/bZyevFMM8ZU
+**الشرح:** الخطة الكاملة بتأجل الحركة. الخطوة اللي بتتأكد بعدها بتبني معلومة حقيقية.
+**الحكم:** نصيحة صانع (ب). **دمج مع P699**.
+
+---
+
+## ب) المسار والفن (P898 – P901)
+
+### P898 — لو مسارك مش موجود، ابدأه
+
+**الحرفي:** "And if your lane doesn't exist, just go ahead and start it."
+**المثال من نفس الفيديو:** الفيديو كله عن قناة (Speed) ماشية في مسار مش موجود قبلها.
+**المصدر:** Colin and Samir · Casey Neistat: The Death of "Art" on YouTube · ~0:09 · https://youtu.be/WclA5UTdVBE
+**الشرح:** انتظار مسار جاهز معناه انتظار دائم. المسار بيتعرّف بعد ما حد يمشي فيه.
+**الحكم:** نصيحة صانع (ب). **دمج مع P637**.
+
+### P899 — التركيز اتحول من الفن للاقتصاد
+
+**الحرفي:** "The focus has shifted away from the creativity [music] part of creator and shifted towards the economy part."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: «creator» بقى «economy».
+**المصدر:** Colin and Samir · Casey Neistat: The Death of "Art" on YouTube · ~0:00 · https://youtu.be/WclA5UTdVBE
+**الشرح:** ده رأي القناة في اتجاه المنصة، مش قاعدة. القيمة العملية: راجع انت فين من الاتجاه ده.
+**الحكم:** نصيحة صانع (ب) — **رأي**. **دمج مع P648**.
+
+### P900 — فصل الإبداع عن البيزنس
+
+**الحرفي:** "I always had a real distinction between creator and and economy."
+**المثال من نفس الفيديو:** "the thing that gets me excited that I'm passionate about is always the creative and the business lives in a different different world." (8:08)
+**المصدر:** Colin and Samir · Casey Neistat: The Death of "Art" on YouTube · ~4:41 · https://youtu.be/WclA5UTdVBE
+**الشرح:** الفصل بيحمي القرار الإبداعي من ضغط الأرقام. الخلط بيخلي كل فيديو قرار مالي.
+**الحكم:** نصيحة صانع (ب). **دمج مع P833**.
+
+### P901 — تجربتك الشخصية مش عيب
+
+**الحرفي:** "I've never made a video this personal, [music] and I hope you don't think I'm a dork."
+**المثال من نفس الفيديو:** القناة بتقولها في فيديو عن قناتها هي (3:29)، يعني حتى صانع كبير بيتكسف.
+**المصدر:** Colin and Samir · 9 YouTube Rules No One Talks About · ~3:29 · https://youtu.be/bZyevFMM8ZU
+**الشرح:** كسوف المشاركة الشخصية مش علامة ضعف، هو مرحلة عند الكل. اللي بيعديها بيلاقي ارتباط أقوى.
+**الحكم:** نصيحة صانع (ب). **دمج مع P753**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **فيديوهين Colin and Samir ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **الدفعة صغيرة (٨) عن قصد:** الاتنين حوار/رأي، ومعظم الكلام مش قاعدة قابلة للتطبيق. مسجلت اللي فيه فعل.
+3. **P895 وP899 مسجلين «رأي»** صريح — مش قواعد.
+4. **٥ «دمج مع»**.
+5. **التغطية بعد الدفعة:** Colin and Samir ٢١ → **٢٩** · الإجمالي **٤٢١** من ٦٤١ = **٦٥٫٧٪** · فاضل ٢٢٠.
+
+
+---
+
+# الدفعة الكبيرة ٣٤ — @colinandsamir + @jon_youshaei: الإرهاق · الفلوس في القناة العائلية (٧ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **قناتين** · **فيديوهين ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٧ قواعد · P902 → P908.
+
+| # | الفيديو | القناة | اللينك |
+|---|---|---|---|
+| ١ | How To Increase Creativity and Avoid YouTube Burnout | Colin and Samir | https://youtu.be/DknBHh25mxA |
+| ٢ | Inside YouTube's Most Popular Family | Jon Youshaei | https://youtu.be/473eE8kLm1U |
+
+---
+
+## أ) الإرهاق كإنتاج (P902 – P905)
+
+### P902 — بتعدّل الفيديو، ومش بتعدّل حياتك
+
+**الحرفي:** "You would never shoot a video and just load it without editing it, but that's what many people are doing in their lives."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: نفس المعيار (مراجعة قبل النشر) مش مطبق على اليوم.
+**المصدر:** Colin and Samir · How To Increase Creativity and Avoid YouTube Burnout · ~0:00 · https://youtu.be/DknBHh25mxA
+**الشرح:** المجهود في الفيديو بيتخطط، وفي اليوم بيحصل عشوائي. نفس أداة المراجعة بتنفع في الاتنين.
+**الحكم:** نصيحة صانع (ب). **دمج مع P663**.
+
+### P903 — الصحة جزء من الأداء، مش حاجة تانية
+
+**الحرفي:** "We don't think about our physical and mental well-being in the context of peak performance."
+**المثال من نفس الفيديو:** الفيديو كله حوار مع دكتور عن الإرهاق عند صناع المحتوى (1:47).
+**المصدر:** Colin and Samir · How To Increase Creativity and Avoid YouTube Burnout · ~1:47 · https://youtu.be/DknBHh25mxA
+**الشرح:** الطاقة هي المادة الخام. لو الاستمرارية مبنية على السهر، الجودة بتنزل قبل الكمية.
+**الحكم:** نصيحة صانع (ب). **دمج مع P677**.
+
+### P904 — وقت الكلام بيبقى أول ضحية
+
+**الحرفي:** "And so what you don't have time for in that situation is you don't have time to talk to the person."
+**المثال من نفس الفيديو:** القناة بتحكي عن مرحلة الزحمة اللي الكلام فيها بيبقى رفاهية (10:33).
+**المصدر:** Colin and Samir · How To Increase Creativity and Avoid YouTube Burnout · ~10:33 · https://youtu.be/DknBHh25mxA
+**الشرح:** التواصل بيقع أول لما الوقت يضيق، وغيابه بيزوّد الزحمة. الحلقة دي بتتكرر.
+**الحكم:** نصيحة صانع (ب). **دمج مع P891**.
+
+### P905 — «هعدّي المرحلة دي» بتبقى سنين
+
+**الحرفي:** "there was a lot of time in our career over the past 13 years where we were just trying to work through the stress or work through the challenge."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: ١٣ سنة من «المرحلة دي».
+**المصدر:** Colin and Samir · How To Increase Creativity and Avoid YouTube Burnout · ~16:28 · https://youtu.be/DknBHh25mxA
+**الشرح:** الضغط المؤقت اللي بيتكرر بيبقى الوضع الطبيعي. الاعتراف بده هو أول تعديل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P746**.
+
+---
+
+## ب) الفلوس في القناة العائلية (P906 – P908)
+
+### P906 — ترتيب مالي للقناة من الأول
+
+**الحرفي:** "the Kugan account for people who don't know is something that was set up because traditional Hollywood a lot of child actors were making money but then taken advantage of by their parents."
+**المثال من نفس الفيديو:** القناة بتشرح إن الحساب اتعمل مخصوص للسبب ده (10:04).
+**المصدر:** Jon Youshaei · Inside YouTube's Most Popular Family · ~10:04 · https://youtu.be/473eE8kLm1U
+**الشرح:** الفلوس اللي بتتولد من القناة محتاجة مكان واضح من الأول. الترتيب بعد الخلاف بيبقى أصعب.
+**الحكم:** نصيحة صانع (ب). **دمج مع P891**.
+
+### P907 — الفلوس اللي بتفضل للشخص نفسه
+
+**الحرفي:** "when I'm older, I actually need that money to like live and just like do the things I want to do, but right now I don't need money."
+**المثال من نفس الفيديو:** القناة بتحكي حوار عن الزيادة في الأجر، والرد كان «مش محتاجة دلوقتي» (13:20).
+**المصدر:** Jon Youshaei · Inside YouTube's Most Popular Family · ~14:44 · https://youtu.be/473eE8kLm1U
+**الشرح:** التوزيع لازم يراعي التوقيت. اللي بيتأجل دلوقتي هو نفسه اللي هيتحتاج بعدين.
+**الحكم:** نصيحة صانع (ب). **دمج مع P906**.
+
+### P908 — التفكير القصير بيبان في القنوات العائلية
+
+**الحرفي:** "I think it's very short-term thinking to think and and you see this a lot with Tik Tok kids a lot, right?"
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: نمط متكرر عند قنوات الأطفال على منصات تانية.
+**المصدر:** Jon Youshaei · Inside YouTube's Most Popular Family · ~25:01 · https://youtu.be/473eE8kLm1U
+**الشرح:** القناة اللي بتحقق دخل سريع بلا ترتيب بتخسر على المدى الطويل. **رأي القناة** في نمط، مش قاعدة موثقة.
+**الحكم:** نصيحة صانع (ب) — **رأي**. **دمج مع P906**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **فيديوهين ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **الدفعة صغيرة (٧) عن قصد:** الاتنين حوار طويل (٩٥ دقيقة و٩٠ دقيقة)، ومعظمه حكاية مش قاعدة.
+3. **P908 مسجل «رأي»** — مش قاعدة.
+4. **٧ «دمج مع»**.
+5. **التغطية بعد الدفعة:** Colin and Samir ٢٩ → **٣٣** · Jon Youshaei ٧ → **١٠** · الإجمالي **٤٢٨** من ٦٤١ = **٦٦٫٨٪** · فاضل ٢١٣.
+
+
+---
+
+# الدفعة الكبيرة ٣٥ — أمان القناة · الكولد أوبن · تجربة المادة (٧ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **٣ قنوات** · **٣ فيديوهات ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٧ قواعد · P909 → P915.
+
+| # | الفيديو | القناة | اللينك |
+|---|---|---|---|
+| ١ | Meet the Tyler Perry of YouTube: Kinigra Deon | Colin and Samir | https://youtu.be/Qtg3or7-yTQ |
+| ٢ | Inside Michelle Khare's Most Dangerous Video | Colin and Samir | https://youtu.be/5TlPHtxsBIA |
+| ٣ | Josh Johnson: The Comedian Taking Over YouTube | Colin and Samir | https://youtu.be/cm2ZzY_x9eg |
+
+---
+
+## أ) أمان القناة (P909 – P910)
+
+### P909 — الأمان جزء من إعداد القناة
+
+**الحرفي:** "That's what it's like when you don't have security for your channel."
+**المثال من نفس الفيديو:** الفيديو بيشرح حماية الحساب كخطوة أساسية (4:03) قبل أي كلام عن المحتوى.
+**المصدر:** Colin and Samir · Meet the Tyler Perry of YouTube · ~4:03 · https://youtu.be/Qtg3or7-yTQ
+**الشرح:** القناة أصل، والأصل بيتحمي قبل ما ينمو. الحماية بتتعمل مرة، والخسارة بتحصل مرة.
+**الحكم:** نصيحة صانع (ب). **قاعدة أمان — مرتبطة بالبند ١٣**.
+
+### P910 — «ده مش هيحصل معايا» هو الفخ
+
+**الحرفي:** "Creator friends of ours have had their channels hacked, and whenever you see that happen to someone else, you always think, "That's not going to happen to me, right?" Here's what we do."
+**المثال من نفس الفيديو:** القناة بتقول بعدها خطواتهم هم (4:14)، بدل الكلام النظري.
+**المصدر:** Colin and Samir · Meet the Tyler Perry of YouTube · ~4:14 · https://youtu.be/Qtg3or7-yTQ
+**الشرح:** الثقة مش إجراء. اللي بيحمي هو خطوة مكتوبة بتتعمل، مش إحساس إنك مستهدف.
+**الحكم:** نصيحة صانع (ب). **قاعدة أمان — مرتبطة بالبند ١٣**.
+
+---
+
+## ب) الكولد أوبن (P911 – P912)
+
+### P911 — الكولد أوبن لازم يوضح إن ده بيحصل فعلًا
+
+**الحرفي:** "that's something we wanted to make sure in the cold open was that you actually see, oh, this is you better strap in cuz this is about to happen."
+**المثال من نفس الفيديو:** القناة بتشرح اختيارهم لمشهد حقيقي في الفتح (24:23)، مش مقدمة تعريفية.
+**المصدر:** Colin and Samir · Inside Michelle Khare's Most Dangerous Video · ~24:23 · https://youtu.be/5TlPHtxsBIA
+**الشرح:** الفتح بيوعد بحاجة بتحصل. لو الفتح كلام عن الفيديو، الوعد بيبقى ضعيف.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1**.
+
+### P912 — متفترضش إن عندك انتباه حد
+
+**الحرفي:** "Like on YouTube, we don't assume that we have your attention."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: الانتباه بيتكسب في كل ثانية، مش في الأول بس.
+**المصدر:** Colin and Samir · Inside Michelle Khare's Most Dangerous Video · ~25:37 · https://youtu.be/5TlPHtxsBIA
+**الشرح:** الافتراض ده بيغيّر كل قرار: مفيش مقدمة طويلة، ومفيش جزء «باين» بيتشرح مرتين.
+**الحكم:** نصيحة صانع (ب). **دمج مع P4**.
+
+---
+
+## ج) تجربة المادة (P913 – P915)
+
+### P913 — جرّب المادة قبل ما تصوّرها
+
+**الحرفي:** "go into comedy clubs and try out the material and over the year build their special."
+**المثال من نفس الفيديو:** القناة بتشرح مسار الكوميديان: نوادي، تجربة، سنة، بعدها العرض الكبير (11:49).
+**المصدر:** Colin and Samir · Josh Johnson: The Comedian Taking Over YouTube · ~11:49 · https://youtu.be/cm2ZzY_x9eg
+**الشرح:** المادة بتتختبر على ناس حقيقيين قبل الإنتاج الكبير. على يوتيوب، الشورت أو الفيديو القصير بيعمل نفس الدور.
+**الحكم:** نصيحة صانع (ب). **دمج مع P875**.
+
+### P914 — الفيديو اللي بيبان حقيقي بيشد أكتر
+
+**الحرفي:** "that's a real image and I always want people to be blown away by the reality of the situations that we're putting ourselves in."
+**المثال من نفس الفيديو:** القناة بتحكي عن مشهد حقيقي من التحدي (22:44).
+**المصدر:** Colin and Samir · Inside Michelle Khare's Most Dangerous Video · ~22:44 · https://youtu.be/5TlPHtxsBIA
+**الشرح:** الواقعية بتشتغل لما تبقى حقيقية. المبالغة بتبان، واللي بيبان بيكسر الثقة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P812**.
+
+### P915 — مفيش حاجة تخليك مش انت
+
+**الحرفي:** "I don't think there's anything you can do that would that would make me not be me."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: الأسلوب بيفضل ثابت مهما اتغير الشكل.
+**المصدر:** Colin and Samir · Josh Johnson: The Comedian Taking Over YouTube · ~5:58 · https://youtu.be/cm2ZzY_x9eg
+**الشرح:** الثبات في الأسلوب بيخلي الجمهور يعرفك في أي فورمات. ده الأصل اللي بيتنقل بين المنصات.
+**الحكم:** نصيحة صانع (ب). **دمج مع P749**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **٣ فيديوهات Colin and Samir ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **قواعد أمان جديدة (P909 · P910)** — مرتبطة بالبند ١٣، ومكمّلة لـP733–P737.
+3. **الدفعة صغيرة (٧)** لأن التلاتة مقابلات طويلة (أكتر من ٩٠ دقيقة كل واحدة) ومعظمها حكايات.
+4. **٦ «دمج مع»**.
+5. **التغطية بعد الدفعة:** Colin and Samir ٣٣ → **٤٠** · الإجمالي **٤٣٥** من ٦٤١ = **٦٧٫٩٪** · فاضل ٢٠٦.

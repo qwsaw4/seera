@@ -1,8 +1,8 @@
-# فهرس كل القواعد — P1 → P893
+# فهرس كل القواعد — P1 → P915
 
-**الإجمالي:** 893 قاعدة · **الطبقة أ:** 16 · **ب:** 877
+**الإجمالي:** 915 قاعدة · **الطبقة أ:** 16 · **ب:** 899
 
-**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٥٤ (P501–P893). الطبقة أ بتتحسب بالسكربت من سطر «الحكم».
+**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٥٧ (P501–P915). الطبقة أ بتتحسب بالسكربت من سطر «الحكم».
 
 | # | القاعدة | الطبقة | القناة | الدقيقة | اللينك |
 |---|---|---|---|---|---|
@@ -899,3 +899,25 @@
 | P891 | خلّي القناة مهمة له هو كمان | ب | Creator Dynamics | ~3:55 | https://youtu.be/0fiXXgOqgro |
 | P892 | محتوى المساعدة هو الأساس | ب | Andrew Kan | ~0:33 | https://youtu.be/0xs50C4tFzk |
 | P893 | لايف بعد جمهور، مش قبل | ب | Andrew Kan | ~3:22 | https://youtu.be/0xs50C4tFzk |
+| P894 | في ٩ حاجات لازم تكون موجودة | ب | Colin and Samir | ~0:00 | https://youtu.be/bZyevFMM8ZU |
+| P895 | وجهة نظر بقت أهم من أي وقت | ب | Colin and Samir | ~2:38 | https://youtu.be/bZyevFMM8ZU |
+| P896 | القناة اللي نفسك تتفرج عليها | ب | Colin and Samir | ~1:05 | https://youtu.be/bZyevFMM8ZU |
+| P897 | خطوة، اتأكد إن الأرض ثابتة، خطوة | ب | Colin and Samir | ~6:29 | https://youtu.be/bZyevFMM8ZU |
+| P898 | لو مسارك مش موجود، ابدأه | ب | Colin and Samir | ~0:09 | https://youtu.be/WclA5UTdVBE |
+| P899 | التركيز اتحول من الفن للاقتصاد | ب | Colin and Samir | ~0:00 | https://youtu.be/WclA5UTdVBE |
+| P900 | فصل الإبداع عن البيزنس | ب | Colin and Samir | ~4:41 | https://youtu.be/WclA5UTdVBE |
+| P901 | تجربتك الشخصية مش عيب | ب | Colin and Samir | ~3:29 | https://youtu.be/bZyevFMM8ZU |
+| P902 | بتعدّل الفيديو، ومش بتعدّل حياتك | ب | Colin and Samir | ~0:00 | https://youtu.be/DknBHh25mxA |
+| P903 | الصحة جزء من الأداء، مش حاجة تانية | ب | Colin and Samir | ~1:47 | https://youtu.be/DknBHh25mxA |
+| P904 | وقت الكلام بيبقى أول ضحية | ب | Colin and Samir | ~10:33 | https://youtu.be/DknBHh25mxA |
+| P905 | «هعدّي المرحلة دي» بتبقى سنين | ب | Colin and Samir | ~16:28 | https://youtu.be/DknBHh25mxA |
+| P906 | ترتيب مالي للقناة من الأول | ب | Jon Youshaei | ~10:04 | https://youtu.be/473eE8kLm1U |
+| P907 | الفلوس اللي بتفضل للشخص نفسه | ب | Jon Youshaei | ~14:44 | https://youtu.be/473eE8kLm1U |
+| P908 | التفكير القصير بيبان في القنوات العائلية | ب | Jon Youshaei | ~25:01 | https://youtu.be/473eE8kLm1U |
+| P909 | الأمان جزء من إعداد القناة | ب | Colin and Samir | ~4:03 | https://youtu.be/Qtg3or7-yTQ |
+| P910 | «ده مش هيحصل معايا» هو الفخ | ب | Colin and Samir | ~4:14 | https://youtu.be/Qtg3or7-yTQ |
+| P911 | الكولد أوبن لازم يوضح إن ده بيحصل فعلًا | ب | Colin and Samir | ~24:23 | https://youtu.be/5TlPHtxsBIA |
+| P912 | متفترضش إن عندك انتباه حد | ب | Colin and Samir | ~25:37 | https://youtu.be/5TlPHtxsBIA |
+| P913 | جرّب المادة قبل ما تصوّرها | ب | Colin and Samir | ~11:49 | https://youtu.be/cm2ZzY_x9eg |
+| P914 | الفيديو اللي بيبان حقيقي بيشد أكتر | ب | Colin and Samir | ~22:44 | https://youtu.be/5TlPHtxsBIA |
+| P915 | مفيش حاجة تخليك مش انت | ب | Colin and Samir | ~5:58 | https://youtu.be/cm2ZzY_x9eg |
