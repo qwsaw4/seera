@@ -12488,3 +12488,253 @@
 3. **فيديو TubeBuddy معظمه شرح أداة** — مسجلت قاعدة واحدة بس.
 4. **٧ «دمج مع»**.
 5. **التغطية بالفيديوهات:** +٤ → **٢٧٥ من ٦٦٩ = ٤١٫١٪** · فاضل ٣٩٤.
+
+
+---
+
+# الدفعة الكبيرة ٧٠ — @nicknimmin: حماية القناة — الحقوق والشروط (١١ قاعدة)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Nick Nimmin · **فيديوهين ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ١١ قاعدة · P1169 → P1179.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | How to Protect Your YouTube Channel (Facts & Myths) | https://youtu.be/TZ0-Kl9v_GY |
+| ٢ | Warning to All YouTubers: Secure Your Account | https://youtu.be/_B6b9cx0uhk |
+
+---
+
+## أ) أسباب فقدان القناة (P1169 – P1174)
+
+### P1169 — ٨ أسباب بتضيّع القناة
+
+**الحرفي:** "I'm gonna tell you eight things that you need to avoid as a YouTuber, because they might result in you losing your channel, and we're startin' right now."
+**المثال من نفس الفيديو:** الفيديو كله قايمة أسباب فقدان القناة (0:00).
+**المصدر:** Nick Nimmin · How to Protect Your YouTube Channel · ~0:00 · https://youtu.be/TZ0-Kl9v_GY
+**الشرح:** الأسباب مش نظرية، هي قرارات يومية. معرفتها بتمنع الغلطة قبل ما تحصل.
+**الحكم:** نصيحة صانع (ب). **قاعدة أمان — مرتبطة بالبند ١٣**.
+
+### P1170 — الحقوق شرط لكل عنصر
+
+**الحرفي:** "it's very important to make sure that you have the rights to everything that you're using."
+**المثال من نفس الفيديو:** القناة بتحكي عن احتمال الوصول للمحكمة حسب الحالة (1:32).
+**المصدر:** Nick Nimmin · How to Protect Your YouTube Channel · ~1:32 · https://youtu.be/TZ0-Kl9v_GY
+**الشرح:** الحقوق مش على الموسيقى بس. كل عنصر (صورة · مقطع · خط) محتاج حق استخدام واضح.
+**الحكم:** نصيحة صانع (ب). **دمج مع P937**.
+
+### P1171 — «مش عارف» مش دفاع
+
+**الحرفي:** "It's just because, like a lot of this list, they just don't know."
+**المثال من نفس الفيديو:** القناة بتقولها كتفسير ليه الناس بتقع في القايمة (3:52).
+**المصدر:** Nick Nimmin · How to Protect Your YouTube Channel · ~3:52 · https://youtu.be/TZ0-Kl9v_GY
+**الشرح:** الجهل مش عذر في المنصة. القراءة المسبقة أرخص من الاعتراض بعد العقوبة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1169**.
+
+### P1172 — الالتزام بالقواعد شرط وجود
+
+**الحرفي:** "make sure that whatever it is that you're doing here on the platform, that you're compliant with all of the rules."
+**المثال من نفس الفيديو:** القناة بتحط اللينك الرسمي للشروط في الوصف (5:52).
+**المصدر:** Nick Nimmin · How to Protect Your YouTube Channel · ~5:44 · https://youtu.be/TZ0-Kl9v_GY
+**الشرح:** الالتزام مش بيروقراطية، هو شرط بقاء القناة. المخالفة بتوقف الأصل كله.
+**الحكم:** نصيحة صانع (ب). **دمج مع P862**.
+
+### P1173 — اقرا شروط الخدمة
+
+**الحرفي:** "it's extremely important no matter where you are in the process on YouTube that you make sure that you read and understand the YouTube Terms of Service."
+**المثال من نفس الفيديو:** القناة بتشرح إن الجهل بالشروط بيخليك بتخالف وانت مش عارف (0:43).
+**المصدر:** Nick Nimmin · Warning to All YouTubers: Secure Your Account · ~0:35 · https://youtu.be/_B6b9cx0uhk
+**الشرح:** القراءة مرة بتوفر مشكلة كبيرة. اللي مش عارف الحدود بيتجاوزها بالصدفة.
+**الحكم:** نصيحة صانع (ب). **قاعدة أمان — مرتبطة بالبند ١٣**.
+
+### P1174 — اتبع إرشادات المجتمع حرفيًا
+
+**الحرفي:** "You want to make sure that you are following the YouTube community guidelines to a tee."
+**المثال من نفس الفيديو:** القناة بتحطها كتاني خطوة بعد الشروط (1:55).
+**المصدر:** Nick Nimmin · Warning to All YouTubers: Secure Your Account · ~1:55 · https://youtu.be/_B6b9cx0uhk
+**الشرح:** الإرشادات هي اللي بتحدد المسموح. «حرفيًا» مهمة لأن التفسير المتساهل هو اللي بيوقع.
+**الحكم:** نصيحة صانع (ب). **دمج مع P862**.
+
+---
+
+## ب) بيانات وخصوصية (P1175 – P1176)
+
+### P1175 — متحطش بيانات ناس تانيين
+
+**الحرفي:** "you want to make sure that you're not putting any personal information of other people on your YouTube channel."
+**المثال من نفس الفيديو:** القناة بتسميها حاجة «محدش بيفكر فيها» وهي كبيرة (3:07).
+**المصدر:** Nick Nimmin · Warning to All YouTubers: Secure Your Account · ~3:07 · https://youtu.be/_B6b9cx0uhk
+**الشرح:** بيانات الغير على القناة مسؤولية قانونية وأخلاقية. سهولة النشر مش إذن.
+**الحكم:** نصيحة صانع (ب). **قاعدة أمان — مرتبطة بالبند ١٣**.
+
+### P1176 — راجع اللي بتستخدمه قبل النشر
+
+**الحرفي:** "Depending on your argument, you may or may not go to court over it, so it's very important to make sure that you have the rights to everything that you're using."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: نتيجة الحقوق مش مضمونة (1:32).
+**المصدر:** Nick Nimmin · How to Protect Your YouTube Channel · ~1:32 · https://youtu.be/TZ0-Kl9v_GY
+**الشرح:** المراجعة قبل النشر هي نقطة التحكم الوحيدة. بعد النشر بتتحول لتفاوض.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1170**.
+
+---
+
+## ج) الأمان عمليًا (P1177 – P1179)
+
+### P1177 — الحماية ممارسة يومية
+
+**الحرفي:** "I'm gonna tell you some things that you need to keep in mind to keep your YouTube account safe and we're starting right now."
+**المثال من نفس الفيديو:** الفيديو مخصص للأمان من أوله لآخره (0:00).
+**المصدر:** Nick Nimmin · Warning to All YouTubers: Secure Your Account · ~0:00 · https://youtu.be/_B6b9cx0uhk
+**الشرح:** الأمان مش إعداد مرة واحدة، هو مراجعة متكررة. التهديد بيتغير، والإعداد القديم مش كفاية.
+**الحكم:** نصيحة صانع (ب). **دمج مع P909**.
+
+### P1178 — المرجع الرسمي في الوصف
+
+**الحرفي:** "I'm gonna actually put a link in the description to the YouTube terms of service so you can make sure that you go down there and you check that out so you can protect yourself."
+**المثال من نفس الفيديو:** القناة بتحط اللينك الرسمي بدل ما تشرح الشروط من دماغها (5:52).
+**المصدر:** Nick Nimmin · How to Protect Your YouTube Channel · ~5:52 · https://youtu.be/TZ0-Kl9v_GY
+**الشرح:** المرجع الرسمي أوثق من أي ملخص. القناة نفسها بتعمل كده، وده المعيار عندنا (كل قاعدة «أ» لازمها لينك).
+**الحكم:** نصيحة صانع (ب). **دمج مع P1172**.
+
+### P1179 — المخالفة مش دايمًا واضحة
+
+**الحرفي:** "The reason for this is if you do not read or understand the YouTube Terms of Service, you might be doing things that are violating the YouTube Terms of Service and you don't even know about it."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: مخالفة بلا نية (0:43).
+**المصدر:** Nick Nimmin · Warning to All YouTubers: Secure Your Account · ~0:43 · https://youtu.be/_B6b9cx0uhk
+**الشرح:** أغلب المخالفات بتحصل بغير قصد. المراجعة الدورية (P862) هي اللي بتكشفها.
+**الحكم:** نصيحة صانع (ب). **دمج مع P862**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **فيديوهين Nick Nimmin ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **٥ قواعد أمان جديدة (P1169 · P1173 · P1174 · P1175 · P1177)** — كلها مرتبطة بالبند ١٣، وبتقوّي بند «مراجعة المخالفات كل ٣ شهور».
+3. **٩ «دمج مع»**.
+4. **التغطية بالفيديوهات:** +٢ → **٢٧٧ من ٦٦٩ = ٤١٫٤٪** · فاضل ٣٩٢.
+
+
+---
+
+# الدفعة الكبيرة ٧١ — @thinkmediatv: ترندات ماتت · اسم القناة (٧ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Think Media · **فيديوهين ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٧ قواعد · P1180 → P1186.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | 3 YouTube Trends that Died... | https://youtu.be/XEcLWmmS7pU |
+| ٢ | How to Choose a YouTube Channel Name | https://youtu.be/CKqnnPdSmEo |
+
+---
+
+## أ) فورمات ماتت (P1180 – P1183)
+
+### P1180 — الفلوغ مش ممنوع، بس محتاج سبب
+
+**الحرفي:** "that doesn't mean you can't make vlogs or you can't make lifestyle content per se, but now you just need to make sure that there's a reason or a purpose for it."
+**المثال من نفس الفيديو:** القناة بتشرح إن الترند نفسه مات، مش الفورمات (0:32).
+**المصدر:** Think Media · 3 YouTube Trends that Died · ~0:32 · https://youtu.be/XEcLWmmS7pU
+**الشرح:** الفورمات بتفضل، والسياق بيتغير. الفيديو بلا سبب بيبقى تسجيل يوم مش محتوى.
+**الحكم:** نصيحة صانع (ب). **دمج مع P636**.
+
+### P1181 — العشوائية بتضرب متوسط المشاهدة
+
+**الحرفي:** "This affects the average view duration of your videos and that's why random vlogs don't work anymore or random lifestyle content, because nobody cares."
+**المثال من نفس الفيديو:** القناة بتربط العشوائية بمتوسط مدة المشاهدة (1:06).
+**المصدر:** Think Media · 3 YouTube Trends that Died · ~1:06 · https://youtu.be/XEcLWmmS7pU
+**الشرح:** المشاهد بيدخل بلا توقع، فبيخرج بسرعة. التوقع هو اللي بيحافظ عليه.
+**الحكم:** نصيحة صانع (ب). **دمج مع P755**.
+
+### P1182 — لازم قيمة واضحة
+
+**الحرفي:** "just make sure that if you do make vlogs that there is potency in your content, that your content has something to offer when it comes to a value standpoint."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: شرط القيمة قبل الشكل (2:00).
+**المصدر:** Think Media · 3 YouTube Trends that Died · ~2:00 · https://youtu.be/XEcLWmmS7pU
+**الشرح:** الشكل بلا قيمة بيبقى ضوضاء. القيمة هي اللي بتخلي الفورمات يشتغل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1180**.
+
+### P1183 — أول ٣٠ ثانية بتاخد أغلب الشغل
+
+**الحرفي:** "So that means most of your editing and intentionality should come in the first 30 seconds to make sure that someone doesn't click off your video."
+**المثال من نفس الفيديو:** القناة بتحدد هدف رقمي: ٧٠٪ يفضلوا بعد الـ٣٠ ثانية (2:43).
+**المصدر:** Think Media · 3 YouTube Trends that Died · ~2:53 · https://youtu.be/XEcLWmmS7pU
+**الشرح:** الرقم ٧٠٪ **مرجع القناة**، مش حد رسمي. القاعدة العملية: المونتاج والقصد بيتكثفوا في الأول.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1**.
+
+---
+
+## ب) اسم القناة (P1184 – P1186)
+
+### P1184 — الاسم قابل للتغيير
+
+**الحرفي:** "But don't be afraid to pivot your brand if you need to, or if you want to."
+**المثال من نفس الفيديو:** القناة بتقولها في بداية فيديو اختيار الاسم (0:00).
+**المصدر:** Think Media · How to Choose a YouTube Channel Name · ~0:00 · https://youtu.be/CKqnnPdSmEo
+**الشرح:** الاسم قرار قابل للتعديل. الخوف من الغلط بيمنع البدء، والتعديل بعدين متاح.
+**الحكم:** نصيحة صانع (ب). **دمج مع P844**.
+
+### P1185 — ابحث قبل ما تختار
+
+**الحرفي:** "Just make sure you do your research in the beginning, like we're talking about."
+**المثال من نفس الفيديو:** القناة بتربط البحث بالبداية قبل الاختيار (0:29).
+**المصدر:** Think Media · How to Choose a YouTube Channel Name · ~0:29 · https://youtu.be/CKqnnPdSmEo
+**الشرح:** البحث بيوريك الأسماء المأخوذة والتشابهات. الاختيار بلا بحث بيخلق ارتباك دائم.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1140**.
+
+### P1186 — سهولة الكتابة بتفرق
+
+**الحرفي:** "I even went by Cath instead of Cathrin, because the way that I spell Cathrin is so unique that I was like, people can find me, and I don't want people to find me."
+**المثال من نفس الفيديو:** الضيفة بتحكي إنها اختارت اسم أسهل في الكتابة (1:05).
+**المصدر:** Think Media · How to Choose a YouTube Channel Name · ~1:05 · https://youtu.be/CKqnnPdSmEo
+**الشرح:** الاسم اللي بيتكتب بسهولة بيتنقل شفهيًا أسرع. التهجئة الغريبة بتضيع البحث.
+**الحكم:** نصيحة صانع (ب). **دمج مع P754**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **فيديوهين Think Media ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **رقم ٧٠٪ في P1183 رقم القناة** كمرجع، مش حد رسمي.
+3. **٦ «دمج مع»**.
+4. **التغطية بالفيديوهات:** +٢ → **٢٧٩ من ٦٦٩ = ٤١٫٧٪** · فاضل ٣٩٠.
+
+
+---
+
+# الدفعة الكبيرة ٧٢ — @thinkmediatv: التخطيط قبل التصوير + أدوات (٢ قاعدة)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Think Media · **فيديوهين ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٢ قواعد · P1187 → P1188.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | How to Shoot AMAZING Video for Beginners! 10 Easy Steps | https://youtu.be/G0tnt9DoQ9s |
+| ٢ | 7 Extremely Useful Apps For Youtubers | https://youtu.be/Fi_7wtIS8Yc |
+
+**تحذير على الدفعة:** الفيديو الأول **معدات وتصوير** في معظمه (فريم ريت · C-Log · Picture Style)، والفيديو التاني **قايمة تطبيقات**. اتحفر منهم بس اللي نصيحة فعلية. الباقي «مشوفتهاش» — مش قواعد.
+
+---
+
+### P1187 — التخطيط قبل التصوير
+
+**الحرفي:** "Now, this is a huge mistake people make is they don't think about this ahead of time before they start shooting video."
+**المثال من نفس الفيديو:** القناة بتقولها قبل ما تبدأ تشرح إعدادات الكاميرا (1:26).
+**المصدر:** Think Media · How to Shoot AMAZING Video for Beginners · ~1:26 · https://youtu.be/G0tnt9DoQ9s
+**الشرح:** قرار الإعداد بيتاخد قبل التصوير، مش في المونتاج. التصوير بلا قرار مسبق بيكلف إعادة تصوير.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1051**.
+
+### P1188 — الأدوات بتتغير، العادة لأ
+
+**الحرفي:** "Okay, so I'm doing this every single month to make sure that I can introduce you to new apps and new software and things like that that you should be using for your YouTube channel."
+**المثال من نفس الفيديو:** القناة بتعمل تحديث تطبيقات كل شهر (0:18).
+**المصدر:** Think Media · 7 Extremely Useful Apps For Youtubers · ~0:18 · https://youtu.be/Fi_7wtIS8Yc
+**الشرح:** التطبيقات بتتبدل كل شهور، فمينفعش تبقى قاعدة. اللي بيفضل هو العادة: راجع أدواتك دوريًا.
+**الحكم:** نصيحة صانع (ب). **رأي/توصية أداة، مش قاعدة**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **الفيديوهين أغلبهم معدات/تطبيقات** — اتحفر منهم قاعدتين بس. العدد مش الهدف.
+2. **قواعد التصوير والإضاءة والفريم ريت** = «مشوفتهاش» (P… مش بتتسجل من النص).
+3. **صفر vidIQ · صفر طبقة أ جديدة · صفر «دمج مع» جديد** (الاتنين دمج).
+4. **التغطية بالفيديوهات:** +٢ → **٢٨١ من ٦٦٩ = ٤٢٫٠٪** · فاضل ٣٨٨.
