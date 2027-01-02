@@ -1,0 +1,207 @@
+{
+  "batch": "cairo-giza-2jan",
+  "start": "2027-01-02T10:00",
+  "gap_min": 20,
+  "valid": [
+    {
+      "n": 1,
+      "name": "Bawy's Coffee Bar",
+      "area": "الشيخ زايد، الجيزة",
+      "phone": "01224551910",
+      "status": "sent",
+      "card": "/downloads/01-bawy-dd8f9e21.png",
+      "sent_at": "2027-01-02 10:16 card / 10:17 text"
+    },
+    {
+      "n": 2,
+      "name": "Sport Cafe",
+      "area": "6 أكتوبر، الجيزة",
+      "phone": "01148401766",
+      "status": "sent",
+      "card": "/downloads/02-sport-cafe-6e2159d5.png",
+      "sent_at": "2027-01-02 10:43 card + 10:43 text"
+    },
+    {
+      "n": 3,
+      "name": "Meccano Coffee",
+      "area": "6 أكتوبر، الجيزة",
+      "phone": "01226644569",
+      "status": "sent",
+      "card": "/downloads/03-meccano-9adf69f2.png",
+      "sent_at": "2027-01-02 11:10 card + 11:11 text"
+    },
+    {
+      "n": 4,
+      "name": "Rayahen Roastery",
+      "area": "6 أكتوبر، الجيزة",
+      "phone": "01280800058",
+      "status": "sent",
+      "card": "/downloads/04-rayahen-033313b1.png",
+      "sent_at": "2027-01-02 11:37 card + 11:38 text"
+    },
+    {
+      "n": 5,
+      "name": "Hot & Cold Cafè",
+      "area": "6 أكتوبر، الجيزة",
+      "phone": "01556061499",
+      "status": "sent",
+      "card": "/downloads/05-hot-and-cold-ef131e8f.png",
+      "sent_at": "2027-01-02 12:02 card + 12:03 text"
+    },
+    {
+      "n": 6,
+      "name": "Büata",
+      "area": "الشيخ زايد، الجيزة",
+      "phone": "01111260026",
+      "status": "sent",
+      "card": "/downloads/06-buata-f3d6563d.png",
+      "sent_at": "2027-01-02 12:17 gift page + line",
+      "gift_page": "/downloads/buata-menu-65d73650.png",
+      "source": "المصدر مش معروف (ملف محلي)"
+    },
+    {
+      "n": 7,
+      "name": "Room Art Space",
+      "area": "قصر النيل، القاهرة",
+      "phone": "01000681543",
+      "status": "sent",
+      "card": "/downloads/07-room-art-cc59fff7.png",
+      "source": "roomart.space/about-us — «T +20 1000 68 1543»",
+      "gift_page": "/downloads/room-art-menu-dbabb567.png",
+      "sent_at": "2027-01-02 12:39 gift page + line"
+    },
+    {
+      "n": 8,
+      "name": "قهوة ريش Café Riche",
+      "area": "باب اللوق، القاهرة",
+      "phone": "01006042990",
+      "status": "blocked",
+      "card": "/downloads/08-riche-033c3e0a.png",
+      "gift_page": "/downloads/cafe-riche-menu-1032d864.png",
+      "note": "شات @caferiche بيطلب الموافقة على شروط Meta AI قبل أي إرسال — موقوف لحد أمر main (قاعدة ممنوع موافقة على شروط)"
+    },
+    {
+      "n": 9,
+      "name": "كافيه دوبامين Dopamine",
+      "area": "القاهرة",
+      "phone": "01006020008",
+      "status": "skipped",
+      "card": "/downloads/09-dopamine-87583c0c.png",
+      "note": "المصدر مش متحقق — دلايل بس (taplink/talabat/paijis/egmaps). متخطى بأمر main 12:20م"
+    },
+    {
+      "n": 10,
+      "name": "Crafted Home",
+      "area": "عابدين، القاهرة",
+      "phone": "01551109792",
+      "status": "skipped",
+      "card": "/downloads/10-crafted-home-a24f4dba.png",
+      "note": "المصدر مش متحقق — مفيش موقع/إنستجرام، دلايل بس. متخطى بأمر main 12:20م"
+    },
+    {
+      "n": 11,
+      "name": "فورناليا بيكاري شوب Fornalia",
+      "area": "الزمالك، القاهرة",
+      "phone": "01022173376",
+      "status": "sent",
+      "card": "/downloads/11-fornalia-40ccc41d.png",
+      "source": "fornalia.com/contact-us — «PHONE FOR CATERING: 01022173376»",
+      "gift_page": "/downloads/fornalia-menu-0a345985.png",
+      "sent_at": "2027-01-02 13:03"
+    },
+    {
+      "n": 12,
+      "name": "كرك بوي Karak Boy",
+      "area": "الشويفات، القاهرة",
+      "phone": "01069524257",
+      "status": "sent",
+      "card": "/downloads/12-karak-boy-0c6afb67.png",
+      "source": "karakboy.com/home — الرقم منشور على موقعهم",
+      "gift_page": "/downloads/karak-boy-menu-b7ac2968.png",
+      "sent_at": "2027-01-02 13:23"
+    }
+  ],
+  "reserve": [
+    {
+      "n": 13,
+      "name": "Art Café - جاليريا 40",
+      "area": "الشيخ زايد، الجيزة",
+      "phone": "01211170729",
+      "status": "queued"
+    },
+    {
+      "n": 14,
+      "name": "Süss",
+      "area": "6 أكتوبر، الجيزة",
+      "phone": "01000189792",
+      "status": "queued"
+    },
+    {
+      "n": 15,
+      "name": "Elhabashy coffee",
+      "area": "كفر طهرمس، الجيزة",
+      "phone": "01111160512",
+      "status": "queued"
+    },
+    {
+      "n": 16,
+      "name": "لوكيشن كافيه Location Cafe",
+      "area": "المهندسين، الجيزة",
+      "phone": "01211187777",
+      "status": "queued"
+    },
+    {
+      "n": 17,
+      "name": "كبابجى قصر الملوك Qasr Elmuluk",
+      "area": "6 أكتوبر، الجيزة",
+      "phone": "01204171777",
+      "status": "queued"
+    },
+    {
+      "n": 18,
+      "name": "كافية حارة 8",
+      "area": "الفاروقية، القاهرة",
+      "phone": "01115887711",
+      "status": "queued"
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Omar's Cafe",
+      "phone": "01111147116",
+      "why": "مش على واتساب"
+    },
+    {
+      "name": "LaWien Coffee",
+      "phone": "01110555528",
+      "why": "مش على واتساب"
+    },
+    {
+      "name": "La Casa de Papel",
+      "phone": "01100292795",
+      "why": "مش على واتساب"
+    },
+    {
+      "name": "المصطبه",
+      "phone": "01144755294",
+      "why": "مش على واتساب"
+    },
+    {
+      "name": "القهوه خان",
+      "phone": "01202512482",
+      "why": "مش على واتساب"
+    },
+    {
+      "name": "The Location",
+      "phone": "01066551006",
+      "why": "مش على واتساب"
+    },
+    {
+      "name": "Miette French Bakery",
+      "phone": "01115305552",
+      "why": "مش على واتساب"
+    }
+  ],
+  "sent": [],
+  "cards_note": "النسخ النهائية المعتمدة (عدّت الناقد). النسخ القديمة 01-bawy-ef9c92b9 … 12-karak-boy-e21f3aae مرفوضة وممنوع استخدامها."
+}
