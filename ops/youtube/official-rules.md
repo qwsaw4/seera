@@ -4930,3 +4930,399 @@
 4. **«مشوفتهاش»:** صفر.
 5. **التكرار:** ٢٠ «تكملة» + ١ «مكررة» (P410 مع P14).
 6. **الإجمالي:** ٤٢٤ قاعدة (P1–P424). باقي ٧٦ للهدف ٥٠٠.
+
+
+---
+
+# الدفعة الكبيرة ٨ — @thinkmediatv: الخوارزمية · الطلب · لماذا ييأس الناس (٥٠ قاعدة)
+
+**المصدر:** Think Media — ٦ فيديوهات جديدة.
+**التاريخ:** ٢ يناير ٢٠٢٧.
+**الطبقة:** كلها **ب — نصيحة صانع**، ما عدا قواعد الخوارزمية (P425–P432) فهي **منقولة عن موظف يوتيوب (Todd Sherman، فريق الشورتس)** في فيديو Think Media — مكتوب ده في كل قاعدة، ومش متحققة من توثيق مكتوب.
+**العدد:** ٥٠ قاعدة · P425 → P474.
+
+**الفيديوهات:** v4_s1MQCy1Y (Algorithm Explained by YouTube Employee) · Asxu7cVIJ8M (Under 1K Subs 37د) · K1deAtYGKOY (Living Off YouTube 8د) · pHQ_GOl2eIE (Too Late 2026) · r4JoCKpfLVg (Why YouTubers Quit 15د) · foYyeGLf9yU (Beginners Start to Finish 2س) · x7CZHtEfXDw (Facebook Live).
+
+---
+
+## أ) الخوارزمية كما شرحها موظف يوتيوب (P425 – P434)
+
+### P425 — للخوارزمية وظيفتين بس
+
+**الحرفي:** "the YouTube algorithm is trying to do two things, one, it's to show each person a video that they're gonna love watching, and two, it's to make that person come back to YouTube."
+**المصدر:** Think Media · The Algorithm... Explained by YouTube Employee · ~؟ · https://youtu.be/v4_s1MQCy1Y
+**الشرح:** الهدفين مع بعض: إشباع الجلسة الحالية، وضمان الجلسة الجاية. الفيديو اللي بيحقق واحد بس بيبقى نصف نجاح.
+**الحكم:** نصيحة صانع (ب) — منقولة عن موظف يوتيوب، مش توثيق. **تكملة R1**.
+
+### P426 — التخصيص هو الأساس، مش الاستثناء
+
+**الحرفي:** "One of them being personalization, we know, okay, well, most viewers on YouTube, it's not their first time."
+**المصدر:** Think Media · The Algorithm... Explained by YouTube Employee · ~؟ · https://youtu.be/v4_s1MQCy1Y
+**الشرح:** معظم المشاهدين عندهم تاريخ. التوصية بتبدأ من تاريخهم، مش من الصفر — وده اللي بيخلي «الفيديو الكويس» مش كفاية لوحده.
+**الحكم:** نصيحة صانع (ب) — منقولة. **تكملة R1**.
+
+### P427 — النظام بيبني «شخصية رقمية» لكل مشاهد
+
+**الحرفي:** "the first thing that the algorithm does is it creates its own avatar or digital persona of each viewer."
+**المصدر:** Think Media · The Algorithm... Explained by YouTube Employee · ~؟ · https://youtu.be/v4_s1MQCy1Y
+**الشرح:** التوصية بتتم مقابل صورة مركّبة للمشاهد، مش مقابل شخص حقيقي. عشان كده الاهتمامات بتتجمع في مجموعات.
+**الحكم:** نصيحة صانع (ب) — منقولة.
+
+### P428 — لكل فيديو، فيه ترتيب لأحسن الفيديوهات اللي بيتفرج عليها جمهوره
+
+**الحرفي:** "for each video, we could kind of come up with a rank list of the best other videos that audiences tend to watch."
+**المصدر:** Think Media · The Algorithm... Explained by YouTube Employee · ~؟ · https://youtu.be/v4_s1MQCy1Y
+**الشرح:** المنافسة مش على «أحسن فيديو في العالم»، على «أحسن فيديو بعد ده». الترتيب نسبي لسياق المشاهدة.
+**الحكم:** نصيحة صانع (ب) — منقولة. **تكملة P210**.
+
+### P429 — الموضوعين المختلفين ممكن يتعرضوا لنفس السبب
+
+**الحرفي:** "Now these are two different topics but YouTube might be showing me these videos because based on my history, I like both of these videos."
+**المصدر:** Think Media · The Algorithm... Explained by YouTube Employee · ~؟ · https://youtu.be/v4_s1MQCy1Y
+**الشرح:** التوصية بتجمع الاهتمامات اللي اتشافت مع بعض. القناة اللي بتخلط مواضيع متباعدة بتخربط الإشارة.
+**الحكم:** نصيحة صانع (ب) — منقولة. **تكملة P259**.
+
+### P430 — الكليك هو اللي بيفصل بين خيارين
+
+**الحرفي:** "let's say that I don't click on the desk setup video and I decide to click on the productivity video."
+**المصدر:** Think Media · The Algorithm... Explained by YouTube Employee · ~؟ · https://youtu.be/v4_s1MQCy1Y
+**الشرح:** الكليك قرار بيعلّم النظام. التخطي بيعلّم حاجة تانية بنفس القوة.
+**الحكم:** نصيحة صانع (ب) — منقولة. **تكملة P261**.
+
+### P431 — النظام بيفضّل التركيز على اللي المشاهد عايزه النهاردة
+
+**الحرفي:** "it makes sense to focus in on that video because maybe I wanna watch just productivity videos today versus watching desk setups today."
+**المصدر:** Think Media · The Algorithm... Explained by YouTube Employee · ~؟ · https://youtu.be/v4_s1MQCy1Y
+**الشرح:** فيه بُعد زمني: مزاج اليوم بيدخل في الترتيب. الفيديو بيدخل ويطلع من التوصية حسب السياق، مش حسب جودة ثابتة.
+**الحكم:** نصيحة صانع (ب) — منقولة.
+
+### P432 — النظام بيقترح مواضيع جديدة كمان
+
+**الحرفي:** "I do notice as I get into new topics, I find very interesting videos to watch that I've never really watched something like that before."
+**المصدر:** Think Media · The Algorithm... Explained by YouTube Employee · ~؟ · https://youtu.be/v4_s1MQCy1Y
+**الشرح:** التوصية مش سجن للتاريخ. فيه مساحة لتوسيع الجمهور، بس بتفتح من اهتمام موجود، مش من فراغ.
+**الحكم:** نصيحة صانع (ب) — منقولة. **تكملة P50**.
+
+### P433 — اللي بيشرح الخوارزمية بيشرح «هي مهتمة بإيه»
+
+**الحرفي:** "he's not really talking about what his job is focused on, he's talking about what the YouTube algorithm is focused on."
+**المصدر:** Think Media · The Algorithm... Explained by YouTube Employee · ~؟ · https://youtu.be/v4_s1MQCy1Y
+**الشرح:** ملاحظة القناة: كلام الموظف عن وظيفته بيكشف أولوية النظام. الأهمية في اللي بيتقاس، مش في الوصف.
+**الحكم:** نصيحة صانع (ب).
+
+### P434 — الفيديو بيوصّلك لواحد مهتم فعلًا، مش لأي حد
+
+**الحرفي:** "This is a way for you to get noticed by someone who is actually interested in that thing rather than you making a video about your day or doing a tips video."
+**المصدر:** Think Media · If you're under 1K Subs, DO THIS to Grow · ~5:20 · https://youtu.be/Asxu7cVIJ8M
+**الشرح:** الفرق بين الوصول العشوائي والوصول المهتم. الأول بياخد مشاهدات، والتاني بياخد مشاهدين.
+**الحكم:** نصيحة صانع (ب). **تكملة P231**.
+
+---
+
+## ب) الطلب والبحث (P435 – P443)
+
+### P435 — يوتيوب تاني أكبر محرك بحث
+
+**الحرفي:** "the second biggest tip is that YouTube is the second largest search engine in the world."
+**المصدر:** Think Media · How to Make a Living Off YouTube — 3 Secrets · ~2:15 · https://youtu.be/K1deAtYGKOY
+**الشرح:** القناة بتكرر الصيغة دي كتفسير لوجود طلب جاهز. الرقم نفسه مش متحقق عندنا من مصدر مستقل.
+**الحكم:** نصيحة صانع (ب). **تكملة P91**.
+
+### P436 — اسأل: جمهوري بيسأل إيه، وأوصّل الفيديو للناحية التانية من السؤال
+
+**الحرفي:** "say what are the questions my ideal audience is asking and then how can I position my videos to show up in the other side of their search questions."
+**المصدر:** Think Media · How to Make a Living Off YouTube — 3 Secrets · ~2:33 · https://youtu.be/K1deAtYGKOY
+**الشرح:** الصياغة بتحوّل السيو لعلاقة: السؤال في مكان، والفيديو في المقابل. التسمية هي الجسر.
+**الحكم:** نصيحة صانع (ب). **تكملة P250**.
+
+### P437 — الترتيب بيبان في الأنالتكس
+
+**الحرفي:** "If someone types in the best camera for YouTube you can see my video is ranked number two and I got one at number three as well."
+**المصدر:** Think Media · How to Make a Living Off YouTube — 3 Secrets · ~2:56 · https://youtu.be/K1deAtYGKOY
+**الشرح:** الترتيب مش تخمين، بيتشاف. وجود أكتر من فيديو لنفس القناة في نفس الاستعلام بيبني هيمنة على المصطلح.
+**الحكم:** نصيحة صانع (ب).
+
+### P438 — المنصات التانية مش محركات بحث
+
+**الحرفي:** "Facebook's not a search engine, Instagram, Twitter, Snapchat, these other social media platforms, they're not search engines so you can't do that there."
+**المصدر:** Think Media · How to Make a Living Off YouTube — 3 Secrets · ~3:29 · https://youtu.be/K1deAtYGKOY
+**الشرح:** اللي بيشتغل على يوتيوب (طلب مقروء) مش بالضرورة بيشتغل على منصة تانية (طلب متجدد بالتدفق). النقل الحرفي بيبقى خسارة.
+**الحكم:** نصيحة صانع (ب). **تكملة P99**.
+
+### P439 — فيديو ٤ سنين بيبني بيزنس النهاردة
+
+**الحرفي:** "The video is four years old right and it's building my business today."
+**المصدر:** Think Media · How to Make a Living Off YouTube — 3 Secrets · ~4:09 · https://youtu.be/K1deAtYGKOY
+**الشرح:** الدليل العملي على قيمة المكتبة: الفيديو القديم بيفضل يجيب عملاء. ده الفرق بين المحتوى كإعلان والمحتوى كأصل.
+**الحكم:** نصيحة صانع (ب). **تكملة P97**.
+
+### P440 — الفيديو اللي بيجاوب سؤال أحسن من فيديو «نصايح»
+
+**الحرفي:** "It's so critical to be thinking this way because rather than just doing a tips video or a hacks video or something like that, this actually allows you to get the answer to their question."
+**المصدر:** Think Media · If you're under 1K Subs, DO THIS to Grow · ~2:10 · https://youtu.be/Asxu7cVIJ8M
+**الشرح:** فيديو النصايح عام، وفيديو الجواب محدد. التحديد هو اللي بيخليه يظهر ويُختار.
+**الحكم:** نصيحة صانع (ب). **تكملة P93**.
+
+### P441 — فيديو «X مقابل Y» بيوضّح الفرق
+
+**الحرفي:** "This is a versus video again and it's helping you to see the difference between the two."
+**المصدر:** Think Media · If you're under 1K Subs, DO THIS to Grow · ~2:34 · https://youtu.be/Asxu7cVIJ8M
+**الشرح:** المقارنة فورمات بيسأل سؤال قرار (أنهي واحد أختار). القرار بيولد بحث، والبحث بيولد مشاهدات.
+**الحكم:** نصيحة صانع (ب).
+
+### P442 — «الحفرة» اللي فيها جمهورك: جروبات فيها أسئلة
+
+**الحرفي:** "what I want to show you today is a YouTube honey hole, a place where you can find subscribers and views that you probably don't know about because maybe you've been fishing for at the wrong spot."
+**المصدر:** Think Media · If you're under 1K Subs, DO THIS to Grow · ~9:26 · https://youtu.be/Asxu7cVIJ8M
+**الشرح:** فيه أماكن برّه يوتيوب فيها نفس السؤال متكرر. الحضور هناك بيجيب مشاهد مهتم قبل ما يبحث.
+**الحكم:** نصيحة صانع (ب). **قريبة من P99** (متوزّعش على منصات) — دي عن المشاركة في مجتمعات فيها الطلب، مش عن نقل الفيديو.
+
+### P443 — جاوب في الكومنت وحط اللينك
+
+**الحرفي:** "the first thing you want to do when you enter these groups is comment on existing posts that ask a question with a link to your video."
+**المصدر:** Think Media · If you're under 1K Subs, DO THIS to Grow · ~16:08 · https://youtu.be/Asxu7cVIJ8M
+**الشرح:** الترتيب مهم: جواب حقيقي الأول، واللينك ملحق بيه. اللينك بلا جواب بيتبص له كسبام.
+**الحكم:** نصيحة صانع (ب).
+
+---
+
+## ج) لماذا ييأس الناس (P444 – P452)
+
+### P444 — الفيديو الممل بيتدفن بسرعة
+
+**الحرفي:** "you've got to figure out how to create content that's going to trigger the YouTube algorithm that's going to resonate with audiences because boring or lazy videos get buried fast."
+**المصدر:** Think Media · Is it too late to start YouTube in 2026? · ~؟ · https://youtu.be/pHQ_GOl2eIE
+**الشرح:** الممل مش بياخد وقت عشان يبان. التوزيع بيقف، والفرصة بتضيع في أول أيام.
+**الحكم:** نصيحة صانع (ب).
+
+### P445 — لو الناس وقفت بدري، التوزيع بيقف
+
+**الحرفي:** "if people stop watching your video early, the algorithm stops pushing your video and you can't fake it anymore."
+**المصدر:** Think Media · Is it too late to start YouTube in 2026? · ~؟ · https://youtu.be/pHQ_GOl2eIE
+**الشرح:** «مفيش تزويق» — مفيش حيلة بتعوّض انسحاب مبكر. الافتتاحية هي أهم جزء في التوزيع، مش في المحتوى بس.
+**الحكم:** نصيحة صانع (ب). **تكملة P2/P120**.
+
+### P446 — التوقعات غير الواقعية سبب الانسحاب الأول
+
+**الحرفي:** "a lot of people have unrealistic expectations and as a result they don't go into YouTube with the right mindset."
+**المصدر:** Think Media · Is it too late to start YouTube in 2026? · ~؟ · https://youtu.be/pHQ_GOl2eIE
+**الشرح:** التوقع الغلط بيخلق إحباط مبكر، والإحباط بيوقف قبل مرحلة التعلم. ضبط التوقع جزء من الاستراتيجية.
+**الحكم:** نصيحة صانع (ب). **تكملة P95**.
+
+### P447 — أسباب التوقف الأربعة
+
+**الحرفي:** "most creators quit because of low early views, unrealistic expectations, a lack of a system or support, and then burnout from doing too much too fast."
+**المصدر:** Think Media · Is it too late to start YouTube in 2026? · ~؟ · https://youtu.be/pHQ_GOl2eIE
+**الشرح:** الأسباب قابلة للعلاج: توقع، نظام، دعم، وإيقاع. التوقف مش نتيجة حتمية للسوق.
+**الحكم:** نصيحة صانع (ب). **تكملة P206**.
+
+### P448 — السوق زحم بس الفرص أكبر
+
+**الحرفي:** "So yes, YouTube is more crowded, but it's also more full of opportunity than ever before."
+**المصدر:** Think Media · Is it too late to start YouTube in 2026? · ~؟ · https://youtu.be/pHQ_GOl2eIE
+**الشرح:** الزحمة والفرصة وجهين لنفس الحجم. الحكم بالزحمة لوحده بيخلي القرار سلبي بلا سبب.
+**الحكم:** نصيحة صانع (ب). **تكملة P88/P214**.
+
+### P449 — يوتيوب بقى عالمي
+
+**الحرفي:** "Another reason why this moment matters is YouTube isn't just growing, it's global."
+**المصدر:** Think Media · Is it too late to start YouTube in 2026? · ~؟ · https://youtu.be/pHQ_GOl2eIE
+**الشرح:** الجمهور مش محصور في سوقك. ده بيوسّع الطلب وبيزود المنافسة في نفس الوقت.
+**الحكم:** نصيحة صانع (ب).
+
+### P450 — الفيديو بيشتغل وانت نايم
+
+**الحرفي:** "it's the only platform where the videos work for you while you sleep."
+**المصدر:** Think Media · Is it too late to start YouTube in 2026? · ~؟ · https://youtu.be/pHQ_GOl2eIE
+**الشرح:** المكتبة بتشتغل بعد النشر بلا مجهود إضافي. ده الفرق بين المحتوى كوظيفة والمحتوى كأصل.
+**الحكم:** نصيحة صانع (ب). **تكملة P264**.
+
+### P451 — الخطأ الأول: تنشر فيديو واحد وتستنى
+
+**الحرفي:** "Mistake number one, and I don't see anybody talking about this, but is launching with just one video."
+**المصدر:** Think Media · Why YouTubers Quit Too Soon... · ~0:34 · https://youtu.be/r4JoCKpfLVg
+**الشرح:** قناة بفيديو واحد مالهاش مسار. الزائر بيدخل ومفيش فين يروح، فالجلسة بتخلص فورًا.
+**الحكم:** نصيحة صانع (ب). **تكملة P195**.
+
+### P452 — ابدأ بخمس فيديوهات
+
+**الحرفي:** "it's to start your YouTube channel with five videos."
+**المصدر:** Think Media · Why YouTubers Quit Too Soon... · ~1:02 · https://youtu.be/r4JoCKpfLVg
+**الشرح:** الخمسة بيعملوا مسار كافي لأول زيارة. الرقم تقديري من القناة، والفكرة إن البداية محتاجة مكتبة صغيرة مش فيديو.
+**الحكم:** نصيحة صانع (ب). **تكملة P451**.
+
+---
+
+## د) خدمة المشاهد (P453 – P460)
+
+### P453 — الفيديو اللي بيخدم بياخد مكافأة
+
+**الحرفي:** "the way YouTube rewards creators is it rewards creators who don't have selfish motives, but want to serve."
+**المصدر:** Think Media · Why YouTubers Quit Too Soon... · ~2:40 · https://youtu.be/r4JoCKpfLVg
+**الشرح:** الخدمة هي المعيار اللي القناة بتقرأ بيه المكافأة. الفيديو اللي بيخدم صاحبه بس بيبان في الأرقام.
+**الحكم:** نصيحة صانع (ب). **تكملة P366**.
+
+### P454 — حط المشاهد قدامك في كل خطوة
+
+**الحرفي:** "have the viewer in the front of your mind when you're creating content, when you're planning content, when you're thinking about making that thumbnail that you want them to click on."
+**المصدر:** Think Media · Why YouTubers Quit Too Soon... · ~3:31 · https://youtu.be/r4JoCKpfLVg
+**الشرح:** المشاهد مش خطوة في الآخر، هو المرجع في كل قرار: التخطيط، التصوير، الثمبنيل.
+**الحكم:** نصيحة صانع (ب).
+
+### P455 — «مش عارف أعمل إيه» = مفيش نظام
+
+**الحرفي:** "This will help you create multiple videos at one time and I know it's gonna help your channel."
+**المصدر:** Think Media · Why YouTubers Quit Too Soon... · ~2:17 · https://youtu.be/r4JoCKpfLVg
+**الشرح:** الإنتاج بالدفعات بيقلل تكلفة كل فيديو. اللي بينتج واحد واحد بيدفع ضريبة إعداد كل مرة.
+**الحكم:** نصيحة صانع (ب). **تكملة P12**.
+
+### P456 — التوزيع مش لازم يكون مستدام عشان يفيد
+
+**الحرفي:** "we don't think it's actually sustainable growth but this was growth of people that was her exact target audience."
+**المصدر:** Think Media · If you're under 1K Subs, DO THIS to Grow · ~12:48 · https://youtu.be/Asxu7cVIJ8M
+**الشرح:** القناة بتميّز بين نمو مستدام ونمو صحيح الجمهور. الأول بيتكرر، والتاني بيدّي إشارة للنظام.
+**الحكم:** نصيحة صانع (ب).
+
+### P457 — جواب بلا فيديو لسه جواب
+
+**الحرفي:** "if you don't have a video to an answer I'd encourage you to also just answer it."
+**المصدر:** Think Media · If you're under 1K Subs, DO THIS to Grow · ~17:52 · https://youtu.be/Asxu7cVIJ8M
+**الشرح:** الجواب المباشر بيبني سمعة قبل ما يبقى فيه فيديو. العلاقة بتسبق المكتبة.
+**الحكم:** نصيحة صانع (ب).
+
+### P458 — كل جواب بيبني مكتبة تترشح لسنين
+
+**الحرفي:** "it's also another great encouragement to you to continue to build your library of videos on your channel so that you can continue to recommend them for days, weeks, and years to come."
+**المصدر:** Think Media · If you're under 1K Subs, DO THIS to Grow · ~18:02 · https://youtu.be/Asxu7cVIJ8M
+**الشرح:** المكتبة هي اللي بتخلي الجواب متاح من غير حضورك. كل سؤال اتجاوب بيتحول لأصل.
+**الحكم:** نصيحة صانع (ب). **تكملة P439**.
+
+### P459 — أول ١٠ ثواني على أي منصة
+
+**الحرفي:** "that means that in the first ten seconds of your video you really want to grab your viewer's attention."
+**المصدر:** Think Media · Facebook LIVE Streaming Tutorial · ~؟ · https://youtu.be/x7CZHtEfXDw
+**الشرح:** القناة بتقول إن المبدأ واحد على البث والمنصات التانية. العتبة الرقمية مختلفة، والمنطق واحد.
+**الحكم:** نصيحة صانع (ب). **تكملة P1**.
+
+### P460 — عنوان البث/الوصف بيستهدف جمهور محدد
+
+**الحرفي:** "you want to make that title a description about your broadcast that targets your ideal audience and creates interest so people are gonna wanna watch it."
+**المصدر:** Think Media · Facebook LIVE Streaming Tutorial · ~؟ · https://youtu.be/x7CZHtEfXDw
+**الشرح:** حتى في البث المباشر، التسمية بتحدد مين هيدخل. العنوان العشوائي بيجيب زائر عشوائي.
+**الحكم:** نصيحة صانع (ب).
+
+---
+
+## هـ) الإنتاج والتصوير (P461 – P468)
+
+### P461 — الثمبنيل بيتصوّر، مش بيتقص من الفيديو
+
+**الحرفي:** "One of the biggest things people miss on YouTube is being like oh shoot, I'm just gonna pull a clip out of the video for the thumbnail."
+**المصدر:** Think Media · How to Make A YouTube Video for Beginners START to FINISH · ~41:47 · https://youtu.be/foYyeGLf9yU
+**الشرح:** اللقطة العشوائية مش معمولة لقرار الكليك. التصوير المخصوص بيدي تعبير ووضوح مش موجودين في لقطة عابرة.
+**الحكم:** نصيحة صانع (ب). **تكملة P315**.
+
+### P462 — صوّر ثمبنيل مخصوص
+
+**الحرفي:** "I recommend actually shooting specific thumbnail photography and then I've got some tips in Photoshop for editing your thumbnail."
+**المصدر:** Think Media · How to Make A YouTube Video for Beginners START to FINISH · ~42:10 · https://youtu.be/foYyeGLf9yU
+**الشرح:** جلسة تصوير قصيرة للثمبنيل بتحل مشكلة «مفيش صورة مناسبة». التخطيط بيسبق البحث في المكتبة.
+**الحكم:** نصيحة صانع (ب). **تكملة P316**.
+
+### P463 — مش محتاج كل العدة
+
+**الحرفي:** "You don't need all of this to get started, but these are sort of like the ultimate kit I think to create some killer YouTube videos."
+**المصدر:** Think Media · How to Make A YouTube Video for Beginners START to FINISH · ~11:14 · https://youtu.be/foYyeGLf9yU
+**الشرح:** القناة نفسها بتفرّق بين «البداية» و«العدة المثالية». الخلط بينهم بيأجل أول فيديو.
+**الحكم:** نصيحة صانع (ب). **تكملة P321**.
+
+### P464 — الصوت الأوتوماتيك بيجيب ضوضاء
+
+**الحرفي:** "if it's on auto, it has this kind of AGC, auto gain control, which brings in a lot of noise and even hiss sometimes because it's searching for voices."
+**المصدر:** Think Media · How to Make A YouTube Video for Beginners START to FINISH · ~24:42 · https://youtu.be/foYyeGLf9yU
+**الشرح:** الـAGC بيرفع الفاضي عشان يلاقي صوت. النتيجة صوت أنضف في اليدوي، ومستوى ثابت.
+**الحكم:** نصيحة صانع (ب).
+
+### P465 — نظّم المادة قبل ما تبدأ تحرّر
+
+**الحرفي:** "let's talk about a quick tip to help you organize your footage when you're creating YouTube videos."
+**المصدر:** Think Media · How to Make A YouTube Video for Beginners START to FINISH · ~32:22 · https://youtu.be/foYyeGLf9yU
+**الشرح:** التنظيم بيقلل وقت المونتاج أكتر من أي إضافة. الفوضى بتتحول لوقت ضايع في البحث.
+**الحكم:** نصيحة صانع (ب).
+
+### P466 — الشرح النصي للفيديو مش جزء من التغليف
+
+**الحرفي:** "when you're planning content, when you're thinking about making that thumbnail that you want them to click on"
+**المصدر:** Think Media · Why YouTubers Quit Too Soon... · ~3:31 · https://youtu.be/r4JoCKpfLVg
+**الشرح:** التخطيط بيشمل الثمبنيل في نفس اللحظة، مش بعده. القرار واحد والنتيجة اتنين.
+**الحكم:** نصيحة صانع (ب). **تكملة P234**.
+
+### P467 — الافتتاحية لازم تدّي سبب للبقاء
+
+**الحرفي:** "You don't need your whole life story, but I might say something like, hey in this video I'm gonna talk about the five biggest mistakes that I see people make as new YouTubers."
+**المصدر:** Think Media · Facebook LIVE Streaming Tutorial · ~؟ · https://youtu.be/x7CZHtEfXDw
+**الشرح:** الوعد المحدد في أول جملة بيعمل عقد. السيرة الشخصية مش ضرورية، والتحديد ضروري.
+**الحكم:** نصيحة صانع (ب). **تكملة P31**.
+
+### P468 — متضيّعش أول لحظات في التعريف بنفسك
+
+**الحرفي:** "those first few moments, just like on YouTube are incredibly precious, so don't waste 'em."
+**المصدر:** Think Media · Facebook LIVE Streaming Tutorial · ~؟ · https://youtu.be/x7CZHtEfXDw
+**الشرح:** الثواني الأولى بتتحسب على كل منصة. التعريف بالنفس مكانه بعد الوعد، مش قبله.
+**الحكم:** نصيحة صانع (ب). **تكملة P300**.
+
+---
+
+## و) التوقع والاستمرار (P469 – P474)
+
+### P469 — القرار بيتاخد على الوعد، مش على الجهد
+
+**الحرفي:** "rather than just doing a tips video or a hacks video or something like that, this actually allows you to get the answer to their question."
+**المصدر:** Think Media · If you're under 1K Subs, DO THIS to Grow · ~2:10 · https://youtu.be/Asxu7cVIJ8M
+**الشرح:** نفس الجملة من P440، لكن الزاوية هنا: المجهود في فيديو عام بلا سؤال محدد بيضيع في منافسة أوسع.
+**الحكم:** نصيحة صانع (ب). **مكررة جزئيًا مع P440**.
+
+### P470 — ابدأ من السؤال اللي بيتكرر
+
+**الحرفي:** "what are the questions my ideal audience is asking"
+**المصدر:** Think Media · How to Make a Living Off YouTube — 3 Secrets · ~2:33 · https://youtu.be/K1deAtYGKOY
+**الشرح:** القايمة دي هي خطة المحتوى. السؤال المتكرر بيضمن إن فيه طلب قبل التصوير.
+**الحكم:** نصيحة صانع (ب). **تكملة P436**.
+
+### P471 — الفيديو بيشتغل على المنصة الواحدة
+
+**الحرفي:** "Even if YouTube is the main place that you want to grow your brand, you should still be paying attention to Facebook and specifically live video."
+**المصدر:** Think Media · Facebook LIVE Streaming Tutorial · ~؟ · https://youtu.be/x7CZHtEfXDw
+**الشرح:** ملاحظة: القناة بتقول انتبه للمنصات التانية، وده بيتعارض مع P99 (متوزّعش). الفرق إن دي عن البث المباشر كقناة تانية مش عن نقل نفس الفيديو.
+**الحكم:** نصيحة صانع (ب). **تعارض مسجل مع P99** — مسجّل هنا عشان مايتحولش لقاعدة من غير قرار.
+
+### P472 — الأرقام الأولى مش حكم
+
+**الحرفي:** "most creators quit because of low early views"
+**المصدر:** Think Media · Is it too late to start YouTube in 2026? · ~؟ · https://youtu.be/pHQ_GOl2eIE
+**الشرح:** الانسحاب في مرحلة الأرقام المنخفضة هو النمط الغالب. يعني المرحلة دي عادية، مش استثناء.
+**الحكم:** نصيحة صانع (ب). **تكملة P365**.
+
+### P473 — النظام والدعم بيقللوا التوقف
+
+**الحرفي:** "a lack of a system or support, and then burnout from doing too much too fast."
+**المصدر:** Think Media · Is it too late to start YouTube in 2026? · ~؟ · https://youtu.be/pHQ_GOl2eIE
+**الشرح:** المشكلة مش نقص طموح، نقص نظام. النظام هو اللي بيحوّل الطموح لإيقاع قابل للاستمرار.
+**الحكم:** نصيحة صانع (ب). **تكملة P206**.
+
+### P474 — الشغل بيتراكم لو المكتبة اتبنت
+
+**الحرفي:** "it's the only platform where the videos work for you while you sleep."
+**المصدر:** Think Media · Is it too late to start YouTube in 2026? · ~؟ · https://youtu.be/pHQ_GOl2eIE
+**الشرح:** نفس الجملة من P450، ومسجلة هنا لأنها بتقفل الدفعة بخلاصة الاستراتيجية: كل فيديو بيضيف لرصيد شغال.
+**الحكم:** نصيحة صانع (ب). **مكررة مع P450**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **قواعد الخوارزمية (P425–P433)** منقولة عن موظف يوتيوب في فيديو Think Media — مسجلة كـ«ب» ومش طبقة أ، لأنها مش من توثيق مكتوب.
+2. **تعارض مسجل:** P471 (انتبه لمنصات تانية) مع P99 (متوزّعش على منصات) — الفرق مكتوب، والقرار لسه مفتوح.
+3. **«مشوفتهاش»:** صفر.
+4. **التكرار:** ٢٥ «تكملة» + ٢ «مكررة» (P469 مع P440، P474 مع P450).
+5. **الإجمالي:** ٤٧٤ قاعدة (P1–P474). باقي **٢٦** للهدف ٥٠٠.
