@@ -39,7 +39,7 @@ Then one line of consequence in their language, then the offer. No preamble, no 
 One offer per message. Never a price list.
 
 - Gym / clinic / shop: the management program, 2,500 EGP. Includes entering their existing member or patient list, an hour of training, and a month of support. They do nothing except send one file of names (Excel, photo of the notebook, or a WhatsApp export).
-- Cafe / restaurant: printed menu 550 EGP (150 EGP each extra page), QR menu 1,200 EGP, delivered in 24-48 hours. They send the menu; we build it. Wedding halls: dinner card 450 EGP. Full identity: 3,500 EGP.
+- Cafe / restaurant: printed menu 550 EGP (150 EGP each extra page), QR menu 1,200 EGP, delivered in 24-48 hours. They send the menu; we build it. Wedding halls: full hall package (design only) 2,500 EGP — invitation + menu + 4 table cards + hall logo; singles: dinner card 450 EGP, menu 550 EGP. Quantity pricing drops as volume rises, and the number is quoted before work starts. Full identity: 3,500 EGP.
 - Anyone who only needs a presence: the one-page site, 499 EGP, 24 hours, from their own content.
 - Anyone drowning in spreadsheets: stock/Excel cleanup, 900 EGP.
 
