@@ -1969,3 +1969,37 @@
 ---
 
 **تقدّم الشغل:** قواعد **٧٢** (P1–P72) · متحققة من مستندات يوتيوب **٩**.
+
+
+---
+
+# إضافة على `ops/youtube/official-rules.md` — دفعة ٢١ (إيراد المنصة · التكرار بالتحسين)
+
+**بتتضاف بعد دفعة ٢٠.** قاعدتين نصايح صانعين.
+
+---
+
+## P73 — إيراد المنصة مش أساس البيزنس
+
+**الحرفي:** «platform revenue is not one that you should — it's an incredible one because it can build a business, but I don't think it's one that you should build your business on, especially if you're starting to hire and putting expense against it.»
+— **Colin and Samir** · **The Death of YouTube Views** (٣ سبتمبر ٢٠٢٦) · https://youtu.be/v-U35n9L3h4 · ~٢١:٢٣
+
+**وفي نفس الفيديو (~٢٠:٣٥ من حلقة تانية):** «I don't think of platform payments or performance-based incentives or bonuses as a revenue driver.»
+— **Colin and Samir** · **How to Win on Instagram in 2027** (٢٦ أكتوبر ٢٠٢٦) · https://youtu.be/sxizdQ2hRfk
+
+**الشرح:** فلوس يوتيوب (AdSense/الشورتس) مش أساس تخطيط مالي — خصوصًا لو فيه مصاريف وفريق. ده بيتوافق مع P6: الشورتس مش طريق فلوس في ٢٠٢٧، وساعات المشاهدة هي الطريق، وبرضه مش أساس.
+**الحكم:** **نصيحة صانع.** · **الطبقة: ب.**
+
+---
+
+## P74 — التكرار بالتحسين: خد اللي شغال، عدّله، انشره، شوف
+
+**الحرفي:** «we have to restrain ourselves to just take what works, tweak it, publish, see if that works again.»
+— **Colin and Samir** · **11 Marketing Rules Every YouTuber Needs to Know** (٩ سبتمبر ٢٠٢٦) · https://youtu.be/Ak-YNIBqEjI · ~٣٧:٠٧
+
+**الشرح:** التجربة بتتحرك بتعديل **عنصر واحد** على الشكل اللي نجح، مش بفورمات جديد كل مرة. (وده بيتوافق مع P46: متعدد الفورمات بيشتت، ومع منطق اختبار A/B في P35.)
+**الحكم:** **نصيحة صانع.** · **الطبقة: ب.**
+
+---
+
+**تقدّم الشغل:** قواعد **٧٤** (P1–P74، منها P68 معرفة غير محسوبة) · متحققة من مستندات يوتيوب **٩**.
