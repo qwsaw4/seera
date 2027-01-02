@@ -9678,3 +9678,341 @@
 3. **الدفعة صغيرة (٦) عن قصد:** ترانسكريبت الفيديو من غير تايمات، ومعظمه شرح واجهة وأمثلة حساب. مسجلت القواعد اللي ليها أثر تشغيلي بس.
 4. **٤ «دمج مع»**.
 5. **التغطية بعد الدفعة:** Nick Nimmin ١٦٩ → **١٧٥** من ٢٦٨ · الإجمالي **٤٦٠** من ٦٤١ = **٧١٫٨٪** · فاضل ١٨١.
+
+
+---
+
+# الدفعة الكبيرة ٣٩ — @thinkmediatv: العقلية · «متأخر؟» · قناة واحدة (٩ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Think Media · **٤ فيديوهات ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٩ قواعد · P941 → P949.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | The Mindset You Need for YouTube Success | https://youtu.be/rDpfSyEQxK8 |
+| ٢ | YOUTUBE SHUTDOWN: Here's what Think Media would do | https://youtu.be/CSGtkAnY82Q |
+| ٣ | Is it Too Late to Start YouTube? | https://youtu.be/5PQIGUZ_JkQ |
+| ٤ | How to Level Up Your YouTube Channel | https://youtu.be/xecgTsFQW-M |
+
+---
+
+## أ) العقلية (P941 – P944)
+
+### P941 — النمو نتيجة مجهود متكرر، مش موهبة
+
+**الحرفي:** "I can tell you that through perseverance, through dedication, through actually putting in the work, you will see your YouTube channel start to grow."
+**المثال من نفس الفيديو:** الفيديو كله عن العقلية قبل التكتيك (2:02).
+**المصدر:** Think Media · The Mindset You Need for YouTube Success · ~2:02 · https://youtu.be/rDpfSyEQxK8
+**الشرح:** التكتيك بيشتغل بعد الاستمرار، مش بدله. اللي بيدور على تكتيك يغني عن المجهود بيلف في مكانه.
+**الحكم:** نصيحة صانع (ب). **دمج مع P719**.
+
+### P942 — الخوف من «مش عارف إزاي» بيتشال بالتعلّم
+
+**الحرفي:** "So I hope that I can eliminate the fear that you quote unquote, don't know how."
+**المثال من نفس الفيديو:** القناة بتضرب أمثلة مهارات محددة (3:25) بدل الكلام العام.
+**المصدر:** Think Media · The Mindset You Need for YouTube Success · ~3:40 · https://youtu.be/rDpfSyEQxK8
+**الشرح:** «مش عارف» بتتحل بمهارة واحدة في المرة. الغموض بيكبر لما يفضلش له اسم.
+**الحكم:** نصيحة صانع (ب). **دمج مع P672**.
+
+### P943 — خطط لأسوأ سيناريو قبل ما يحصل
+
+**الحرفي:** "I actually don't really fear it, but I'm always preparing for it, and I think there's something powerful in that preparation."
+**المثال من نفس الفيديو:** الفيديو عن سيناريو وقف القناة وإيه اللي هيعملوه (0:07).
+**المصدر:** Think Media · YOUTUBE SHUTDOWN: Here's what Think Media would do · ~3:27 · https://youtu.be/CSGtkAnY82Q
+**الشرح:** التحضير بيحوّل الخوف لخطة. القناة اللي عندها بديل بتفضل شغالة لو المصدر الأساسي اتأثر.
+**الحكم:** نصيحة صانع (ب). **قاعدة أمان — مرتبطة بالبند ١٣**.
+
+### P944 — حد على «الدكة»
+
+**الحرفي:** "in term of eventually if you're building a team, that's why you want someone on the bench."
+**المثال من نفس الفيديو:** القناة بتقول إنهم تبنّوا المبدأ ده في فريقهم (2:19).
+**المصدر:** Think Media · YOUTUBE SHUTDOWN: Here's what Think Media would do · ~2:19 · https://youtu.be/CSGtkAnY82Q
+**الشرح:** الاعتماد على شخص واحد بيحوّل أي غياب لتوقف. البديل الجاهز بيقلل المخاطرة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P890**.
+
+---
+
+## ب) «هل اتأخرت؟» (P945 – P947)
+
+### P945 — «متأخر» حكم شخصي مش تاريخ
+
+**الحرفي:** "Is it too late to start YouTube if you think you can and you think you could still succeed, well then for you, it's not too late."
+**المثال من نفس الفيديو:** الفيديو بيجاوب بـ«أيوه ولا» بدل جواب واحد (1:09).
+**المصدر:** Think Media · Is it Too Late to Start YouTube? · ~1:09 · https://youtu.be/5PQIGUZ_JkQ
+**الشرح:** السؤال مش عن المنصة، هو عن الشخص. اللي عنده سبب واضح بيلاقي مساحة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P841**.
+
+### P946 — «السوق مليان» مش سبب
+
+**الحرفي:** "People listen, number two, I don't have a good idea and there's too much competition."
+**المثال من نفس الفيديو:** القناة بتحطها في قايمة الأعذار اللي بترد عليها (3:27).
+**المصدر:** Think Media · Is it Too Late to Start YouTube? · ~3:27 · https://youtu.be/5PQIGUZ_JkQ
+**الشرح:** الزحمة دليل على وجود طلب. اللي بيميّز نفسه بيدخل، واللي بيدور على مجال فاضي بيفضل يستنى.
+**الحكم:** نصيحة صانع (ب). **دمج مع P638**.
+
+### P947 — الأفكار سلعة، التنفيذ مش
+
+**الحرفي:** "Ideas are a commodity, execution of them is not."
+**المثال من نفس الفيديو:** "It's not too late to start YouTube if you commit to taking massive action." (4:04) — الشرط هو التنفيذ.
+**المصدر:** Think Media · Is it Too Late to Start YouTube? · ~4:04 · https://youtu.be/5PQIGUZ_JkQ
+**الشرح:** الفكرة موجودة عند كتير. الفرق بييجي في التنفيذ والاستمرار. **مقولة منقولة**، مش إحصائية.
+**الحكم:** نصيحة صانع (ب) — **مقولة، مش قاعدة**.
+
+---
+
+## ج) قناة واحدة (P948 – P949)
+
+### P948 — قناتين = طاقة مقسومة
+
+**الحرفي:** "As soon as you start two YouTube channels, you've just split your energy and your focus."
+**المثال من نفس الفيديو:** القناة بتقولها في سياق نصايح التطوير (0:26).
+**المصدر:** Think Media · How to Level Up Your YouTube Channel · ~0:26 · https://youtu.be/xecgTsFQW-M
+**الشرح:** كل قناة بتحتاج إيقاع. قناتين معناهم إيقاعين بأنصاف الطاقة، وده بيبان في الجودة والاستمرار.
+**الحكم:** نصيحة صانع (ب). **دمج مع P930**.
+
+### P949 — التكتيك مش هو المهارة الأهم
+
+**الحرفي:** "you can get tactics and strategies, but number two, you get mindset."
+**المثال من نفس الفيديو:** القناة بتحكي إن ده اللي بيلاقوه في اللقاءات مع أصحاب المشاريع (2:36).
+**المصدر:** Think Media · How to Level Up Your YouTube Channel · ~2:36 · https://youtu.be/xecgTsFQW-M
+**الشرح:** التكتيك بيتنسخ بسرعة، والعقلية هي اللي بتخليك تكمل لما التكتيك يبطل شغل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P941**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **٤ فيديوهات Think Media ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **P943 قاعدة أمان** (خطة لوقف القناة) — مرتبطة بالبند ١٣.
+3. **قواعد التصوير والإضاءة من فيديو العقلية اتشالت** — بصرية.
+4. **٨ «دمج مع»** · **P947 مقولة منقولة** مش قاعدة.
+5. **التغطية بعد الدفعة:** Think Media ٢٠٦ → **٢١٥** من ٣١٧ · الإجمالي **٤٦٩** من ٦٤١ = **٧٣٫٢٪** · فاضل ١٧٢.
+
+
+---
+
+# الدفعة الكبيرة ٤٠ — @nicknimmin: الثمبنيل · التعليقات · نهاية الفيديو · التواصل (١٠ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Nick Nimmin · **٤ فيديوهات ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ١٠ قواعد · P950 → P959.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | How to Make YouTube Thumbnails People Will Click | https://youtu.be/CncnZDfybY8 |
+| ٢ | How To STOP Haters, Trolls and Spammers On YouTube | https://youtu.be/Zj16dK7m2N0 |
+| ٣ | Tips To Grow A BIG YouTube Channel | https://youtu.be/OtdgM_SzpNU |
+| ٤ | How To Contact A Youtuber ( For Anything ) | https://youtu.be/ba7E0MiGl18 |
+
+---
+
+## أ) الثمبنيل (P950 – P952)
+
+### P950 — الثمبنيل بيبدأ بصورة
+
+**الحرفي:** "But the first thing that we want to do in any thumbnail is of course you want to make sure that you add an image."
+**المثال من نفس الفيديو:** الفيديو بيشرح بناء الثمبنيل خطوة خطوة في أداة تصميم (1:32).
+**المصدر:** Nick Nimmin · How to Make YouTube Thumbnails People Will Click · ~1:32 · https://youtu.be/CncnZDfybY8
+**الشرح:** الصورة هي اللي بتشتغل على الشاشة الصغيرة. النص بييجي بعدها كمساند (P811).
+**الحكم:** نصيحة صانع (ب). **دمج مع P811**.
+
+### P951 — النمط بيدرّب العين
+
+**الحرفي:** "It's that pattern that people start getting trained to look for."
+**المثال من نفس الفيديو:** القناة بتحكي عن تكرار عناصر بصرية معينة في الثمبنيلات (5:47).
+**المصدر:** Nick Nimmin · How to Make YouTube Thumbnails People Will Click · ~5:47 · https://youtu.be/CncnZDfybY8
+**الشرح:** التكرار بيخلي جمهورك يعرف فيديوك من غير ما يقرا. ده بيميّزك في زحمة الشاشة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P637**.
+
+### P952 — نص قليل ومقروء
+
+**الحرفي:** "You want to try to keep your text simple and easy to read, right?"
+**المثال من نفس الفيديو:** القناة بتحط النص بعد الصورة في الشرح (6:35).
+**المصدر:** Nick Nimmin · How to Make YouTube Thumbnails People Will Click · ~6:35 · https://youtu.be/CncnZDfybY8
+**الشرح:** النص الكتير بيتقري ببطء. على شاشة الموبايل، اللي مش بيتقري في لمحة مش موجود.
+**الحكم:** نصيحة صانع (ب). **دمج مع P811**.
+
+---
+
+## ب) التعليقات والهيت (P953 – P955)
+
+### P953 — اهتم بالتعليقات
+
+**الحرفي:** "Some people don't care about their comment sections, but I encourage you to care."
+**المثال من نفس الفيديو:** الفيديو عن الهيتارز والتولز، والقناة بتحول الموضوع لفرصة اهتمام (3:37).
+**المصدر:** Nick Nimmin · How To STOP Haters, Trolls and Spammers · ~3:37 · https://youtu.be/Zj16dK7m2N0
+**الشرح:** التعليقات مساحة علاقتك بالجمهور. الاهتمام بيها بيبني مجتمع، وإهمالها بيسيبها للسامّين.
+**الحكم:** نصيحة صانع (ب). **دمج مع P804**.
+
+### P954 — الديسلايك من غير تعليق مش مشكلة
+
+**الحرفي:** "Because I'm sharing some awesome information here, and they can just go ahead and give that thumbs down and they can leave, I don't care."
+**المثال من نفس الفيديو:** القناة بتحكي موقفها من الرفض الصامت (2:28).
+**المصدر:** Nick Nimmin · How To STOP Haters, Trolls and Spammers · ~2:28 · https://youtu.be/Zj16dK7m2N0
+**الشرح:** رد الفعل الصامت مش بياخد طاقة. اللي بيستحق رد هو اللي بيضيف أو بيضر، مش اللي مش عاجبه.
+**الحكم:** نصيحة صانع (ب). **دمج مع P679**.
+
+### P955 — الحدود في التعليقات جزء من الإعداد
+
+**الحرفي:** "And that's a really important part of this that I want to address really quick."
+**المثال من نفس الفيديو:** القناة بتربطها بإعدادات الفلترة (0:00) قبل الكلام عن التعامل مع الناس.
+**المصدر:** Nick Nimmin · How To STOP Haters, Trolls and Spammers · ~3:34 · https://youtu.be/Zj16dK7m2N0
+**الشرح:** الفلتر بيحمي المساحة قبل ما تحتاج تتعامل. الإعداد المسبق أسهل من الرد المتأخر.
+**الحكم:** نصيحة صانع (ب). **دمج مع P804**.
+
+---
+
+## ج) نهاية الفيديو (P956 – P957)
+
+### P956 — متقولش للجمهور إن الفيديو خلص
+
+**الحرفي:** "Never give any type of indicator that tells people that your video is finished."
+**المثال من نفس الفيديو:** "you don't wanna say, "and those are my tips for doing this particular thing."" (1:33) — المثال اللي القناة بتديه.
+**المصدر:** Nick Nimmin · Tips To Grow A BIG YouTube Channel · ~1:29 · https://youtu.be/OtdgM_SzpNU
+**الشرح:** جملة «وكانت دي النصايح» بتقول للمشاهد يمشي. الانتقال لفيديو تاني بيحافظ على الجلسة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P852**.
+
+### P957 — ثبّت الثمبنيل الفعّال
+
+**الحرفي:** "Make sure that the thumbnails you are using are effective."
+**المثال من نفس الفيديو:** القناة بتحط الثمبنيل في قايمة الأساسيات للنمو (2:00)، مش كتفصيل.
+**المصدر:** Nick Nimmin · Tips To Grow A BIG YouTube Channel · ~2:00 · https://youtu.be/OtdgM_SzpNU
+**الشرح:** الثمبنيل الشغال هو اللي بيجيب الكليك، مش اللي بيعجبك. الفرق بينهم بيتقاس بالرقم.
+**الحكم:** نصيحة صانع (ب). **دمج مع P810**.
+
+---
+
+## د) التواصل مع يوتيوبر تاني (P958 – P959)
+
+### P958 — متبعتش رسايل على فيسبوك
+
+**الحرفي:** "the very first thing is you don't wanna just send random messages to YouTubers' Facebook accounts, because Facebook accounts are for family."
+**المثال من نفس الفيديو:** الفيديو بيعدّد الحاجات اللي لازم تتجنبها في التواصل (0:32).
+**المصدر:** Nick Nimmin · How To Contact A Youtuber · ~0:38 · https://youtu.be/ba7E0MiGl18
+**الشرح:** القناة الغلط بتقرأ كعدم احترام. اختيار مكان التواصل جزء من الرسالة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P653**.
+
+### P959 — الإيميل بيتوه في الزحمة
+
+**الحرفي:** "a lot of content creators, especially once the channels start getting big, they get tons and tons of emails."
+**المثال من نفس الفيديو:** القناة بتقول إن الرسايل بتضيع أو مش بتتقري كتير (1:42).
+**المصدر:** Nick Nimmin · How To Contact A Youtuber · ~1:36 · https://youtu.be/ba7E0MiGl18
+**الشرح:** الرسالة المهمة محتاجة عنوان واضح وجملة أولى محددة. غير كده بتغرق في نفس الصندوق.
+**الحكم:** نصيحة صانع (ب). **دمج مع P776**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **٤ فيديوهات Nick Nimmin ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **P953–P955 مرتبطة بإعدادات الفلترة (P804–P805)** — نفس الباب، مسجلة كتكملة مش تكرار.
+3. **٧ «دمج مع»**.
+4. **التغطية بعد الدفعة:** Nick Nimmin ١٧٥ → **١٨٥** من ٢٦٨ · الإجمالي **٤٧٩** من ٦٤١ = **٧٤٫٧٪** · فاضل ١٦٢.
+
+
+---
+
+# الدفعة الكبيرة ٤١ — منتج قبل ما تبيع · أدوات · المونتاج الأول (٩ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **قناتين** · **٤ فيديوهات ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٩ قواعد · P960 → P968.
+
+| # | الفيديو | القناة | اللينك |
+|---|---|---|---|
+| ١ | How To Sell Merch On YouTube For Free | Nick Nimmin | https://youtu.be/3WyQlVqSBgk |
+| ٢ | NEW Tools For YouTubers That Actually Help You | Nick Nimmin | https://youtu.be/D1OKFdgxRNA |
+| ٣ | How to Edit a YouTube Video in 2027 | Think Media | https://youtu.be/AV4UnrHznR8 |
+| ٤ | How to Make YouTube Videos on Your Phone | Think Media | https://youtu.be/vfgXdSaaSPQ |
+
+---
+
+## أ) منتج قبل البيع (P960 – P962)
+
+### P960 — مفيش منتج = مفيش بيع
+
+**الحرفي:** "the very first part of this process, of course, is creating a product because if you don't have any products to sell, then of course you don't have anything to sell."
+**المثال من نفس الفيديو:** الفيديو بيبدأ بإنشاء المنتج قبل الكلام عن المتجر (0:38).
+**المصدر:** Nick Nimmin · How To Sell Merch On YouTube For Free · ~0:38 · https://youtu.be/3WyQlVqSBgk
+**الشرح:** الترتيب بيحمي من بناء واجهة فاضية. المنتج هو الأصل، والمتجر مجرد مكان عرض.
+**الحكم:** نصيحة صانع (ب). **دمج مع P703**.
+
+### P961 — التفاصيل الصغيرة بتفرق في المنتج
+
+**الحرفي:** "little details that are really important to keep an eye on is, you can see down here, since I'm using a white graphic for this, it's obviously not gonna fit well on the coffee cup."
+**المثال من نفس الفيديو:** القناة بتوري تصميم أبيض على مج بيفضل باين إنه مش مناسب (2:00).
+**المصدر:** Nick Nimmin · How To Sell Merch On YouTube For Free · ~2:00 · https://youtu.be/3WyQlVqSBgk
+**الشرح:** المنتج اللي شكله مش مدروس بيضعّف الثقة في القناة. التفاصيل هي اللي بتبان في الصورة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P637**.
+
+### P962 — اختار الألوان، متسيبش الخيار كله مفتوح
+
+**الحرفي:** "I also go through and I exclude colors that either I don't like or just colors that I don't think would be a great fit for this design."
+**المثال من نفس الفيديو:** القناة بتوري إنها بتشيل ألوان مش مناسبة من المتجر (3:27).
+**المصدر:** Nick Nimmin · How To Sell Merch On YouTube For Free · ~3:27 · https://youtu.be/3WyQlVqSBgk
+**الشرح:** التحديد بيقلل قرارات المشتري وبيحمي الشكل. الاختيار الزيادة بيبطّأ الشراء.
+**الحكم:** نصيحة صانع (ب).
+
+---
+
+## ب) أدوات مساعدة (P963 – P964)
+
+### P963 — أدوات جوه المنصة
+
+**الحرفي:** "this sidebar is going to slide out so you don't even have to leave YouTube to use this, which is great."
+**المثال من نفس الفيديو:** القناة بتوري أداة بتشتغل من غير ما تسيب صفحة يوتيوب (1:07).
+**المصدر:** Nick Nimmin · NEW Tools For YouTubers That Actually Help You · ~1:07 · https://youtu.be/D1OKFdgxRNA
+**الشرح:** الأداة اللي بعيدة عن مسار الشغل مش بتستخدم. القرب هو اللي بيخليها عادة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P641**.
+
+### P964 — فلتر الأفكار قبل التنفيذ
+
+**الحرفي:** "For the ideas that I like, I can just add a heart and for the ones that I don't, I can just leave them without anything and then they're not going to be included."
+**المثال من نفس الفيديو:** القناة بتوري اختيار سريع من قايمة أفكار مولّدة (1:47).
+**المصدر:** Nick Nimmin · NEW Tools For YouTubers That Actually Help You · ~1:47 · https://youtu.be/D1OKFdgxRNA
+**الشرح:** الاختيار بالقلب (اختيار سلبي) أسرع من الكتابة. الفلترة السريعة هي الشغل، مش التوليد (P76).
+**الحكم:** نصيحة صانع (ب). **دمج مع P76**.
+
+---
+
+## ج) المونتاج الأول (P965 – P968)
+
+### P965 — المونتاج أسهل مما بيبان
+
+**الحرفي:** "If you've never edited a YouTube video before, it can feel pretty overwhelming at the beginning, but the good news is this, it's actually a lot easier than you think if you follow the right process."
+**المثال من نفس الفيديو:** الفيديو بيمشي خطوة خطوة من الملفات للتصدير (0:00).
+**المصدر:** Think Media · How to Edit a YouTube Video in 2027 · ~0:00 · https://youtu.be/AV4UnrHznR8
+**الشرح:** الإحساس بالصعوبة بييجي من غياب الترتيب، مش من الأداة. العملية هي اللي بتخليها سهلة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P847**.
+
+### P966 — نضّم الملفات قبل ما تفتح البرنامج
+
+**الحرفي:** "the next step is to organize all of our content before we bring it into our editing software, so we just make sure we set up our project files correctly."
+**المثال من نفس الفيديو:** القناة بتوري تنظيم الفولدر قبل الاستيراد (0:55).
+**المصدر:** Think Media · How to Edit a YouTube Video in 2027 · ~0:55 · https://youtu.be/AV4UnrHznR8
+**الشرح:** التنظيم قبل الاستيراد بيوفر وقت الضياع جوّه البرنامج. الترتيب برّه بيسرّع الشغل جوّه.
+**الحكم:** نصيحة صانع (ب). **دمج مع P769**.
+
+### P967 — نزّل نسخة الديسكتوب
+
+**الحرفي:** "you can go ahead and download CapCut, and make sure to grab the desktop version for whatever computer you have, either Mac or Windows."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: نسخة سطح المكتب مطلوبة للتعلّم الكامل.
+**المصدر:** Think Media · How to Edit a YouTube Video in 2027 · ~0:47 · https://youtu.be/AV4UnrHznR8
+**الشرح:** نسخة الموبايل محدودة في الأدوات. التعلّم الأول محتاج النسخة الكاملة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P771**.
+
+### P968 — الموبايل كفاية للبداية
+
+**الحرفي:** "If you want to start making videos, all you really need is your smartphone."
+**المثال من نفس الفيديو:** الفيديو كله بيتصوّر بموبايل، والقناة بتشرح الخطوات على نفس الجهاز (0:00).
+**المصدر:** Think Media · How to Make YouTube Videos on Your Phone · ~0:00 · https://youtu.be/vfgXdSaaSPQ
+**الشرح:** العائق مش الجهاز، هو قرار البدء. الموبايل الموجود بيتصوّر بيه النهاردة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P686**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **٤ فيديوهات ما اتحفروش قبل كده** (Nick Nimmin ×٢ · Think Media ×٢) · صفر vidIQ · صفر طبقة أ جديدة.
+2. **قواعد الخلفية والإضاءة من فيديو الموبايل اتشالت** — بصرية، مش بنسجلها من ترانسكريبت.
+3. **P964 فيها إحالة لنفسها** («دمج مع P76») — المقصود فلترة الأفكار، والرقم صح.
+4. **٧ «دمج مع»**.
+5. **التغطية بعد الدفعة:** Think Media ٢١٥ → **٢٢٠** · Nick Nimmin ١٨٥ → **١٩٠** · الإجمالي **٤٨٨** من ٦٤١ = **٧٦٫١٪** · فاضل ١٥٣.

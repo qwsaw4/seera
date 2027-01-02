@@ -1,8 +1,8 @@
-# فهرس كل القواعد — P1 → P940
+# فهرس كل القواعد — P1 → P968
 
-**الإجمالي:** 940 قاعدة · **الطبقة أ:** 16 · **ب:** 924
+**الإجمالي:** 968 قاعدة · **الطبقة أ:** 16 · **ب:** 952
 
-**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٦٠ (P501–P940). الطبقة أ بتتحسب بالسكربت من سطر «الحكم».
+**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٦٣ (P501–P968). الطبقة أ بتتحسب بالسكربت من سطر «الحكم».
 
 | # | القاعدة | الطبقة | القناة | الدقيقة | اللينك |
 |---|---|---|---|---|---|
@@ -946,3 +946,31 @@
 | P938 | الحقوق التجارية لكل حاجة بتتنشر | ب | Nick Nimmin | دقيقة غير محددة | https://youtu.be/KNLC0pjXE9E |
 | P939 | سيب المحتوى للمدة المتفق عليها | ب | Nick Nimmin | دقيقة غير محددة | https://youtu.be/KNLC0pjXE9E |
 | P940 | خد بالك من المخالفات اللي بتخرجك من البرنامج | ب | Nick Nimmin | دقيقة غير محددة | https://youtu.be/KNLC0pjXE9E |
+| P941 | النمو نتيجة مجهود متكرر، مش موهبة | ب | Think Media | ~2:02 | https://youtu.be/rDpfSyEQxK8 |
+| P942 | الخوف من «مش عارف إزاي» بيتشال بالتعلّم | ب | Think Media | ~3:40 | https://youtu.be/rDpfSyEQxK8 |
+| P943 | خطط لأسوأ سيناريو قبل ما يحصل | ب | Think Media | ~3:27 | https://youtu.be/CSGtkAnY82Q |
+| P944 | حد على «الدكة» | ب | Think Media | ~2:19 | https://youtu.be/CSGtkAnY82Q |
+| P945 | «متأخر» حكم شخصي مش تاريخ | ب | Think Media | ~1:09 | https://youtu.be/5PQIGUZ_JkQ |
+| P946 | «السوق مليان» مش سبب | ب | Think Media | ~3:27 | https://youtu.be/5PQIGUZ_JkQ |
+| P947 | الأفكار سلعة، التنفيذ مش | ب | Think Media | ~4:04 | https://youtu.be/5PQIGUZ_JkQ |
+| P948 | قناتين = طاقة مقسومة | ب | Think Media | ~0:26 | https://youtu.be/xecgTsFQW-M |
+| P949 | التكتيك مش هو المهارة الأهم | ب | Think Media | ~2:36 | https://youtu.be/xecgTsFQW-M |
+| P950 | الثمبنيل بيبدأ بصورة | ب | Nick Nimmin | ~1:32 | https://youtu.be/CncnZDfybY8 |
+| P951 | النمط بيدرّب العين | ب | Nick Nimmin | ~5:47 | https://youtu.be/CncnZDfybY8 |
+| P952 | نص قليل ومقروء | ب | Nick Nimmin | ~6:35 | https://youtu.be/CncnZDfybY8 |
+| P953 | اهتم بالتعليقات | ب | Nick Nimmin | ~3:37 | https://youtu.be/Zj16dK7m2N0 |
+| P954 | الديسلايك من غير تعليق مش مشكلة | ب | Nick Nimmin | ~2:28 | https://youtu.be/Zj16dK7m2N0 |
+| P955 | الحدود في التعليقات جزء من الإعداد | ب | Nick Nimmin | ~3:34 | https://youtu.be/Zj16dK7m2N0 |
+| P956 | متقولش للجمهور إن الفيديو خلص | ب | Nick Nimmin | ~1:29 | https://youtu.be/OtdgM_SzpNU |
+| P957 | ثبّت الثمبنيل الفعّال | ب | Nick Nimmin | ~2:00 | https://youtu.be/OtdgM_SzpNU |
+| P958 | متبعتش رسايل على فيسبوك | ب | Nick Nimmin | ~0:38 | https://youtu.be/ba7E0MiGl18 |
+| P959 | الإيميل بيتوه في الزحمة | ب | Nick Nimmin | ~1:36 | https://youtu.be/ba7E0MiGl18 |
+| P960 | مفيش منتج = مفيش بيع | ب | Nick Nimmin | ~0:38 | https://youtu.be/3WyQlVqSBgk |
+| P961 | التفاصيل الصغيرة بتفرق في المنتج | ب | Nick Nimmin | ~2:00 | https://youtu.be/3WyQlVqSBgk |
+| P962 | اختار الألوان، متسيبش الخيار كله مفتوح | ب | Nick Nimmin | ~3:27 | https://youtu.be/3WyQlVqSBgk |
+| P963 | أدوات جوه المنصة | ب | Nick Nimmin | ~1:07 | https://youtu.be/D1OKFdgxRNA |
+| P964 | فلتر الأفكار قبل التنفيذ | ب | Nick Nimmin | ~1:47 | https://youtu.be/D1OKFdgxRNA |
+| P965 | المونتاج أسهل مما بيبان | ب | Think Media | ~0:00 | https://youtu.be/AV4UnrHznR8 |
+| P966 | نضّم الملفات قبل ما تفتح البرنامج | ب | Think Media | ~0:55 | https://youtu.be/AV4UnrHznR8 |
+| P967 | نزّل نسخة الديسكتوب | ب | Think Media | ~0:47 | https://youtu.be/AV4UnrHznR8 |
+| P968 | الموبايل كفاية للبداية | ب | Think Media | ~0:00 | https://youtu.be/vfgXdSaaSPQ |
