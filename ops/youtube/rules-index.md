@@ -1,8 +1,8 @@
-# فهرس كل القواعد — P1 → P861
+# فهرس كل القواعد — P1 → P893
 
-**الإجمالي:** 861 قاعدة · **الطبقة أ:** 16 · **ب:** 845
+**الإجمالي:** 893 قاعدة · **الطبقة أ:** 16 · **ب:** 877
 
-**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٥١ (P501–P861). الطبقة أ بتتحسب بالسكربت من سطر «الحكم».
+**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٥٤ (P501–P893). الطبقة أ بتتحسب بالسكربت من سطر «الحكم».
 
 | # | القاعدة | الطبقة | القناة | الدقيقة | اللينك |
 |---|---|---|---|---|---|
@@ -867,3 +867,35 @@
 | P859 | متعقّدش الحاجة أكتر من اللازم | ب | Colin and Samir | ~10:20 | https://youtu.be/w52xUmjIZPk |
 | P860 | الطبيعة البرية مش شرط للنجاح | ب | Colin and Samir | ~6:57 | https://youtu.be/w52xUmjIZPk |
 | P861 | «إيه اللي مش هتعمله تاني؟» | ب | Colin and Samir | ~8:40 | https://youtu.be/w52xUmjIZPk |
+| P862 | أخطاء بتضيّع القناة من غير ما حد يعرف | ب | Nick Nimmin | ~1:09 | https://youtu.be/Qh4-hTA-Xgg |
+| P863 | أولوية المحتوى في أعلى الصفحة | ب | Nick Nimmin | ~1:47 | https://youtu.be/O-XjbG5n1qc |
+| P864 | علامة مائية على الفيديوهات | ب | Nick Nimmin | ~1:55 | https://youtu.be/O-XjbG5n1qc |
+| P865 | ارفع «غير مدرج» للفحص | ب | Nick Nimmin | ~3:18 | https://youtu.be/O-XjbG5n1qc |
+| P866 | اعرف بتعمل محتوى لمين | ب | Nick Nimmin | ~0:39 | https://youtu.be/kcSOFqJhR9I |
+| P867 | لو مش لاقي عنوان، الفكرة محتاجة شغل | ب | Nick Nimmin | ~3:30 | https://youtu.be/kcSOFqJhR9I |
+| P868 | خلّي كل حاجة متطابقة | ب | Nick Nimmin | ~3:59 | https://youtu.be/kcSOFqJhR9I |
+| P869 | ابدأ فيديوهاتك بقصد | ب | Nick Nimmin | ~4:24 | https://youtu.be/kcSOFqJhR9I |
+| P870 | التبادل: وقت مقابل قيمة | ب | Nick Nimmin | ~6:13 | https://youtu.be/3D6IJeCOgkQ |
+| P871 | اطلب الاشتراك، مش هتخسره | ب | Nick Nimmin | ~6:42 | https://youtu.be/3D6IJeCOgkQ |
+| P872 | الاشتراك بيتاخد بالقرار مش بالنسيان | ب | Nick Nimmin | ~6:37 | https://youtu.be/3D6IJeCOgkQ |
+| P873 | بودكاست بعنوان كسول = صفر مشاهدات | ب | Think Media | ~0:00 | https://youtu.be/RoeN4qGjs44 |
+| P874 | السؤال: محتاج كام عميل فعلًا؟ | ب | Think Media | ~0:00 | https://youtu.be/RoeN4qGjs44 |
+| P875 | ثبّت الزاوية الأول، واختبر بعدين | ب | Think Media | ~0:00 | https://youtu.be/RoeN4qGjs44 |
+| P876 | ابدأ بالضغط على تسجيل | ب | Think Media | ~0:32 | https://youtu.be/G6w1uW8fD_o |
+| P877 | البراند مش لازم يبقى كامل من الأول | ب | Think Media | ~1:33 | https://youtu.be/G6w1uW8fD_o |
+| P878 | الجمهور بيقترح المحتوى | ب | Think Media | ~4:53 | https://youtu.be/G6w1uW8fD_o |
+| P879 | الخوف من الوش مش نهاية الطريق | ب | Think Media | ~0:02 | https://youtu.be/zNRqruxGhd0 |
+| P880 | في الفيسلس، البصريات هي كل حاجة | ب | Think Media | ~3:07 | https://youtu.be/zNRqruxGhd0 |
+| P881 | أداة واحدة بتكفي للبداية | ب | Think Media | ~4:17 | https://youtu.be/zNRqruxGhd0 |
+| P882 | تسجيل الشاشة أسهل فورمات فيسلس | ب | Think Media | ~5:22 | https://youtu.be/zNRqruxGhd0 |
+| P883 | مجهود كتير في الاتجاه الغلط | ب | Nick Nimmin | ~0:28 | https://youtu.be/m1bKSBd9hCA |
+| P884 | صوت وحش = خروج | ب | Nick Nimmin | ~2:14 | https://youtu.be/m1bKSBd9hCA |
+| P885 | بص على شغلك كأنك أول مرة تشوفه | ب | Nick Nimmin | ~2:22 | https://youtu.be/m1bKSBd9hCA |
+| P886 | الأرقام بتقول كل حاجة، وانت بتفسّرها | ب | Nick Nimmin | ~2:29 | https://youtu.be/m1bKSBd9hCA |
+| P887 | خد عينة من صوت المكان | ب | Nick Nimmin | ~2:17 | https://youtu.be/Jqk2AY2FUtE |
+| P888 | الناس بتتابع شخص، مش شركة | ب | Creator Dynamics | ~0:34 | https://youtu.be/0fiXXgOqgro |
+| P889 | المذيع يقدر ياخد الجمهور | ب | Creator Dynamics | ~1:52 | https://youtu.be/0fiXXgOqgro |
+| P890 | الراتب مش ضمان إنه يفضل | ب | Creator Dynamics | ~2:59 | https://youtu.be/0fiXXgOqgro |
+| P891 | خلّي القناة مهمة له هو كمان | ب | Creator Dynamics | ~3:55 | https://youtu.be/0fiXXgOqgro |
+| P892 | محتوى المساعدة هو الأساس | ب | Andrew Kan | ~0:33 | https://youtu.be/0xs50C4tFzk |
+| P893 | لايف بعد جمهور، مش قبل | ب | Andrew Kan | ~3:22 | https://youtu.be/0xs50C4tFzk |
