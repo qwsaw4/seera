@@ -1,8 +1,8 @@
-# فهرس كل القواعد — P1 → P915
+# فهرس كل القواعد — P1 → P940
 
-**الإجمالي:** 915 قاعدة · **الطبقة أ:** 16 · **ب:** 899
+**الإجمالي:** 940 قاعدة · **الطبقة أ:** 16 · **ب:** 924
 
-**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٥٧ (P501–P915). الطبقة أ بتتحسب بالسكربت من سطر «الحكم».
+**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٦٠ (P501–P940). الطبقة أ بتتحسب بالسكربت من سطر «الحكم».
 
 | # | القاعدة | الطبقة | القناة | الدقيقة | اللينك |
 |---|---|---|---|---|---|
@@ -921,3 +921,28 @@
 | P913 | جرّب المادة قبل ما تصوّرها | ب | Colin and Samir | ~11:49 | https://youtu.be/cm2ZzY_x9eg |
 | P914 | الفيديو اللي بيبان حقيقي بيشد أكتر | ب | Colin and Samir | ~22:44 | https://youtu.be/5TlPHtxsBIA |
 | P915 | مفيش حاجة تخليك مش انت | ب | Colin and Samir | ~5:58 | https://youtu.be/cm2ZzY_x9eg |
+| P916 | دعوة، مش ضغط | ب | Think Media | ~2:11 | https://youtu.be/e9KrbDzOG3A |
+| P917 | الإيقاع (cadence) قبل أي حاجة | ب | Think Media | ~2:54 | https://youtu.be/e9KrbDzOG3A |
+| P918 | البداية بتحدد العلاقة | ب | Think Media | ~5:22 | https://youtu.be/e9KrbDzOG3A |
+| P919 | قناة عامة تقدر تعمل رعاية | ب | Think Media | ~1:12 | https://youtu.be/e9KrbDzOG3A |
+| P920 | «مش عارف أعمل فيديو لده» مش سبب للتأجيل | ب | Think Media | ~0:59 | https://youtu.be/e9KrbDzOG3A |
+| P921 | «متطوّلش الفيديو» نصيحة شائعة مش دايمًا صح | ب | Think Media | ~0:13 | https://youtu.be/hRg0owmY4L0 |
+| P922 | فترة الشغل ببلاش جزء متوقع | ب | Think Media | ~0:32 | https://youtu.be/hRg0owmY4L0 |
+| P923 | في ناس جديدة بتوصل لقناتك كل يوم | ب | Think Media | ~2:02 | https://youtu.be/hRg0owmY4L0 |
+| P924 | مشاهدات أكتر من فيديوهات أحسن | ب | Think Media | ~0:00 | https://youtu.be/TPPUXX3o4nU |
+| P925 | «بشتغل ساعات ومفيش نتيجة» | ب | Nick Nimmin | ~1:09 | https://youtu.be/OlYY3ddu2bc |
+| P926 | النشر مشاركة، والمشاركة مش مضمونة | ب | Nick Nimmin | ~2:05 | https://youtu.be/OlYY3ddu2bc |
+| P927 | الفيديو الغامض مش نافع | ب | Nick Nimmin | ~3:15 | https://youtu.be/Tfps4aqqXAI |
+| P928 | أهم حاجة للنمو | ب | Nick Nimmin | ~3:40 | https://youtu.be/Tfps4aqqXAI |
+| P929 | ثبات + كمية | ب | Nick Nimmin | ~4:18 | https://youtu.be/Tfps4aqqXAI |
+| P930 | القناة الصغيرة تلزم نوع واحد | ب | Nick Nimmin | ~5:10 | https://youtu.be/Tfps4aqqXAI |
+| P931 | ترند + تميّز | ب | Nick Nimmin | ~7:10 | https://youtu.be/Tfps4aqqXAI |
+| P932 | الكمال بيأجل البداية | ب | Nick Nimmin | ~1:33 | https://youtu.be/fFF_JsAi4A0 |
+| P933 | بتحبها، وبالتالي بتعملها وقت الزحمة | ب | Nick Nimmin | ~2:46 | https://youtu.be/fFF_JsAi4A0 |
+| P934 | من غير خطة مش هتعرف إنك وصلت | ب | Nick Nimmin | ~2:56 | https://youtu.be/fFF_JsAi4A0 |
+| P935 | البرنامج بيشيل جزء من المخاطرة، مش كلها | ب | Nick Nimmin | دقيقة غير محددة | https://youtu.be/KNLC0pjXE9E |
+| P936 | اقرا الشروط، مش السعر بس | ب | Nick Nimmin | دقيقة غير محددة | https://youtu.be/KNLC0pjXE9E |
+| P937 | الحقوق في الموسيقى قبل النشر | ب | Nick Nimmin | دقيقة غير محددة | https://youtu.be/KNLC0pjXE9E |
+| P938 | الحقوق التجارية لكل حاجة بتتنشر | ب | Nick Nimmin | دقيقة غير محددة | https://youtu.be/KNLC0pjXE9E |
+| P939 | سيب المحتوى للمدة المتفق عليها | ب | Nick Nimmin | دقيقة غير محددة | https://youtu.be/KNLC0pjXE9E |
+| P940 | خد بالك من المخالفات اللي بتخرجك من البرنامج | ب | Nick Nimmin | دقيقة غير محددة | https://youtu.be/KNLC0pjXE9E |

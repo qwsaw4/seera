@@ -9384,3 +9384,297 @@
 3. **الدفعة صغيرة (٧)** لأن التلاتة مقابلات طويلة (أكتر من ٩٠ دقيقة كل واحدة) ومعظمها حكايات.
 4. **٦ «دمج مع»**.
 5. **التغطية بعد الدفعة:** Colin and Samir ٣٣ → **٤٠** · الإجمالي **٤٣٥** من ٦٤١ = **٦٧٫٩٪** · فاضل ٢٠٦.
+
+
+---
+
+# الدفعة الكبيرة ٣٦ — @thinkmediatv: الرعاية بأمانة · فيديو واحد بـ٤٤ ألف (٩ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Think Media · **٣ فيديوهات ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٩ قواعد · P916 → P924.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | How to Promote Products on YouTube With Integrity | https://youtu.be/e9KrbDzOG3A |
+| ٢ | This Working Mom Made $44K from One Video | https://youtu.be/hRg0owmY4L0 |
+| ٣ | 10 Easy Ways to Make BETTER VIDEOS! | https://youtu.be/TPPUXX3o4nU |
+
+---
+
+## أ) الرعاية بأمانة (P916 – P920)
+
+### P916 — دعوة، مش ضغط
+
+**الحرفي:** "You're inviting people, never pressuring people, into what they could do next with you."
+**المثال من نفس الفيديو:** القناة بتقولها في سياق إن الرعاية جزء من العلاقة، مش قطع منفصل (2:11).
+**المصدر:** Think Media · How to Promote Products on YouTube With Integrity · ~2:11 · https://youtu.be/e9KrbDzOG3A
+**الشرح:** الفرق بين الدعوة والضغط هو الخيار. لو المشاهد حس إنه مضغوط، الثقة بتنزل والرعاية الجاية بتتكلف أكتر.
+**الحكم:** نصيحة صانع (ب). **دمج مع P715**.
+
+### P917 — الإيقاع (cadence) قبل أي حاجة
+
+**الحرفي:** "So I think number one, cadence."
+**المثال من نفس الفيديو:** القناة بتحكي إن الظهور المفاجئ للبراند بعد فترة من غير رعايات بيبان غريب (2:54).
+**المصدر:** Think Media · How to Promote Products on YouTube With Integrity · ~2:54 · https://youtu.be/e9KrbDzOG3A
+**الشرح:** التكرار هو اللي بيبني توقع. الظهور المتقطع بيخلي كل رعاية تبان إعلان.
+**الحكم:** نصيحة صانع (ب). **دمج مع P641**.
+
+### P918 — البداية بتحدد العلاقة
+
+**الحرفي:** "How the conversation and the relationship starts is important."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: أول كلام هو اللي بيحدد شكل التعاون.
+**المصدر:** Think Media · How to Promote Products on YouTube With Integrity · ~5:22 · https://youtu.be/e9KrbDzOG3A
+**الشرح:** التفاوض بيبدأ من أول رسالة. البداية الواضحة بتوفر خلافات بعدين.
+**الحكم:** نصيحة صانع (ب). **دمج مع P653**.
+
+### P919 — قناة عامة تقدر تعمل رعاية
+
+**الحرفي:** "I don't have a review channel, I don't have a brand channel, but I have a growing channel in a niche that's super popular and I'm really happy with it."
+**المثال من نفس الفيديو:** القناة بتستخدم الحالة دي لتوضيح إن الرعاية مش حكر على قنوات المراجعات (1:12).
+**المصدر:** Think Media · How to Promote Products on YouTube With Integrity · ~1:12 · https://youtu.be/e9KrbDzOG3A
+**الشرح:** الرعاية بتحتاج جمهور مناسب، مش فورمات معين. القناة العامة بجمهور واضح تنفع.
+**الحكم:** نصيحة صانع (ب). **دمج مع P652**.
+
+### P920 — «مش عارف أعمل فيديو لده» مش سبب للتأجيل
+
+**الحرفي:** "And I keep putting them off because I don't know even how to word a video for that."
+**المثال من نفس الفيديو:** القناة بتحكي الجملة دي كاعتراض بيتقال كتير قبل ما تشرح الحل (0:59).
+**المصدر:** Think Media · How to Promote Products on YouTube With Integrity · ~0:59 · https://youtu.be/e9KrbDzOG3A
+**الشرح:** الصياغة بتتحل بالكتابة والتجربة، مش بالانتظار. التأجيل بيخلي الفرصة تفوت.
+**الحكم:** نصيحة صانع (ب). **دمج مع P619**.
+
+---
+
+## ب) فيديو واحد بـ٤٤ ألف (P921 – P924)
+
+### P921 — «متطوّلش الفيديو» نصيحة شائعة مش دايمًا صح
+
+**الحرفي:** "the common advice that a lot of people will give on YouTube is don't make your videos too long."
+**المثال من نفس الفيديو:** الفيديو بيحكي حالة فيديو واحد جاب ٤٤ ألف دولار (0:13)، يعني الطول مش العائق.
+**المصدر:** Think Media · This Working Mom Made $44K from One Video · ~0:13 · https://youtu.be/hRg0owmY4L0
+**الشرح:** الطول مش المشكلة، الملل هو المشكلة. فيديو طويل مفيد بيشتغل، وقصير ممل بيقف.
+**الحكم:** نصيحة صانع (ب). **دمج مع P9**.
+
+### P922 — فترة الشغل ببلاش جزء متوقع
+
+**الحرفي:** "And that's what I always tell people is that if you're going to do YouTube, you're going to work probably for a while for free."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: فترة بلا مقابل، مش استثناء.
+**المصدر:** Think Media · This Working Mom Made $44K from One Video · ~0:32 · https://youtu.be/hRg0owmY4L0
+**الشرح:** توقع الفترة دي بيقلل التوقف. اللي بيفتكرها مؤقتة بيكمل، واللي بيفتكرها فشل بيسيب.
+**الحكم:** نصيحة صانع (ب). **دمج مع P650**.
+
+### P923 — في ناس جديدة بتوصل لقناتك كل يوم
+
+**الحرفي:** "because you always have new people coming to your channel."
+**المثال من نفس الفيديو:** القناة بتستخدمها لتفسير ليه الفيديو القديم بيفضل شغال (2:02).
+**المصدر:** Think Media · This Working Mom Made $44K from One Video · ~2:02 · https://youtu.be/hRg0owmY4L0
+**الشرح:** المكتبة بتشتغل مع كل موجة جديدة. الفيديو القديم مش ميت، هو مستني حد جديد.
+**الحكم:** نصيحة صانع (ب). **دمج مع P623**.
+
+### P924 — مشاهدات أكتر من فيديوهات أحسن
+
+**الحرفي:** "if you want to get more views, you need to make better videos."
+**المثال من نفس الفيديو:** الفيديو بيبني على الجملة دي كأساس لكل النصايح العشرة (0:00).
+**المصدر:** Think Media · 10 Easy Ways to Make BETTER VIDEOS! · ~0:00 · https://youtu.be/TPPUXX3o4nU
+**الشرح:** المشاهدات نتيجة، والجودة سبب. اللي بيطارد المشاهدات بلا تحسين بيبقى بيدور في مكانه.
+**الحكم:** نصيحة صانع (ب). **دمج مع P755**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **٣ فيديوهات Think Media ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **قواعد الإضاءة والحدة من فيديو «١٠ نصايح» اتشالت** — بصرية، مش بنسجلها من ترانسكريبت.
+3. **P921 مرتبطة بـP9** (الطول) عشان ما تتسجلش كتعارض مع قاعدة معتمدة، هي استثناء موصوف.
+4. **٨ «دمج مع»**.
+5. **التغطية بعد الدفعة:** Think Media ١٩٧ → **٢٠٦** من ٣١٧ · الإجمالي **٤٤٤** من ٦٤١ = **٦٩٫٣٪** · فاضل ١٩٧.
+
+
+---
+
+# الدفعة الكبيرة ٣٧ — @nicknimmin: مش بينمو · الثبات · الخطة (١٠ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Nick Nimmin · **٤ فيديوهات ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ١٠ قواعد · P925 → P934.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | If YOUR YouTube Channel Isn't Growing Do This | https://youtu.be/OlYY3ddu2bc |
+| ٢ | How To Grow A YouTube Channel Fast | https://youtu.be/Tfps4aqqXAI |
+| ٣ | Do You Have What It Takes to Be A YouTuber? | https://youtu.be/fFF_JsAi4A0 |
+| ٤ | Grow On YouTube - (Audience Growth Pro Tips) | https://youtu.be/d2VTQlqGEhM |
+
+---
+
+## أ) القناة اللي مش بتنمو (P925 – P926)
+
+### P925 — «بشتغل ساعات ومفيش نتيجة»
+
+**الحرفي:** ""I spend hours editing, "but I don't get the results that I wanted."
+**المثال من نفس الفيديو:** القناة بتعيد الصيغة تاني: "I'm putting in all of this effort into making these awesome videos, and when I publish 'em to YouTube I don't get hardly any views at all" (1:22).
+**المصدر:** Nick Nimmin · If YOUR YouTube Channel Isn't Growing Do This · ~1:09 · https://youtu.be/OlYY3ddu2bc
+**الشرح:** الشكوى دي بتقول إن المجهود في مكان والنتيجة في مكان تاني. السؤال مش «أشتغل أكتر»، هو «أشتغل على إيه».
+**الحكم:** نصيحة صانع (ب). **دمج مع P883**.
+
+### P926 — النشر مشاركة، والمشاركة مش مضمونة
+
+**الحرفي:** "We're publishing this to YouTube because we want other people to participate in the content that we made, and it doesn't always happen."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: الرغبة في المشاركة مش ضمان ليها.
+**المصدر:** Nick Nimmin · If YOUR YouTube Channel Isn't Growing Do This · ~2:05 · https://youtu.be/OlYY3ddu2bc
+**الشرح:** التوقع إن الناس هتشارك تلقائيًا هو مصدر الإحباط. المشاركة بتحصل لما الفيديو يستاهل وقت حد.
+**الحكم:** نصيحة صانع (ب). **دمج مع P870**.
+
+---
+
+## ب) الثبات والوضوح (P927 – P931)
+
+### P927 — الفيديو الغامض مش نافع
+
+**الحرفي:** "If your video's confusing or something like that and they ask you and you don't answer, you don't really provide them with anything."
+**المثال من نفس الفيديو:** "You're just providing them with a video that they don't really understand." (3:22)
+**المصدر:** Nick Nimmin · How To Grow A YouTube Channel Fast · ~3:15 · https://youtu.be/Tfps4aqqXAI
+**الشرح:** الغموض بيتحوّل لأسئلة في التعليقات، وغياب الرد بيحوّلها لخروج. الوضوح بيقلل الاتنين.
+**الحكم:** نصيحة صانع (ب). **دمج مع P869**.
+
+### P928 — أهم حاجة للنمو
+
+**الحرفي:** "This is the single most important thing that you need to do in order to grow your YouTube channel."
+**المثال من نفس الفيديو:** الجملة بتيجي قبل الكلام عن الثبات والكمية (3:40)، يعني هي الأساس اللي بعده.
+**المصدر:** Nick Nimmin · How To Grow A YouTube Channel Fast · ~3:40 · https://youtu.be/Tfps4aqqXAI
+**الشرح:** القناة بتحدد أساس واحد وتوضحه قبل التفاصيل. من غيره أي تحسين بيبقى على قناة واقفة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P755**.
+
+### P929 — ثبات + كمية
+
+**الحرفي:** "So it's pretty simple to understand that consistency is very important, but also putting out a lot of content."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: شرطين مع بعض، مش شرط واحد.
+**المصدر:** Nick Nimmin · How To Grow A YouTube Channel Fast · ~4:18 · https://youtu.be/Tfps4aqqXAI
+**الشرح:** الثبات بيبني عادة، والكمية بتدي بيانات. واحد من غير التاني بيبطّأ النمو.
+**الحكم:** نصيحة صانع (ب). **دمج مع P727**.
+
+### P930 — القناة الصغيرة تلزم نوع واحد
+
+**الحرفي:** "Other bigger YouTubers can do this, but as a smaller channel who's trying to grow, you should stick to one certain type of content."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: التنويع مسموح للكبير، مش للصغير.
+**المصدر:** Nick Nimmin · How To Grow A YouTube Channel Fast · ~5:10 · https://youtu.be/Tfps4aqqXAI
+**الشرح:** الصغير محتاج يعرّف نفسه بحاجة واحدة. التنويع في الأول بيخلط الإشارة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P760**.
+
+### P931 — ترند + تميّز
+
+**الحرفي:** "You should also look at some of the trends but also be unique about it."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: الترند مدخل، والتميّز هو اللي بيخليك تفضل.
+**المصدر:** Nick Nimmin · How To Grow A YouTube Channel Fast · ~7:10 · https://youtu.be/Tfps4aqqXAI
+**الشرح:** الترند بيجيب انتباه مؤقت، والتميّز بيحوله لمتابعة. واحد لوحده بيخلص بسرعة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P637**.
+
+---
+
+## ج) الخطة والاستمرار (P932 – P934)
+
+### P932 — الكمال بيأجل البداية
+
+**الحرفي:** "he was also talking about not getting caught up in the perfection, in the quality, about how important it was, basically, to get started and just start making content and learning as you grow."
+**المثال من نفس الفيديو:** القناة بتحكي عن لايف عن دافع اليوتيوبرز (1:33).
+**المصدر:** Nick Nimmin · Do You Have What It Takes to Be A YouTuber? · ~1:33 · https://youtu.be/fFF_JsAi4A0
+**الشرح:** التعلّم بيحصل أثناء الشغل، مش قبله. الكمال قبل البداية بيبقى بداية مش موجودة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P683**.
+
+### P933 — بتحبها، وبالتالي بتعملها وقت الزحمة
+
+**الحرفي:** "So sometimes, it becomes an inconvenience, but because I love it so much, and because I'm following my plan, I still make sure to do it."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: الحب + الخطة، مش الحب لوحده.
+**المصدر:** Nick Nimmin · Do You Have What It Takes to Be A YouTuber? · ~2:46 · https://youtu.be/fFF_JsAi4A0
+**الشرح:** الحب بيدّي سبب، والخطة بتدّي موعد. من غير خطة الحب بيستنى المزاج.
+**الحكم:** نصيحة صانع (ب). **دمج مع P728**.
+
+### P934 — من غير خطة مش هتعرف إنك وصلت
+
+**الحرفي:** "And the reason this is so important is because if you don't have a plan, you don't know where you're going."
+**المثال من نفس الفيديو:** "if you don't know what you're trying to accomplish, you'll never know when you're actually making it." (3:01)
+**المصدر:** Nick Nimmin · Do You Have What It Takes to Be A YouTuber? · ~2:56 · https://youtu.be/fFF_JsAi4A0
+**الشرح:** الخطة بتحدد نقطة الوصول. من غيرها النجاح مش قابل للقياس، فبيبقى إحساس مش نتيجة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P609**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **٤ فيديوهات Nick Nimmin ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **فيديو «Grow On YouTube (Audience Growth)»** مقاطع حواره تعريفات وأسئلة مش قواعد — مسجل ومش محسوب.
+3. **٩ «دمج مع»**.
+4. **التغطية بعد الدفعة:** Nick Nimmin ١٥٩ → **١٦٩** من ٢٦٨ · الإجمالي **٤٥٤** من ٦٤١ = **٧٠٫٨٪** · فاضل ١٨٧.
+
+
+---
+
+# الدفعة الكبيرة ٣٨ — @nicknimmin: BrandConnect — الحقوق والشروط (٦ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Nick Nimmin · **فيديو ما اتحفرش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٦ قواعد · P935 → P940.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | YouTube Brand Connect - Watch This BEFORE You Use It | https://youtu.be/KNLC0pjXE9E |
+
+> **ملاحظة على التوقيت:** ترانسكريبت الفيديو ده من غير تايمات خالص، فالدقيقة مكتوبة «غير محددة» بدل اختراع رقم.
+
+---
+
+### P935 — البرنامج بيشيل جزء من المخاطرة، مش كلها
+
+**الحرفي:** "But when it comes to YouTube BrandConnect, they've removed some of the risks of getting brand deals and they've also removed some of the complication because a lot of content creators don't even know where to get started."
+**المثال من نفس الفيديو:** الفيديو بيقول بعدها إن ده شيء كويس، لكن فيه حاجات لازم تتعرّف عليها.
+**المصدر:** Nick Nimmin · YouTube Brand Connect · دقيقة غير محددة · https://youtu.be/KNLC0pjXE9E
+**الشرح:** البرنامج بيقلل التعقيد، مش بيلغي المسؤولية. الشروط اللي بتوافق عليها هي اللي بتحميك أو بتورّطك.
+**الحكم:** نصيحة صانع (ب). **دمج مع P654**.
+
+### P936 — اقرا الشروط، مش السعر بس
+
+**الحرفي:** "We're also gonna talk about pricing yourself, the terms you're agreeing to, which is a really important part, so make sure you watch that part."
+**المثال من نفس الفيديو:** القناة بتفصل السعر عن الشروط وتقول إن التاني هو الأهم.
+**المصدر:** Nick Nimmin · YouTube Brand Connect · دقيقة غير محددة · https://youtu.be/KNLC0pjXE9E
+**الشرح:** السعر بيتدفع مرة، والشروط بتتحكم في الفيديو بعد النشر. الخلاف بييجي من الشروط غالبًا.
+**الحكم:** نصيحة صانع (ب). **قاعدة أمان — مرتبطة بالبند ١٣**.
+
+### P937 — الحقوق في الموسيقى قبل النشر
+
+**الحرفي:** "If you use any music or sound recordings, you need to have the rights to use them in your content."
+**المثال من نفس الفيديو:** "just make sure that you have the right rights in order to be able to use it in that particular way." — نفس الشرط على الاستخدام التجاري.
+**المصدر:** Nick Nimmin · YouTube Brand Connect · دقيقة غير محددة · https://youtu.be/KNLC0pjXE9E
+**الشرح:** المحتوى المدفوع بيحتاج حقوق تجارية، مش حقوق شخصية. الموسيقى المتاحة للاستخدام العادي مش بالضرورة مسموحة هنا.
+**الحكم:** نصيحة صانع (ب). **قاعدة أمان**.
+
+### P938 — الحقوق التجارية لكل حاجة بتتنشر
+
+**الحرفي:** "But again, to be safe, you need to have commercial rights for any content that you're publishing into BrandConnect just to cover yourself."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: «كل محتوى»، مش الموسيقى بس.
+**المصدر:** Nick Nimmin · YouTube Brand Connect · دقيقة غير محددة · https://youtu.be/KNLC0pjXE9E
+**الشرح:** الصور والمقاطع كمان داخلة. الشك في ملكية أي عنصر معناه تستبدله قبل النشر.
+**الحكم:** نصيحة صانع (ب). **دمج مع P937**.
+
+### P939 — سيب المحتوى للمدة المتفق عليها
+
+**الحرفي:** "This is important because if you don't keep the content on the channel for the agreed upon time, then Google can go back in and take that money back from you."
+**المثال من نفس الفيديو:** القناة بتحطها كتحذير قبل أي تعاون (0:00).
+**المصدر:** Nick Nimmin · YouTube Brand Connect · دقيقة غير محددة · https://youtu.be/KNLC0pjXE9E
+**الشرح:** الفلوس مرتبطة بوجود المحتوى. مسح الفيديو قبل المدة معناه استرداد، مش خلاف بسيط.
+**الحكم:** نصيحة صانع (ب). **قاعدة أمان — مرتبطة بالبند ١٣**.
+
+### P940 — خد بالك من المخالفات اللي بتخرجك من البرنامج
+
+**الحرفي:** "we're gonna talk about some things that will help prevent you from getting kicked out of the program."
+**المثال من نفس الفيديو:** الفيديو بيعدّد المخالفات دي كجزء أساسي من محتواه (0:00).
+**المصدر:** Nick Nimmin · YouTube Brand Connect · دقيقة غير محددة · https://youtu.be/KNLC0pjXE9E
+**الشرح:** الخروج من البرنامج بيقفل مصدر دخل. الالتزام بالشروط جزء من الشغل، مش إجراء إداري.
+**الحكم:** نصيحة صانع (ب). **دمج مع P862**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **فيديو واحد ما اتحفرش قبل كده** (BrandConnect) · صفر vidIQ · صفر طبقة أ جديدة.
+2. **٤ من ٦ قواعد أمان** — مرتبطة بالبند ١٣: الحقوق، الشروط، مدة بقاء المحتوى، ومخالفات البرنامج.
+3. **الدفعة صغيرة (٦) عن قصد:** ترانسكريبت الفيديو من غير تايمات، ومعظمه شرح واجهة وأمثلة حساب. مسجلت القواعد اللي ليها أثر تشغيلي بس.
+4. **٤ «دمج مع»**.
+5. **التغطية بعد الدفعة:** Nick Nimmin ١٦٩ → **١٧٥** من ٢٦٨ · الإجمالي **٤٦٠** من ٦٤١ = **٧١٫٨٪** · فاضل ١٨١.
