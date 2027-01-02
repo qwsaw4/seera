@@ -1909,3 +1909,63 @@
 | 33 | mattkoval | the Fuplers REVEALED #shorts | https://youtu.be/S69ucM0xKjE | الصفحة رجعت من غير ترانسكريبت |
 
 **تقدّم الشغل:** قواعد **٦٧** · «مشوفتهاش» **٣٣** من المصادر الأربعة + **٩٢** من المصادر الستة.
+
+
+---
+
+# إضافة على `ops/youtube/official-rules.md` — دفعة ٢٠ (CTA · شاشة النهاية · السرد · التوزيع الخارجي)
+
+**بتتضاف بعد دفعة ١٩.** خمس قواعد، كلها نصايح صانعين بالحرف.
+
+---
+
+## P68 — الـCTA لازم يكون جديد على الدماغ، مش «ورق حيطة»
+
+**الحرفي:** «whenever you have a call to action, just make sure it's not something that the brain hasn't already turned into wallpaper.»
+— **Colin and Samir** · **The Rise of Diary of a CEO** (٢٩ سبتمبر ٢٠٢٥) · https://youtu.be/hbZbPHjE8NE · ~٤١:٥٦
+
+**ملاحظة على النقل:** الجملة في الترانسكريبت فيها نفي مزدوج («it's not something that the brain hasn't already turned into wallpaper») — المعنى من النص المكنوب مش قاطع، فمش هبني عليها شرح. اللي أقدر أقوله بأمان: **فكرة إن الـCTA المكرر بيبقى «ورق حيطة»** هي اللي بيتكلم عنها في السياق، بس الصياغة نفسها مش مضبوطة.
+**الحكم:** **جملة غير واضحة في الترانسكريبت — مسجلة كنص، مش كقاعدة.** · **الطبقة: ج.**
+**الحكم:** **نصيحة صانع.** · **الطبقة: ب.**
+
+---
+
+## P69 — شاشة النهاية تشاور على فيديو **قريب** من اللي بيتفرج عليه
+
+**الحرفي:** «Make sure your end screens point towards relevant videos to the one they're watching.»
+— **Film Booth** · **How to increase your subscriber to view ratio** (١٣ ديسمبر ٢٠١٩) · https://youtu.be/2FOZfpaU2BY · ~٦:٢٣
+
+**الحكم:** **نصيحة صانع.** · **الطبقة: ب.**
+
+---
+
+## P70 — دايماً فيه استراتيجية شاشة نهاية، حتى في الفيديو الطويل
+
+**الحرفي:** «Just remember, no matter what, always have an end screen strategy to pass people on to the next step even if the content is long.»
+— **Film Booth** · **Watch time Vs audience retention — Which is more important?** · https://youtu.be/wMllNndVurk · ~٢:٥٦
+
+**ملاحظة مهمة:** على **حكايات الغابة** شاشات النهاية **مقفولة** (P21: made for kids) — فالقاعدة دي للنقل عبر **الوصف/البلاي ليست** أو للقناتين التانيتين.
+**الحكم:** **نصيحة صانع.** · **الطبقة: ب** (مع استثناء P21).
+
+---
+
+## P71 — ابدأ بالنص: لو الـstorytelling مظبوط في الكتابة، كل حاجة بعده تبقى أسهل
+
+**الحرفي:** «I always tell them start in text first, because if you can perfect the text storytelling, everything becomes…»
+— **Colin and Samir** · **11 Marketing Rules Every YouTuber Needs to Know** (٩ سبتمبر ٢٠٢٦) · https://youtu.be/Ak-YNIBqEjI · ~١٥:٤٩
+
+**الشرح:** الحكاية تتظبط **مكتوبة** الأول، وبعدها تتحوّل لفيديو. (وده يفسر ليه سكربت MKBHD بياخد ٦ شهور — P51.)
+**الحكم:** **نصيحة صانع.** · **الطبقة: ب.**
+
+---
+
+## P72 — كل فيديو جديد يتشارك بره يوتيوب
+
+**الحرفي:** «every time you release a new video, you need to share it on Twitter, on your website, on Facebook to stand a chance of getting it in front of the right people as well as building that watch time and click through rate for YouTube.»
+— **Film Booth** · **Google Vs YouTube — Which is the best…** (١٣ نوفمبر ٢٠١٩) · https://youtu.be/0F2LyCjrcFo · ~٢:٥٦
+
+**الحكم:** **نصيحة صانع** (٢٠١٩ — والتوزيع الخارجي اتغير من ساعتها، مسجل كده). · **الطبقة: ب.**
+
+---
+
+**تقدّم الشغل:** قواعد **٧٢** (P1–P72) · متحققة من مستندات يوتيوب **٩**.
