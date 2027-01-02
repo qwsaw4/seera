@@ -10016,3 +10016,306 @@
 3. **P964 فيها إحالة لنفسها** («دمج مع P76») — المقصود فلترة الأفكار، والرقم صح.
 4. **٧ «دمج مع»**.
 5. **التغطية بعد الدفعة:** Think Media ٢١٥ → **٢٢٠** · Nick Nimmin ١٨٥ → **١٩٠** · الإجمالي **٤٨٨** من ٦٤١ = **٧٦٫١٪** · فاضل ١٥٣.
+
+
+---
+
+# الدفعة الكبيرة ٤٢ — @thinkmediatv: مهنة · ماراثون · الثبات (٩ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Think Media · **٣ فيديوهات ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٩ قواعد · P969 → P977.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | How To Make A Career On YouTube | https://youtu.be/-f9HXycS_T8 |
+| ٢ | Gary Vaynerchuk's 7 Rules to YouTube Success | https://youtu.be/zyXA7qdQAII |
+| ٣ | How to Be Consistent on YouTube | https://youtu.be/djLH81z4k5I |
+
+---
+
+## أ) مهنة (P969 – P971)
+
+### P969 — وقت وطاقة فاضيين = مهنة جديدة
+
+**الحرفي:** "So they now had time and energy to focus on building this next career for themselves."
+**المثال من نفس الفيديو:** القناة بتحكي عن ناس بقى عندهم وقت مرن وبدأوا يبنوا مسار تاني (2:00).
+**المصدر:** Think Media · How To Make A Career On YouTube · ~2:00 · https://youtu.be/-f9HXycS_T8
+**الشرح:** القناة بتحتاج وقت متكرر، مش وقت متبقي. اللي بيبدأ بيها محتاج يحجز وقت مش ياخده من الفراغ.
+**الحكم:** نصيحة صانع (ب). **دمج مع P728**.
+
+### P970 — راجع مصروفك الشهري قبل ما تبدأ
+
+**الحرفي:** "I know you're early in your career, but like is there, do you spend your money on a month to month basis on something you don't need?"
+**المثال من نفس الفيديو:** السؤال بيتقال في سياق بناء مسار طويل، مش في سياق التوفير (2:16).
+**المصدر:** Think Media · How To Make A Career On YouTube · ~2:16 · https://youtu.be/-f9HXycS_T8
+**الشرح:** المصروف الشهري بيحدد كم تقدر تكمل. تقليل المصروف بيشتري وقت، والوقت هو رأس المال هنا.
+**الحكم:** نصيحة صانع (ب). **دمج مع P830**.
+
+### P971 — القرار المبكر بيوسّع الخيارات
+
+**الحرفي:** "if you know that this is gonna be a respected career or this is a respected career that you could actually start early on."
+**المثال من نفس الفيديو:** القناة بتحكي عن وقت حر مرن كان «مش موجود قبل كده» (1:55).
+**المصدر:** Think Media · How To Make A Career On YouTube · ~2:23 · https://youtu.be/-f9HXycS_T8
+**الشرح:** البداية المبكرة بتدّي سنين للتجربة. الوقت هو الميزة اللي مش بتتعوّض بعدين.
+**الحكم:** نصيحة صانع (ب). **دمج مع P643**.
+
+---
+
+## ب) الماراثون (P972 – P974)
+
+### P972 — توقع ٧ لـ١١ سنة قبل نتيجة كبيرة
+
+**الحرفي:** "You need to know that you are on a ridiculous marathon, and that most likely, nothing good will happen for the next 7 to 11 years."
+**المثال من نفس الفيديو:** الجملة من جاري فينرتشوك في الفيديو، والقناة بتنقلها كما هي (0:59).
+**المصدر:** Think Media · Gary Vaynerchuk's 7 Rules to YouTube Success · ~0:59 · https://youtu.be/zyXA7qdQAII
+**الشرح:** **رأي منقول** ومبالغ فيه عن قصد. القيمة العملية: التوقع الطويل بيقلل التوقف المبكر، مش إن الرقم حرفي.
+**الحكم:** نصيحة صانع (ب) — **رأي منقول، مش قاعدة**.
+
+### P973 — متفيسش على فيدباك شهرين
+
+**الحرفي:** "if that's true, then you need to stop calling shows and getting positive feedback or feedback two months into it."
+**المثال من نفس الفيديو:** القناة بتحكي عن اللي بيحكم على القناة من رد فعل مبكر (0:51).
+**المصدر:** Think Media · Gary Vaynerchuk's 7 Rules to YouTube Success · ~0:51 · https://youtu.be/zyXA7qdQAII
+**الشرح:** الشهرين مش كفاية لبيانات. الحكم المبكر بيوقف التجربة قبل ما تدي نتيجة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P719**.
+
+### P974 — «أجيب مشتركين إزاي» سؤال مش كامل
+
+**الحرفي:** "99% of the emails and DMs and conversations I have in conferences like this are predicated on, start with, how do I, how do I get more subscribers?"
+**المثال من نفس الفيديو:** القناة بتستخدم الجملة لتوضيح إن السؤال ده هو الأكثر تكرارًا والأقل فايدة (4:23).
+**المصدر:** Think Media · Gary Vaynerchuk's 7 Rules to YouTube Success · ~4:23 · https://youtu.be/zyXA7qdQAII
+**الشرح:** السؤال بيركز على النتيجة مش على السبب. السؤال الأنفع: مين الجمهور وإيه اللي بيدور عليه.
+**الحكم:** نصيحة صانع (ب). **دمج مع P617**.
+
+---
+
+## ج) الثبات (P975 – P977)
+
+### P975 — التصوير بياخد وقت أكتر من المتوقع
+
+**الحرفي:** "The reality is shooting video always takes longer than you think it's going to take."
+**المثال من نفس الفيديو:** القناة بتبني عليها نصايح الجدولة (1:57).
+**المصدر:** Think Media · How to Be Consistent on YouTube · ~1:57 · https://youtu.be/djLH81z4k5I
+**الشرح:** الجدول المبني على تقدير متفائل بيتكسر. الوقت الواقعي هو اللي بيخلي الوتيرة تستمر.
+**الحكم:** نصيحة صانع (ب). **دمج مع P727**.
+
+### P976 — الطاقة جزء من الشغل
+
+**الحرفي:** "You need to show up and be present and bring the energy because that's kinda what video takes."
+**المثال من نفس الفيديو:** "The rule is that if you wanna just appear normal on camera, you need to double your energy" (2:38)
+**المصدر:** Think Media · How to Be Consistent on YouTube · ~2:33 · https://youtu.be/djLH81z4k5I
+**الشرح:** الطاقة المنخفضة بتقرأ على الشاشة كعدم اهتمام. مضاعفتها بتخلي الحضور طبيعي.
+**الحكم:** نصيحة صانع (ب). **دمج مع P676**.
+
+### P977 — احجز الوقت حوالين التصوير، مش التصوير بس
+
+**الحرفي:** "you need to be energized and so also really blocking, not just your time, but you know, the time around that."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: الوقت قبل وبعد التصوير جزء من الحجز (2:49).
+**المصدر:** Think Media · How to Be Consistent on YouTube · ~2:49 · https://youtu.be/djLH81z4k5I
+**الشرح:** التجهيز والتنضيف بياخدوا وقت. حجزهم مع التصوير بيمنع إن اليوم يتأكل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P975**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **٣ فيديوهات Think Media ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **P972 رأي منقول** (جاري فينرتشوك) — مسجل صريح، ومكتوب إن الرقم مش حرفي.
+3. **قواعد الإضاءة والكادر من فيديو التصوير اتشالت** — بصرية.
+4. **٨ «دمج مع»**.
+5. **التغطية بعد الدفعة:** Think Media ٢٢٠ → **٢٢٩** من ٣١٧ · الإجمالي **٤٩٧** من ٦٤١ = **٧٧٫٥٪** · فاضل ١٤٤.
+
+
+---
+
+# الدفعة الكبيرة ٤٣ — @nicknimmin: وقت المشاهدة · تغييرات المونيتايز · المسؤولية (٩ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Nick Nimmin · **٣ فيديوهات ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٩ قواعد · P978 → P986.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | YouTube Watch Time (How to Increase it Fast) | https://youtu.be/LMdu6LqAx94 |
+| ٢ | Is YouTube Making It Harder To Monetize? | https://youtu.be/0wIVIOpqxS4 |
+| ٣ | Get Subscribers on YouTube (NEW TIPS) | https://youtu.be/vACQ-OWInaE |
+
+---
+
+## أ) وقت المشاهدة (P978 – P980)
+
+### P978 — اللينكات لازم تكون متعلقة بالفيديو نفسه
+
+**الحرفي:** "you want to make sure that whatever you're linking to is relevant to the specific video that they happen to be watching at that time."
+**المثال من نفس الفيديو:** القناة بتشرح ده في سياق زيادة وقت المشاهدة (3:23).
+**المصدر:** Nick Nimmin · YouTube Watch Time · ~3:23 · https://youtu.be/LMdu6LqAx94
+**الشرح:** اللينك العام بيخرج المشاهد من الجلسة. اللينك المحدد بيكمّل اللي بدأه.
+**الحكم:** نصيحة صانع (ب). **دمج مع P623**.
+
+### P979 — ثبّت تعليق فيه لينك مفيد
+
+**الحرفي:** "Next up on the list is make sure that you're pinning your comments, make sure that you're pinning comments that are linking to other playlists or other relevant videos."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: تعليق مثبّت بلينك لقائمة أو فيديو.
+**المصدر:** Nick Nimmin · YouTube Watch Time · ~3:53 · https://youtu.be/LMdu6LqAx94
+**الشرح:** التعليق المثبّت ثابت في مكان ظاهر. ده بيوفر على المشاهد خطوة البحث.
+**الحكم:** نصيحة صانع (ب). **دمج مع P813**.
+
+### P980 — استخدم الكاردز
+
+**الحرفي:** "Next up of course is you want to make sure that you're using cards in your videos."
+**المثال من نفس الفيديو:** القناة بتحطها كخطوة رابعة في القايمة (4:23).
+**المصدر:** Nick Nimmin · YouTube Watch Time · ~4:23 · https://youtu.be/LMdu6LqAx94
+**الشرح:** الكارد بيدخل المشاهد للفيديو اللي بعده في نفس اللحظة اللي خلص فيها اهتمامه.
+**الحكم:** نصيحة صانع (ب). **دمج مع P978**.
+
+---
+
+## ب) تغييرات المنصة (P981 – P983)
+
+### P981 — خلّي اللينكات المهمة فوق الوصف
+
+**الحرفي:** "you might wanna start making sure important links show up here, by the way."
+**المثال من نفس الفيديو:** القناة بتحكي إن يوتيوب بيوري أول الوصف بس في التغيير الجديد (1:56).
+**المصدر:** Nick Nimmin · Is YouTube Making It Harder To Monetize? · ~1:56 · https://youtu.be/0wIVIOpqxS4
+**الشرح:** اللي تحت الطية مش بيتشاف. اللينكات اللي بتهم لازم تكون في أول سطور.
+**الحكم:** نصيحة صانع (ب). **دمج مع P813**.
+
+### P982 — جرّب التغيير بنفسك قبل ما تحكم
+
+**الحرفي:** "if you go and you test this on a page, you'll see for yourself, and you'll see that it's not very intuitive that you need to actually find something to scroll."
+**المثال من نفس الفيديو:** القناة بتطلب من المشاهد يجرّب بدل ما ياخد كلامها (2:44).
+**المصدر:** Nick Nimmin · Is YouTube Making It Harder To Monetize? · ~2:44 · https://youtu.be/0wIVIOpqxS4
+**الشرح:** واجهة المنصة بتتغير. الاختبار الشخصي أسرع من انتظار شرح، وأدق من الذاكرة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P886**.
+
+### P983 — قرارات المنصة مش دليل نية
+
+**الحرفي:** "But that shopping link that they added, I don't know about you, but for me, that felt a little bit shady."
+**المثال من نفس الفيديو:** القناة بتقول رأيها صريح وبعدها بتقول «maybe they'll change it» (2:13).
+**المصدر:** Nick Nimmin · Is YouTube Making It Harder To Monetize? · ~1:14 · https://youtu.be/0wIVIOpqxS4
+**الشرح:** ده **انطباع القناة** مش حقيقة موثقة. الفايدة العملية: راقب التغيير وعدّل، مش تفسّر النية.
+**الحكم:** نصيحة صانع (ب) — **انطباع، مش قاعدة**.
+
+---
+
+## ج) المسؤولية والعلاقات (P984 – P986)
+
+### P984 — امتلك نتيجتك
+
+**الحرفي:** "The very first thing that you need to make sure that you do is own your results."
+**المثال من نفس الفيديو:** "Tons of content creators last year crushed it... instead of getting caught up in all of these things that don't really matter" (0:39)
+**المصدر:** Nick Nimmin · Get Subscribers on YouTube · ~0:21 · https://youtu.be/vACQ-OWInaE
+**الشرح:** الملكية بتحوّل الشكوى لسؤال قابل للتنفيذ. اللي بيلوم المنصة مش بيعدّل حاجة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P814**.
+
+### P985 — التعاون طريقة اكتشاف
+
+**الحرفي:** "make sure that you're also using collaborations as well, because that's another way that you can get discovered."
+**المثال من نفس الفيديو:** القناة بتحط التعاون في سياق ميزات الاكتشاف (2:55).
+**المصدر:** Nick Nimmin · Get Subscribers on YouTube · ~2:55 · https://youtu.be/vACQ-OWInaE
+**الشرح:** التعاون بيوصلك لجمهور متجمع بالفعل. التكلفة وقت، والعائد جمهور جديد.
+**الحكم:** نصيحة صانع (ب). **دمج مع P775**.
+
+### P986 — ابني العلاقة قبل الطلب
+
+**الحرفي:** "Just reach out and try to build those relationships, try to get videos on their channels, put their videos on your channels, and so on."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: تبادل، مش طلب من طرف واحد.
+**المصدر:** Nick Nimmin · Get Subscribers on YouTube · ~3:26 · https://youtu.be/vACQ-OWInaE
+**الشرح:** التبادل بيخلي الطلب مقبول. الطلب من غير تبادل بيقرأ كاستغلال.
+**الحكم:** نصيحة صانع (ب). **دمج مع P776**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **٣ فيديوهات Nick Nimmin ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **P983 انطباع شخصي** مسجل صريح، مش قاعدة.
+3. **P981 نتيجة تغيير واجهة** — القاعدة بتتأكد بالاختبار، مش بالنقل.
+4. **٧ «دمج مع»**.
+5. **التغطية بعد الدفعة:** Nick Nimmin ١٩٠ → **١٩٩** من ٢٦٨ · الإجمالي **٥٠٦** من ٦٤١ = **٧٨٫٩٪** · فاضل ١٣٥.
+
+
+---
+
+# الدفعة الكبيرة ٤٤ — @nicknimmin: البحث · المكتبة · والانسحاب المشروع (٧ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Nick Nimmin · **فيديوهين ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٧ قواعد · P987 → P993.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | 10 Ways to Get More Subscribers on YouTube | https://youtu.be/rZ5yLg4lC98 |
+| ٢ | Why You Should NOT Do YouTube (The Truth) | https://youtu.be/ii5x53qS1rw |
+
+---
+
+## أ) البحث والمكتبة (P987 – P989)
+
+### P987 — ابدأ من البحث على يوتيوب
+
+**الحرفي:** "all you have to do is go to the search bar on YouTube, start typing in whatever topic it is that you may be interested in that you're making content around."
+**المثال من نفس الفيديو:** القناة بتحكي إن دي طرق جابت نتيجة لعملاء عندها (0:25).
+**المصدر:** Nick Nimmin · 10 Ways to Get More Subscribers · ~0:58 · https://youtu.be/rZ5yLg4lC98
+**الشرح:** الاقتراحات التلقائية في البحث بتوري الطلب الفعلي. ده أسرع من تخمين المواضيع.
+**الحكم:** نصيحة صانع (ب). **دمج مع P823**.
+
+### P988 — الفيديوهات مش بتختفي
+
+**الحرفي:** "And unless somebody deletes something, videos don't go away."
+**المثال من نفس الفيديو:** القناة بتستخدم الجملة لتفسير ليه المحتوى القديم بيفضل بيجيب زيارات (3:35).
+**المصدر:** Nick Nimmin · 10 Ways to Get More Subscribers · ~3:35 · https://youtu.be/rZ5yLg4lC98
+**الشرح:** المكتبة بتتراكم. كل فيديو بيبقى أصل بيفضل شغال، والمسح بيمسح أصل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P923**.
+
+### P989 — العلاقة طريق باتجاهين
+
+**الحرفي:** "It's always really important to remember, with every video that you make, that this is a two-way street."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: فيديو مقابل وقت المشاهد (4:36).
+**المصدر:** Nick Nimmin · 10 Ways to Get More Subscribers · ~4:36 · https://youtu.be/rZ5yLg4lC98
+**الشرح:** اللي بياخد وقت بلا مقابل بيخسر المتابعة. التبادل العادل هو اللي بيبني جمهور.
+**الحكم:** نصيحة صانع (ب). **دمج مع P870**.
+
+---
+
+## ب) الانسحاب المشروع (P990 – P993)
+
+### P990 — لو بتكره التصوير، الانسحاب مسموح
+
+**الحرفي:** "if you consistently dread making videos and you consistently just don't wanna do it, it's okay to walk away."
+**المثال من نفس الفيديو:** الفيديو عنوانه «ليه متعملش يوتيوب» (0:01)، وده أول سبب فيه.
+**المصدر:** Nick Nimmin · Why You Should NOT Do YouTube · ~0:38 · https://youtu.be/ii5x53qS1rw
+**الشرح:** الاستمرار بالإكراه بيبان في الفيديو. القرار بالانسحاب أصدق من الاستمرار بلا رغبة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P746**.
+
+### P991 — من غير «ليه» واضح، القناة بتقف
+
+**الحرفي:** "if you don't know why you're doing YouTube in the first place and I'm talking really deep down know why it is that you're making videos."
+**المثال من نفس الفيديو:** "If you don't know what you're trying to do, are you trying to be famous?" (1:50)
+**المصدر:** Nick Nimmin · Why You Should NOT Do YouTube · ~1:43 · https://youtu.be/ii5x53qS1rw
+**الشرح:** السبب الغامض بيسيب كل قرار للمزاج. السبب الواضح بيخليك تكمل في الأسبوع الصعب.
+**الحكم:** نصيحة صانع (ب). **دمج مع P605**.
+
+### P992 — «أبقى مشهور» مش هدف تشغيلي
+
+**الحرفي:** "are you trying to be famous?"
+**المثال من نفس الفيديو:** القناة بتحط السؤال ده كاختبار للسبب الحقيقي (1:50).
+**المصدر:** Nick Nimmin · Why You Should NOT Do YouTube · ~1:50 · https://youtu.be/ii5x53qS1rw
+**الشرح:** الشهرة نتيجة مش خطة. الهدف التشغيلي لازم يكون حاجة تقدر تعملها النهاردة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P609**.
+
+### P993 — المنصة لسه بتكبر
+
+**الحرفي:** "I don't know another platform on the internet that has what YouTube has and the best part about it regardless of any drama that happens on the platform, it's getting bigger."
+**المثال من نفس الفيديو:** القناة بتقولها كآخر نقطة بعد الأسباب اللي بتقول فيها «متتعملش» (2:53).
+**المصدر:** Nick Nimmin · Why You Should NOT Do YouTube · ~2:53 · https://youtu.be/ii5x53qS1rw
+**الشرح:** ده **رأي القناة** عن حجم المنصة، مش إحصائية. القيمة العملية: القرار بالانسحاب شخصي، مش حكم على السوق.
+**الحكم:** نصيحة صانع (ب) — **رأي، مش قاعدة**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **فيديوهين Nick Nimmin ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **P990 فيها كلمة إنجليزية جوه نص عربي** — مسجلة كما هي لأنها جزء من الصياغة، ومش قاعدة.
+3. **P993 رأي** مش إحصائية.
+4. **٥ «دمج مع»**.
+5. **التغطية بعد الدفعة:** Nick Nimmin ١٩٩ → **٢٠٥** من ٢٦٨ · الإجمالي **٥١٢** من ٦٤١ = **٧٩٫٩٪** · فاضل ١٢٩.

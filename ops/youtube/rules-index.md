@@ -1,8 +1,8 @@
-# فهرس كل القواعد — P1 → P968
+# فهرس كل القواعد — P1 → P993
 
-**الإجمالي:** 968 قاعدة · **الطبقة أ:** 16 · **ب:** 952
+**الإجمالي:** 993 قاعدة · **الطبقة أ:** 16 · **ب:** 977
 
-**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٦٣ (P501–P968). الطبقة أ بتتحسب بالسكربت من سطر «الحكم».
+**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٦٦ (P501–P993). الطبقة أ بتتحسب بالسكربت من سطر «الحكم».
 
 | # | القاعدة | الطبقة | القناة | الدقيقة | اللينك |
 |---|---|---|---|---|---|
@@ -974,3 +974,28 @@
 | P966 | نضّم الملفات قبل ما تفتح البرنامج | ب | Think Media | ~0:55 | https://youtu.be/AV4UnrHznR8 |
 | P967 | نزّل نسخة الديسكتوب | ب | Think Media | ~0:47 | https://youtu.be/AV4UnrHznR8 |
 | P968 | الموبايل كفاية للبداية | ب | Think Media | ~0:00 | https://youtu.be/vfgXdSaaSPQ |
+| P969 | وقت وطاقة فاضيين = مهنة جديدة | ب | Think Media | ~2:00 | https://youtu.be/-f9HXycS_T8 |
+| P970 | راجع مصروفك الشهري قبل ما تبدأ | ب | Think Media | ~2:16 | https://youtu.be/-f9HXycS_T8 |
+| P971 | القرار المبكر بيوسّع الخيارات | ب | Think Media | ~2:23 | https://youtu.be/-f9HXycS_T8 |
+| P972 | توقع ٧ لـ١١ سنة قبل نتيجة كبيرة | ب | Think Media | ~0:59 | https://youtu.be/zyXA7qdQAII |
+| P973 | متفيسش على فيدباك شهرين | ب | Think Media | ~0:51 | https://youtu.be/zyXA7qdQAII |
+| P974 | «أجيب مشتركين إزاي» سؤال مش كامل | ب | Think Media | ~4:23 | https://youtu.be/zyXA7qdQAII |
+| P975 | التصوير بياخد وقت أكتر من المتوقع | ب | Think Media | ~1:57 | https://youtu.be/djLH81z4k5I |
+| P976 | الطاقة جزء من الشغل | ب | Think Media | ~2:33 | https://youtu.be/djLH81z4k5I |
+| P977 | احجز الوقت حوالين التصوير، مش التصوير بس | ب | Think Media | ~2:49 | https://youtu.be/djLH81z4k5I |
+| P978 | اللينكات لازم تكون متعلقة بالفيديو نفسه | ب | Nick Nimmin | ~3:23 | https://youtu.be/LMdu6LqAx94 |
+| P979 | ثبّت تعليق فيه لينك مفيد | ب | Nick Nimmin | ~3:53 | https://youtu.be/LMdu6LqAx94 |
+| P980 | استخدم الكاردز | ب | Nick Nimmin | ~4:23 | https://youtu.be/LMdu6LqAx94 |
+| P981 | خلّي اللينكات المهمة فوق الوصف | ب | Nick Nimmin | ~1:56 | https://youtu.be/0wIVIOpqxS4 |
+| P982 | جرّب التغيير بنفسك قبل ما تحكم | ب | Nick Nimmin | ~2:44 | https://youtu.be/0wIVIOpqxS4 |
+| P983 | قرارات المنصة مش دليل نية | ب | Nick Nimmin | ~1:14 | https://youtu.be/0wIVIOpqxS4 |
+| P984 | امتلك نتيجتك | ب | Nick Nimmin | ~0:21 | https://youtu.be/vACQ-OWInaE |
+| P985 | التعاون طريقة اكتشاف | ب | Nick Nimmin | ~2:55 | https://youtu.be/vACQ-OWInaE |
+| P986 | ابني العلاقة قبل الطلب | ب | Nick Nimmin | ~3:26 | https://youtu.be/vACQ-OWInaE |
+| P987 | ابدأ من البحث على يوتيوب | ب | Nick Nimmin | ~0:58 | https://youtu.be/rZ5yLg4lC98 |
+| P988 | الفيديوهات مش بتختفي | ب | Nick Nimmin | ~3:35 | https://youtu.be/rZ5yLg4lC98 |
+| P989 | العلاقة طريق باتجاهين | ب | Nick Nimmin | ~4:36 | https://youtu.be/rZ5yLg4lC98 |
+| P990 | لو بتكره التصوير، الانسحاب مسموح | ب | Nick Nimmin | ~0:38 | https://youtu.be/ii5x53qS1rw |
+| P991 | من غير «ليه» واضح، القناة بتقف | ب | Nick Nimmin | ~1:43 | https://youtu.be/ii5x53qS1rw |
+| P992 | «أبقى مشهور» مش هدف تشغيلي | ب | Nick Nimmin | ~1:50 | https://youtu.be/ii5x53qS1rw |
+| P993 | المنصة لسه بتكبر | ب | Nick Nimmin | ~2:53 | https://youtu.be/ii5x53qS1rw |
