@@ -8492,6 +8492,427 @@
 
 ---
 
+# الدفعة الكبيرة ٢٤ — @thinkmediatv: الدخل من برّه الإعلانات · AVL (١٢ قاعدة)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Think Media · **٣ فيديوهات ما اتحفرتش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ١٢ قاعدة · P790 → P801.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | 21 Ways to Make Money Online with Social Media | https://youtu.be/peIBGmu-6QY |
+| ٢ | How to Grow Your Business with YouTube (On a Budget) | https://youtu.be/T7NCFTyQ4oE |
+| ٣ | How To Make More Money With Affiliate Marketing | https://youtu.be/qvfh__WCPws |
+
+---
+
+## أ) دخل مش محتاج موقع ولا كود (P790 – P797)
+
+### P790 — مش محتاج موقع ولا كود عشان تكسب
+
+**الحرفي:** "I think so many people feel like, in order to make money in social media, I need a website, I need to know how to code, I need all these fancy things, you really don't."
+**المثال من نفس الفيديو:** الفيديو بيعدّد ٢١ طريقة كسب، معظمها بيبدأ من حساب موجود (6:01).
+**المصدر:** Think Media · 21 Ways to Make Money Online with Social Media · ~6:01 · https://youtu.be/peIBGmu-6QY
+**الشرح:** الحواجز التقنية اللي بيتخيلها الناس مش موجودة في أغلب الطرق. الحاجز الحقيقي هو البدء.
+**الحكم:** نصيحة صانع (ب). **دمج مع P701**.
+
+### P791 — كلّم الناس في الـDM من غير تجهيزات
+
+**الحرفي:** "Yeah, and just even reaching out to them in their DMs, you don't have to set up anything fancy, just go for it."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: رسالة مباشرة، مش عرض تقديمي.
+**المصدر:** Think Media · 21 Ways to Make Money Online with Social Media · ~1:50 · https://youtu.be/peIBGmu-6QY
+**الشرح:** التواصل المباشر أسرع من بناء صفحة. لكنه لسه محتاج تحديد اللي بتقدمه (P653).
+**الحكم:** نصيحة صانع (ب). **دمج مع P655**.
+
+### P792 — المحتوى الفيروسي بيتحوّل لدخل
+
+**الحرفي:** "Let's start, so that brings us to tip number two, Viral content repurposing, what's that?"
+**المثال من نفس الفيديو:** القناة بتحط إعادة استخدام المحتوى كتاني طريقة كسب في القايمة (1:59).
+**المصدر:** Think Media · 21 Ways to Make Money Online with Social Media · ~1:59 · https://youtu.be/peIBGmu-6QY
+**الشرح:** الفيديو الواحد بيشتغل في أكتر من مكان. إعادة الاستخدام بتضاعف العائد بلا تصوير جديد.
+**الحكم:** نصيحة صانع (ب). **دمج مع P652**.
+
+### P793 — المراجعة المدفوعة خدمة قابلة للبيع
+
+**الحرفي:** "Like, for a YouTube audit, or an Instagram page audit, or a Pinterest audit, where you're telling people, people will pay for that, 'cause they don't know what they're doing wrong, and they're willing to pay for that."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: خدمة «قولي إيه الغلط» بتتباع.
+**المصدر:** Think Media · 21 Ways to Make Money Online with Social Media · ~6:49 · https://youtu.be/peIBGmu-6QY
+**الشرح:** المعرفة اللي عندك بتبقى خدمة عند اللي مش عنده وقت يقرأ الأرقام. السعر مقابل الوقت مش مقابل المعلومة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P490**.
+
+### P794 — أغلب الناس مش عارفة تقرا أرقامها
+
+**الحرفي:** "A lot of people don't know about their analytics, they don't know about Instagram analytics."
+**المثال من نفس الفيديو:** القناة بتربط الجملة دي بخدمة المراجعة (6:49)، كسبب لوجود الطلب.
+**المصدر:** Think Media · 21 Ways to Make Money Online with Social Media · ~7:30 · https://youtu.be/peIBGmu-6QY
+**الشرح:** الفجوة بين وجود البيانات وفهمها هي سوق. اللي بيفهم الأرقام بيقدر يبيع الفهم.
+**الحكم:** نصيحة صانع (ب).
+
+### P795 — القيمة الأكبر عند اللي مش عنده وقت
+
+**الحرفي:** "That is such an incredible value to people who, they just don't have the time."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: الوقت هو اللي بيتدفع فيه.
+**المصدر:** Think Media · 21 Ways to Make Money Online with Social Media · ~8:08 · https://youtu.be/peIBGmu-6QY
+**الشرح:** الخدمة بتبيع وقت مش بتبيع معلومة. ده بيحدد تسعيرها وطريقة عرضها.
+**الحكم:** نصيحة صانع (ب). **دمج مع P793**.
+
+### P796 — شركات كتير مش عارفة إن ده متاح
+
+**الحرفي:** "And you would be surprised how many companies, they don't even know this is a possibility."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: غياب المعرفة عند الشركة = فرصة عندك.
+**المصدر:** Think Media · 21 Ways to Make Money Online with Social Media · ~9:42 · https://youtu.be/peIBGmu-6QY
+**الشرح:** العرض بيبدأ بتعريف، مش بس بسعر. اللي مش عارف الخدمة موجودة مش هيسأل عنها.
+**الحكم:** نصيحة صانع (ب). **دمج مع P651**.
+
+### P797 — كبّر الحساب بعدين اكسب منه
+
+**الحرفي:** "Once you create those accounts, you quickly, I mean, you'll grow so fast, and then you can start doing swipe-ups, and that's when you can start adding in all these other pieces that make you money on social."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: النمو الأول، والكسب بعده.
+**المصدر:** Think Media · 21 Ways to Make Money Online with Social Media · ~3:37 · https://youtu.be/peIBGmu-6QY
+**الشرح:** ده ترتيب مش شرط. الكسب المبكر ممكن (P701)، لكن أدوات معينة بتفتح بعد جمهور.
+**الحكم:** نصيحة صانع (ب). **دمج مع P701**.
+
+---
+
+## ب) AVL قبل التصوير (P798 – P801)
+
+### P798 — ٣ عناصر قبل أي تصوير: AVL
+
+**الحرفي:** "And these are the three elements that you should ask yourself about in any situation before shooting video, even if all you're using is your smartphone."
+**المثال من نفس الفيديو:** "Now we'll get to C in just a second, but we're gonna start with AVL." (5:54) — A وV وL، والقناة بتبدأ بالأول.
+**المصدر:** Think Media · How to Grow Your Business with YouTube · ~6:19 · https://youtu.be/T7NCFTyQ4oE
+**الشرح:** AVL = Audio · Video · Lighting. الفحص بيتم قبل التصوير، مش بعده، وده اللي بيمنع إعادة كاملة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P687**.
+
+### P799 — اشتغل على إسقاط صوتك
+
+**الحرفي:** "if you're gonna be the person that's on video, one of the best ways to start having better audio is actually to just work on projecting your voice."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: الصوت بيتحسن من المتكلم نفسه قبل الميكروفون.
+**المصدر:** Think Media · How to Grow Your Business with YouTube · ~7:42 · https://youtu.be/T7NCFTyQ4oE
+**الشرح:** إسقاط الصوت مجاني وبيسري على كل فيديو. المعدات بتحسن سقف حاجة موجودة أصلًا.
+**الحكم:** نصيحة صانع (ب). **دمج مع P675**.
+
+### P800 — الفيديو أهم استراتيجية في تسويق المحتوى
+
+**الحرفي:** "the single most important strategy in content marketing today is video."
+**المثال من نفس الفيديو:** القناة بتنسب الجملة لجاري فينرتشوك صريحة (4:09)، مش بتقولها كرأيها.
+**المصدر:** Think Media · How to Grow Your Business with YouTube · ~4:09 · https://youtu.be/T7NCFTyQ4oE
+**الشرح:** ده **رأي منقول** عن شخص تاني، مش قاعدة ومش إحصائية. مسجل هنا كمعلومة، ومش بيتحسب «أ».
+**الحكم:** نصيحة صانع (ب) — **رأي منقول، مش قاعدة**.
+
+### P801 — الأفلييت مش مصدر واحد
+
+**الحرفي:** "That's not the time to pitch a tent and just start camping."
+**المثال من نفس الفيديو:** القناة بتحكي عن تجربتها في الأفلييت من أول شيك صغير (11:50)، والسياق إن البداية مش النهاية.
+**المصدر:** Think Media · How To Make More Money With Affiliate Marketing · ~9:09 · https://youtu.be/qvfh__WCPws
+**الشرح:** الجملة مجازية، ومعناها إن التوقف عند أول نتيجة هو الغلط. **مسجلة كملاحظة، مش قاعدة مستقلة** — محتاجة سياق الفيديو الكامل.
+**الحكم:** نصيحة صانع (ب) — **ملاحظة، مش قاعدة**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **٣ فيديوهات Think Media ما اتحفرتش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **الدفعة دي أصغر من المعتاد (١٢ قاعدة)** لأن فيديو الأفلييت (٥٠ دقيقة) معظم كلامه قصص شخصية مش قواعد، وفيديو AVL نصه شرح معدات — **مش هكبّر العدد بقواعد ضعيفة**.
+3. **P800 رأي منقول** (جاري فينرتشوك) و**P801 ملاحظة مجازية** — مسجلين صريح، مش قواعد.
+4. **٨ «دمج مع»**.
+5. **التغطية بعد الدفعة:** Think Media ١٥٥ → **١٦٣** من ٣١٧ · الإجمالي **٣٢١** من ٦٤١ = **٥٠٫١٪** · فاضل ٣٢٠.
+
+
+---
+
+# الدفعة الكبيرة ٢٥ — @nicknimmin: إعدادات القناة · الثمبنيل · قراءة الاحتفاظ (١٥ قاعدة)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Nick Nimmin · **٤ فيديوهات ما اتحفرتش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ١٥ قاعدة · P802 → P816.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | YouTube Settings SMALL YouTubers ALWAYS Miss | https://youtu.be/j7LNGF8GjUg |
+| ٢ | How to Make Your YouTube Channel Better | https://youtu.be/izcSfK7JUjc |
+| ٣ | YouTubers, You're Better Than You Think, Here's Why! | https://youtu.be/vdaoFdfOwFA |
+| ٤ | How to Grow Your YouTube Channel (Top Tips) | https://youtu.be/RIqSCSqcrIw |
+
+---
+
+## أ) إعدادات بتتظبط مرة واحدة (P802 – P807)
+
+### P802 — الإعدادات من المتصفح، مش من التطبيق
+
+**الحرفي:** "if you don't have a computer and you do everything on your phone, all you have to do is turn your browser into desktop mode."
+**المثال من نفس الفيديو:** الفيديو كله بيتكلم عن ٩ ميزات مخفية مش موجودة في تطبيق الموبايل (0:00).
+**المصدر:** Nick Nimmin · YouTube Settings SMALL YouTubers ALWAYS Miss · ~0:39 · https://youtu.be/j7LNGF8GjUg
+**الشرح:** في إعدادات مش بتظهر غير في نسخة الديسكتوب. اللي بيشتغل من الموبايل بس بيسيبها من غير ما يعرف.
+**الحكم:** نصيحة صانع (ب).
+
+### P803 — الإعدادات في مكان واحد
+
+**الحرفي:** "To get into this one, make sure that you are in your creator studio again."
+**المثال من نفس الفيديو:** القناة بتوجّه لاستوديو المبدعين لكل الميزات التسعة (1:08).
+**المصدر:** Nick Nimmin · YouTube Settings SMALL YouTubers ALWAYS Miss · ~1:08 · https://youtu.be/j7LNGF8GjUg
+**الشرح:** معرفة المكان بتوفر وقت كل مرة. الإعدادات مش موزعة على الشاشات، هي في استوديو واحد.
+**الحكم:** نصيحة صانع (ب).
+
+### P804 — فلتر كلمات التعليقات
+
+**الحرفي:** "Put any words that you don't want showing up in your comments here, and they'll be hidden."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: كلمات محددة بتتخفي تلقائي.
+**المصدر:** Nick Nimmin · YouTube Settings SMALL YouTubers ALWAYS Miss · ~1:20 · https://youtu.be/j7LNGF8GjUg
+**الشرح:** الفلتر بيحمي مساحة التعليقات بلا مراقبة يدوية. الإعداد مرة واحدة بيشتغل على كل فيديو.
+**الحكم:** نصيحة صانع (ب). **دمج مع P680**.
+
+### P805 — اقفل اللينكات في التعليقات
+
+**الحرفي:** "And while you're there, make sure to check this box right here to block links from being put in your comments as well."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: خيار واحد بيقفل اللينكات.
+**المصدر:** Nick Nimmin · YouTube Settings SMALL YouTubers ALWAYS Miss · ~1:24 · https://youtu.be/j7LNGF8GjUg
+**الشرح:** اللينكات في التعليقات باب تصيّد على جمهورك. قفلها بيقلل التعرض من غير ما تشيل التعليقات نفسها.
+**الحكم:** نصيحة صانع (ب). **قاعدة أمان — مرتبطة بالبند ١٣**.
+
+### P806 — ظبط الإعدادات المتقدمة مرة واحدة
+
+**الحرفي:** "If you click on the advanced or monetization settings, you can also get all of that set so you don't have to waste time doing it with every video you publish."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: إعداد افتراضي، مش تكرار لكل فيديو.
+**المصدر:** Nick Nimmin · YouTube Settings SMALL YouTubers ALWAYS Miss · ~1:59 · https://youtu.be/j7LNGF8GjUg
+**الشرح:** القرار المتكرر بيتحول لإعداد مرة واحدة. ده بيقلل الاحتكاك وقت النشر.
+**الحكم:** نصيحة صانع (ب). **دمج مع P641**.
+
+### P807 — الأرقام على مستوى القناة، والإعدادات كمان
+
+**الحرفي:** "I'm gonna share with you nine hidden YouTube features that you don't know exist, and we're starting right now."
+**المثال من نفس الفيديو:** الفيديو بيعدّد ٩ ميزات (0:00)، كلها إعدادات على مستوى القناة مش الفيديو.
+**المصدر:** Nick Nimmin · YouTube Settings SMALL YouTubers ALWAYS Miss · ~0:00 · https://youtu.be/j7LNGF8GjUg
+**الشرح:** الإعدادات على مستوى القناة بتتحسن مرة وتأثر على كل فيديو بعدها. أولوية عالية لأن العائد متكرر.
+**الحكم:** نصيحة صانع (ب).
+
+---
+
+## ب) قراءة الاحتفاظ (P808 – P809)
+
+### P808 — تقرير الاحتفاظ ثانية بثانية
+
+**الحرفي:** "your audience retention reports are a second by second report of how people are responding to your videos on average."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: تقرير لكل ثانية، مش رقم واحد.
+**المصدر:** Nick Nimmin · YouTube Settings SMALL YouTubers ALWAYS Miss · ~2:32 · https://youtu.be/j7LNGF8GjUg
+**الشرح:** الرقم الواحد بيقول «فيه مشكلة»، والتقرير الثاني بثانية بيقول «فين». الفرق هو اللي بيخليك تصلّح.
+**الحكم:** نصيحة صانع (ب). **دمج مع P4**.
+
+### P809 — احتفاظ منخفض = صلّح المحتوى
+
+**الحرفي:** "If you're on the low end, it means you need to stay focused on making the content better."
+**المثال من نفس الفيديو:** القناة بتربط الجملة بتقرير الاحتفاظ (2:32)، يعني القراءة بتتوجه للتصحيح مش للحزن.
+**المصدر:** Nick Nimmin · YouTube Settings SMALL YouTubers ALWAYS Miss · ~3:14 · https://youtu.be/j7LNGF8GjUg
+**الشرح:** الاحتفاظ المنخفض إشارة على المحتوى، مش على الحظ. التصحيح بيبدأ من الفيديو نفسه قبل الثمبنيل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P755**.
+
+---
+
+## ج) الثمبنيل والوصف (P810 – P813)
+
+### P810 — الثمبنيل أول حاجة بتتشاف
+
+**الحرفي:** "Number two, thumbnails, they are the very first thing that people see so it is super important to make sure that your thumbnails are okay."
+**المثال من نفس الفيديو:** القناة بتحط الثمبنيل كتاني بند في تحسين القناة (1:16)، بعد الإعداد الأول.
+**المصدر:** Nick Nimmin · How to Make Your YouTube Channel Better · ~1:16 · https://youtu.be/izcSfK7JUjc
+**الشرح:** الترتيب بيقول إن الثمبنيل نقطة الفلترة الأولى. اللي مش بيتشاف مش بيتقري عنوانه.
+**الحكم:** نصيحة صانع (ب). **دمج مع P110**.
+
+### P811 — الصورة الأول، والكلام قليل
+
+**الحرفي:** "Focus all of your efforts on the imagery and then support that imagery with easy to read text that you've minimized to just a few words."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: صورة أساس + كلمات مساندة قليلة.
+**المصدر:** Nick Nimmin · How to Make Your YouTube Channel Better · ~1:26 · https://youtu.be/izcSfK7JUjc
+**الشرح:** النص الكتير بيتقري ببطء على شاشة صغيرة. الصورة بتشتغل قبل القراءة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P626**.
+
+### P812 — الثمبنيل بيحكي حكاية زيادة، مش بيضحك
+
+**الحرفي:** "You don't wanna mislead people or anything like that but you wanna make the thumbnail just kind of telling an additional story to what's going on in the video."
+**المثال من نفس الفيديو:** "If you don't know how to do that, then feel free to simplify what you did in the title and use that in your thumbnail as well." (1:43)
+**المصدر:** Nick Nimmin · How to Make Your YouTube Channel Better · ~1:36 · https://youtu.be/izcSfK7JUjc
+**الشرح:** الثمبنيل بيضيف معلومة، مش بيوعد بحاجة مش موجودة. الوعد الكداب بيبان في أول ١٠ ثواني.
+**الحكم:** نصيحة صانع (ب). **دمج مع P110**.
+
+### P813 — الوصف بيحمل المعلومات الثابتة
+
+**الحرفي:** "Underneath that is where you can put your website stuff or you can put your upload schedule or any other information that you think is important for people to know."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: مكان واحد للمعلومات المتكررة.
+**المصدر:** Nick Nimmin · How to Make Your YouTube Channel Better · ~4:01 · https://youtu.be/izcSfK7JUjc
+**الشرح:** المعلومات المتكررة في مكان ثابت بتقلل الكتابة كل مرة، وبتخلي المشاهد يعرف فين يدور.
+**الحكم:** نصيحة صانع (ب). **دمج مع P657**.
+
+---
+
+## د) تقييم نفسك (P814 – P816)
+
+### P814 — اسأل: ده كويس فعلًا؟
+
+**الحرفي:** "I'm not saying that your stuff is awesome, because it might not be and you need to have the self-awareness to look at your content and say, is this good?"
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: سؤال مباشر على المحتوى، مش على الشخص.
+**المصدر:** Nick Nimmin · YouTubers, You're Better Than You Think · ~3:55 · https://youtu.be/vdaoFdfOwFA
+**الشرح:** التشجيع بلا تقييم بيأجل التحسين. السؤال الصريح هو أول خطوة تحسين.
+**الحكم:** نصيحة صانع (ب). **دمج مع P682**.
+
+### P815 — لو الجواب لأ، اتعلم المهارة
+
+**الحرفي:** "If the answer is no, and you think that it can be better then of course, you have to start learning to develop the skills to make it better."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: التعلّم رد على التقييم، مش بديل عنه.
+**المصدر:** Nick Nimmin · YouTubers, You're Better Than You Think · ~4:02 · https://youtu.be/vdaoFdfOwFA
+**الشرح:** التقييم من غير خطة تعلّم بيبقى إحباط. المهارة المحددة هي اللي بتحوّل التقييم لتقدم.
+**الحكم:** نصيحة صانع (ب). **دمج مع P672**.
+
+### P816 — كلنا بدأنا من صفر
+
+**الحرفي:** "But it's important for you to know that we all start at zero."
+**المثال من نفس الفيديو:** القناة بتحكي عن بدايتها كمتطوع بمعدات مش بتاعتها (1:48)، كمثال على البداية من صفر.
+**المصدر:** Nick Nimmin · YouTubers, You're Better Than You Think · ~10:31 · https://youtu.be/vdaoFdfOwFA
+**الشرح:** البداية من صفر مش استثناء، هي القاعدة. المقارنة بحد في نص الطريق هي اللي بتخلي الصفر يبان فشل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P697**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **٤ فيديوهات Nick Nimmin ما اتحفرتش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **فيديو «Top Tips» (RIqSCSqcrIw)** مقاطع القناة اللي طلعت منه تعريفات وأسئلة مش قواعد — **مسجل ومش محسوب**، مش هخترع منه قواعد.
+3. **P805 قاعدة أمان** ومرتبطة بالبند ١٣ (قفل اللينكات في التعليقات) — مسجل كإعداد عملي في الفورم.
+4. **١١ «دمج مع»**.
+5. **التغطية بعد الدفعة:** Nick Nimmin ١٢٩ → **١٤٤** من ٢٦٨ · الإجمالي **٣٣٦** من ٦٤١ = **٥٢٫٤٪** · فاضل ٣٠٥.
+
+
+---
+
+# الدفعة الكبيرة ٢٦ — @filmbooth: الحرب على الملل · الترتيب · التميّز (١٢ قاعدة)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Film Booth · **٣ فيديوهات ما اتحفرتش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ١٢ قاعدة · P817 → P828.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | How to RANK videos | With a SMALL YouTube channel | https://youtu.be/cFhVj3M7zQ4 |
+| ٢ | How Successful YouTubers Go Viral (Every time) | https://youtu.be/cgBrTzJuijE |
+| ٣ | HOW DR DISRESPECT STANDS OUT like crazy on YOUTUBE | https://youtu.be/lA9CSLBIHrU |
+
+---
+
+## أ) الحرب على الملل (P817 – P821)
+
+### P817 — المحتوى مش «مثير للاهتمام»، هو حرب على الملل
+
+**الحرفي:** "These top creators don't just try to make interesting content, they go to war with boring."
+**المثال من نفس الفيديو:** القناة بتشرح الفرق على مثال بسيط: واحد بيشرح حاجة، والتاني بيوريها بحركة (0:32).
+**المصدر:** Film Booth · How Successful YouTubers Go Viral · ~0:13 · https://youtu.be/cgBrTzJuijE
+**الشرح:** «مثير للاهتمام» هدف غامض، و«مش ممل» معيار قابل للفحص. التاني بيقولك تعدّل إيه بالظبط.
+**الحكم:** نصيحة صانع (ب). **دمج مع P4**.
+
+### P818 — العرض لوحده ملل
+
+**الحرفي:** "But you don't want to just show, that can still be boring."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: مجرد إنك بتوري حاجة مش كفاية.
+**المصدر:** Film Booth · How Successful YouTubers Go Viral · ~0:57 · https://youtu.be/cgBrTzJuijE
+**الشرح:** الصورة بتحل الملل لثانية، وبعدها بيرجع. الحل هو تغيير طريقة التوصيل مش تغيير الوسيط.
+**الحكم:** نصيحة صانع (ب).
+
+### P819 — الملل فرصة لأن أغلب الناس مش بتتعب فيه
+
+**الحرفي:** "It's an opportunity for you because most people just won't go through these lengths to make sure their content isn't boring."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: المجهود الإضافي هو الميزة التنافسية.
+**المصدر:** Film Booth · How Successful YouTubers Go Viral · ~1:51 · https://youtu.be/cgBrTzJuijE
+**الشرح:** لو الأغلبية بتقبل الملل، فمقاومته بتميزك بسرعة. التكلفة وقت، والقيمة تميّز.
+**الحكم:** نصيحة صانع (ب). **دمج مع P637**.
+
+### P820 — خطّط بالنقاط الأول، بعدها دوّر على الشكل
+
+**الحرفي:** "if you want to rise to this challenge, then the first thing you need to do, start by planning your video as normal in bullet points like this is fine."
+**المثال من نفس الفيديو:** "This is the creativity round, and this is where you're going to focus only on finding ways to make sure every point you want to make can be made in a more creative way than just talking about it." (2:16)
+**المصدر:** Film Booth · How Successful YouTubers Go Viral · ~1:58 · https://youtu.be/cgBrTzJuijE
+**الشرح:** النقاط بتحدد المحتوى، والجولة التانية بتحدد الشكل. فصلهم بيمنع إن الشكل ياكل المحتوى.
+**الحكم:** نصيحة صانع (ب). **دمج مع P627**.
+
+### P821 — ابدأ بالـb-roll كأبسط حل
+
+**الحرفي:** "You can keep it simple to start, and that might just be by using b-roll to help show what you are talking about."
+**المثال من نفس الفيديو:** "Now, I don't have one of those fancy boards, but I do have a bike." (3:08) — بديل بسيط متاح.
+**المصدر:** Film Booth · How Successful YouTubers Go Viral · ~2:26 · https://youtu.be/cgBrTzJuijE
+**الشرح:** أول تحسين مش محتاج إنتاج ضخم. b-roll بيغطي الكلام ويقلل الملل بتكلفة قليلة.
+**الحكم:** نصيحة صانع (ب).
+
+---
+
+## ب) الترتيب والبحث (P822 – P825)
+
+### P822 — يوتيوب بيرتب أحسن محتوى، فخليك انت
+
+**الحرفي:** "YouTube wants to rank the best content it can, so you need to try and make it."
+**المثال من نفس الفيديو:** "First is making videos with the best retention rates, watch times, and click-through rates going" (0:03) — معيار «الأحسن» محدد بثلاث أرقام.
+**المصدر:** Film Booth · How to RANK videos | With a SMALL YouTube channel · ~0:10 · https://youtu.be/cFhVj3M7zQ4
+**الشرح:** الترتيب مش حظ ولا سر. المحتوى اللي بيحتفظ بالناس وبيتكليك هو اللي بيترتب.
+**الحكم:** نصيحة صانع (ب). **دمج مع P755**.
+
+### P823 — ابحث في يوتيوب، مش في جوجل
+
+**الحرفي:** "Now, make sure you change this tab here to YouTube because right now it's showing results for Google."
+**المثال من نفس الفيديو:** القناة بتشرح إن نتايج البحث الافتراضية بتطلع من جوجل، والتبويب بيتغير ليوتيوب (1:35).
+**المصدر:** Film Booth · How to RANK videos | With a SMALL YouTube channel · ~1:35 · https://youtu.be/cFhVj3M7zQ4
+**الشرح:** نية البحث في يوتيوب مختلفة عن جوجل. البحث في المكان الغلط بيدي مواضيع مش مطلوبة على المنصة.
+**الحكم:** نصيحة صانع (ب).
+
+### P824 — اهتمام بحث قليل مش نهاية الموضوع
+
+**الحرفي:** "If not, don't worry for now, you can still find good topics with a lot of search interest."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: في بدائل، مش موضوع واحد.
+**المصدر:** Film Booth · How to RANK videos | With a SMALL YouTube channel · ~1:55 · https://youtu.be/cFhVj3M7zQ4
+**الشرح:** الفكرة اللي مش عليها بحث بتتشال من غير حزن. البديل بيتلاقى بالبحث مش بالتخمين.
+**الحكم:** نصيحة صانع (ب). **دمج مع P667**.
+
+### P825 — وسّع الفترة الزمنية في البحث
+
+**الحرفي:** "I tend to keep mine to a month or even a year as a nice base to start on."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: شهر أو سنة كأساس.
+**المصدر:** Film Booth · How to RANK videos | With a SMALL YouTube channel · ~2:06 · https://youtu.be/cFhVj3M7zQ4
+**الشرح:** الفترة القصيرة بتوري الترند، والطويلة بتوري الطلب المستمر. الاتنين بيدّوا معلومة مختلفة.
+**الحكم:** نصيحة صانع (ب).
+
+---
+
+## ج) التميّز والظهور (P826 – P828)
+
+### P826 — فرّق نفسك عشان تبقى معروف على طول
+
+**الحرفي:** "I'm not telling you to go and make a character up, but I think about ways to try and differentiate your own content that helps you stick out and become instantly recognizable."
+**المثال من نفس الفيديو:** القناة بتحكي عن شخصية Dr Disrespect كحالة، وبتقول إنها مش بتطلب منك تعمل شخصية (2:34).
+**المصدر:** Film Booth · HOW DR DISRESPECT STANDS OUT · ~2:34 · https://youtu.be/lA9CSLBIHrU
+**الشرح:** التميّز مش لازم يكون شخصية مخترعة. عنصر ثابت واحد كفاية يخلي الفيديو بتاعك يتعرف عليه.
+**الحكم:** نصيحة صانع (ب). **دمج مع P637**.
+
+### P827 — البداية الصغيرة مسموحة
+
+**الحرفي:** "Now, we all have to start somewhere, so starting small is okay."
+**المثال من نفس الفيديو:** "Looking back at the doctor's early content, it wasn't always on the same level production-wise, but he was certainly different" (2:59) — الفرق كان في التميّز مش في الإنتاج.
+**المصدر:** Film Booth · HOW DR DISRESPECT STANDS OUT · ~2:56 · https://youtu.be/lA9CSLBIHrU
+**الشرح:** اللي بيميزك من الأول ممكن يكون بسيط. الإنتاج بيتحسن بعدين، والتميّز لازم يكون موجود من الأول.
+**الحكم:** نصيحة صانع (ب). **دمج مع P683**.
+
+### P828 — لو الكاميرا بترعبك، ابدأ من غيرها
+
+**الحرفي:** "So, if being on camera scares you, don't get in front of the camera."
+**المثال من نفس الفيديو:** "Ed is my character, and on camera, I'm comfortable letting Ed try to be the showman" (5:11) — القناة بتحكي عن حل تاني: شخصية على الكاميرا.
+**المصدر:** Film Booth · HOW DR DISRESPECT STANDS OUT · ~5:20 · https://youtu.be/lA9CSLBIHrU
+**الشرح:** الخوف من الكاميرا مش عائق إلزامي. في بدائل: صوت + b-roll، أو شخصية، أو شرح شاشة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P696**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **٣ فيديوهات Film Booth ما اتحفرتش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **قواعد بصرية اتشالت:** فيديو Dr Disrespect فيه كلام عن الألوان والملابس والجو، ومش بنسجل قواعد بصرية من ترانسكريبت.
+3. **P823 + P825 أدوات بحث** — ذُكر فيها أداة مدفوعة (TubeBuddy)؛ القاعدة نفسها مستقلة عن الأداة ومكتوبة كده.
+4. **٨ «دمج مع»**.
+5. **التغطية بعد الدفعة:** Film Booth بقى عندها **٣٠ قاعدة** من ١٨ فيديو نصيحة (الفيديوهات دي غنية، فالقواعد أكتر من الفيديوهات) · الإجمالي **٣٤٨** من ٦٤١ = **٥٤٫٣٪** · فاضل ٢٩٣.
+
+
+---
+
 ## أ) «الدخل الكامل» معناه إيه (P829 – P833)
 
 ### P829 — عرّف «الدخل الكامل» الأول
