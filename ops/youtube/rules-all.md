@@ -11944,3 +11944,208 @@
 3. **مفيش أرقام دخل في P1124** — مكتوب صريح إنها طرق مش وعود.
 4. **٥ «دمج مع»**.
 5. **التغطية بالفيديوهات:** +٢ → **٢٦٩ من ٧٠٥ = ٣٨٫٢٪** · فاضل ٤٣٦.
+
+
+---
+
+# الدفعة الكبيرة ٦٤ — @nicknimmin: المحتوى فوق كل حاجة · خطوات المشاهدات (٦ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Nick Nimmin · **فيديوهين ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٦ قواعد · P1125 → P1130.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | Do People Like YOUR Videos? This Is How To Know. | https://youtu.be/2UGBZCHUdho |
+| ٢ | How To Get YouTube Views \| Step-by-Step Guide | https://youtu.be/4cl-F3zAP7c |
+
+---
+
+## أ) المحتوى فوق كل حاجة (P1125 – P1126)
+
+### P1125 — ركّز على المحتوى، مش على الإعدادات
+
+**الحرفي:** "But what you need to do, is focus on what's most important, which is the content."
+**المثال من نفس الفيديو:** القناة بتقولها بعد ما عدّدت النصايح التانية (إعدادات · تخطيط · أخطاء) كحاجات أقل أهمية (0:53).
+**المصدر:** Nick Nimmin · Do People Like YOUR Videos? · ~0:53 · https://youtu.be/2UGBZCHUdho
+**الشرح:** الإعدادات بتسهّل التوصيل، والمحتوى هو اللي بيتوصل. اللي بيشتغل على التاني بس بيبني واجهة على فراغ.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1104**.
+
+### P1126 — المحتوى بيكسب كل حاجة
+
+**الحرفي:** "The content on YouTube is what is the most important and the content on YouTube triumphs everything else."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: «triumphs everything else» (0:57).
+**المصدر:** Nick Nimmin · Do People Like YOUR Videos? · ~0:57 · https://youtu.be/2UGBZCHUdho
+**الشرح:** **رأي القناة** بصيغة مطلقة. القيمة العملية: لو لازم تختار حاجة تحسنها، اختار الفيديو نفسه.
+**الحكم:** نصيحة صانع (ب) — **رأي**. **دمج مع P1125**.
+
+---
+
+## ب) خطوات المشاهدات (P1127 – P1130)
+
+### P1127 — ابدأ من شريط البحث
+
+**الحرفي:** "you would go into YouTube and you would start typing in exactly what it is that you are thinking or the topic that you are thinking about making a video about."
+**المثال من نفس الفيديو:** القناة بتوري كتابة الموضوع نفسه في البحث كمصدر كلمات (1:25).
+**المصدر:** Nick Nimmin · How To Get YouTube Views · ~1:25 · https://youtu.be/4cl-F3zAP7c
+**الشرح:** البحث بيدي الطلب الحقيقي. المواضيع اللي الناس بتكتبها أقرب من الأفكار اللي في دماغك.
+**الحكم:** نصيحة صانع (ب). **دمج مع P987**.
+
+### P1128 — التاجز على مقاس العنوان
+
+**الحرفي:** "When it comes to tags, you want to make sure that you're optimizing everything for the relevance of what it is that you're trying to rank the video for, or in other words, the actual title itself."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: المرجع هو العنوان الفعلي (5:55).
+**المصدر:** Nick Nimmin · How To Get YouTube Views · ~5:55 · https://youtu.be/4cl-F3zAP7c
+**الشرح:** التاجز اللي مش مربوطة بالعنوان بتشتت الإشارة. العنوان هو المرجع اللي كل حاجة بتقيس عليه.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1029**.
+
+### P1129 — العنوان والوصف مش كل حاجة
+
+**الحرفي:** "I'm using the title in my description "and I'm using relevant tags", but what they don't think about is other ranking factors that are extremely important when it comes to YouTube."
+**المثال من نفس الفيديو:** القناة بتشرح إن في عوامل تانية بتأثر في الترتيب (8:27).
+**المصدر:** Nick Nimmin · How To Get YouTube Views · ~8:27 · https://youtu.be/4cl-F3zAP7c
+**الشرح:** الكتابة مطلوبة، بس مش كفاية. العوامل التانية (زي الكليك والاحتفاظ) هي اللي بتحدد النتيجة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P822**.
+
+### P1130 — الثمبنيل جزء من الترتيب
+
+**الحرفي:** "you have to make sure that you're also making effective thumbnails, because that is a part of ranking in search."
+**المثال من نفس الفيديو:** القناة بتحط الثمبنيل ضمن عوامل الترتيب (9:12).
+**المصدر:** Nick Nimmin · How To Get YouTube Views · ~9:12 · https://youtu.be/4cl-F3zAP7c
+**الشرح:** الظهور في البحث من غير كليك مش نتيجة. الثمبنيل هو اللي بيحوّل الظهور لزيارة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P810**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **فيديوهين Nick Nimmin ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **P1126 رأي مطلق** — مسجل صريح، ومش «أ».
+3. **٤ «دمج مع»**.
+4. **التغطية بالفيديوهات:** +٢ → **٢٧١ من ٧٠٥ = ٣٨٫٤٪** · فاضل ٤٣٤.
+
+
+---
+
+# الدفعة الكبيرة ٦٥ — @thinkmediatv: الإرهاق · مهارة قبل الكمية (٦ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Think Media · **فيديوهين ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٦ قواعد · P1131 → P1136.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | YouTube burnout is real. Here's how to avoid it... | https://youtu.be/wDRnmhnfnh8 |
+| ٢ | Grow Your YouTube Channel (POWER TIPS) | https://youtu.be/50SEjPbNgXU |
+
+---
+
+## أ) الإرهاق (P1131 – P1133)
+
+### P1131 — الطلب المستمر هو سبب الإرهاق
+
+**الحرفي:** "There's something about YouTube, the algorithm, the relentless demand of always uploading new content, connecting with your fans, answering comments, that leads to fatigue."
+**المثال من نفس الفيديو:** القناة بتبدأ الفيديو بتشخيص السبب قبل الحل (0:02).
+**المصدر:** Think Media · YouTube burnout is real · ~0:02 · https://youtu.be/wDRnmhnfnh8
+**الشرح:** الإرهاق مش ضعف شخصي، هو نتيجة شغل مستمر بلا توقف. التشخيص الصح بيوصل لحل صح.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1108**.
+
+### P1132 — تطوير المهارة قرار واعي
+
+**الحرفي:** "So it's an intentionality that you need to actually upgrade your skill set."
+**المثال من نفس الفيديو:** القناة بتربط التطوير بتقليل الضغط مش بزيادته (4:50).
+**المصدر:** Think Media · YouTube burnout is real · ~4:50 · https://youtu.be/wDRnmhnfnh8
+**الشرح:** المهارة بتقلل الوقت والضغط لنفس النتيجة. التطوير مش رفاهية، هو تخفيف حمل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P672**.
+
+### P1133 — التسليم مخيف في الأول
+
+**الحرفي:** "I remember when I first delegated editing, I was so terrified, cause editing was my main thing."
+**المثال من نفس الفيديو:** القناة بتحكي تجربتها في تسليم المونتاج (4:56).
+**المصدر:** Think Media · YouTube burnout is real · ~4:56 · https://youtu.be/wDRnmhnfnh8
+**الشرح:** الخوف من التسليم طبيعي لأنه بيلمس هويتك في الشغل. التسليم بيحرر وقت، والخوف بيروح بالتجربة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P944**.
+
+---
+
+## ب) مهارة قبل كمية (P1134 – P1136)
+
+### P1134 — الأساسيات اللي بتفرق
+
+**الحرفي:** "What Derral's gonna do is he is going to explain some very critical things that you need to make sure that you keep in mind if you wanna get results here on the platform."
+**المثال من نفس الفيديو:** الفيديو مبني على نقاط أساسية من ضيف متخصص (0:33).
+**المصدر:** Think Media · Grow Your YouTube Channel (POWER TIPS) · ~0:33 · https://youtu.be/50SEjPbNgXU
+**الشرح:** النقاط الأساسية بتتكرر عند كل اللي بيشتغلوا في المجال. التكتيكات بتتغير، والأساس بيفضل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P199**.
+
+### P1135 — كتير بيتفرجوا على الأرقام بلا تحليل
+
+**الحرفي:** "But, they never look at really how the video's performing."
+**المثال من نفس الفيديو:** القناة بتقولها قبل السؤال اللي بيشغل الناس (1:32).
+**المصدر:** Think Media · Grow Your YouTube Channel (POWER TIPS) · ~1:32 · https://youtu.be/50SEjPbNgXU
+**الشرح:** النظر في الأرقام مش تحليل. التحليل بيسأل «فين الفيديو بيخسر الناس» ويقرا التقرير الثاني بثانية.
+**الحكم:** نصيحة صانع (ب). **دمج مع P886**.
+
+### P1136 — سؤال المشاهدات بيغطي على السؤال الأنفع
+
+**الحرفي:** "They're like trying to figure out, why don't I have a lot of video views?"
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: السؤال بيتكرر بدل سؤال الأداء (1:35).
+**المصدر:** Think Media · Grow Your YouTube Channel (POWER TIPS) · ~1:35 · https://youtu.be/50SEjPbNgXU
+**الشرح:** «ليه مشاهداتي قليلة» سؤال بيدور على سبب واحد. السؤال الأنفع: إيه اللي بيتحسن في الفيديو الجاي.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1135**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **فيديوهين Think Media ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **قواعد الإضاءة والخلفية من فيديو الاستوديو المنزلي اتشالت** — بصرية.
+3. **٥ «دمج مع»**.
+4. **التغطية بالفيديوهات:** +٢ → **٢٧٣ من ٧٠٥ = ٣٨٫٧٪** · فاضل ٤٣٢.
+
+
+---
+
+# الدفعة الكبيرة ٦٦ — @thinkmediatv: ابدأ · الخلفية ليها معنى (٣ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Think Media · **فيديوهين ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٣ قواعد · P1137 → P1139.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | The Biggest Opportunity in Online Video Right Now... | https://youtu.be/ev9hhAWvFjM |
+| ٢ | Transform Your Bedroom into a YouTube Studio! | https://youtu.be/gMpd--WkaKA |
+
+---
+
+### P1137 — لازم تبدأ في لحظة
+
+**الحرفي:** "'Cause at some point you have to just start."
+**المثال من نفس الفيديو:** القناة بتقولها في مقدمة فعالية عن الفرص في الفيديو (0:12).
+**المصدر:** Think Media · The Biggest Opportunity in Online Video · ~0:12 · https://youtu.be/ev9hhAWvFjM
+**الشرح:** الفرصة مش بتستنى التجهيز الكامل. البدء هو اللي بيفتح التعلّم.
+**الحكم:** نصيحة صانع (ب). **دمج مع P683**.
+
+### P1138 — الفرصة في أماكن مش متوقعة
+
+**الحرفي:** "our next speaker's gonna talk about why you need to be on LinkedIn now and how to optimize your profile, to increase your influence and your profits."
+**المثال من نفس الفيديو:** الفيديو من فعالية بتغطي منصات مختلفة مش يوتيوب بس (6:35).
+**المصدر:** Think Media · The Biggest Opportunity in Online Video · ~6:35 · https://youtu.be/ev9hhAWvFjM
+**الشرح:** مهارات الفيديو بتتنقل بين المنصات. **معلومة سياقية**، مش قاعدة يوتيوب.
+**الحكم:** نصيحة صانع (ب) — **معلومة، مش قاعدة**.
+
+### P1139 — الخلفية لازم تكون ليها معنى
+
+**الحرفي:** "So, you definitely want to make sure your background makes sense for the kind of content that you're filming."
+**المثال من نفس الفيديو:** القناة بتشيل عناصر عشوائية من المكان قبل التصوير (1:18)، وبعدها بتختبر الزوايا (2:49).
+**المصدر:** Think Media · Transform Your Bedroom into a YouTube Studio · ~2:26 · https://youtu.be/gMpd--WkaKA
+**الشرح:** القاعدة هنا **عن القرار** (الخلفية تخدم الموضوع)، مش عن شكل الخلفية. الشكل نفسه بصري ومش بنسجله من ترانسكريبت.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1089**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **فيديوهين Think Media ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **الدفعة صغيرة (٣) عن قصد:** فيديو الفعالية معظمه إعلان متحدثين، وفيديو الاستوديو نصه قواعد بصرية (إضاءة · عدسة · عمق ميدان) — كلها اتشالت.
+3. **P1138 معلومة سياقية** مش قاعدة.
+4. **٢ «دمج مع»**.
+5. **التغطية بالفيديوهات:** +٢ → **٢٧٥ من ٧٠٥ = ٣٩٫٠٪** · فاضل ٤٣٠.

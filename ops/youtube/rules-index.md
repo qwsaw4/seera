@@ -1,8 +1,8 @@
-# فهرس كل القواعد — P1 → P1124
+# فهرس كل القواعد — P1 → P1139
 
-**الإجمالي:** 1124 قاعدة · **الطبقة أ:** 16 · **ب:** 1108
+**الإجمالي:** 1139 قاعدة · **الطبقة أ:** 16 · **ب:** 1123
 
-**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٨٥ (P501–P1124). الطبقة أ بتتحسب بالسكربت من سطر «الحكم».
+**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٨٨ (P501–P1139). الطبقة أ بتتحسب بالسكربت من سطر «الحكم».
 
 | # | القاعدة | الطبقة | القناة | الدقيقة | اللينك |
 |---|---|---|---|---|---|
@@ -1130,3 +1130,18 @@
 | P1122 | الترويج للمعدات مش كفاية | ب | Nick Nimmin | ~2:18 | https://youtu.be/86NIBUUV8vg |
 | P1123 | مفيش ميرش شيلف؟ مفيش مشكلة | ب | Nick Nimmin | ~4:50 | https://youtu.be/86NIBUUV8vg |
 | P1124 | الكسب مش محتاج برنامج شراكة | ب | Nick Nimmin | ~0:00 | https://youtu.be/86NIBUUV8vg |
+| P1125 | ركّز على المحتوى، مش على الإعدادات | ب | Nick Nimmin | ~0:53 | https://youtu.be/2UGBZCHUdho |
+| P1126 | المحتوى بيكسب كل حاجة | ب | Nick Nimmin | ~0:57 | https://youtu.be/2UGBZCHUdho |
+| P1127 | ابدأ من شريط البحث | ب | Nick Nimmin | ~1:25 | https://youtu.be/4cl-F3zAP7c |
+| P1128 | التاجز على مقاس العنوان | ب | Nick Nimmin | ~5:55 | https://youtu.be/4cl-F3zAP7c |
+| P1129 | العنوان والوصف مش كل حاجة | ب | Nick Nimmin | ~8:27 | https://youtu.be/4cl-F3zAP7c |
+| P1130 | الثمبنيل جزء من الترتيب | ب | Nick Nimmin | ~9:12 | https://youtu.be/4cl-F3zAP7c |
+| P1131 | الطلب المستمر هو سبب الإرهاق | ب | Think Media | ~0:02 | https://youtu.be/wDRnmhnfnh8 |
+| P1132 | تطوير المهارة قرار واعي | ب | Think Media | ~4:50 | https://youtu.be/wDRnmhnfnh8 |
+| P1133 | التسليم مخيف في الأول | ب | Think Media | ~4:56 | https://youtu.be/wDRnmhnfnh8 |
+| P1134 | الأساسيات اللي بتفرق | ب | Think Media | ~0:33 | https://youtu.be/50SEjPbNgXU |
+| P1135 | كتير بيتفرجوا على الأرقام بلا تحليل | ب | Think Media | ~1:32 | https://youtu.be/50SEjPbNgXU |
+| P1136 | سؤال المشاهدات بيغطي على السؤال الأنفع | ب | Think Media | ~1:35 | https://youtu.be/50SEjPbNgXU |
+| P1137 | لازم تبدأ في لحظة | ب | Think Media | ~0:12 | https://youtu.be/ev9hhAWvFjM |
+| P1138 | الفرصة في أماكن مش متوقعة | ب | Think Media | ~6:35 | https://youtu.be/ev9hhAWvFjM |
+| P1139 | الخلفية لازم تكون ليها معنى | ب | Think Media | ~2:26 | https://youtu.be/gMpd--WkaKA |
