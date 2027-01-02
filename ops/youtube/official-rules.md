@@ -2062,3 +2062,410 @@
 **شرط النشر:** ١٤/١٤ في الطبقة أ = **☑ نعم**. أي «مش متأكد» في أ = ما ينزلش. الطبقة ب تتسجل بالسبب.
 
 **تقدّم الشغل:** قواعد **٧٤** · الطبقة أ **١٤ بند** · الطبقة ب **١٦ بند**.
+
+
+---
+
+# الدفعة الكبيرة ١ — @thinkmediatv (٥٠ قاعدة)
+
+**المصدر:** قناة Think Media — ٣٠١٣ فيديو اتسحبوا، ٢٩٧٩ منهم بترانسكريبت كامل، اتقروا كلهم. القواعد تحت من **١٥ فيديو** فيهم نصيحة عملية مركّزة (مش فيديوهات المعدات).
+**التاريخ:** ٢ يناير ٢٠٢٧.
+
+**الطبقة:** كل القواعد دي **ب — نصيحة صانع** (Think Media رأيهم وتجربتهم، مش كلام يوتيوب الرسمي). مفيش ولا قاعدة هنا متحققة من توثيق يوتيوب، ومفيش ولا واحدة اتقدمت كإن يوتيوب قالها.
+**الدقايق:** تقديرية من موضع الجملة في الترانسكريبت، متعلّمة بـ«~».
+**التكرار:** اللي اتلاقى إنه قريب من قاعدة قديمة مكتوب في سطر «الحكم» بتكملة إشارة للرقم القديم — مش اتشال.
+
+**العدد:** ٥٠ قاعدة · P75 → P124 · ١٥ مصدر · صفر قاعدة «مشوفتهاش» (مفيش قاعدة هنا بتعتمد على حاجة بتتشاف).
+
+---
+
+## أ) التخطيط واختيار الفكرة (P75 – P92)
+
+### P75 — «الاستراتيجية» هي اللي بتفرّق، مش الكاميرا
+
+**الحرفي:** "it comes down to one word of why small channels don't grow and that one word is strategy or rather the lack of it."
+**المصدر:** Think Media · If your videos get less than 500 views… DO THIS · ~البداية · https://youtu.be/i1kvV3faqEY
+**الشرح:** التشخيص الأول لعدم النمو إن مفيش خطة ورا الفيديوهات، مش إن الجودة وحشة أو الأجهزة ضعيفة. يعني قبل ما تصلّح أي حاجة تانية، اسأل: إيه الخطة اللي الفيديو ده بيخدمها؟
+**الحكم:** نصيحة صانع (ب).
+
+### P76 — افترض إن معظم أفكارك مش كويسة
+
+**الحرفي:** "chances are half of those video ideas, maybe 60%, maybe 19 out of 20 are not very good ideas."
+**المصدر:** Think Media · If your videos get less than 500 views… DO THIS · ~البداية · https://youtu.be/i1kvV3faqEY
+**الشرح:** النسبة الغالبة من أي قائمة أفكار بتتولد ضعيفة. الفلترة هي الشغل الحقيقي، مش توليد الأفكار. القاعدة العملية: من كل ٢٠ فكرة اختار واحدة.
+**الحكم:** نصيحة صانع (ب).
+
+### P77 — ممنوع تخمّن إيه تنشر
+
+**الحرفي:** "one of the first mistakes that creators make that causes low views is guessing what to post."
+**المصدر:** Think Media · If Your Videos Get Less Than 700 Views… Do This · ~1:13 · https://youtu.be/q3777Qph4a4
+**الشرح:** الفكرة تتاخد من دليل (بحث، أوتلاير، طلب موجود)، مش من إحساس. التخمين هو أول سبب لانخفاض المشاهدات عندهم.
+**الحكم:** نصيحة صانع (ب).
+
+### P78 — أحسن الأفكار بتيجي من برّه نيتشك
+
+**الحرفي:** "some of the best YouTube video ideas come from channels that are outside of your topic or niche."
+**المصدر:** Think Media · If Your Videos Get Less Than 700 Views… Do This · ~2:15 · https://youtu.be/q3777Qph4a4
+**الشرح:** متبصّش لنفس النيتش بس. الفورمات اللي شغالة في نيتش تاني هي مادة خام لفكرة جديدة عندك — من غير ما تنقل الموضوع نفسه.
+**الحكم:** نصيحة صانع (ب).
+
+### P79 — العلامة اللي تستحق العكس: قناة ١٠ آلاف بتجيب ٣٠٠ ألف
+
+**الحرفي:** "If a channel with 10,000 subscribers is getting 300,000 views on a video, that's the kind of content you want to reverse engineer."
+**المصدر:** Think Media · If Your Videos Get Less Than 700 Views… Do This · ~2:47 · https://youtu.be/q3777Qph4a4
+**الشرح:** ده الفرق بين «فيديو شغال» و«قناة كبيرة». الفيديو اللي بيجيب ٣٠ ضعف حجم القناة هو اللي فيه فكرة قابلة للنقل، مش اللي جاب مشاهدات بسبب حجم القناة.
+**الحكم:** نصيحة صانع (ب). الرقم مثال توضيحي من الفيديو، مش عتبة رسمية.
+
+### P80 — الفيروسي مش عشوائي
+
+**الحرفي:** "While yes, there's always some unpredictability in content creation, the truth is most viral videos are not random."
+**المصدر:** Think Media · If Your Videos Get Less Than 700 Views… Do This · ~3:05 · https://youtu.be/q3777Qph4a4
+**الشرح:** فيه عشوائية، بس مش هي القاعدة. لو عرفت تبص على اللي شغال وتقيسه، بتتحول من التخمين لأرض ثابتة.
+**الحكم:** نصيحة صانع (ب).
+
+### P81 — الأوتلاير هو الشاذ عن عادة القناة
+
+**الحرفي:** "They stand out because they're performing way better than a channel's usual content."
+**المصدر:** Think Media · If Your Videos Get Less Than 700 Views… Do This · ~4:37 · https://youtu.be/q3777Qph4a4
+**الشرح:** المقياس الصح للأوتلاير إنه أعلى من متوسط القناة نفسها بكتير، مش إنه أعلى من فيديوهاتك. القناة هي المرجع، مش رقم مطلق.
+**الحكم:** نصيحة صانع (ب).
+
+### P82 — النيتش يبدأ ضيق ويتوسّع بعدين
+
+**الحرفي:** "At the beginning, start laser focused on one kind of niche, but you can always broaden your niche and include other topics over time as you begin to grow your channel."
+**المصدر:** Think Media · If I Started a YouTube Channel in 2027, I'd Do This · ~2:41 · https://youtu.be/gmsakb5dnU0
+**الشرح:** التوسيع مسموح، بس بعد ما القناة تلاقي جمهورها. البداية الضيقة بتخلي يوتيوب يفهم مين يوصّلك له.
+**الحكم:** نصيحة صانع (ب).
+
+### P83 — القناة مش لكل الناس
+
+**الحرفي:** "The mistake that a lot of individuals make is they think, well, my channel's for everybody."
+**المصدر:** Think Media · The Exact System to Blow Up on YouTube in 2027 · ~0:38 · https://youtu.be/i2yB3lyqawM
+**الشرح:** «لكل الناس» معناها مفيش حد بعينه، وده بيخلي التوصية مش لاقية جمهور. الجمهور المحدد شرط، مش تحسين لاحق.
+**الحكم:** نصيحة صانع (ب).
+
+### P84 — ابحث قبل ما تسجّل، مش بعد
+
+**الحرفي:** "the mistake a lot of people make is they don't research before they press record, or they don't spend time reverse engineering and creating a strategy before publishing videos."
+**المصدر:** Think Media · The Exact System to Blow Up on YouTube in 2027 · ~4:22 · https://youtu.be/i2yB3lyqawM
+**الشرح:** البحث مش خطوة تجميل بعد التصوير. لو الفكرة اتاختارت غلط، مفيش مونتاج ينقذها.
+**الحكم:** نصيحة صانع (ب).
+
+### P85 — كل معركة تُكسب قبل التسجيل
+
+**الحرفي:** "every battle is won before you press record."
+**المصدر:** Think Media · Give Me 15 Minutes and I'll Make You Better at YouTube · ~1:19 · https://youtu.be/LXJ8RRq54nA
+**الشرح:** النتيجة بتتحدد في مرحلة التخطيط (الفكرة، العنوان، الوعد)، والتسجيل مجرد تنفيذ لقرار اتاخد قبل كده.
+**الحكم:** نصيحة صانع (ب).
+
+### P86 — الكمال بيأجّل أول فيديو لشهور
+
+**الحرفي:** "We work with so many creators who spend weeks or months watching videos and researching the best gear and just waiting for everything to be perfect before they hit record."
+**المصدر:** Think Media · If I Started YouTube from Scratch in 2026, I'd Do THIS · ~0:32 · https://youtu.be/Ab7RArMfCuQ
+**الشرح:** الانتظار لجهاز أحسن أو إعداد أحسن بياكل الشهور اللي كان ممكن يتعلم فيها. التسجيل الناقص بيعلّم أكتر من البحث الكامل.
+**الحكم:** نصيحة صانع (ب).
+
+### P87 — أول فيديو هو أسوأ فيديو
+
+**الحرفي:** "the first video that you make is probably going to be your worst video that you've ever made because it is the first one."
+**المصدر:** Think Media · If I Started YouTube from Scratch in 2026, I'd Do THIS · ~0:49 · https://youtu.be/Ab7RArMfCuQ
+**الشرح:** دي حقيقة متوقعة، مش عيب. معناها إن الحكم على النفس من الفيديو الأول غلط، والتحسين بييجي بالعدد.
+**الحكم:** نصيحة صانع (ب).
+
+### P88 — وجود منافسين ميزة مش عقبة
+
+**الحرفي:** «Most people make the mistake of saying, "Oh man, they have all the subscribers." When the truth is competition is actually a good thing.»
+**المصدر:** Think Media · This DESTROYS 97% of YouTube Channels · ~0:25 · https://youtu.be/zL0x06pM-d4
+**الشرح:** المنافسة دليل إن فيه طلب. المشكلة مش وجود قنوات كبيرة، المشكلة إنك تدخل بلا توبيك واضح.
+**الحكم:** نصيحة صانع (ب).
+
+### P89 — التوبيك لازم يكون واضح وجمهوره متحمّس
+
+**الحرفي:** "The second mistake is they don't choose a clear channel topic that already has a passionate and interested audience, like you wanna skate to where the puck is."
+**المصدر:** Think Media · This DESTROYS 97% of YouTube Channels · ~1:08 · https://youtu.be/zL0x06pM-d4
+**الشرح:** شرطين مع بعض: وضوح التوبيك، ووجود جمهور متحمّس بالفعل. توبيك واضح بلا جمهور = تعب ضايع، وجمهور متحمس بلا وضوح = صعب يتلاقى.
+**الحكم:** نصيحة صانع (ب).
+
+### P90 — ممنوع نقل الفورمات بالكوبي
+
+**الحرفي:** "You don't want to copy and paste exact formats or video ideas or concepts directly from what other creators are doing."
+**المصدر:** Think Media · If I Started YouTube from Scratch in 2026, I'd Do THIS · ~6:08 · https://youtu.be/Ab7RArMfCuQ
+**الشرح:** العكس بياخد المنطق والفكرة، مش الشكل. النقل الحرفي بيدي فيديو مالهوش سبب وجود.
+**الحكم:** نصيحة صانع (ب). قريبة من قاعدة «المحتوى غير الأصيل» الرسمية في الطبقة أ، بس دي نصيحة صانع مش تفسير للسياسة.
+
+### P91 — يوتيوب محرك بحث رقم ٢، فالعنوان لازم يتلاقى بالبحث
+
+**الحرفي:** "You got to remember that YouTube is the number two search engine in the world."
+**المصدر:** Think Media · 7 Mistakes Keeping You Under 1,000 Subscribers · ~0:07 · https://youtu.be/p9mUityO3pQ
+**الشرح:** جزء كبير من المشاهدات بيبدأ من كلمة مكتوبة في البحث. لو العنوان مش فيه الكلمة اللي الناس بتكتبها، الفيديو مش موجود أصلًا في المسار ده.
+**الحكم:** نصيحة صانع (ب). الرقم («رقم ٢») كلام القناة، مش إحصائية موثقة عندنا.
+
+### P92 — الفيديو الضيق بيظهر، والعريض بيغرق
+
+**الحرفي:** "This is a video that's going to be able to show up in those search results versus the first video is just too broad."
+**المصدر:** Think Media · 7 Mistakes Keeping You Under 1,000 Subscribers · ~1:02 · https://youtu.be/p9mUityO3pQ
+**الشرح:** المقارنة بين عنوان محدد بيدخل نتايج البحث وعنوان عام مابيدخلش. التحديد هو الفرق، مش الكلمة المفتاحية لوحدها.
+**الحكم:** نصيحة صانع (ب).
+
+---
+
+## ب) أول شهور القناة (P93 – P97)
+
+### P93 — جاوب سؤال محدد = أسرع طريق لقناة صغيرة
+
+**الحرفي:** "This is by far one of the best ways to start growing a following, especially if you're a really small channel under 1,000 subscribers by answering specific questions that people are searching for in the YouTube search bar."
+**المصدر:** Think Media · 7 Mistakes Keeping You Under 1,000 Subscribers · ~1:16 · https://youtu.be/p9mUityO3pQ
+**الشرح:** للسؤال المحدد طلب موجود مسبقًا، فالفيديو بيستقبل مشاهدات من غير ما يكون للقناة جمهور. ده أنسب من فيديو «تعريفي» أو عام.
+**الحكم:** نصيحة صانع (ب).
+
+### P94 — أول شهور: أسئلة محددة ومراجعات منتجات
+
+**الحرفي:** "for the first few months of my channel's life, I could just answer specific questions and review specific products and guarantee myself views because people are searching for those commonly asked questions."
+**المصدر:** Think Media · If I Started a YouTube Channel in 2027, I'd Do This · ~4:11 · https://youtu.be/gmsakb5dnU0
+**الشرح:** نوعين محتوى بيبدأوا بطلب جاهز: جواب سؤال متكرر، ومراجعة منتج الناس بتدور عليه. الاتنين مش محتاجين جمهور مسبق.
+**الحكم:** نصيحة صانع (ب). «مشاهدات مضمونة» تعبير القناة، مش ضمان.
+
+### P95 — متعدّش المشاهدات والسبسكرايب في البداية
+
+**الحرفي:** "At the beginning of your channel life, you want to not be counting views and subscribers."
+**المصدر:** Think Media · If I Started a YouTube Channel in 2027, I'd Do This · ~1:24 · https://youtu.be/gmsakb5dnU0
+**الشرح:** العد في الأول بيقيس حاجة لسه مش موجودة، وبيوصل لقرار غلط (تغيير التوبيك أو الوقوف). المقياس الأول هو إن الفيديو اتعمل واتنشر.
+**الحكم:** نصيحة صانع (ب).
+
+### P96 — متتلهّاش بالمونيتايز في أول شهور
+
+**الحرفي:** "So this is a pretty high bar for brand new channels, so I don't want you to be distracted on trying to get monetized on YouTube in your first few months."
+**المصدر:** Think Media · If I Started a YouTube Channel in 2027, I'd Do This · ~13:31 · https://youtu.be/gmsakb5dnU0
+**الشرح:** شروط المونيتايز عتبة عالية لقناة جديدة، والجري وراها بيحوّل التركيز من الفيديو نفسه. الأولوية: فيديو أحسن، بعدين العتبة.
+**الحكم:** نصيحة صانع (ب). شروط العتبة نفسها عندنا في P6 من توثيق يوتيوب — متكررش الرقم من هنا.
+
+### P97 — فيديو بيجيب مشاهدات بعد ٥ سنين = أصل دخل
+
+**الحرفي:** "if you've defined that, and then you have a video that not doesn't just get views the day you post it, but gets views five years later, then you're actually creating a passive income asset."
+**المصدر:** Think Media · The Exact System to Blow Up on YouTube in 2027 · ~7:12 · https://youtu.be/i2yB3lyqawM
+**الشرح:** القيمة مش في السبايك يوم النشر، القيمة في الفيديو اللي بيفضل يتلقّى بحث. ده اللي يخلي المكتبة أصل، مش سلسلة أحداث.
+**الحكم:** نصيحة صانع (ب).
+
+---
+
+## ج) التوزيع والاعتماد (P98 – P99)
+
+### P98 — أحسن مصدر مشاهدات ليوتيوب هو يوتيوب
+
+**الحرفي:** "In today's world, the best way to get views on YouTube is YouTube itself."
+**المصدر:** Think Media · The Exact System to Blow Up on YouTube in 2027 · ~7:57 · https://youtu.be/i2yB3lyqawM
+**الشرح:** جهد التوزيع الأساسي يتوجّه لليوتيوب نفسه (الفيد المقترح والبحث)، مش لمنصات برّه. ده قرار أولوية، مش منع للنشر برّه.
+**الحكم:** نصيحة صانع (ب).
+
+### P99 — منصة تانية مش خطة توزيع
+
+**الحرفي:** "The best way for your video to grow on YouTube is not to use some other social media platform to try to get views."
+**المصدر:** Think Media · If I Started a YouTube Channel in 2027, I'd Do This · ~12:10 · https://youtu.be/QB26WVge0s8
+**الشرح:** النشر على منصة تانية بيجيب مشاهدات ليها، ومش بالضرورة بيحرّك توصية يوتيوب. الفيديو بينمو جوه يوتيوب.
+**الحكم:** نصيحة صانع (ب). **تكملة P72** (P72 بتقول شارك برّه يوتيوب) — الاتنين مش متضاربين: المشاركة برّه للوصول، مش للتوصية.
+
+---
+
+## د) العنوان (P100 – P109)
+
+### P100 — العنوان هو فن أخد الكليك
+
+**الحرفي:** "one of the keys to those results is the art of writing titles that get the click."
+**المصدر:** Think Media · Give Me 15 Minutes and I'll Make You Better at YouTube · ~0:07 · https://youtu.be/LXJ8RRq54nA
+**الشرح:** العنوان مهارة بتتعلم وتتكتب كذا مرة، مش سطر بيتكتب في آخر دقيقة قبل الرفع.
+**الحكم:** نصيحة صانع (ب). **قريبة من P8** (العنوان وعد) بس دي عن الكتابة كصنعة.
+
+### P101 — العنوان لازم يعدّي «اختبار الوضوح»
+
+**الحرفي:** "you need to just pass the clarity test that it at least is clear of, you know, what I'm expecting when I click on it."
+**المصدر:** Think Media · Give Me 15 Minutes and I'll Make You Better at YouTube · ~8:18 · https://youtu.be/LXJ8RRq54nA
+**الشرح:** الاختبار: قارئ عادي يفهم من العنوان هو هيشوف إيه. الوضوح قبل الإثارة، والغموض مش تشويق.
+**الحكم:** نصيحة صانع (ب).
+
+### P102 — أقل حمل ذهني ممكن
+
+**الحرفي:** "One of the things we're aiming for is the lowest cognitive load for the end user because everyone's busy, everyone's distracted."
+**المصدر:** Think Media · Give Me 15 Minutes and I'll Make You Better at YouTube · ~11:29 · https://youtu.be/LXJ8RRq54nA
+**الشرح:** كل كلمة زيادة في العنوان بتحمّل المشاهد شغل. الهدف إن الفهم يحصل في ثانية، والاختصار جزء من الشغل.
+**الحكم:** نصيحة صانع (ب).
+
+### P103 — العنوان مش في عزلة
+
+**الحرفي:** "when we think about YouTube, it's never just the title in isolation."
+**المصدر:** Think Media · Give Me 15 Minutes and I'll Make You Better at YouTube · ~10:00 · https://youtu.be/LXJ8RRq54nA
+**الشرح:** العنوان بيتقرأ مع الثمبنيل ومع الفيديو نفسه. تحسين واحد لوحده بيلغي أثر التاني.
+**الحكم:** نصيحة صانع (ب). **تكملة P9** (الثمبنيل والعنوان فريق واحد).
+
+### P104 — فرق بينك وبين المشاهد: هو مش شايف اللي انت شايفه
+
+**الحرفي:** "The first step is to spot the disconnect between you as a creator and the viewer that you're trying to reach."
+**المصدر:** Think Media · Give Me 7 Minutes, You'll Learn the Perfect Title Formula · ~0:38 · https://youtu.be/TZQKXyE04mE
+**الشرح:** انت عايش الموضوع من جوه، والمشاهد لسه برّه. العنوان اللي بيبدأ من خبرتك بيفترض معرفة مش موجودة.
+**الحكم:** نصيحة صانع (ب).
+
+### P105 — المشاهد عارف إحساسه، مش اسم الحاجة
+
+**الحرفي:** "Your viewer knows how life feels like right now, but they don't necessarily know what it's called."
+**المصدر:** Think Media · Give Me 7 Minutes, You'll Learn the Perfect Title Formula · ~0:43 · https://youtu.be/TZQKXyE04mE
+**الشرح:** الناس بتدوّر على الإحساس والمشكلة بكلامها، مش بالمصطلح اللي انت اتعلمته. العنوان اللي بيستخدم لغة الجمهور بيوصل، والمصطلح بيقفل الباب.
+**الحكم:** نصيحة صانع (ب).
+
+### P106 — عنوان مش مفهوم غير بعد الدرس = طلب كبير
+
+**الحرفي:** "if your title only makes sense after somebody understands your teaching, you're asking them to understand way too much before they even click."
+**المصدر:** Think Media · Give Me 7 Minutes, You'll Learn the Perfect Title Formula · ~2:19 · https://youtu.be/TZQKXyE04mE
+**الشرح:** العنوان لازم يفهم من نفسه قبل الفيديو. لو محتاج شرح، فده شرح بتطلبه من حد لسه مادخلش.
+**الحكم:** نصيحة صانع (ب).
+
+### P107 — اعمل بنك من لغة الجمهور
+
+**الحرفي:** "You need to start building a bank of the language your viewers actually use."
+**المصدر:** Think Media · Give Me 7 Minutes, You'll Learn the Perfect Title Formula · ~4:10 · https://youtu.be/TZQKXyE04mE
+**الشرح:** الكلمات بتتجمّع من الكومنتات والبحث، وتتسجل في مكان واحد. العنوان بيتكتب من البنك ده، مش من راسك كل مرة.
+**الحكم:** نصيحة صانع (ب).
+
+### P108 — فيه ناس لسه ما سمّتش المشكلة
+
+**الحرفي:** "you've got some people that haven't even named the problem yet."
+**المصدر:** Think Media · Give Me 7 Minutes, You'll Learn the Perfect Title Formula · ~1:49 · https://youtu.be/TZQKXyE04mE
+**الشرح:** جزء من الجمهور بيحس بالمشكلة بلا اسم. لو العنوان بيسمّيها بلغتهم، بيلاقيك؛ ولو بيفترض إنهم عارفين الاسم، بتفقدهم.
+**الحكم:** نصيحة صانع (ب).
+
+### P109 — اكتب ٣٠ عنوان واختار من آخرهم
+
+**الحرفي:** "oftentimes it's like the 30th title that we have in a title crew session that ends up being the title that we like the most and actually performs the best during our AB testing."
+**المصدر:** Think Media · How to Plan Winning YouTube Videos · ~6:20 · https://youtu.be/n-cIL7F5cA0
+**الشرح:** العنوان الأول بيبقى عادةً أضعف واحد. الجلسة اللي بتطلع ٣٠ عنوان هي اللي بتوصل للعنوان اللي بيكسب في الاختبار.
+**الحكم:** نصيحة صانع (ب).
+
+---
+
+## هـ) الثمبنيل والوعد (P110 – P114)
+
+### P110 — الثمبنيل سيكولوجي مش جمالي
+
+**الحرفي:** "seasoned creators understand the psychology behind a thumbnail."
+**المصدر:** Think Media · Starting on YouTube? Avoid These 5 Mistakes! · ~0:53 · https://youtu.be/q8Kvji3N0tI
+**الشرح:** الثمبنيل بيتصمم على أساس فضول وقرار، مش على أساس إنه شكل حلو. الصانع الخبير بيسأل «إيه اللي هيخلي حد يقف» مش «إيه الأجمل».
+**الحكم:** نصيحة صانع (ب). **قريبة من P9/P30** (P30 اتشالت) — مفيش تعارض، دي عن المنطق مش عن التصميم.
+
+### P111 — الثمبنيل لازم يوصّل تجربة المشاهد
+
+**الحرفي:** "a lot of the times we're not thinking about the person's experience when watching videos but it does matter."
+**المصدر:** Think Media · Starting on YouTube? Avoid These 5 Mistakes! · ~2:12 · https://youtu.be/q8Kvji3N0tI
+**الشرح:** القرار مش «إيه اللي أنا عايز أوريه»، القرار «إيه اللي هو عايز يشوفه». نفس المنطق بيتطبّق على العنوان والثمبنيل مع بعض.
+**الحكم:** نصيحة صانع (ب).
+
+### P112 — الوعد اللي مش بيتحقق أسوأ من عنوان ضعيف
+
+**الحرفي:** "there's nothing worse than having a promise in someone's YouTube video, you read their title, you think it's exciting, but then you watch the content and the content doesn't really deliver."
+**المصدر:** Think Media · The Exact System to Blow Up on YouTube in 2027 · ~3:11 · https://youtu.be/i2yB3lyqawM
+**الشرح:** الوعد القوي بلا تسليم بيجيب كليك ويقتل الاحتفاظ والثقة. لو رفعت سقف الوعد، لازم ترفع التسليم معاه.
+**الحكم:** نصيحة صانع (ب). **تكملة P8**.
+
+### P113 — «التغليف» = توبيك + عنوان + ثمبنيل
+
+**الحرفي:** "packaging is really title, topic, and it's also thumbnail."
+**المصدر:** Think Media · The Exact System to Blow Up on YouTube in 2027 · ~2:44 · https://youtu.be/i2yB3lyqawM
+**الشرح:** التغليف مش العنوان والثمبنيل بس؛ التوبيك نفسه جزء منه. لو التوبيك مش جاذب، مش ممكن تغلّفه بعنوان.
+**الحكم:** نصيحة صانع (ب). **تكملة P36**.
+
+### P114 — صحّة الإملاء والـcase جزء من الاحتراف
+
+**الحرفي:** "Just take literally the extra 30 seconds and make sure your title is spelled all correctly and that they're case sensitive."
+**المصدر:** Think Media · Starting on YouTube? Avoid These 5 Mistakes! · ~1:38 · https://youtu.be/q8Kvji3N0tI
+**الشرح:** غلطة إملاء أو حروف كلها كابيتال بتقلل الثقة في أول لحظة، وده أرخص إصلاح في القائمة.
+**الحكم:** نصيحة صانع (ب).
+
+---
+
+## و) السرد والاحتفاظ (P115 – P119)
+
+### P115 — قاعدة الـ٨ ثواني
+
+**الحرفي:** "there is actually an eight second rule of video."
+**المصدر:** Think Media · 20 Ways to Make BETTER YouTube Videos! · ~2:02 · https://youtu.be/ba_mfSbwUt4
+**الشرح:** كل ٨ ثواني محتاجة حاجة جديدة تحصل (معلومة، تغيير مشهد، سؤال). السكون الطويل بيسلّم المشاهد للسحب.
+**الحكم:** نصيحة صانع (ب). الرقم «٨» من الفيديو، مش من يوتيوب.
+
+### P116 — ١٠ دقايق: ٨ حكاية و٢ محتوى = مرفوض
+
+**الحرفي:** "I don't wanna see any videos you guys post where it's a 10 minute video and eight minutes of that video was the story and two minutes of it was the content that you promised in your title."
+**المصدر:** Think Media · 20 Ways to Make BETTER YouTube Videos! · ~6:54 · https://youtu.be/ba_mfSbwUt4
+**الشرح:** الحكاية وسيلة توصيل، مش بديل عن الوعد. لو الوعد اتأجّل لآخر دقيقتين، المشاهد بيمشي قبلها.
+**الحكم:** نصيحة صانع (ب). **تكملة P112**.
+
+### P117 — متغطّيش كل حاجة
+
+**الحرفي:** «I'm like, "Oh, I have to cover every single spec, every single thing." And really, you don't.»
+**المصدر:** Think Media · 5 Things I Wish I Knew Before Making 500+ Videos · ~2:04 · https://youtu.be/yPgl1yaYClg
+**الشرح:** التغطية الشاملة بتطوّل الفيديو بلا قيمة. التحديد بيخلّي الفيديو يخدم وعد واحد بدل ما يبقى مرجع ممل.
+**الحكم:** نصيحة صانع (ب).
+
+### P118 — لو مفيش مشهد، انت مش مستغل الفيديو
+
+**الحرفي:** "if you're making a video and you're you're, you know, explaining a topic and there's no real visual, then you're really not utilizing the full medium of video."
+**المصدر:** Think Media · 5 Things I Wish I Knew Before Making 500+ Videos · ~12:14 · https://youtu.be/yPgl1yaYClg
+**الشرح:** الشرح الكلامي في فيديو بيضيّع الوسيط. كل نقطة محتاجة حاجة تتشاف، وإلا كانت مقالة.
+**الحكم:** نصيحة صانع (ب).
+
+### P119 — مونتاج أكتر مش بيصلّح فيديو محدش عايزه
+
+**الحرفي:** "After editing more than 500 YouTube videos, I've learned that more editing won't fix a video people just don't want to watch."
+**المصدر:** Think Media · 5 Things I Wish I Knew Before Making 500+ Videos · ~0:00 · https://youtu.be/yPgl1yaYClg
+**الشرح:** المونتاج بيحسّن فيديو فكرته شغالة، ومش بينقذ فكرة ميتة. لو المشكلة في الطلب، الحل في الفكرة مش في القص.
+**الحكم:** نصيحة صانع (ب). **تكملة P4** (الاحتفاظ).
+
+---
+
+## ز) الأنالتكس والمجتمع (P120 – P122)
+
+### P120 — أول ٣٠ ثانية يوتيوب بيقيسها
+
+**الحرفي:** "YouTube literally even measures the percentage of people who leave within the first 30 seconds because then they know that this video isn't really meeting the demand of the people who clicked on the video."
+**المصدر:** Think Media · 7 Mistakes Keeping You Under 1,000 Subscribers · ~5:48 · https://youtu.be/p9mUityO3pQ
+**الشرح:** فيه مقياس للانسحاب في أول ٣٠ ثانية، ومعناه إن الفيديو مش بيقابل الطلب اللي العنوان خلقه. ده تشخيص مختلف عن الاحتفاظ الكلي.
+**الحكم:** نصيحة صانع (ب). **تكملة P2** (أول ٣٠ ثانية قفل).
+
+### P121 — اختبار A/B مش بيقول حاجة لو المشاهدات قليلة
+
+**الحرفي:** "You could use the feature, upload three thumbnails, but if you're not getting enough impressions, it becomes inconclusive."
+**المصدر:** Think Media · BREAKING: YouTube Just Announced Huge Changes · ~6:16 · https://youtu.be/rcFqyWYT1xY
+**الشرح:** الاختبار محتاج عيّنة. على فيديو قليل الانطباعات النتيجة بتطلع inconclusive، والقرار عليها بيبقى تخمين متلبّس شكل تجربة.
+**الحكم:** نصيحة صانع (ب). **تكملة P35** (الاختبار متاح ومتحقق من التوثيق).
+
+### P122 — بوستات المجتمع متاحة من ٥٠٠ سبسكرايب
+
+**الحرفي:** "with 500 subscribers or more you have access to the Community tab and you need to be using it to get your channel in front of more people."
+**المصدر:** Think Media · If You're a SMALL YouTube Channel.. · ~0:00 · https://youtu.be/lqAnNi8_Irc
+**الشرح:** فيه أداة توزيع بتفتح بدري (٥٠٠ سبسكرايب) وأغلب القنوات مش بتستخدمها. العتبة من كلام القناة.
+**الحكم:** نصيحة صانع (ب). **تكملة P54** (بوست كل ٣ أيام).
+
+---
+
+## ح) الشورتس (P123)
+
+### P123 — ريمكس الطويل لشورتس أول حاجة تعملها
+
+**الحرفي:** "The first thing you can do to instantly get more views is to go to your long-form videos and then remix these into Shorts."
+**المصدر:** Think Media · Small Channels, Not Getting Views? DO THIS! · ~0:16 · https://youtu.be/vxUNSuB439o
+**الشرح:** الشورت بيبدأ من مادة موجودة بالفعل، مش من تصوير جديد. أرخص مصدر شورت عندك هو مكتبتك.
+**الحكم:** نصيحة صانع (ب). **قريبة من P52** (البث مصدر شورتس) — دي بتوسّع المصدر للفيديوهات الطويلة كمان.
+
+### P124 — سبايك الساعة الأولى وبعدها هدوء = طبيعي
+
+**الحرفي:** "don't be surprised if you get a huge spike of views within that first hour and then it kind of tapers off."
+**المصدر:** Think Media · Small Channels, Not Getting Views? DO THIS! · ~1:28 · https://youtu.be/vxUNSuB439o
+**الشرح:** نمط متوقع: قمة قوية في أول ساعة، بعدين انخفاض. مش معناه إن الشورت مات، ومش دليل نجاح أو فشل.
+**الحكم:** نصيحة صانع (ب). **قريبة من P34** (قاعدة الـ٤٨ ساعة) — دي بتوصف الشكل الطبيعي للمنحنى.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **مفيش قاعدة هنا من توثيق يوتيوب.** كلها ب — نصيحة صانع. اللي محتاج طبقة أ موجود في P6, P16, P17, P21–P24, P35, P53.
+2. **الأرقام** اللي جوه الاقتباسات (٥٠٠ سبسكرايب، ١٠ آلاف/٣٠٠ ألف، ٨ ثواني) أرقام القناة نفسها ومكتوبة هنا ككلامهم، مش كعتبات رسمية.
+3. **التكرار:** ٩ قواعد هنا متعلّمة كـ«تكملة» لقواعد قديمة (P2, P4, P8, P9, P34, P35, P36, P52, P54, P72) — مفيش واحدة منهم نسخة من القديمة، كلها بتضيف زاوية.
+4. **«مشوفتهاش»:** صفر في الدفعة دي — مفيش قاعدة بتعتمد على حاجة بتتشاف.
+5. **الفيديوهات المستخدمة (١٥):** gmsakb5dnU0 · q3777Qph4a4 · p9mUityO3pQ · vxUNSuB439o · i1kvV3faqEY · Ab7RArMfCuQ · zL0x06pM-d4 · q8Kvji3N0tI · i2yB3lyqawM · LXJ8RRq54nA · TZQKXyE04mE · n-cIL7F5cA0 · ba_mfSbwUt4 · yPgl1yaYClg · lqAnNi8_Irc · rcFqyWYT1xY · QB26WVge0s8
+6. **الفجوة الباقية:** ٣٠١٣ فيديو في القناة، الدفعة دي من ١٧. الباقي فيدفعات جاية بنفس الطريقة.
