@@ -18,20 +18,27 @@ h1{font-family:"Noto Kufi Arabic",sans-serif;font-size:9mm;text-align:center;lin
 .foot{margin-top:auto;border-top:.6pt solid var(--rule);padding-top:2mm;display:flex;align-items:center}
 .foot .txt{font-size:2.6mm;color:var(--muted);letter-spacing:.3pt}
 """
-HALL = dict(
- ar="دار المهمات", name="فندق اللؤلؤة · المعادي", initial="د",
- pal={"paper":"#f6f1e7","ink":"#1b2a3a","accent":"#8a6a2a","muted":"#5f5e58","rule":"#ded5c4"},
- kick="كارت العشاء",
- halls="قاعات: BLOOM · وينكس · إيليت",
- secs=[("المقبلات الباردة",["تبولة · حمص بالطحينة · ورق عنب · فتوش · جبنة حلوم"]),
-       ("المقبلات الساخنة",["سمبوسك لحمة · كبة مقلية · أصابع دجاج · بطاطس محمرة"]),
-       ("الشوربة",["شوربة كريمة الدجاج بالمشروم · شوربة لسان عصفور"]),
-       ("الطبق الرئيسي",["ريش لحم مشوية · دجاج محشي بالأرز · أرز بالخلطة · خضار سوتيه"]),
-       ("الحلوى",["أم علي · فواكه موسمية · بقلاوة · قهوة عربية"]),
-])
+HALLS = {
+ "dar-elmohemmat": dict(ar="دار المهمات", name="فندق اللؤلؤة · المعادي", initial="د",
+  pal={"paper":"#f6f1e7","ink":"#1b2a3a","accent":"#8a6a2a","muted":"#5f5e58","rule":"#ded5c4"},
+  kick="كارت العشاء", halls="قاعات: BLOOM · وينكس · إيليت"),
+ "amirat": dict(ar="قصر الأميرات", name="مدينة نصر · القاهرة", initial="ق",
+  pal={"paper":"#f7f2ef","ink":"#2b1c22","accent":"#8a2f4a","muted":"#63595c","rule":"#e3d7d9"},
+  kick="كارت العشاء", halls=""),
+ "concord": dict(ar="كونكورد", name="عروس البحر الأعظم · الجيزة", initial="ك",
+  pal={"paper":"#f2f4f3","ink":"#1c2a26","accent":"#2f6b58","muted":"#5c6561","rule":"#d7dedb"},
+  kick="كارت العشاء", halls=""),
+}
+COURSES = [("المقبلات الباردة",["تبولة · حمص بالطحينة · ورق عنب · فتوش · جبنة حلوم"]),
+           ("المقبلات الساخنة",["سمبوسك لحمة · كبة مقلية · أصابع دجاج · بطاطس محمرة"]),
+           ("الشوربة",["شوربة كريمة الدجاج بالمشروم · شوربة لسان عصفور"]),
+           ("الطبق الرئيسي",["ريش لحم مشوية · دجاج محشي بالأرز · أرز بالخلطة · خضار سوتيه"]),
+           ("الحلوى",["أم علي · فواكه موسمية · بقلاوة · قهوة عربية"])]
+
 def build(slug="dar-elmohemmat"):
-    c=HALL; pal=c["pal"]
-    secs="".join(f'<div class="sec"><h2>{t}</h2><p>{" · ".join(items)}</p></div>' for t,items in c["secs"])
+    c=HALLS[slug]; pal=c["pal"]
+    halls_html = ('<div class="halls">' + c["halls"] + "</div>") if c["halls"] else ""
+    secs="".join(f'<div class="sec"><h2>{t}</h2><p>{" · ".join(items)}</p></div>' for t,items in COURSES)
     html=f"""<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>{c['ar']}</title><style>{CSS}
 :root{{--paper:{pal['paper']};--ink:{pal['ink']};--accent:{pal['accent']};--muted:{pal['muted']};--rule:{pal['rule']}}}
 </style></head><body><div class="sheet">
@@ -41,7 +48,7 @@ def build(slug="dar-elmohemmat"):
  <div class="kick">{c['kick']}</div>
  <div class="rule"></div>
  {secs}
- <div class="halls">{c['halls']}</div>
+ {halls_html}
  <div class="foot"><span class="txt">نموذج مقترح — الأصناف تُعدّل حسب باقتكم · تصميم: عبدالله</span></div>
 </div></body></html>"""
     open(f"{slug}.html","w",encoding="utf-8").write(html)
