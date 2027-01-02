@@ -1,8 +1,8 @@
-# فهرس كل القواعد — P1 → P789
+# فهرس كل القواعد — P1 → P861
 
-**الإجمالي:** 789 قاعدة · **الطبقة أ:** 16 · **ب:** 773
+**الإجمالي:** 861 قاعدة · **الطبقة أ:** 16 · **ب:** 845
 
-**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٤٥ (P501–P789). الطبقة أ بتتحسب بالسكربت من سطر «الحكم» في كل قاعدة.
+**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٥١ (P501–P861). الطبقة أ بتتحسب بالسكربت من سطر «الحكم».
 
 | # | القاعدة | الطبقة | القناة | الدقيقة | اللينك |
 |---|---|---|---|---|---|
@@ -795,3 +795,75 @@
 | P787 | مش ضد المنصات التانية، بس متساويهاش بالأساس | ب | Nick Nimmin | ~2:49 | https://youtu.be/TyUN1iQGvqI |
 | P788 | حوّل الوقت الزيادة للكليك والاحتفاظ | ب | Nick Nimmin | ~5:25 | https://youtu.be/TyUN1iQGvqI |
 | P789 | خلي عندك مكان للأسئلة | ب | Nick Nimmin | ~0:48 | https://youtu.be/TyUN1iQGvqI |
+| P790 | مش محتاج موقع ولا كود عشان تكسب | ب | Think Media | ~6:01 | https://youtu.be/peIBGmu-6QY |
+| P791 | كلّم الناس في الـDM من غير تجهيزات | ب | Think Media | ~1:50 | https://youtu.be/peIBGmu-6QY |
+| P792 | المحتوى الفيروسي بيتحوّل لدخل | ب | Think Media | ~1:59 | https://youtu.be/peIBGmu-6QY |
+| P793 | المراجعة المدفوعة خدمة قابلة للبيع | ب | Think Media | ~6:49 | https://youtu.be/peIBGmu-6QY |
+| P794 | أغلب الناس مش عارفة تقرا أرقامها | ب | Think Media | ~7:30 | https://youtu.be/peIBGmu-6QY |
+| P795 | القيمة الأكبر عند اللي مش عنده وقت | ب | Think Media | ~8:08 | https://youtu.be/peIBGmu-6QY |
+| P796 | شركات كتير مش عارفة إن ده متاح | ب | Think Media | ~9:42 | https://youtu.be/peIBGmu-6QY |
+| P797 | كبّر الحساب بعدين اكسب منه | ب | Think Media | ~3:37 | https://youtu.be/peIBGmu-6QY |
+| P798 | ٣ عناصر قبل أي تصوير: AVL | ب | Think Media | ~6:19 | https://youtu.be/T7NCFTyQ4oE |
+| P799 | اشتغل على إسقاط صوتك | ب | Think Media | ~7:42 | https://youtu.be/T7NCFTyQ4oE |
+| P800 | الفيديو أهم استراتيجية في تسويق المحتوى | ب | Think Media | ~4:09 | https://youtu.be/T7NCFTyQ4oE |
+| P801 | الأفلييت مش مصدر واحد | ب | Think Media | ~9:09 | https://youtu.be/qvfh__WCPws |
+| P802 | الإعدادات من المتصفح، مش من التطبيق | ب | Nick Nimmin | ~0:39 | https://youtu.be/j7LNGF8GjUg |
+| P803 | الإعدادات في مكان واحد | ب | Nick Nimmin | ~1:08 | https://youtu.be/j7LNGF8GjUg |
+| P804 | فلتر كلمات التعليقات | ب | Nick Nimmin | ~1:20 | https://youtu.be/j7LNGF8GjUg |
+| P805 | اقفل اللينكات في التعليقات | ب | Nick Nimmin | ~1:24 | https://youtu.be/j7LNGF8GjUg |
+| P806 | ظبط الإعدادات المتقدمة مرة واحدة | ب | Nick Nimmin | ~1:59 | https://youtu.be/j7LNGF8GjUg |
+| P807 | الأرقام على مستوى القناة، والإعدادات كمان | ب | Nick Nimmin | ~0:00 | https://youtu.be/j7LNGF8GjUg |
+| P808 | تقرير الاحتفاظ ثانية بثانية | ب | Nick Nimmin | ~2:32 | https://youtu.be/j7LNGF8GjUg |
+| P809 | احتفاظ منخفض = صلّح المحتوى | ب | Nick Nimmin | ~3:14 | https://youtu.be/j7LNGF8GjUg |
+| P810 | الثمبنيل أول حاجة بتتشاف | ب | Nick Nimmin | ~1:16 | https://youtu.be/izcSfK7JUjc |
+| P811 | الصورة الأول، والكلام قليل | ب | Nick Nimmin | ~1:26 | https://youtu.be/izcSfK7JUjc |
+| P812 | الثمبنيل بيحكي حكاية زيادة، مش بيضحك | ب | Nick Nimmin | ~1:36 | https://youtu.be/izcSfK7JUjc |
+| P813 | الوصف بيحمل المعلومات الثابتة | ب | Nick Nimmin | ~4:01 | https://youtu.be/izcSfK7JUjc |
+| P814 | اسأل: ده كويس فعلًا؟ | ب | Nick Nimmin | ~3:55 | https://youtu.be/vdaoFdfOwFA |
+| P815 | لو الجواب لأ، اتعلم المهارة | ب | Nick Nimmin | ~4:02 | https://youtu.be/vdaoFdfOwFA |
+| P816 | كلنا بدأنا من صفر | ب | Nick Nimmin | ~10:31 | https://youtu.be/vdaoFdfOwFA |
+| P817 | المحتوى مش «مثير للاهتمام»، هو حرب على الملل | ب | Film Booth | ~0:13 | https://youtu.be/cgBrTzJuijE |
+| P818 | العرض لوحده ملل | ب | Film Booth | ~0:57 | https://youtu.be/cgBrTzJuijE |
+| P819 | الملل فرصة لأن أغلب الناس مش بتتعب فيه | ب | Film Booth | ~1:51 | https://youtu.be/cgBrTzJuijE |
+| P820 | خطّط بالنقاط الأول، بعدها دوّر على الشكل | ب | Film Booth | ~1:58 | https://youtu.be/cgBrTzJuijE |
+| P821 | ابدأ بالـb-roll كأبسط حل | ب | Film Booth | ~2:26 | https://youtu.be/cgBrTzJuijE |
+| P822 | يوتيوب بيرتب أحسن محتوى، فخليك انت | ب | Film Booth | ~0:10 | https://youtu.be/cFhVj3M7zQ4 |
+| P823 | ابحث في يوتيوب، مش في جوجل | ب | Film Booth | ~1:35 | https://youtu.be/cFhVj3M7zQ4 |
+| P824 | اهتمام بحث قليل مش نهاية الموضوع | ب | Film Booth | ~1:55 | https://youtu.be/cFhVj3M7zQ4 |
+| P825 | وسّع الفترة الزمنية في البحث | ب | Film Booth | ~2:06 | https://youtu.be/cFhVj3M7zQ4 |
+| P826 | فرّق نفسك عشان تبقى معروف على طول | ب | Film Booth | ~2:34 | https://youtu.be/lA9CSLBIHrU |
+| P827 | البداية الصغيرة مسموحة | ب | Film Booth | ~2:56 | https://youtu.be/lA9CSLBIHrU |
+| P828 | لو الكاميرا بترعبك، ابدأ من غيرها | ب | Film Booth | ~5:20 | https://youtu.be/lA9CSLBIHrU |
+| P829 | عرّف «الدخل الكامل» الأول | ب | Think Media | ~1:01 | https://youtu.be/BZ9HPLx8FZc |
+| P830 | اعرف مصروفك الشهري بالرقم | ب | Think Media | ~7:19 | https://youtu.be/BZ9HPLx8FZc |
+| P831 | اللي بيفرّق: صفات + رفع مستمر | ب | Think Media | ~8:30 | https://youtu.be/BZ9HPLx8FZc |
+| P832 | اللي عايش من يوتيوب مش معتمد على الإعلانات | ب | Think Media | ~11:14 | https://youtu.be/BZ9HPLx8FZc |
+| P833 | التأثير الأول، والدخل بعده | ب | Think Media | ~11:39 | https://youtu.be/BZ9HPLx8FZc |
+| P834 | عدد المتابعين مش هو الدخل | ب | Think Media | ~1:23 | https://youtu.be/OeJFpeW8rHs |
+| P835 | مش محتاج ملايين المتابعين عشان تكسب ملايين | ب | Think Media | ~6:26 | https://youtu.be/OeJFpeW8rHs |
+| P836 | التركيز المبعتر بيدي نتايج مبعترة | ب | Think Media | ~9:46 | https://youtu.be/OeJFpeW8rHs |
+| P837 | رسالة واحدة، مشكلة واحدة، شخص واحد، مصدر دخل واحد | ب | Think Media | ~10:55 | https://youtu.be/OeJFpeW8rHs |
+| P838 | كل حاجة في الأول = خبط في الحيطة | ب | Think Media | ~11:27 | https://youtu.be/OeJFpeW8rHs |
+| P839 | التعمق أحسن من التوسع | ب | Think Media | ~22:40 | https://youtu.be/OeJFpeW8rHs |
+| P840 | حساب المية ألف: ألف عميل × ٣٠ دولار | ب | Think Media | ~22:50 | https://youtu.be/OeJFpeW8rHs |
+| P841 | «هل اتأخرت؟» سؤال بيتكرر كل سنة | ب | Think Media | ~2:55 | https://youtu.be/BZ9HPLx8FZc |
+| P842 | التوسع مش بيكسر الحيطة، العمق بيكسرها | ب | Think Media | ~10:55 | https://youtu.be/OeJFpeW8rHs |
+| P843 | الإعدادات الأخيرة هي اللي بتوصل المحتوى | ب | Think Media | ~0:04 | https://youtu.be/sGKXSLmZBz8 |
+| P844 | اسم القناة والهاندل ممكن يختلفوا | ب | Think Media | ~2:11 | https://youtu.be/sGKXSLmZBz8 |
+| P845 | قناة بسيطة كفاية للبداية | ب | Think Media | ~2:57 | https://youtu.be/sGKXSLmZBz8 |
+| P846 | الإعداد قبل الإطلاق | ب | Think Media | ~3:05 | https://youtu.be/sGKXSLmZBz8 |
+| P847 | فكرة إن الفيديو أصعب من النص | ب | Think Media | ~1:59 | https://youtu.be/kzJKolq4EHI |
+| P848 | «برو جيتو»: جودة كويسة بأقل تكلفة | ب | Think Media | ~6:13 | https://youtu.be/kzJKolq4EHI |
+| P849 | ميكروفون خارجي بيحسن الجودة أكتر من الكاميرا | ب | Think Media | ~6:37 | https://youtu.be/kzJKolq4EHI |
+| P850 | ممكن يكون عندك إنترو وأوتر من غير إنتاج | ب | Think Media | ~7:12 | https://youtu.be/kzJKolq4EHI |
+| P851 | جملة تعريف ثابتة في الأول | ب | Think Media | ~7:18 | https://youtu.be/kzJKolq4EHI |
+| P852 | اقفل دايمًا بنفس الطريقة | ب | Think Media | ~7:27 | https://youtu.be/kzJKolq4EHI |
+| P853 | الإنتاج شغل فريق مش فرد | ب | Jon Youshaei | ~2:08 | https://youtu.be/NdjcGrpNSF4 |
+| P854 | ابعت واحد يجيب كل الزوايا مرة واحدة | ب | Jon Youshaei | ~2:33 | https://youtu.be/NdjcGrpNSF4 |
+| P855 | الصفات اللي بتتكرر عند اللي بينجحوا | ب | Jon Youshaei | ~4:50 | https://youtu.be/NdjcGrpNSF4 |
+| P856 | التنفيذ على الأرض هو اللي بيصنع الفرق | ب | Jon Youshaei | ~7:00 | https://youtu.be/NdjcGrpNSF4 |
+| P857 | فكّر في «السوق الكلي» للفكرة | ب | Colin and Samir | ~13:39 | https://youtu.be/w52xUmjIZPk |
+| P858 | إظهار الطبق متأخر كان مشكلة | ب | Colin and Samir | ~9:21 | https://youtu.be/w52xUmjIZPk |
+| P859 | متعقّدش الحاجة أكتر من اللازم | ب | Colin and Samir | ~10:20 | https://youtu.be/w52xUmjIZPk |
+| P860 | الطبيعة البرية مش شرط للنجاح | ب | Colin and Samir | ~6:57 | https://youtu.be/w52xUmjIZPk |
+| P861 | «إيه اللي مش هتعمله تاني؟» | ب | Colin and Samir | ~8:40 | https://youtu.be/w52xUmjIZPk |

@@ -8476,3 +8476,359 @@
 3. **P782 + P783 مسجلين «وصف سلوك منصة»** مش قواعد موثقة — مش «أ»، لأن مفيش صفحة يوتيوب بتقولهم.
 4. **١٢ «دمج مع»** · صفر تكرار مستقل.
 5. **التغطية بعد الدفعة:** Nick Nimmin ١١٤ → **١٢٩** من ٢٦٨ · الإجمالي **٣١٣** من ٦٤١ = **٤٨٫٨٪** · فاضل ٣٢٨.
+
+
+---
+
+# الدفعة الكبيرة ٢٧ — @thinkmediatv: الدخل الكامل · القنوات الصغيرة اللي بتكسب (١٤ قاعدة)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Think Media · **فيديوهين ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ١٤ قاعدة · P829 → P842.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | How to Make YouTube Your Full-Time Job | https://youtu.be/BZ9HPLx8FZc |
+| ٢ | How Small Channels Are Making $100K a Year on YouTube | https://youtu.be/OeJFpeW8rHs |
+
+---
+
+## أ) «الدخل الكامل» معناه إيه (P829 – P833)
+
+### P829 — عرّف «الدخل الكامل» الأول
+
+**الحرفي:** "if you don't define full-time, then it's gonna kind of be hard to decide what it takes."
+**المثال من نفس الفيديو:** الفيديو بيبدأ بالسؤال ده قبل أي نصيحة تانية (1:01).
+**المصدر:** Think Media · How to Make YouTube Your Full-Time Job · ~1:01 · https://youtu.be/BZ9HPLx8FZc
+**الشرح:** «كامل» كلمة غامضة. التعريف برقم شهري بيحوّل الهدف لخطة، ومن غير تعريف بيفضل أمنية.
+**الحكم:** نصيحة صانع (ب). **دمج مع P647**.
+
+### P830 — اعرف مصروفك الشهري بالرقم
+
+**الحرفي:** "Maybe do you know how much you need to live on per month?"
+**المثال من نفس الفيديو:** السؤال بيتقال كأداة قبل تحديد المطلوب من القناة (7:19).
+**المصدر:** Think Media · How to Make YouTube Your Full-Time Job · ~7:19 · https://youtu.be/BZ9HPLx8FZc
+**الشرح:** الرقم الشخصي هو أساس الحساب. من غيره بتقارن نفسك بأرقام ناس تانية في مجالات تانية.
+**الحكم:** نصيحة صانع (ب). **دمج مع P647**.
+
+### P831 — اللي بيفرّق: صفات + رفع مستمر
+
+**الحرفي:** "It tells me that what it really takes to go full-time is patience, persistence, grit, tenacity, focus, discipline, and uploading videos to YouTube."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: سبع صفات + فعل واحد.
+**المصدر:** Think Media · How to Make YouTube Your Full-Time Job · ~8:30 · https://youtu.be/BZ9HPLx8FZc
+**الشرح:** القايمة بتخلط صفات وفعل. الفعل (الرفع) هو اللي بيحوّل الصفات لنتيجة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P719**.
+
+### P832 — اللي عايش من يوتيوب مش معتمد على الإعلانات
+
+**الحرفي:** "Number two, traits of highly successful full-time YouTube creators is they don't rely on YouTube AdSense."
+**المثال من نفس الفيديو:** القناة بتحطها كتاني صفة بعد التعريف والصفات الشخصية (11:14).
+**المصدر:** Think Media · How to Make YouTube Your Full-Time Job · ~11:14 · https://youtu.be/BZ9HPLx8FZc
+**الشرح:** الاعتماد على مصدر واحد بيخلي الدخل مرتبط بقرار المنصة. التنويع بيحمي الاستمرار.
+**الحكم:** نصيحة صانع (ب). **دمج مع P612**.
+
+### P833 — التأثير الأول، والدخل بعده
+
+**الحرفي:** "No, you actually should focus on influence first and realize that income comes second."
+**المثال من نفس الفيديو:** "if you spread your focus too thin too soon, it can actually be harmful." (11:44) — سبب الترتيب.
+**المصدر:** Think Media · How to Make YouTube Your Full-Time Job · ~11:39 · https://youtu.be/BZ9HPLx8FZc
+**الشرح:** الدخل بييجي من جمهور بيثق. لو الدخل جه الأول، الجمهور بيحس إنه بيتباع.
+**الحكم:** نصيحة صانع (ب). **دمج مع P648**.
+
+---
+
+## ب) القنوات الصغيرة والدخل (P834 – P842)
+
+### P834 — عدد المتابعين مش هو الدخل
+
+**الحرفي:** "having 100,000 followers means you're going to make more money than having 1,000 followers."
+**المثال من نفس الفيديو:** القناة بتقول إن ده السؤال اللي بيتكسر في الفيديو كله (1:23)، وبتعرض قنوات صغيرة بتكسب ١٠٠ ألف في السنة.
+**المصدر:** Think Media · How Small Channels Are Making $100K a Year · ~1:23 · https://youtu.be/OeJFpeW8rHs
+**الشرح:** الجمهور الصغير المحدد بيتحوّل لدخل أعلى من جمهور كبير عام. الرقم مش مقياس الدخل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P610**.
+
+### P835 — مش محتاج ملايين المتابعين عشان تكسب ملايين
+
+**الحرفي:** "you don't need millions of followers to make millions of dollars."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال، والقناة بتبني عليها الفيديو كله (6:26).
+**المصدر:** Think Media · How Small Channels Are Making $100K a Year · ~6:26 · https://youtu.be/OeJFpeW8rHs
+**الشرح:** السقف مش في عدد الناس، هو في العمق والسعر. ده بيفتح باب للقنوات الصغيرة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P834**.
+
+### P836 — التركيز المبعتر بيدي نتايج مبعترة
+
+**الحرفي:** "when you have diluted focus, you get diluted [clears throat] results."
+**المثال من نفس الفيديو:** "the reason you bounce off the wall when you do that" (9:46) — صورة اللي بيخبط في الحيطة من غير ما يخترقها.
+**المصدر:** Think Media · How Small Channels Are Making $100K a Year · ~9:46 · https://youtu.be/OeJFpeW8rHs
+**الشرح:** التشتت بيوزع الطاقة على أبواب كتير مقفولة. التركيز بيخلي كل محاولة تزوّد عمق.
+**الحكم:** نصيحة صانع (ب). **دمج مع P760**.
+
+### P837 — رسالة واحدة، مشكلة واحدة، شخص واحد، مصدر دخل واحد
+
+**الحرفي:** "One message, one problem that I solve to one person selling one revenue stream, and then, just like on a wall, you start to chip away the paint, and then eventually you break through."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: خمسة «واحد» قبل التوسع.
+**المصدر:** Think Media · How Small Channels Are Making $100K a Year · ~10:55 · https://youtu.be/OeJFpeW8rHs
+**الشرح:** التحديد الشديد هو اللي بيخلي الاختراق ممكن. التوسع بييجي بعد أول اختراق، مش قبله.
+**الحكم:** نصيحة صانع (ب). **دمج مع P836**.
+
+### P838 — كل حاجة في الأول = خبط في الحيطة
+
+**الحرفي:** "But, if you try to do all that in the beginning, all you're doing is bouncing off the wall."
+**المثال من نفس الفيديو:** "if you try to expand first, you're just bouncing off the wall." (14:10) — نفس النتيجة على التوسع.
+**المصدر:** Think Media · How Small Channels Are Making $100K a Year · ~11:27 · https://youtu.be/OeJFpeW8rHs
+**الشرح:** التوسع المبكر بيستهلك الطاقة قبل وجود اختراق. التوقيت هو الفرق، مش الفكرة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P837**.
+
+### P839 — التعمق أحسن من التوسع
+
+**الحرفي:** "we don't just have to reach more customers and more people, we can go deeper."
+**المثال من نفس الفيديو:** القناة بتربطها بحساب «ألف عميل» (22:50) كبديل عن التوسع.
+**المصدر:** Think Media · How Small Channels Are Making $100K a Year · ~22:40 · https://youtu.be/OeJFpeW8rHs
+**الشرح:** العمق بيدي دخل بلا جمهور جديد. التوسع محتاج وقت ومحتوى، والعمق محتاج عرض أحسن.
+**الحكم:** نصيحة صانع (ب). **دمج مع P835**.
+
+### P840 — حساب المية ألف: ألف عميل × ٣٠ دولار
+
+**الحرفي:** "use the math of kind of like a thousand customers, but if someone and that that with a $30 product to start, which brought us to a $120,000 a year income"
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: ١٠٠٠ × ٣٠ دولار = ٣٠ ألف في الشهر × ١٢ ≈ ١٢٠ ألف في السنة.
+**المصدر:** Think Media · How Small Channels Are Making $100K a Year · ~22:50 · https://youtu.be/OeJFpeW8rHs
+**الشرح:** الحساب بيوضح إن الرقم مش خيالي، هو عدد صغير × سعر معقول. **مثال حسابي، مش وعد**.
+**الحكم:** نصيحة صانع (ب). **دمج مع P647**.
+
+### P841 — «هل اتأخرت؟» سؤال بيتكرر كل سنة
+
+**الحرفي:** "And a huge question lately is been like is it too late to start YouTube though?"
+**المثال من نفس الفيديو:** الفيديو بيرد على السؤال ده بالتعريف والصفات، مش بـ«لأ» بس (2:55).
+**المصدر:** Think Media · How to Make YouTube Your Full-Time Job · ~2:55 · https://youtu.be/BZ9HPLx8FZc
+**الشرح:** السؤال بيفترض سقف زمني واحد للكل. الرد العملي هو تعريف الهدف وقياس المسافة له.
+**الحكم:** نصيحة صانع (ب). **دمج مع P697**.
+
+### P842 — التوسع مش بيكسر الحيطة، العمق بيكسرها
+
+**الحرفي:** "and then, just like on a wall, you start to chip away the paint, and then eventually you break through."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: التقشير المتكرر في نفس المكان، مش الخبط في حتت مختلفة.
+**المصدر:** Think Media · How Small Channels Are Making $100K a Year · ~10:55 · https://youtu.be/OeJFpeW8rHs
+**الشرح:** التكرار في نفس النقطة هو اللي بيخترق. التنويع بيوزع الضربات على حيطة كبيرة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P837**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **فيديوهين Think Media ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **P840 مثال حسابي مش وعد** — الأرقام أرقام القناة على منتج بـ٣٠ دولار، مكتوب كده جنبها.
+3. **١٢ «دمج مع»**.
+4. **التغطية بعد الدفعة:** Think Media ١٦٣ → **١٧٧** من ٣١٧ · الإجمالي **٣٦٢** من ٦٤١ = **٥٦٫٥٪** · فاضل ٢٧٩.
+
+
+---
+
+# الدفعة الكبيرة ٢٨ — @thinkmediatv: إعداد القناة · إنتاج من غير ميزانية (١٠ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Think Media · **فيديوهين ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ١٠ قواعد · P843 → P852.
+
+| # | الفيديو | اللينك |
+|---|---|---|
+| ١ | How to Create a YouTube Channel (Step-By-Step) | https://youtu.be/sGKXSLmZBz8 |
+| ٢ | Video Blogging Tips and Tricks | https://youtu.be/kzJKolq4EHI |
+
+---
+
+## أ) إعداد القناة (P843 – P846)
+
+### P843 — الإعدادات الأخيرة هي اللي بتوصل المحتوى
+
+**الحرفي:** "at the end, I'll show you a couple key extra settings that you want to make sure you dial in properly so your content can reach the right people."
+**المثال من نفس الفيديو:** الفيديو بيأجل الإعدادات دي لآخره (0:04) بعد خطوات إنشاء الحساب.
+**المصدر:** Think Media · How to Create a YouTube Channel · ~0:04 · https://youtu.be/sGKXSLmZBz8
+**الشرح:** إنشاء القناة خطوات ميكانيكية، والإعدادات هي اللي بتحدد مين يشوف المحتوى. الاتنين مش نفس الشغل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P807**.
+
+### P844 — اسم القناة والهاندل ممكن يختلفوا
+
+**الحرفي:** "And you could change this if you don't want your channel name to be the exact same as your handle."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: خيار التغيير موجود، مش إلزامي.
+**المصدر:** Think Media · How to Create a YouTube Channel · ~2:11 · https://youtu.be/sGKXSLmZBz8
+**الشرح:** الاسم الظاهر بيخدم الجمهور، والهاندل بيخدم اللينك. فصلهم بيدي حرية في الاتنين.
+**الحكم:** نصيحة صانع (ب). **دمج مع P754**.
+
+### P845 — قناة بسيطة كفاية للبداية
+
+**الحرفي:** "At this point, you do have a basic channel set up and you could start posting your first videos right away"
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: الأساسي كفاية للنشر.
+**المصدر:** Think Media · How to Create a YouTube Channel · ~2:57 · https://youtu.be/sGKXSLmZBz8
+**الشرح:** الجاهزية الكاملة مش شرط للنشر. الإعداد الأساسي بيفتح الباب، والباقي بيتظبط بعدين.
+**الحكم:** نصيحة صانع (ب). **دمج مع P683**.
+
+### P846 — الإعداد قبل الإطلاق
+
+**الحرفي:** "But before that, there are a few last important steps that you want to make sure you set up properly so that your content is really positioned well for success as you launch your channel."
+**المثال من نفس الفيديو:** القناة بتحط الخطوات دي قبل أول فيديو (3:05).
+**المصدر:** Think Media · How to Create a YouTube Channel · ~3:05 · https://youtu.be/sGKXSLmZBz8
+**الشرح:** الترتيب بيقول: الإعداد ثم النشر. النشر قبل الإعداد بيخلي أول فيديو يشتغل بأقل من إمكانياته.
+**الحكم:** نصيحة صانع (ب). **دمج مع P843**.
+
+---
+
+## ب) إنتاج من غير ميزانية (P847 – P852)
+
+### P847 — فكرة إن الفيديو أصعب من النص
+
+**الحرفي:** "There's just always a stigma around video that, man, this isn't text, this is video, it must be way harder to do."
+**المثال من نفس الفيديو:** الفيديو كله بيقدّم ١٠ نصايح تثبت إن الفيديو مش بالصعوبة اللي متخيلة (1:59).
+**المصدر:** Think Media · Video Blogging Tips and Tricks · ~1:59 · https://youtu.be/kzJKolq4EHI
+**الشرح:** الوصمة دي بتأجل البدء. الفيديو محتاج خطوات، والخطوات بتتعلم واحدة واحدة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P686**.
+
+### P848 — «برو جيتو»: جودة كويسة بأقل تكلفة
+
+**الحرفي:** "So for your video blogs, make sure they're pro, pro ghetto."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: «برو» في النتيجة، «جيتو» في الوسيلة.
+**المصدر:** Think Media · Video Blogging Tips and Tricks · ~6:13 · https://youtu.be/kzJKolq4EHI
+**الشرح:** المعيار هو وضوح النتيجة مش تكلفة المعدات. المستمع مش بيسأل عن الكاميرا، بيسأل عن الصوت.
+**الحكم:** نصيحة صانع (ب). **دمج مع P674**.
+
+### P849 — ميكروفون خارجي بيحسن الجودة أكتر من الكاميرا
+
+**الحرفي:** "And if you don't have an external microphone or something helping you out, then that is gonna improve the quality of your video."
+**المثال من نفس الفيديو:** القناة بتحط الميكروفون قبل الإضاءة في القايمة (6:37)، كأولوية.
+**المصدر:** Think Media · Video Blogging Tips and Tricks · ~6:37 · https://youtu.be/kzJKolq4EHI
+**الشرح:** الصوت الوحش بيطرد المشاهد أسرع من الصورة المتوسطة. الميكروفون أرخص تحسين متاح.
+**الحكم:** نصيحة صانع (ب). **دمج مع P675**.
+
+### P850 — ممكن يكون عندك إنترو وأوتر من غير إنتاج
+
+**الحرفي:** "But here's the thing, if you don't have a produced intro and outro, you can still have an intro and outro."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: الوظيفة موجودة، والشكل اختياري.
+**المصدر:** Think Media · Video Blogging Tips and Tricks · ~7:12 · https://youtu.be/kzJKolq4EHI
+**الشرح:** الإنترو وظيفته تعرّف وتوعد، مش جرافيك. الكلام المباشر بيعمل نفس الشغل.
+**الحكم:** نصيحة صانع (ب).
+
+### P851 — جملة تعريف ثابتة في الأول
+
+**الحرفي:** "I start out, "Hey thanks for checking out THiNK Media TV, "helping you move further and faster in media."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: اسم القناة + وعدها في سطر واحد.
+**المصدر:** Think Media · Video Blogging Tips and Tricks · ~7:18 · https://youtu.be/kzJKolq4EHI
+**الشرح:** الثبات في الفتح بيبني تعرّف سريع. المشاهد بيعرف مكانه في ثانيتين.
+**الحكم:** نصيحة صانع (ب). **دمج مع P637**.
+
+### P852 — اقفل دايمًا بنفس الطريقة
+
+**الحرفي:** "And then in the outro I say, "THiNK Media TV, helping you move further faster in media." And we always end the same way."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: نفس الجملة، نفس النهاية، كل مرة.
+**المصدر:** Think Media · Video Blogging Tips and Tricks · ~7:27 · https://youtu.be/kzJKolq4EHI
+**الشرح:** النهاية الثابتة بتخلي الفيديو يتعرف عليه من آخره. ده بيقوي العلامة بلا تكلفة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P851**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **فيديوهين Think Media ما اتحفروش قبل كده** · صفر vidIQ · صفر طبقة أ جديدة.
+2. **قواعد الإضاءة والمكان اتشالت** (فيديو الفلوجينج فيه نصايح إضاءة وخلفية) — بصرية، مش بنسجلها من ترانسكريبت.
+3. **الدفعة صغيرة (١٠) عن قصد:** فيديو إنشاء القناة معظمه خطوات حساب مش قواعد، وفيديو الفلوجينج نصه معدات — مش هكبّر العدد بقواعد ضعيفة.
+4. **٨ «دمج مع»**.
+5. **التغطية بعد الدفعة:** Think Media ١٧٧ → **١٨٧** من ٣١٧ · الإجمالي **٣٧٢** من ٦٤١ = **٥٨٫٠٪** · فاضل ٢٦٩.
+
+
+---
+
+# الدفعة الكبيرة ٢٩ — @jon_youshaei + @colinandsamir: الإنتاج كفريق · سوق الفكرة (٩ قواعد)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **قناتين** · **فيديوهين ما اتحفروش قبل كده** · **ب — نصيحة صانع**.
+**العدد:** ٩ قواعد · P853 → P861.
+
+| # | الفيديو | القناة | اللينك |
+|---|---|---|---|
+| ١ | Inside MrBeast's YouTube Machine | Jon Youshaei | https://youtu.be/NdjcGrpNSF4 |
+| ٢ | How Nick DiGiovanni Cracked the YouTube Algorithm | Colin and Samir | https://youtu.be/w52xUmjIZPk |
+
+---
+
+## أ) الإنتاج كفريق (P853 – P856)
+
+### P853 — الإنتاج شغل فريق مش فرد
+
+**الحرفي:** "I really want us to see producing as a team job, not a solo thing, which is why it's important you video everything critical."
+**المثال من نفس الفيديو:** الفريق بيسجّل كل حاجة مهمة أثناء التصوير (2:08)، عشان القرارات تتبني على مادة مش على ذاكرة.
+**المصدر:** Jon Youshaei · Inside MrBeast's YouTube Machine · ~2:08 · https://youtu.be/NdjcGrpNSF4
+**الشرح:** لما الإنتاج يبقى فريق، المادة المسجلة بتبقى اللغة المشتركة. من غيرها كل حد فاكر حاجة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P661**.
+
+### P854 — ابعت واحد يجيب كل الزوايا مرة واحدة
+
+**الحرفي:** "just send one person out there to get really good videos of every square inch and we don't need to send people out there 30 times."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: تغطية كاملة مرة، بدل ٣٠ رحلة.
+**المصدر:** Jon Youshaei · Inside MrBeast's YouTube Machine · ~2:33 · https://youtu.be/NdjcGrpNSF4
+**الشرح:** التخطيط للتغطية بيوفر رحلات. اللي بيرجع لمكان تاني كل مرة بيدفع نفس التكلفة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P853**.
+
+### P855 — الصفات اللي بتتكرر عند اللي بينجحوا
+
+**الحرفي:** "A players are obsessive, learn from mistakes, coachable, intelligent, don't make [music] excuses, believe in YouTube"
+**المثال من نفس الفيديو:** "They were very obsessive, very coachable, very intelligent, don't make excuses." (5:12) — نفس الصفات متكررة تاني.
+**المصدر:** Jon Youshaei · Inside MrBeast's YouTube Machine · ~4:50 · https://youtu.be/NdjcGrpNSF4
+**الشرح:** الصفات دي مش موهبة، هي سلوك قابل للتقييم. اللي بيدور على فريق يقيسها بدل ما يحكم بالانطباع.
+**الحكم:** نصيحة صانع (ب). **دمج مع P831**.
+
+### P856 — التنفيذ على الأرض هو اللي بيصنع الفرق
+
+**الحرفي:** "We dispatch about 50 production assistants all over the city and we'll put people at a hamburger place, at a pizza place, [music] at a big store, at an electronic store and try to guess like what somebody may want."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: ٥٠ مساعد في المدينة لأجل فكرة واحدة.
+**المصدر:** Jon Youshaei · Inside MrBeast's YouTube Machine · ~7:00 · https://youtu.be/NdjcGrpNSF4
+**الشرح:** ده وصف لحجم إنتاج قناة كبيرة، مش معيار لكل قناة. المسجل هنا كمثال على إن التنفيذ بيستهلك موارد.
+**الحكم:** نصيحة صانع (ب) — **وصف حالة، مش قاعدة لكل قناة**.
+
+---
+
+## ب) سوق الفكرة والوتيرة (P857 – P861)
+
+### P857 — فكّر في «السوق الكلي» للفكرة
+
+**الحرفي:** "We always try and think about like the total addressable market for an idea, for a YouTube idea."
+**المثال من نفس الفيديو:** القناة بتشرح الفكرة على مثال وصفة شخصية (15:04)، يعني حجم اللي ممكن يهمهم الموضوع.
+**المصدر:** Colin and Samir · How Nick DiGiovanni Cracked the YouTube Algorithm · ~13:39 · https://youtu.be/w52xUmjIZPk
+**الشرح:** الفكرة الضيقة جدًا بتحدد سقف المشاهدات من الأول. السؤال: كام واحد ممكن يدوس على ده؟
+**الحكم:** نصيحة صانع (ب). **دمج مع P636**.
+
+### P858 — إظهار الطبق متأخر كان مشكلة
+
+**الحرفي:** "We don't see the dish for over We don't see any food in this until a minute 30 seconds."
+**المثال من نفس الفيديو:** القناة بتحكي عن فيديو قديم، والملاحظة إن أول ظهور للطبق بعد دقيقة ونص (9:21).
+**المصدر:** Colin and Samir · How Nick DiGiovanni Cracked the YouTube Algorithm · ~9:21 · https://youtu.be/w52xUmjIZPk
+**الشرح:** الوعد لازم يتحقق بدري. لو الوعد «أكل»، أول ظهور للأكل بعد دقيقة ونص بيخسر ناس.
+**الحكم:** نصيحة صانع (ب). **دمج مع P1**.
+
+### P859 — متعقّدش الحاجة أكتر من اللازم
+
+**الحرفي:** "I I I don't want to over complicate things and that's getting a little bit more complicated and technical than I might want to get now."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: رفض التفاصيل التقنية في مقابلة عامة.
+**المصدر:** Colin and Samir · How Nick DiGiovanni Cracked the YouTube Algorithm · ~10:20 · https://youtu.be/w52xUmjIZPk
+**الشرح:** التعقيد بيبطّأ القرار. أغلب الفيديوهات مش محتاجة نظام معقد، محتاجة فكرة واضحة وتنفيذ.
+**الحكم:** نصيحة صانع (ب). **دمج مع P683**.
+
+### P860 — الطبيعة البرية مش شرط للنجاح
+
+**الحرفي:** "So, like, and also I knew that natural light, I remember them saying even to me that during Masteref that natural light you couldn't beat."
+**المثال من نفس الفيديو:** القناة بتحكي إن الإضاءة الطبيعية كانت أفضل من المعدات (6:57).
+**المصدر:** Colin and Samir · How Nick DiGiovanni Cracked the YouTube Algorithm · ~6:57 · https://youtu.be/w52xUmjIZPk
+**الشرح:** ده رأي في سياق تصوير أكل. مش قاعدة بصرية عامة، ومسجل هنا كمعلومة من الحلقة.
+**الحكم:** نصيحة صانع (ب) — **معلومة سياقية، مش قاعدة**.
+
+### P861 — «إيه اللي مش هتعمله تاني؟»
+
+**الحرفي:** "Yeah, I was going to say, what what would you never do today that you did back then?"
+**المثال من نفس الفيديو:** السؤال بيتقال لصانع كبير عن بداياته (8:40)، وجوابه بيحدد اللي اتغير.
+**المصدر:** Colin and Samir · How Nick DiGiovanni Cracked the YouTube Algorithm · ~8:40 · https://youtu.be/w52xUmjIZPk
+**الشرح:** السؤال ده أداة مراجعة: الفرق بين نسختك القديمة والحالية هو اللي بتتعلم منه، مش نجاحك الحالي.
+**الحكم:** نصيحة صانع (ب). **دمج مع P814**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **فيديوهين ما اتحفروش قبل كده** (Jon Youshaei + Colin and Samir) · صفر vidIQ · صفر طبقة أ جديدة.
+2. **الدفعة صغيرة (٩) عن قصد:** الاتنين مقابلات، والمقابلة معظمها حكاية مش قاعدة. مسجلت القواعد اللي فيها نصيحة قابلة للتطبيق بس.
+3. **P856 وP860 مسجلين «وصف حالة/معلومة سياقية»** مش قواعد عامة.
+4. **٦ «دمج مع»**.
+5. **التغطية بعد الدفعة:** Jon Youshaei ٣ → **٧** · Colin and Samir ١٦ → **٢١** · الإجمالي **٣٨١** من ٦٤١ = **٥٩٫٤٪** · فاضل ٢٦٠.
