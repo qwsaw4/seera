@@ -1017,3 +1017,87 @@
 ---
 
 **تقدّم الشغل:** اتدفّع **٤٣٦٤ فيديو** · اتفرّغ كامل **٤٣٠٢** · قواعد **٢٠** (P1–P20) · متحققة من مستندات يوتيوب **٣** (P6 · P16 · P17) · «مشوفتهاش» **٩٢** صف (٦٢ بدون ترانسكريبت + ٣٠ مقطوع).
+
+
+---
+
+# إضافة على `ops/youtube/official-rules.md` — دفعة ٦ (معيار «القالب المتكرر» بالتفصيل)
+
+**بتتضاف بعد دفعة ٥. بتكمّل P16 — ودي النسخة اللي يتقاس عليها كل فيديو قبل النشر.**
+**كل حرف هنا منقول من صفحة يوتيوب نفسها:** https://support.google.com/youtube/answer/1311392
+
+**تصحيح في دفعة ٢:** في شرح P6 كان مكتوب «١٩٠٠٠ ساعة مشاهدة» — **الصح ٨٠٠٠ ساعة**. نص يوتيوب: "8,000 qualified watch hours in the last 365 days". اتصحح في الملف.
+
+---
+
+## P16-أ — إيه بالظبط «قالب متكرر»؟ تعريف يوتيوب بالحرف
+
+> "Generic or repetitive content includes content that looks like it's made with a template, or that may feel repetitive to viewers after watching several videos in a row from the same channel."
+> "channels where content feels interchangeable from video to video are not allowed to monetize. In other words, your channel shouldn't have content that appears to be produced using a template or where each video doesn't deliver creative, educational, or other value to the viewer."
+> "What's important is that the substance of each video should be **materially varied** and deliver creative, educational, or other value."
+
+**نقطة مهمة:** الحكم على **القناة** مش على فيديو واحد. يوتيوب بيقول إن المراجعين بيبصوا على: الموضوع الأساسي · أكتر الفيديوهات مشاهدة · أحدث الفيديوهات · أكبر نسبة من وقت المشاهدة · الميتاداتا (عنوان/ثمبنيل/وصف) · صفحة «About».
+
+---
+
+## P16-ب — اللي يوتيوب قاله «مسموح» بالحرف (٦ أمثلة)
+
+1. "Same intro and outro for your videos, but the bulk of your content is different"
+2. "Similar content, like a series following a set of characters across episodes or a channel that does product reviews, but in which each video has a distinct storyline, focus, or concept"
+3. "Content with a cohesive storyline that doesn't rely solely on shock value to generate views"
+4. "Content that showcases your authentic perspective when building on a popular video format or theme, like a Short that puts your own personalized spin on a trend"
+5. "Content that expresses your unique creative voice, like using AI to visualize a unique character and narrative you invented"
+6. "Content that utilizes creative tools to assist in delivering a unique, well-researched, or creative narrative, like using AI to edit your video scripts or generate a unique background visual for your content"
++ "If you use automated tools or templates to help create your content, the final product must still demonstrate your creative vision and provide educational or entertainment value."
+
+---
+
+## P16-ج — اللي يوتيوب قاله «مخالف» بالحرف (٨ بنود)
+
+**من قسم Generic or Repetitive:**
+1. "Similar or repetitive content with low educational value, commentary, narratives, or minimal variation across videos"
+2. "Videos where characters are put in the same situation over and over again with the same outcome (i.e., using a highly similar storyline template across multiple videos)"
+3. "Image slideshows, templated storylines, or scrolling text with minimal or no narrative, commentary, or educational value"
+4. "AI-generated content made with generic or unoriginal templates giving the impression of mass production without adding the creator's original, authentic insights or perspective"
+
+**من قسم Unsatisfying or Off-putting:**
+5. "Content that repeatedly uses disturbing themes (such as violence or loss) without building a cohesive narrative"
+6. "Channels that heavily rely on generic templates or emotionally manipulative themes, like a series showing repetitive scenarios of animals in exaggerated distress or peril"
+7. "Content that lacks a clear narrative arc or logical progression, such as videos that stitch together unrelated or inconsistent AI clips to surprise or shock viewers"
+8. "Content that uses deceptive or misleading imagery or narratives, such as realistic visuals tricking viewers into believing a fake celebrity death or natural disaster has occurred"
+
+---
+
+## P16-د — كل بند مخالف ← إيه اللي في شغلنا ممكن يقع تحته
+
+| بند يوتيوب | فين الخطر عندنا | علامة الخطر (binary) |
+|---|---|---|
+| ١. تشابه بتغيير قليل | أفلام «تغريبة»: نفس بناء الحلقة (بداية → مشكلة → حل) بنفس الإيقاع | لو حطيت آخر فيلمين جنب بعض، هل البناء واحد؟ |
+| ٢. نفس الموقف بنفس النتيجة | سلاسل الحكايات اللي بطلها بيعمل نفس الحاجة كل حلقة | هل الحل/النتيجة مختلف؟ |
+| ٣. شرائح صور بلا سرد | أفلام الصور المولّدة لو التعليق الصوتي وصف مش حكاية | هل في سرد متصل ولا الصور بتتبدل والكلام بيوصفها؟ |
+| ٤. AI بقالب عام | لو الفيلم كله «صورة + فويس أوفر» بنفس الاستايل كل مرة من غير زاوية من عندنا | هل فيه تحليل/زاوية/معلومة مش موجودة في الفيلم اللي قبله؟ |
+| ٥. موضوعات مزعجة بدون سرد متماسك | حكايات فيها موت/فقد/عنف متكرر من غير بناء | هل كل مشهد مزعج بيخدم حبكة؟ |
+| ٦. قوالب عاطفية متكررة (حيوانات في خطر) | لو دخلنا محتوى أطفال/حيوانات بأزمات متكررة | هل الأزمة مختلفة كل حلقة؟ |
+| ٧. مقاطع AI غير مترابطة | لو المونتاج بيجمع لقطات مش من نفس الحكاية | هل كل لقطة من نفس الخط السردي؟ |
+| ٨. صور مضللة | صور واقعية لأحداث/أشخاص حقيقيين بشكل يوهم إنها حقيقية | هل فيه لقطة ممكن تتفهم على إنها تسجيل حقيقي؟ |
+
+---
+
+## P16-هـ — فحص ٨ أسئلة قبل نشر أي فيديو (نعم/لا/مش متأكد)
+
+1. هل فيه سرد متصل من أول الفيديو لآخره (مش تجميع لقطات)؟
+2. هل زاوية الفيلم مختلفة فعليًا عن الفيلم اللي قبله على نفس القناة؟
+3. هل النتيجة/النهاية مختلفة عن الحلقة السابقة (مش نفس الموقف بنفس النتيجة)؟
+4. هل فيه حاجة من عندنا: تحليل، تفسير، رأي، معلومة مش منقولة؟
+5. هل كل لقطة بتخدم الحكاية (مفيش لقطة «تعبانة» للتطويل)؟
+6. لو فيه ألم/فقد/خطر: هل بيخدم حبكة متماسكة (مش إثارة للصدمة)؟
+7. هل أي صورة ممكن تتفهم على إنها تسجيل حقيقي لحدث/شخص حقيقي؟ (لو أيوة = مشكلة)
+8. هل الفيديو ده مختلف **بالمضمون** عن آخر ٣ فيديوهات، ولا مختلف بالعنوان بس؟
+
+**القرار:** أي «لا» في ١–٤ أو ٨ = الفيديو مش جاهز للمونيتايزيشن (ينزل زي ما هو لو القناة مش في البرنامج، بس مايتقدمش بيه). أي «نعم» في ٧ = يتصلح قبل النشر.
+
+**ملاحظة kids:** لو القناة «made for kids» فيه سياسة تانية (quality principles for kids and family) — مكتوبة في نفس الصفحة، ولسه ما اشتغلتش عليها.
+
+---
+
+**الحكم:** **متحققة** (كل البنود منقولة حرفيًا من صفحة يوتيوب). · **الطبقة: أ — إلزامية.**
