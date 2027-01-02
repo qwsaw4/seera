@@ -42,7 +42,6 @@ def build(slug="dar-elmohemmat"):
  <div class="rule"></div>
  {secs}
  <div class="halls">{c['halls']}</div>
- <div class="close">بالهنا والشفا</div>
  <div class="foot"><span class="txt">نموذج مقترح — الأصناف تُعدّل حسب باقتكم · تصميم: عبدالله</span></div>
 </div></body></html>"""
     open(f"{slug}.html","w",encoding="utf-8").write(html)
