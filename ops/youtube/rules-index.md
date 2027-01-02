@@ -1,8 +1,8 @@
-# فهرس كل القواعد — P1 → P1058
+# فهرس كل القواعد — P1 → P1102
 
-**الإجمالي:** 1058 قاعدة · **الطبقة أ:** 16 · **ب:** 1042
+**الإجمالي:** 1102 قاعدة · **الطبقة أ:** 16 · **ب:** 1086
 
-**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٧٦ (P501–P1058). الطبقة أ بتتحسب بالسكربت من سطر «الحكم».
+**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٨٢ (P501–P1102). الطبقة أ بتتحسب بالسكربت من سطر «الحكم».
 
 | # | القاعدة | الطبقة | القناة | الدقيقة | اللينك |
 |---|---|---|---|---|---|
@@ -1064,3 +1064,47 @@
 | P1056 | «١٠ من ١٠» بتوجع دايمًا | ب | Colin and Samir | ~6:44 | https://youtu.be/evwBqYv_G4E |
 | P1057 | أفكار كل يوم، مش لما تحتاج | ب | Colin and Samir | ~4:09 | https://youtu.be/WiykZ3rYBuQ |
 | P1058 | «لأ» بتحمي وقت الطرفين | ب | Jon Youshaei | ~0:00 | https://youtu.be/aZVXqD4APgo |
+| P1059 | أول لقطة هي أول اختبار للتميّز | ب | Film Booth | ~0:15 | https://youtu.be/jOJ4lpRV0U4 |
+| P1060 | «هاي جايز» مش بداية | ب | Film Booth | ~1:30 | https://youtu.be/jOJ4lpRV0U4 |
+| P1061 | المشاهد لازم يحس بالفرق من أول ثانية | ب | Film Booth | ~1:20 | https://youtu.be/jOJ4lpRV0U4 |
+| P1062 | اللقطة الأولى بتحضّر الفيديو كله | ب | Film Booth | ~1:26 | https://youtu.be/jOJ4lpRV0U4 |
+| P1063 | اعمل حكة، والحك مش إلا بالدوس | ب | Film Booth | ~0:15 | https://youtu.be/wm2iLku0jzY |
+| P1064 | أسئلة أكتر من إجابات | ب | Film Booth | ~0:20 | https://youtu.be/wm2iLku0jzY |
+| P1065 | الدايرة بتحكي إن فيه حاجة مهمة | ب | Film Booth | ~2:46 | https://youtu.be/wm2iLku0jzY |
+| P1066 | الاحتفاظ قبل الكمية | ب | Film Booth | ~0:37 | https://youtu.be/d3upcMQHtmM |
+| P1067 | يوتيوب عايز وقت مشاهدة متزايد | ب | Film Booth | ~1:38 | https://youtu.be/d3upcMQHtmM |
+| P1068 | الوتيرة على قد أسلوبك | ب | Film Booth | ~2:24 | https://youtu.be/d3upcMQHtmM |
+| P1069 | الشورت مش لازم يكون طويل | ب | Film Booth | ~2:02 | https://youtu.be/3kql_ZttV3c |
+| P1070 | الفيديو اللي مش عاجبك بعد الرفع بيتشال | ب | Film Booth | ~0:58 | https://youtu.be/1sgXypwijO8 |
+| P1071 | بتنافس نفسك بس | ب | Nick Nimmin | ~0:37 | https://youtu.be/H_XJa5I95Zo |
+| P1072 | المقارنة بتعمل قرارات محتوى غلط | ب | Nick Nimmin | ~0:56 | https://youtu.be/H_XJa5I95Zo |
+| P1073 | الرفع بلا هدف مش استراتيجية | ب | Nick Nimmin | ~1:56 | https://youtu.be/LouowuM221A |
+| P1074 | ابدأ الفيديو بعين المشاهد | ب | Nick Nimmin | ~2:35 | https://youtu.be/LouowuM221A |
+| P1075 | إدّي الناس اللي جم عشانه | ب | Nick Nimmin | ~2:47 | https://youtu.be/LouowuM221A |
+| P1076 | متضيّعش وقت في اللي مش مهم | ب | Nick Nimmin | ~2:52 | https://youtu.be/LouowuM221A |
+| P1077 | المكتوب أوضح من اللي بتدوّر عليه | ب | Nick Nimmin | ~2:05 | https://youtu.be/H_XJa5I95Zo |
+| P1078 | الحل مش في زرار مخفي | ب | Nick Nimmin | ~2:05 | https://youtu.be/H_XJa5I95Zo |
+| P1079 | مش لازم تكون انت المحتوى | ب | Think Media | ~3:45 | https://youtu.be/qL6-JcdRfYY |
+| P1080 | الحساب المساعد بيغذي الأساسي | ب | Think Media | ~4:56 | https://youtu.be/qL6-JcdRfYY |
+| P1081 | افتكر ليه الناس متابعاك | ب | Think Media | ~6:40 | https://youtu.be/qL6-JcdRfYY |
+| P1082 | «مش عارف» بداية مش مشكلة | ب | Think Media | ~12:08 | https://youtu.be/of-F0EZdKVM |
+| P1083 | البداية بلا فلوس ولا معارف | ب | Think Media | ~10:44 | https://youtu.be/of-F0EZdKVM |
+| P1084 | البداية من اللي متاح قدامك | ب | Think Media | ~6:06 | https://youtu.be/of-F0EZdKVM |
+| P1085 | معلومة غلط بتتحول لاعتقاد | ب | Nick Nimmin | ~0:11 | https://youtu.be/DoR1l3SsxJg |
+| P1086 | الوش مش دايمًا الحل | ب | Nick Nimmin | ~2:34 | https://youtu.be/DoR1l3SsxJg |
+| P1087 | مش شرط نص على الثمبنيل | ب | Nick Nimmin | ~3:19 | https://youtu.be/DoR1l3SsxJg |
+| P1088 | الأسطورة بتقتل الثقة قبل التجربة | ب | Nick Nimmin | ~3:38 | https://youtu.be/DoR1l3SsxJg |
+| P1089 | الناس بتحكم من العرض والخلفية | ب | Nick Nimmin | ~0:34 | https://youtu.be/AzPhGLFvoc8 |
+| P1090 | التناقض بين الشكل والكلام بيكسر الثقة | ب | Nick Nimmin | ~1:11 | https://youtu.be/AzPhGLFvoc8 |
+| P1091 | الصورة أقوى من الكلام في التقييم | ب | Nick Nimmin | ~2:19 | https://youtu.be/AzPhGLFvoc8 |
+| P1092 | الشو الثابت مش حاجة مخيفة | ب | Think Media | ~1:51 | https://youtu.be/eNZX3tyxK7k |
+| P1093 | بنية الشو هي المهم | ب | Think Media | ~2:07 | https://youtu.be/eNZX3tyxK7k |
+| P1094 | اكتب الأفكار فورًا | ب | Think Media | ~0:42 | https://youtu.be/bKvfzxtadL8 |
+| P1095 | الكاميرا اللي مش عارف تستخدمها متستخدمهاش | ب | Think Media | ~2:35 | https://youtu.be/bKvfzxtadL8 |
+| P1096 | ميكروفون مش شرط للبداية | ب | Think Media | ~3:43 | https://youtu.be/bKvfzxtadL8 |
+| P1097 | فيديو واحد جاب مليون وسبعمية ألف | ب | Think Media | ~0:09 | https://youtu.be/eNZX3tyxK7k |
+| P1098 | كن محدّد، مش عام | ب | Think Media | ~0:00 | https://youtu.be/k_OsOywQSag |
+| P1099 | العنوان العام مشكلة أساسية | ب | Think Media | ~0:00 | https://youtu.be/k_OsOywQSag |
+| P1100 | تعديل بالـAI جاي | ب | Think Media | ~0:00 | https://youtu.be/E1xNmbRK8i0 |
+| P1101 | تقييم الفيديو بالـAI بيدي أسباب | ب | Think Media | ~0:00 | https://youtu.be/E1xNmbRK8i0 |
+| P1102 | أدوات بتقترح أفكار | ب | Think Media | ~0:00 | https://youtu.be/E1xNmbRK8i0 |
