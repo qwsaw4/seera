@@ -1,7 +1,7 @@
 # Seera sales playbook
 
 Internal. Every message we send and every reply we give comes from this file, not from improvisation.
-Prices are fixed: one-page site 499 EGP · business management program 2,500 EGP · cafe/restaurant printed menu 550 EGP per page · QR menu 1,200 EGP · wedding dinner card 450 EGP · full identity 3,500 EGP (prices set 2 Jan 2027) · stock/Excel cleanup 900 EGP.
+Prices are fixed: one-page site 499 EGP · business management program 2,500 EGP · cafe/restaurant printed menu 550 EGP per page + 150 EGP each extra page · QR menu 1,200 EGP · wedding dinner card 450 EGP · full identity 3,500 EGP (prices set 2 Jan 2027) · stock/Excel cleanup 900 EGP.
 Nothing is discounted without main's approval. Nothing is promised that we cannot deliver the same day.
 
 ## 1. Who buys, and who decides
@@ -39,7 +39,7 @@ Then one line of consequence in their language, then the offer. No preamble, no 
 One offer per message. Never a price list.
 
 - Gym / clinic / shop: the management program, 2,500 EGP. Includes entering their existing member or patient list, an hour of training, and a month of support. They do nothing except send one file of names (Excel, photo of the notebook, or a WhatsApp export).
-- Cafe / restaurant: printed menu 550 EGP, QR menu 1,200 EGP, delivered in 24-48 hours. They send the menu; we build it. Wedding halls: dinner card 450 EGP. Full identity: 3,500 EGP.
+- Cafe / restaurant: printed menu 550 EGP (150 EGP each extra page), QR menu 1,200 EGP, delivered in 24-48 hours. They send the menu; we build it. Wedding halls: dinner card 450 EGP. Full identity: 3,500 EGP.
 - Anyone who only needs a presence: the one-page site, 499 EGP, 24 hours, from their own content.
 - Anyone drowning in spreadsheets: stock/Excel cleanup, 900 EGP.
 
