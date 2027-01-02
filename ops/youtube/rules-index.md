@@ -1,8 +1,8 @@
-# فهرس الـ٥٠٠ قاعدة — قواعد يوتيوب (qwsaw4/seera)
+# فهرس كل القواعد — P1 → P789
 
-**التاريخ:** ٢ يناير ٢٠٢٧ · **الإجمالي:** ٦٨٢ قاعدة (P1–P682) · **الملفات:** ٣٩ دفعة (batch1–batch39).
+**الإجمالي:** 789 قاعدة · **الطبقة أ:** 16 · **ب:** 773
 
-**الطبقة أ** = متحققة من توثيق يوتيوب · **ب** = نصيحة صانع · **ج** = معرفة مسجلة (مش قاعدة، مش بتدخل البوابة).
+**المصدر:** index-500.md (P1–P500) + الدفعات ٣٢–٤٥ (P501–P789). الطبقة أ بتتحسب بالسكربت من سطر «الحكم» في كل قاعدة.
 
 | # | القاعدة | الطبقة | القناة | الدقيقة | اللينك |
 |---|---|---|---|---|---|
@@ -506,205 +506,292 @@
 | P498 | الريأكشن بيوصّلك لجمهور جديد | ب | Think Media | 3:04 | https://youtu.be/bulcOIY5o5o |
 | P499 | اسم القناة يقول انت بتعمل إيه | ب | Think Media | 2:30 | https://youtu.be/8EPZ8ndasMg |
 | P500 | الاسم والحاندل بيتغيروا، فمتجمّدش | ب | Think Media | 0:06 | https://youtu.be/8EPZ8ndasMg |
-| P501 | الوش بيسهّل الكليك، حتى لو مش شرط | ب | Think Media | 1:19 | https://youtu.be/sXIbLsy4bbY |
-| P502 | الثمبنيل بيولّد سؤال في دماغ المشاهد | ب | Think Media | 3:10 | https://youtu.be/sXIbLsy4bbY |
-| P503 | البسيط بيكسب المعقّد (بدليل مقارنة) | ب | Think Media | 4:24 | https://youtu.be/sXIbLsy4bbY |
-| P504 | العنوان لوحده مش كفاية، الثمبنيل بيكمّل الصورة | ب | Think Media | 4:06 | https://youtu.be/dG10tAh_HME |
-| P505 | عنوان عادي + ثمبنيل ممتاز أقوى من العكس | ب | Think Media | 6:02 | https://youtu.be/dG10tAh_HME |
-| P506 | الثمبنيل هو العنصر رقم واحد | ب | Think Media | 6:12 | https://youtu.be/dG10tAh_HME |
-| P507 | متعملش نفس الثمبنيل ٣ مرات بألوان مختلفة | ب | Think Media | 7:24 | https://youtu.be/dG10tAh_HME |
-| P508 | الثمبنيل بيكمّل العنوان، مش يكرّره | ب | Think Media | 2:08 | https://youtu.be/VtedCmpxMy4 |
-| P509 | لو مش عارف تكتب عنوان، قلّد اللي شغال في مجالك | ب | Think Media | 1:16 | https://youtu.be/UIsnzImvw2Y |
-| P510 | الأصالة مش شرط للنجاح (رأي مخالف مسجل) | ب | Think Media | 3:57 | https://youtu.be/UIsnzImvw2Y |
-| P511 | «مشاهدات في الساعة» مقياس حداثة | ب | Think Media | 2:05 | https://youtu.be/UIsnzImvw2Y |
-| P512 | أول مبادئ الكليك: فضول · خوف · رغبة · سلطة · وقت · توقيت | ب | Think Media | 4:58 | https://youtu.be/UIsnzImvw2Y |
-| P513 | عرّف المشكلة اللي قناتك بتحلّها | ب | Think Media | 1:13 | https://youtu.be/wh97VSPdiLE |
-| P514 | صياغة مشكلة المشاهد أحسن منه | ب | Think Media | 1:26 | https://youtu.be/wh97VSPdiLE |
-| P515 | القناة بتوعد وعد، والجمهور بيرجع عليه | ب | Think Media | 2:21 | https://youtu.be/wh97VSPdiLE |
-| P516 | لو الوعد مش بيتحقق، الثقة بتقل مش الفيديو بس | ب | Think Media | 2:10 | https://youtu.be/wh97VSPdiLE |
-| P517 | فيه وعد لازم تقوله صريح | ب | Think Media | 1:50 | https://youtu.be/wh97VSPdiLE |
-| P518 | في الأوتوميشن، شيل نفسك من القرار | ب | Think Media | 2:35 | https://youtu.be/2CxNkhGupuA |
-| P519 | ادرس النيتش عشان تعرف إزاي الناس بتكبر بسرعة | ب | Think Media | 5:25 | https://youtu.be/2CxNkhGupuA |
-| P520 | النيتشات اللي ليها جمهور متعصب مبتبطّلش استهلاك | ب | Think Media | 8:29 | https://youtu.be/2CxNkhGupuA |
-| P521 | الشورت في الفيد مالوش انطباعات ولا CTR | ب | Think Media | 2:51 | https://youtu.be/sCYPhd1D7lI |
-| P522 | الثمبنيل مش هو سبب انتشار الشورت | ب | Think Media | 3:13 | https://youtu.be/sCYPhd1D7lI |
-| P523 | ٩٠٪ نسبة مشاهدة مش ضمان انتشار | ب | Think Media | 1:48 | https://youtu.be/sCYPhd1D7lI |
-| P524 | ٦٨ إعداد بعد الرفع، والاستعجال هنا بيقتل الفيديو | ب | Think Media | 0:05 | https://youtu.be/VtedCmpxMy4 |
-| P525 | اقلب الترتيب: العنوان والثمبنيل قبل الرفع | ب | Think Media | 0:36 | https://youtu.be/VtedCmpxMy4 |
-| P526 | الوصف ليه وظيفتين: تطابق + دعوة | ب | Think Media | 3:35 | https://youtu.be/VtedCmpxMy4 |
-| P527 | «تطوير جمهور» أهم من «نمو» | ب | Nick Nimmin | 0:23 | https://youtu.be/NcBQSrz-x1s |
-| P528 | «مشاهدات ومشتركين» هدف افتراضي مش هدف | ب | Nick Nimmin | 1:04 | https://youtu.be/NcBQSrz-x1s |
-| P529 | عرّف مين بتحاول توصله، ده بيحسّن العناوين | ب | Nick Nimmin | 2:12 | https://youtu.be/NcBQSrz-x1s |
-| P530 | قرر قبل الفيديو: بحث ولا توصية | ب | Nick Nimmin | 2:02 | https://youtu.be/xYYQe24urR8 |
-| P531 | استهدف كلمات تقدر تنافس عليها | ب | Nick Nimmin | 2:06 | https://youtu.be/xYYQe24urR8 |
-| P532 | اتعلّم تقرا الأنالتكس | ب | Nick Nimmin | 2:17 | https://youtu.be/xYYQe24urR8 |
-| P533 | راقب استجابة «الجماهير» مش استجابة أصحابك | ب | Nick Nimmin | 3:04 | https://youtu.be/xYYQe24urR8 |
-| P534 | تقرير الاحتفاظ بيقولك الافتتاحية محتاجة شغل | ب | Nick Nimmin | 3:52 | https://youtu.be/xYYQe24urR8 |
-| P535 | الاحتفاظ مش رقم واحد، تقرير | ب | Nick Nimmin | 3:37 | https://youtu.be/xYYQe24urR8 |
-| P536 | الفيديو اللي مش بيجيب مشاهدات = انت مش عارف تستخرج رد الفعل | ب | Nick Nimmin |  |  |
-| P537 | لما تغيّر تاريخ في العنوان، غيّره في الوصف والتاجز | ب | Nick Nimmin | 0:40 | https://youtu.be/WoU8ri3GTsU |
-| P538 | الرخصة القياسية، مش Creative Commons | ب | Nick Nimmin | 2:52 | https://youtu.be/WoU8ri3GTsU |
-| P539 | كل اللي بتوعد بيه على صفحة القناة لازم يكون صح | ب | Nick Nimmin | 3:54 | https://youtu.be/WoU8ri3GTsU |
-| P540 | مفيش حيلة تغلب تجربة المشاهد | ب | Nick Nimmin | 2:13 | https://youtu.be/d0wC_UdeDgU |
-| P541 | صفحة القناة بتنظّم الوصول | ب | Nick Nimmin | 4:40 | https://youtu.be/d0wC_UdeDgU |
-| P542 | التفاصيل بتفرق أكتر عند القناة الصغيرة | ب | Nick Nimmin | 5:07 | https://youtu.be/d0wC_UdeDgU |
-| P543 | الإحصائيات مش شرط للتوصية (اعتراف مهم) | ب | Nick Nimmin | 5:35 | https://youtu.be/d0wC_UdeDgU |
-| P544 | التوصية بتتأثر بمن انت، مش بالأرقام بس | ب | Nick Nimmin | 5:18 | https://youtu.be/d0wC_UdeDgU |
-| P545 | حسّن لتجربة الموبايل الأول | ب | Nick Nimmin | 0:11 | https://youtu.be/rBSq17oFUdc |
-| P546 | الثمبنيل بيختفي بسرعة على الموبايل | ب | Nick Nimmin | 1:18 | https://youtu.be/rBSq17oFUdc |
-| P547 | نص الثمبنيل لازم يتقري وهو مصغّر | ب | Nick Nimmin | 2:04 | https://youtu.be/rBSq17oFUdc |
-| P548 | موضوع الثمبنيل بيتحدد بالنيتش | ب | Nick Nimmin | 2:04 | https://youtu.be/rBSq17oFUdc |
-| P549 | «عايز مشتركين» مش هدف محدد | ب | Nick Nimmin |  |  |
-| P550 | فيه سبب ورا كل رقم بتطلبه | ب | Nick Nimmin |  |  |
-| P551 | قلّل المخاطرة بالخطوات الصح | ب | Nick Nimmin |  |  |
-| P552 | الأخطاء المتكررة سبب توقف النمو | ب | Nick Nimmin | 0:07 | https://youtu.be/NcBQSrz-x1s |
-| P553 | ابحث قبل ما تسجّل (قانون القناة الأول) | ب | Think Media | 1:56 | https://youtu.be/_6U-4L4apoY |
-| P554 | ترافيك الريل تايم بييجي من البحث، مش من الجديد | ب | Think Media | 1:35 | https://youtu.be/_6U-4L4apoY |
-| P555 | قِس حجم البحث قبل ما تختار التوبيك | ب | Think Media | 4:52 | https://youtu.be/_6U-4L4apoY |
-| P556 | التحديد بيطابق نيّة الباحث | ب | Think Media | 6:58 | https://youtu.be/_6U-4L4apoY |
-| P557 | الفيديو بيترتب في جوجل كمان | ب | Think Media | 10:26 | https://youtu.be/_6U-4L4apoY |
-| P558 | حط عبارة البحث في كلامك | ب | Think Media | 14:17 | https://youtu.be/_6U-4L4apoY |
-| P559 | المشاهدات سهلة التلاعب، الدقايق لأ | ب | Think Media | 2:18 | https://youtu.be/RFAT16AJXk8 |
-| P560 | الدقايق هي اللي بتفرق | ب | Think Media | 3:03 | https://youtu.be/RFAT16AJXk8 |
-| P561 | الترتيب: ثمبنيل ← عنوان ← هوك | ب | Think Media | 5:16 | https://youtu.be/RFAT16AJXk8 |
-| P562 | ٢٠ دقيقة على ١٠ ثواني | ب | Think Media | 5:16 | https://youtu.be/RFAT16AJXk8 |
-| P563 | المشكلة في الأفكار مش في التنفيذ | ب | Think Media | 0:00 | https://youtu.be/IAXSTyQ6eNM |
-| P564 | التقط الأفكار ٢٤/٧ | ب | Think Media | 0:47 | https://youtu.be/ZuUOWFfk7kk |
-| P565 | ١٠ أفكار في اليوم، مش ١٠ أفكار كويسة | ب | Think Media | 2:55 | https://youtu.be/ZuUOWFfk7kk |
-| P566 | الفكرة الحلوة بتيجي من كتير وحش | ب | Think Media | 2:13 | https://youtu.be/ZuUOWFfk7kk |
-| P567 | قايمة أفكار مكتوبة = أصل شغال | ب | Think Media | 2:02 | https://youtu.be/ZuUOWFfk7kk |
-| P568 | فيسبوك بيقلل وصول لينكات يوتيوب | ب | Think Media | 2:20 | https://youtu.be/9Dyg3suBSCE |
-| P569 | بوست المجتمع أداة إحياء | ب | Think Media | 3:28 | https://youtu.be/9Dyg3suBSCE |
-| P570 | اتعلّم من استراتيجية ثمبنيل نيتفليكس | ب | Think Media | 10:39 | https://youtu.be/9Dyg3suBSCE |
-| P571 | فيه إحساس لازم تشيله من الفيديو القديم | ب | Think Media | 10:39 | https://youtu.be/9Dyg3suBSCE |
-| P572 | فكر في اسم البراند مش اسم القناة | ب | Think Media | 0:59 | https://youtu.be/WN-GnOM3oHw |
-| P573 | اسم = توبيك + صفة | ب | Think Media | 3:23 | https://youtu.be/WN-GnOM3oHw |
-| P574 | قلّد الماسترز في الأسماء | ب | Think Media | 4:35 | https://youtu.be/WN-GnOM3oHw |
-| P575 | شوف الاسم متاخد ولا لأ قبل ما تختاره | ب | Think Media | 7:08 | https://youtu.be/WN-GnOM3oHw |
-| P576 | الطلب على التوبيك هو الفرق بين عنوانين | ب | Think Media | 3:08 | https://youtu.be/RB07zxDBUaU |
-| P577 | الفكرة الكبيرة تخص الأغلبية | ب | Think Media | 4:14 | https://youtu.be/RB07zxDBUaU |
-| P578 | ابحث عن عناصر الفكرة الكبيرة في توبيكات تانية | ب | Think Media | 4:28 | https://youtu.be/RB07zxDBUaU |
-| P579 | الكبير بينشر أي حاجة والنتيجة بتفرق | ب | Nick Nimmin | 1:26 | https://youtu.be/Hu_yz2Z_iAc |
-| P580 | الجمهور المبني هو اللي بيشتري أول ساعة | ب | Nick Nimmin | 1:23 | https://youtu.be/Hu_yz2Z_iAC |
-| P581 | ٥٠٠ مشترك = الكرة لسه بتبدأ | ب | Nick Nimmin | 2:37 | https://youtu.be/Hu_yz2Z_iAC |
-| P582 | الناس مش مهتمة بفيديو حياتك إلا لو عارفينك | ب | Nick Nimmin | 4:00 | https://youtu.be/Hu_yz2Z_iAC |
-| P583 | لو الهدف نمو، اكتب للمشاهد الجديد | ب | Nick Nimmin | 3:50 | https://youtu.be/Hu_yz2Z_iAC |
-| P584 | الكليك بيصعب مع زيادة الانطباعات | ب | Nick Nimmin | 2:22 | https://youtu.be/qsu8aOqPNU8 |
-| P585 | الكليك أهم مقياس، بس لازم يتقرأ مع الانطباعات | ب | Nick Nimmin | 2:57 | https://youtu.be/qsu8aOqPNU8 |
-| P586 | اكتب الوصف بعناية: الكلمات في الأول | ب | Nick Nimmin | 3:35 | https://youtu.be/J6gJA822VOQ |
-| P587 | «جولدن تيكت»: يوتيوب بيقول إيه اللي بيشغّل التوزيع | ب | Nick Nimmin | 0:12 | https://youtu.be/J6gJA822VOQ |
-| P588 | الترافيك من البحث ليه منطق مختلف عن الهوم | ب | Nick Nimmin | 1:33 | https://youtu.be/J6gJA822VOQ |
-| P589 | الإعدادات مش هي المشكلة لما المشاهدات تقل | ب | Nick Nimmin | 0:51 | https://youtu.be/kTKi0dcoeIs |
-| P590 | كل حاجة على القناة لازم تكون بقصد | ب | Nick Nimmin | 4:26 | https://youtu.be/kTKi0dcoeIs |
-| P591 | الجزء المهم في العنوان لازم يبان قبل القطع | ب | Nick Nimmin | 4:20 | https://youtu.be/tPTUVCHf8SY |
-| P592 | قول اللي بتقدّمه بوضوح | ب | Nick Nimmin | 0:48 | https://youtu.be/tPTUVCHf8SY |
-| P593 | التاجز جزء من الإعدادات اللي بتراجعها | ب | Nick Nimmin |  |  |
-| P594 | راجع إعدادات القناة مرة في السنة على الأقل | ب | Nick Nimmin |  |  |
-| P595 | فيه ناس مش بتعرف تستخدم الأداة اللي انت بتحبها | ب | Nick Nimmin | 0:23 | https://youtu.be/tPTUVCHf8SY |
-| P596 | العنوان لازم يكون مناسب للفيديو اللي جواه | ب | Nick Nimmin | 4:56 | https://youtu.be/IFnkxXvyMns |
-| P597 | مفيش كليك = مفيش فرصة | ب | Nick Nimmin | 1:12 | https://youtu.be/IFnkxXvyMns |
-| P598 | عرّف اللي هيخلي المشاهد يدوس | ب | Nick Nimmin | 4:39 | https://youtu.be/IFnkxXvyMns |
-| P599 | الفيديو الكبير بياخد مشاهدات افتراضيًا | ب | Nick Nimmin | 2:51 | https://youtu.be/IFnkxXvyMns |
-| P600 | «عايزين نشوفك» ≠ «عايزين نشوف الفيديو» | ب | Nick Nimmin | 4:00 | https://youtu.be/Hu_yz2Z_iAc |
-| P601 | بنك المصطلحات اللي لازم تعرفها | ب | Nick Nimmin | 0:25 | https://youtu.be/qsu8aOqPNU8 |
-| P602 | تفهّم اللي بيحصل بدل ما تخمّن | ب | Nick Nimmin | 0:00 | https://youtu.be/qsu8aOqPNU8 |
-| P603 | الشغل الأطول محتاج تركيز أعلى | ب | Nick Nimmin | 3:08 | https://youtu.be/WlnGwOF9yvY |
-| P604 | الأفكار اللي بتفيد الجمهور مش اللي بتريحك | ب | Nick Nimmin | 2:30 | https://youtu.be/WlnGwOF9yvY |
-| P605 | الأهداف هي اللي بتوجه القناة، مهما كانت | ب | Nick Nimmin | 3:48 | https://youtu.be/ln0rmWMRdgk |
-| P606 | ركّز على هدفك، مش على هدف غيرك | ب | Nick Nimmin | 3:17 | https://youtu.be/ln0rmWMRdgk |
-| P607 | كونك نفسك جاب نتايج أحسن من التقليد | ب | Nick Nimmin | 2:35 | https://youtu.be/ln0rmWMRdgk |
-| P608 | الغموض في اللي بتقدمه بيخفف العرض | ب | Nick Nimmin | 0:52 | https://youtu.be/cf241NdagfM |
-| P609 | حط أهداف، مش أرقام متابعة | ب | Nick Nimmin | 1:33 | https://youtu.be/cf241NdagfM |
-| P610 | عدد المشتركين مش هو اللي بيحدد الدخل | ب | Nick Nimmin | 0:58 | https://youtu.be/5xIFHiLuyik |
-| P611 | سرعة المشاهدات هي اللي بتدفع التوصية | ب | Nick Nimmin | 1:09 | https://youtu.be/5xIFHiLuyik |
-| P612 | متعتمدش على الإعلانات بس | ب | Nick Nimmin | 1:53 | https://youtu.be/5xIFHiLuyik |
-| P613 | التأجيل هو الخطأ الأول | ب | Nick Nimmin | 1:19 | https://youtu.be/UlgBFH5ZK-k |
-| P614 | جرّب الميزات الجديدة، يوتيوب عايزك تستخدمها | ب | Nick Nimmin | 5:06 | https://youtu.be/UlgBFH5ZK-k |
-| P615 | «جمال» الثمبنيل مش سبب الكليك | ب | Nick Nimmin | 5:05 | https://youtu.be/a5gRH4EoLPQ |
-| P616 | محتوى المساعدة بيدي قيمة فورًا | ب | Nick Nimmin | 3:25 | https://youtu.be/a5gRH4EoLPQ |
-| P617 | متسألش «كام فيديو» و«كام CPM» كبداية | ب | Nick Nimmin | 0:30 | https://youtu.be/vqfxrnV7Jxk |
-| P618 | فيه اختبار سريع: شيل الثمبنيل | ب | Nick Nimmin | 2:51 | https://youtu.be/vqfxrnV7Jxk |
-| P619 | اللي مش جاهز بيضيّع الفرصة | ب | Nick Nimmin | 0:12 | https://youtu.be/o_de-peFLEM |
-| P620 | الصفحة بتتبني من ١٢ سكشن | ب | Nick Nimmin | 0:28 | https://youtu.be/o_de-peFLEM |
-| P621 | أول سكشن: أحدث الفيديوهات | ب | Nick Nimmin | 0:57 | https://youtu.be/o_de-peFLEM |
-| P622 | السكشن التاني: اللي بيجيب انتباه دلوقتي | ب | Nick Nimmin | 2:16 | https://youtu.be/o_de-peFLEM |
-| P623 | الفيديو اللي بعده منطقيًا | ب | Nick Nimmin | 2:23 | https://youtu.be/o_de-peFLEM |
-| P624 | الأفكار المستقبلية مش رفاهية | ب | Nick Nimmin | 2:38 | https://youtu.be/LCU3tjJHOaY |
-| P625 | ظبط العنوان والثمبنيل قبل ما تصوّر | ب | Think Media | 1:24 | https://youtu.be/MUksAeI1zmQ |
-| P626 | متاخدش أول عنوان جه في دماغك | ب | Think Media | 2:32 | https://youtu.be/MUksAeI1zmQ |
-| P627 | نقاط مش سكريبت كامل | ب | Think Media | 5:38 | https://youtu.be/MUksAeI1zmQ |
-| P628 | راجع الفيديو بعين المشاهد بعد التصوير | ب | Think Media | 6:28 | https://youtu.be/MUksAeI1zmQ |
-| P629 | وصل المعلومة باختصار | ب | Think Media | 6:57 | https://youtu.be/MUksAeI1zmQ |
-| P630 | سيب المونتاج لبكرة | ب | Think Media | 7:16 | https://youtu.be/MUksAeI1zmQ |
-| P631 | التعامل مع الكاميرا مهارة بتتحسّن بالتكرار | ب | Think Media | 3:28 | https://youtu.be/MUksAeI1zmQ |
-| P632 | الأفكار من التعليقات عايزة تعامل مع الجمهور | ب | Think Media | 8:49 | https://youtu.be/MUksAeI1zmQ |
-| P633 | جمّع التعليقات كملف أفكار | ب | Think Media | 9:01 | https://youtu.be/MUksAeI1zmQ |
-| P634 | من غير استراتيجية مفيش نمو | ب | Think Media | 2:00 | https://youtu.be/YHp_ayW3C5w |
-| P635 | «الواحد وعشرين ألف» مش بالصدفة | ب | Think Media | 2:16 | https://youtu.be/YHp_ayW3C5w |
-| P636 | النيتش لازم يكون واضح «إيه» | ب | Think Media | 5:50 | https://youtu.be/YHp_ayW3C5w |
-| P637 | علامة مميزة في كل فيديو | ب | Think Media | 3:39 | https://youtu.be/YHp_ayW3C5w |
-| P638 | التمييز لازم يبقى في مستوى أعلى من «الموضوع» | ب | Think Media | 4:04 | https://youtu.be/YHp_ayW3C5w |
-| P639 | مفيش «أعمال محتوى عشوائية» | ب | Think Media | 3:25 | https://youtu.be/aPhFkyrdJLM |
-| P640 | الهوك هو اللي بيوصّل المشاهد للمعلومة | ب | Think Media | 20:28 | https://youtu.be/aPhFkyrdJLM |
-| P641 | ابنِ مرة واحدة، استخدم كل مرة | ب | Think Media | 21:26 | https://youtu.be/aPhFkyrdJLM |
-| P642 | الشكل بيتكرر أكتر من فكرة الفيديو | ب | Think Media | 9:57 | https://youtu.be/aPhFkyrdJLM |
-| P643 | متحتاجش تبقى خبير، محتاج تبقى خطوتين قدام | ب | Think Media | 4:08 | https://youtu.be/MNDeTg4IFGQ |
-| P644 | الدخل بيغذي الهواية، مش العكس | ب | Think Media | 4:26 | https://youtu.be/MNDeTg4IFGQ |
-| P645 | الدخل الكامل له طريقين: جمهور كبير أو منتج غالي | ب | Nick Nimmin | 0:56 | https://youtu.be/ztxZ1Ggo_rg |
-| P646 | شروط الدخول لبرنامج الشراكة: ١٠٠٠ مشترك + ٤٠٠٠ ساعة | أ | Nick Nimmin | 2:28 | https://youtu.be/ztxZ1Ggo_rg |
-| P647 | احسب بالمقلوب من رقمك الشهري | ب | Nick Nimmin | 2:53 | https://youtu.be/ztxZ1Ggo_rg |
-| P648 | الإعلانات بداية، مش نهاية | ب | Nick Nimmin | 3:03 | https://youtu.be/ztxZ1Ggo_rg |
-| P649 | جرّب طرق الكسب بنفسك | ب | Nick Nimmin | 3:35 | https://youtu.be/ztxZ1Ggo_rg |
-| P650 | البداية الصغيرة رقم مش فشل | ب | Nick Nimmin | 0:41 | https://youtu.be/ztxZ1Ggo_rg |
-| P651 | البراندات مش عارفة إنك موجود | ب | Nick Nimmin | 1:53 | https://youtu.be/Aw1cvGBPhVI |
-| P652 | القيمة للبراند أوسع من متوسط المشاهدات | ب | Nick Nimmin | 3:44 | https://youtu.be/Aw1cvGBPhVI |
-| P653 | العرض العام بيتشبه بكل العروض التانية | ب | Nick Nimmin | 4:39 | https://youtu.be/Aw1cvGBPhVI |
-| P654 | فلوس البراند مش موزعة عشوائي | ب | Nick Nimmin | 4:49 | https://youtu.be/Aw1cvGBPhVI |
-| P655 | ابحث عن اللي يهم البراند دلوقتي | ب | Nick Nimmin | 5:11 | https://youtu.be/Aw1cvGBPhVI |
-| P656 | انشر كل يوم على المنصة التانية | ب | Nick Nimmin | 1:10 | https://youtu.be/zcsP2ZeRWEE |
-| P657 | لينك القناة وتعبئة البايو | ب | Nick Nimmin | 1:19 | https://youtu.be/zcsP2ZeRWEE |
-| P658 | محادثات، مش بث | ب | Nick Nimmin | 2:26 | https://youtu.be/zcsP2ZeRWEE |
-| P659 | نفّذ من النهارده مش من بكره | ب | Nick Nimmin | 0:12 | https://youtu.be/zcsP2ZeRWEE |
-| P660 | الأسلوب بيتغير مع المرحلة | ب | Nick Nimmin | 0:08 | https://youtu.be/oHbYPd_xbdQ |
-| P661 | خلّي صناعة المحتوى جزء من حياتك | ب | Nick Nimmin | 3:28 | https://youtu.be/oHbYPd_xbdQ |
-| P662 | التعليقات بتكبر أسرع من الفيديوهات | ب | Nick Nimmin | 3:00 | https://youtu.be/oHbYPd_xbdQ |
-| P663 | احجز وقت للرد | ب | Nick Nimmin | 3:20 | https://youtu.be/oHbYPd_xbdQ |
-| P664 | النمو بيجيب شغل مش موجود في البداية | ب | Nick Nimmin | 1:57 | https://youtu.be/oHbYPd_xbdQ |
-| P665 | عادة صغيرة كل يوم بتعمل فرق | ب | Nick Nimmin | 0:09 | https://youtu.be/k1bElDRTGbo |
-| P666 | ادرس بنية عناوين الفيديوهات الناجحة | ب | Nick Nimmin | 0:29 | https://youtu.be/k1bElDRTGbo |
-| P667 | صوّر واحفظ اللي بيشدك | ب | Nick Nimmin | 1:00 | https://youtu.be/k1bElDRTGbo |
-| P668 | دوس على حاجة من نوع محتواك | ب | Nick Nimmin | 1:48 | https://youtu.be/k1bElDRTGbo |
-| P669 | لاحظ البداية والوسط والنهاية | ب | Nick Nimmin | 2:03 | https://youtu.be/k1bElDRTGbo |
-| P670 | بص على اللي بيعلنوه في الوصف | ب | Nick Nimmin | 2:32 | https://youtu.be/k1bElDRTGbo |
-| P671 | شوف القنوات متعددة الفورمات بتعمل إيه | ب | Nick Nimmin | 3:22 | https://youtu.be/k1bElDRTGbo |
-| P672 | اتعلم مهارة واحدة كل يوم | ب | Nick Nimmin | 3:55 | https://youtu.be/k1bElDRTGbo |
-| P673 | التواصل هو المهارة الأولى | ب | Nick Nimmin | 0:28 | https://youtu.be/O7-_InAdltQ |
-| P674 | مش محتاج أفضل كاميرات، محتاج أساسيات | ب | Nick Nimmin | 1:21 | https://youtu.be/O7-_InAdltQ |
-| P675 | الصوت الواضح مش رفاهية | ب | Nick Nimmin | 2:37 | https://youtu.be/O7-_InAdltQ |
-| P676 | الصوت الكويس بيبني حضورك قصاد الكاميرا | ب | Nick Nimmin | 2:56 | https://youtu.be/O7-_InAdltQ |
-| P677 | استعد للتغيرات قبل ما تحصل | ب | Nick Nimmin | 0:57 | https://youtu.be/9yEduDmuRZA |
-| P678 | متربطش قيمتك بنفسك على الإنترنت | ب | Nick Nimmin | 1:05 | https://youtu.be/9yEduDmuRZA |
-| P679 | الأرقام مش هويتك | ب | Nick Nimmin | 5:49 | https://youtu.be/9yEduDmuRZA |
-| P680 | حط حدود بينك وبين الجمهور | ب | Nick Nimmin | 7:02 | https://youtu.be/9yEduDmuRZA |
-| P681 | متقطعش حياتك الحقيقية للرد | ب | Nick Nimmin | 7:21 | https://youtu.be/9yEduDmuRZA |
-| P682 | التقييم الذاتي مش نقد | ب | Nick Nimmin | 6:17 | https://youtu.be/9yEduDmuRZA |
-
----
-
-## ملاحظات على الفهرس
-
-0. **الدفعات ٣٧–٣٩ (P625–P682)** — Think Media وNick Nimmin، ٥٨ قاعدة، طبقة ب (ما عدا الموسوم).
-
-0. **الدفعتين ٣٥ و٣٦ (P579–P624)** — Nick Nimmin، ٤٦ قاعدة، طبقة ب.
-
-0. **الدفعة ٣٤ (P553–P578)** — Think Media، ٢٦ قاعدة، طبقة ب.
-
-0. **الدفعة ٣٣ (P527–P552)** — Nick Nimmin، ٧ فيديوهات، كلها **طبقة ب**، مع مثال من نفس الفيديو لكل قاعدة.
-
-0. **الدفعة ٣٢ (P501–P526)** — Think Media، ٧ فيديوهات، كلها **طبقة ب**، ومعاها مثال من نفس الفيديو. صفر vidIQ في الدفعة دي.
-
-1. **P30 اتشالت** — الفحص بالعين أثبت إن وصف الثمبنيل مش مطابق للصورة، فالقاعدة مش قائمة.
-2. **P68 معرفة مسجلة (ج)** — مش قاعدة، مش بتدخل البوابة.
-3. **مصادر الـ١٢ صف اتظبطت:** P28–P34 و P64–P67 مصدرها **vidIQ AI Coach** (تحليل ذكاء اصطناعي لأرقام قناتنا) — **مفيش فيديو ولا دقيقة ولا لينك**، وده مسجل صريح بدل ما نخترع مصدر. P26 **مشوفتهاش** (مفيش لينك للشورت). P30 اتشالت.
-4. **تصحيح طبقة:** P90 · P174 · P197 كانوا متسجلين «أ» بالغلط (السبب إن الشرح بيشير لكلمة «طبقة أ») — اتصححوا لـ**ب** لأنهم نصايح صانع. الطبقة أ الحقيقية = **١٦**.
-4. **الطبقة أ = ١٩** (منهم ٧ من صفحات توثيق يوتيوب اتقروا النهاردة: 16391400 · 6390658 · 72851 · 72857 · 12843009 · 1311392 · 6175006).
+| P501 | الوش بيسهّل الكليك، حتى لو مش شرط | ب | Think Media | ~1:19 | https://youtu.be/sXIbLsy4bbY |
+| P502 | الثمبنيل بيولّد سؤال في دماغ المشاهد | ب | Think Media | ~3:10 | https://youtu.be/sXIbLsy4bbY |
+| P503 | البسيط بيكسب المعقّد (بدليل مقارنة) | ب | Think Media | ~4:24 | https://youtu.be/sXIbLsy4bbY |
+| P504 | العنوان لوحده مش كفاية، الثمبنيل بيكمّل الصورة | ب | Think Media | ~4:06 | https://youtu.be/dG10tAh_HME |
+| P505 | عنوان عادي + ثمبنيل ممتاز أقوى من العكس | ب | Think Media | ~6:02 | https://youtu.be/dG10tAh_HME |
+| P506 | الثمبنيل هو العنصر رقم واحد | ب | Think Media | ~6:12 | https://youtu.be/dG10tAh_HME |
+| P507 | متعملش نفس الثمبنيل ٣ مرات بألوان مختلفة | ب | Think Media | ~7:24 | https://youtu.be/dG10tAh_HME |
+| P508 | الثمبنيل بيكمّل العنوان، مش يكرّره | ب | Think Media | ~2:08 | https://youtu.be/VtedCmpxMy4 |
+| P509 | لو مش عارف تكتب عنوان، قلّد اللي شغال في مجالك | ب | Think Media | ~1:16 | https://youtu.be/UIsnzImvw2Y |
+| P510 | الأصالة مش شرط للنجاح (رأي مخالف مسجل) | ب | Think Media | ~3:57 | https://youtu.be/UIsnzImvw2Y |
+| P511 | «مشاهدات في الساعة» مقياس حداثة | ب | Think Media | ~2:05 | https://youtu.be/UIsnzImvw2Y |
+| P512 | أول مبادئ الكليك: فضول · خوف · رغبة · سلطة · وقت · توقيت | ب | Think Media | ~4:58 | https://youtu.be/UIsnzImvw2Y |
+| P513 | عرّف المشكلة اللي قناتك بتحلّها | ب | Think Media | ~1:13 | https://youtu.be/wh97VSPdiLE |
+| P514 | صياغة مشكلة المشاهد أحسن منه | ب | Think Media | ~1:26 | https://youtu.be/wh97VSPdiLE |
+| P515 | القناة بتوعد وعد، والجمهور بيرجع عليه | ب | Think Media | ~2:21 | https://youtu.be/wh97VSPdiLE |
+| P516 | لو الوعد مش بيتحقق، الثقة بتقل مش الفيديو بس | ب | Think Media | ~2:10 | https://youtu.be/wh97VSPdiLE |
+| P517 | فيه وعد لازم تقوله صريح | ب | Think Media | ~1:50 | https://youtu.be/wh97VSPdiLE |
+| P518 | في الأوتوميشن، شيل نفسك من القرار | ب | Think Media | ~2:35 | https://youtu.be/2CxNkhGupuA |
+| P519 | ادرس النيتش عشان تعرف إزاي الناس بتكبر بسرعة | ب | Think Media | ~5:25 | https://youtu.be/2CxNkhGupuA |
+| P520 | النيتشات اللي ليها جمهور متعصب مبتبطّلش استهلاك | ب | Think Media | ~8:29 | https://youtu.be/2CxNkhGupuA |
+| P521 | الشورت في الفيد مالوش انطباعات ولا CTR | ب | Think Media | ~2:51 | https://youtu.be/sCYPhd1D7lI |
+| P522 | الثمبنيل مش هو سبب انتشار الشورت | ب | Think Media | ~3:13 | https://youtu.be/sCYPhd1D7lI |
+| P523 | ٩٠٪ نسبة مشاهدة مش ضمان انتشار | ب | Think Media | ~1:48 | https://youtu.be/sCYPhd1D7lI |
+| P524 | ٦٨ إعداد بعد الرفع، والاستعجال هنا بيقتل الفيديو | ب | Think Media | ~0:05 | https://youtu.be/VtedCmpxMy4 |
+| P525 | اقلب الترتيب: العنوان والثمبنيل قبل الرفع | ب | Think Media | ~0:36 | https://youtu.be/VtedCmpxMy4 |
+| P526 | الوصف ليه وظيفتين: تطابق + دعوة | ب | Think Media | ~3:35 | https://youtu.be/VtedCmpxMy4 |
+| P527 | «تطوير جمهور» أهم من «نمو» | ب | Nick Nimmin | ~0:23 | https://youtu.be/NcBQSrz-x1s |
+| P528 | «مشاهدات ومشتركين» هدف افتراضي مش هدف | ب | Nick Nimmin | ~1:04 | https://youtu.be/NcBQSrz-x1s |
+| P529 | عرّف مين بتحاول توصله، ده بيحسّن العناوين | ب | Nick Nimmin | ~2:12 | https://youtu.be/NcBQSrz-x1s |
+| P530 | قرر قبل الفيديو: بحث ولا توصية | ب | Nick Nimmin | ~2:02 | https://youtu.be/xYYQe24urR8 |
+| P531 | استهدف كلمات تقدر تنافس عليها | ب | Nick Nimmin | ~2:06 | https://youtu.be/xYYQe24urR8 |
+| P532 | اتعلّم تقرا الأنالتكس | ب | Nick Nimmin | ~2:17 | https://youtu.be/xYYQe24urR8 |
+| P533 | راقب استجابة «الجماهير» مش استجابة أصحابك | ب | Nick Nimmin | ~3:04 | https://youtu.be/xYYQe24urR8 |
+| P534 | تقرير الاحتفاظ بيقولك الافتتاحية محتاجة شغل | ب | Nick Nimmin | ~3:52 | https://youtu.be/xYYQe24urR8 |
+| P535 | الاحتفاظ مش رقم واحد، تقرير | ب | Nick Nimmin | ~3:37 | https://youtu.be/xYYQe24urR8 |
+| P536 | الفيديو اللي مش بيجيب مشاهدات = انت مش عارف تستخرج رد الفعل | ب | Nick Nimmin | ~؟ | https://youtu.be/AbZImltF16A |
+| P537 | لما تغيّر تاريخ في العنوان، غيّره في الوصف والتاجز | ب | Nick Nimmin | ~0:40 | https://youtu.be/WoU8ri3GTsU |
+| P538 | الرخصة القياسية، مش Creative Commons | ب | Nick Nimmin | ~2:52 | https://youtu.be/WoU8ri3GTsU |
+| P539 | كل اللي بتوعد بيه على صفحة القناة لازم يكون صح | ب | Nick Nimmin | ~3:54 | https://youtu.be/WoU8ri3GTsU |
+| P540 | مفيش حيلة تغلب تجربة المشاهد | ب | Nick Nimmin | ~2:13 | https://youtu.be/d0wC_UdeDgU |
+| P541 | صفحة القناة بتنظّم الوصول | ب | Nick Nimmin | ~4:40 | https://youtu.be/d0wC_UdeDgU |
+| P542 | التفاصيل بتفرق أكتر عند القناة الصغيرة | ب | Nick Nimmin | ~5:07 | https://youtu.be/d0wC_UdeDgU |
+| P543 | الإحصائيات مش شرط للتوصية (اعتراف مهم) | ب | Nick Nimmin | ~5:35 | https://youtu.be/d0wC_UdeDgU |
+| P544 | التوصية بتتأثر بمن انت، مش بالأرقام بس | ب | Nick Nimmin | ~5:18 | https://youtu.be/d0wC_UdeDgU |
+| P545 | حسّن لتجربة الموبايل الأول | ب | Nick Nimmin | ~0:11 | https://youtu.be/rBSq17oFUdc |
+| P546 | الثمبنيل بيختفي بسرعة على الموبايل | ب | Nick Nimmin | ~1:18 | https://youtu.be/rBSq17oFUdc |
+| P547 | نص الثمبنيل لازم يتقري وهو مصغّر | ب | Nick Nimmin | ~2:04 | https://youtu.be/rBSq17oFUdc |
+| P548 | موضوع الثمبنيل بيتحدد بالنيتش | ب | Nick Nimmin | ~2:04 | https://youtu.be/rBSq17oFUdc |
+| P549 | «عايز مشتركين» مش هدف محدد | ب | Nick Nimmin | ~؟ | https://youtu.be/po5_Y3saENg |
+| P550 | فيه سبب ورا كل رقم بتطلبه | ب | Nick Nimmin | ~؟ | https://youtu.be/po5_Y3saENg |
+| P551 | قلّل المخاطرة بالخطوات الصح | ب | Nick Nimmin | ~؟ | https://youtu.be/po5_Y3saENg |
+| P552 | الأخطاء المتكررة سبب توقف النمو | ب | Nick Nimmin | ~0:07 | https://youtu.be/NcBQSrz-x1s |
+| P553 | ابحث قبل ما تسجّل (قانون القناة الأول) | ب | Think Media | ~1:56 | https://youtu.be/_6U-4L4apoY |
+| P554 | ترافيك الريل تايم بييجي من البحث، مش من الجديد | ب | Think Media | ~1:35 | https://youtu.be/_6U-4L4apoY |
+| P555 | قِس حجم البحث قبل ما تختار التوبيك | ب | Think Media | ~4:52 | https://youtu.be/_6U-4L4apoY |
+| P556 | التحديد بيطابق نيّة الباحث | ب | Think Media | ~6:58 | https://youtu.be/_6U-4L4apoY |
+| P557 | الفيديو بيترتب في جوجل كمان | ب | Think Media | ~10:26 | https://youtu.be/_6U-4L4apoY |
+| P558 | حط عبارة البحث في كلامك | ب | Think Media | ~14:17 | https://youtu.be/_6U-4L4apoY |
+| P559 | المشاهدات سهلة التلاعب، الدقايق لأ | ب | Think Media | ~2:18 | https://youtu.be/RFAT16AJXk8 |
+| P560 | الدقايق هي اللي بتفرق | ب | Think Media | ~3:03 | https://youtu.be/RFAT16AJXk8 |
+| P561 | الترتيب: ثمبنيل ← عنوان ← هوك | ب | Think Media | ~5:16 | https://youtu.be/RFAT16AJXk8 |
+| P562 | ٢٠ دقيقة على ١٠ ثواني | ب | Think Media | ~5:16 | https://youtu.be/RFAT16AJXk8 |
+| P563 | المشكلة في الأفكار مش في التنفيذ | ب | Think Media | ~0:00 | https://youtu.be/IAXSTyQ6eNM |
+| P564 | التقط الأفكار ٢٤/٧ | ب | Think Media | ~0:47 | https://youtu.be/ZuUOWFfk7kk |
+| P565 | ١٠ أفكار في اليوم، مش ١٠ أفكار كويسة | ب | Think Media | ~2:55 | https://youtu.be/ZuUOWFfk7kk |
+| P566 | الفكرة الحلوة بتيجي من كتير وحش | ب | Think Media | ~2:13 | https://youtu.be/ZuUOWFfk7kk |
+| P567 | قايمة أفكار مكتوبة = أصل شغال | ب | Think Media | ~2:02 | https://youtu.be/ZuUOWFfk7kk |
+| P568 | فيسبوك بيقلل وصول لينكات يوتيوب | ب | Think Media | ~2:20 | https://youtu.be/9Dyg3suBSCE |
+| P569 | بوست المجتمع أداة إحياء | ب | Think Media | ~3:28 | https://youtu.be/9Dyg3suBSCE |
+| P570 | اتعلّم من استراتيجية ثمبنيل نيتفليكس | ب | Think Media | ~10:39 | https://youtu.be/9Dyg3suBSCE |
+| P571 | فيه إحساس لازم تشيله من الفيديو القديم | ب | Think Media | ~10:39 | https://youtu.be/9Dyg3suBSCE |
+| P572 | فكر في اسم البراند مش اسم القناة | ب | Think Media | ~0:59 | https://youtu.be/WN-GnOM3oHw |
+| P573 | اسم = توبيك + صفة | ب | Think Media | ~3:23 | https://youtu.be/WN-GnOM3oHw |
+| P574 | قلّد الماسترز في الأسماء | ب | Think Media | ~4:35 | https://youtu.be/WN-GnOM3oHw |
+| P575 | شوف الاسم متاخد ولا لأ قبل ما تختاره | ب | Think Media | ~7:08 | https://youtu.be/WN-GnOM3oHw |
+| P576 | الطلب على التوبيك هو الفرق بين عنوانين | ب | Think Media | ~3:08 | https://youtu.be/RB07zxDBUaU |
+| P577 | الفكرة الكبيرة تخص الأغلبية | ب | Think Media | ~4:14 | https://youtu.be/RB07zxDBUaU |
+| P578 | ابحث عن عناصر الفكرة الكبيرة في توبيكات تانية | ب | Think Media | ~4:28 | https://youtu.be/RB07zxDBUaU |
+| P579 | الكبير بينشر أي حاجة والنتيجة بتفرق | ب | Nick Nimmin | ~1:26 | https://youtu.be/Hu_yz2Z_iAc |
+| P580 | الجمهور المبني هو اللي بيشتري أول ساعة | ب | Nick Nimmin | ~1:23 | https://youtu.be/Hu_yz2Z_iAC |
+| P581 | ٥٠٠ مشترك = الكرة لسه بتبدأ | ب | Nick Nimmin | ~2:37 | https://youtu.be/Hu_yz2Z_iAC |
+| P582 | الناس مش مهتمة بفيديو حياتك إلا لو عارفينك | ب | Nick Nimmin | ~4:00 | https://youtu.be/Hu_yz2Z_iAC |
+| P583 | لو الهدف نمو، اكتب للمشاهد الجديد | ب | Nick Nimmin | ~3:50 | https://youtu.be/Hu_yz2Z_iAC |
+| P584 | الكليك بيصعب مع زيادة الانطباعات | ب | Nick Nimmin | ~2:22 | https://youtu.be/qsu8aOqPNU8 |
+| P585 | الكليك أهم مقياس، بس لازم يتقرأ مع الانطباعات | ب | Nick Nimmin | ~2:57 | https://youtu.be/qsu8aOqPNU8 |
+| P586 | اكتب الوصف بعناية: الكلمات في الأول | ب | Nick Nimmin | ~3:35 | https://youtu.be/J6gJA822VOQ |
+| P587 | «جولدن تيكت»: يوتيوب بيقول إيه اللي بيشغّل التوزيع | ب | Nick Nimmin | ~0:12 | https://youtu.be/J6gJA822VOQ |
+| P588 | الترافيك من البحث ليه منطق مختلف عن الهوم | ب | Nick Nimmin | ~1:33 | https://youtu.be/J6gJA822VOQ |
+| P589 | الإعدادات مش هي المشكلة لما المشاهدات تقل | ب | Nick Nimmin | ~0:51 | https://youtu.be/kTKi0dcoeIs |
+| P590 | كل حاجة على القناة لازم تكون بقصد | ب | Nick Nimmin | ~4:26 | https://youtu.be/kTKi0dcoeIs |
+| P591 | الجزء المهم في العنوان لازم يبان قبل القطع | ب | Nick Nimmin | ~4:20 | https://youtu.be/tPTUVCHf8SY |
+| P592 | قول اللي بتقدّمه بوضوح | ب | Nick Nimmin | ~0:48 | https://youtu.be/tPTUVCHf8SY |
+| P593 | التاجز جزء من الإعدادات اللي بتراجعها | ب | Nick Nimmin | ~؟ | https://youtu.be/btIo9fvGHlM |
+| P594 | راجع إعدادات القناة مرة في السنة على الأقل | ب | Nick Nimmin | ~؟ | https://youtu.be/btIo9fvGHlM |
+| P595 | فيه ناس مش بتعرف تستخدم الأداة اللي انت بتحبها | ب | Nick Nimmin | ~0:23 | https://youtu.be/tPTUVCHf8SY |
+| P596 | العنوان لازم يكون مناسب للفيديو اللي جواه | ب | Nick Nimmin | ~4:56 | https://youtu.be/IFnkxXvyMns |
+| P597 | مفيش كليك = مفيش فرصة | ب | Nick Nimmin | ~1:12 | https://youtu.be/IFnkxXvyMns |
+| P598 | عرّف اللي هيخلي المشاهد يدوس | ب | Nick Nimmin | ~4:39 | https://youtu.be/IFnkxXvyMns |
+| P599 | الفيديو الكبير بياخد مشاهدات افتراضيًا | ب | Nick Nimmin | ~2:51 | https://youtu.be/IFnkxXvyMns |
+| P600 | «عايزين نشوفك» ≠ «عايزين نشوف الفيديو» | ب | Nick Nimmin | ~4:00 | https://youtu.be/Hu_yz2Z_iAc |
+| P601 | بنك المصطلحات اللي لازم تعرفها | ب | Nick Nimmin | ~0:25 | https://youtu.be/qsu8aOqPNU8 |
+| P602 | تفهّم اللي بيحصل بدل ما تخمّن | ب | Nick Nimmin | ~0:00 | https://youtu.be/qsu8aOqPNU8 |
+| P603 | الشغل الأطول محتاج تركيز أعلى | ب | Nick Nimmin | ~3:08 | https://youtu.be/WlnGwOF9yvY |
+| P604 | الأفكار اللي بتفيد الجمهور مش اللي بتريحك | ب | Nick Nimmin | ~2:30 | https://youtu.be/WlnGwOF9yvY |
+| P605 | الأهداف هي اللي بتوجه القناة، مهما كانت | ب | Nick Nimmin | ~3:48 | https://youtu.be/ln0rmWMRdgk |
+| P606 | ركّز على هدفك، مش على هدف غيرك | ب | Nick Nimmin | ~3:17 | https://youtu.be/ln0rmWMRdgk |
+| P607 | كونك نفسك جاب نتايج أحسن من التقليد | ب | Nick Nimmin | ~2:35 | https://youtu.be/ln0rmWMRdgk |
+| P608 | الغموض في اللي بتقدمه بيخفف العرض | ب | Nick Nimmin | ~0:52 | https://youtu.be/cf241NdagfM |
+| P609 | حط أهداف، مش أرقام متابعة | ب | Nick Nimmin | ~1:33 | https://youtu.be/cf241NdagfM |
+| P610 | عدد المشتركين مش هو اللي بيحدد الدخل | ب | Nick Nimmin | ~0:58 | https://youtu.be/5xIFHiLuyik |
+| P611 | سرعة المشاهدات هي اللي بتدفع التوصية | ب | Nick Nimmin | ~1:09 | https://youtu.be/5xIFHiLuyik |
+| P612 | متعتمدش على الإعلانات بس | ب | Nick Nimmin | ~1:53 | https://youtu.be/5xIFHiLuyik |
+| P613 | التأجيل هو الخطأ الأول | ب | Nick Nimmin | ~1:19 | https://youtu.be/UlgBFH5ZK-k |
+| P614 | جرّب الميزات الجديدة، يوتيوب عايزك تستخدمها | ب | Nick Nimmin | ~5:06 | https://youtu.be/UlgBFH5ZK-k |
+| P615 | «جمال» الثمبنيل مش سبب الكليك | ب | Nick Nimmin | ~5:05 | https://youtu.be/a5gRH4EoLPQ |
+| P616 | محتوى المساعدة بيدي قيمة فورًا | ب | Nick Nimmin | ~3:25 | https://youtu.be/a5gRH4EoLPQ |
+| P617 | متسألش «كام فيديو» و«كام CPM» كبداية | ب | Nick Nimmin | ~0:30 | https://youtu.be/vqfxrnV7Jxk |
+| P618 | فيه اختبار سريع: شيل الثمبنيل | ب | Nick Nimmin | ~2:51 | https://youtu.be/vqfxrnV7Jxk |
+| P619 | اللي مش جاهز بيضيّع الفرصة | ب | Nick Nimmin | ~0:12 | https://youtu.be/o_de-peFLEM |
+| P620 | الصفحة بتتبني من ١٢ سكشن | ب | Nick Nimmin | ~0:28 | https://youtu.be/o_de-peFLEM |
+| P621 | أول سكشن: أحدث الفيديوهات | ب | Nick Nimmin | ~0:57 | https://youtu.be/o_de-peFLEM |
+| P622 | السكشن التاني: اللي بيجيب انتباه دلوقتي | ب | Nick Nimmin | ~2:16 | https://youtu.be/o_de-peFLEM |
+| P623 | الفيديو اللي بعده منطقيًا | ب | Nick Nimmin | ~2:23 | https://youtu.be/o_de-peFLEM |
+| P624 | الأفكار المستقبلية مش رفاهية | ب | Nick Nimmin | ~2:38 | https://youtu.be/LCU3tjJHOaY |
+| P625 | ظبط العنوان والثمبنيل قبل ما تصوّر | ب | Think Media | ~1:24 | https://youtu.be/MUksAeI1zmQ |
+| P626 | متاخدش أول عنوان جه في دماغك | ب | Think Media | ~2:32 | https://youtu.be/MUksAeI1zmQ |
+| P627 | نقاط مش سكريبت كامل | ب | Think Media | ~5:38 | https://youtu.be/MUksAeI1zmQ |
+| P628 | راجع الفيديو بعين المشاهد بعد التصوير | ب | Think Media | ~6:28 | https://youtu.be/MUksAeI1zmQ |
+| P629 | وصل المعلومة باختصار | ب | Think Media | ~6:57 | https://youtu.be/MUksAeI1zmQ |
+| P630 | سيب المونتاج لبكرة | ب | Think Media | ~7:16 | https://youtu.be/MUksAeI1zmQ |
+| P631 | التعامل مع الكاميرا مهارة بتتحسّن بالتكرار | ب | Think Media | ~3:28 | https://youtu.be/MUksAeI1zmQ |
+| P632 | الأفكار من التعليقات عايزة تعامل مع الجمهور | ب | Think Media | ~8:49 | https://youtu.be/MUksAeI1zmQ |
+| P633 | جمّع التعليقات كملف أفكار | ب | Think Media | ~9:01 | https://youtu.be/MUksAeI1zmQ |
+| P634 | من غير استراتيجية مفيش نمو | ب | Think Media | ~2:00 | https://youtu.be/YHp_ayW3C5w |
+| P635 | «الواحد وعشرين ألف» مش بالصدفة | ب | Think Media | ~2:16 | https://youtu.be/YHp_ayW3C5w |
+| P636 | النيتش لازم يكون واضح «إيه» | ب | Think Media | ~5:50 | https://youtu.be/YHp_ayW3C5w |
+| P637 | علامة مميزة في كل فيديو | ب | Think Media | ~3:39 | https://youtu.be/YHp_ayW3C5w |
+| P638 | التمييز لازم يبقى في مستوى أعلى من «الموضوع» | ب | Think Media | ~4:04 | https://youtu.be/YHp_ayW3C5w |
+| P639 | مفيش «أعمال محتوى عشوائية» | ب | Think Media | ~3:25 | https://youtu.be/aPhFkyrdJLM |
+| P640 | الهوك هو اللي بيوصّل المشاهد للمعلومة | ب | Think Media | ~20:28 | https://youtu.be/aPhFkyrdJLM |
+| P641 | ابنِ مرة واحدة، استخدم كل مرة | ب | Think Media | ~21:26 | https://youtu.be/aPhFkyrdJLM |
+| P642 | الشكل بيتكرر أكتر من فكرة الفيديو | ب | Think Media | ~9:57 | https://youtu.be/aPhFkyrdJLM |
+| P643 | متحتاجش تبقى خبير، محتاج تبقى خطوتين قدام | ب | Think Media | ~4:08 | https://youtu.be/MNDeTg4IFGQ |
+| P644 | الدخل بيغذي الهواية، مش العكس | ب | Think Media | ~4:26 | https://youtu.be/MNDeTg4IFGQ |
+| P645 | الدخل الكامل له طريقين: جمهور كبير أو منتج غالي | ب | Nick Nimmin | ~0:56 | https://youtu.be/ztxZ1Ggo_rg |
+| P646 | شروط الدخول لبرنامج الشراكة: ١٠٠٠ مشترك + ٤٠٠٠ ساعة | ب | Nick Nimmin | ~2:28 | https://youtu.be/ztxZ1Ggo_rg |
+| P647 | احسب بالمقلوب من رقمك الشهري | ب | Nick Nimmin | ~2:53 | https://youtu.be/ztxZ1Ggo_rg |
+| P648 | الإعلانات بداية، مش نهاية | ب | Nick Nimmin | ~3:03 | https://youtu.be/ztxZ1Ggo_rg |
+| P649 | جرّب طرق الكسب بنفسك | ب | Nick Nimmin | ~3:35 | https://youtu.be/ztxZ1Ggo_rg |
+| P650 | البداية الصغيرة رقم مش فشل | ب | Nick Nimmin | ~0:41 | https://youtu.be/ztxZ1Ggo_rg |
+| P651 | البراندات مش عارفة إنك موجود | ب | Nick Nimmin | ~1:53 | https://youtu.be/Aw1cvGBPhVI |
+| P652 | القيمة للبراند أوسع من متوسط المشاهدات | ب | Nick Nimmin | ~3:44 | https://youtu.be/Aw1cvGBPhVI |
+| P653 | العرض العام بيتشبه بكل العروض التانية | ب | Nick Nimmin | ~4:39 | https://youtu.be/Aw1cvGBPhVI |
+| P654 | فلوس البراند مش موزعة عشوائي | ب | Nick Nimmin | ~4:49 | https://youtu.be/Aw1cvGBPhVI |
+| P655 | ابحث عن اللي يهم البراند دلوقتي | ب | Nick Nimmin | ~5:11 | https://youtu.be/Aw1cvGBPhVI |
+| P656 | انشر كل يوم على المنصة التانية | ب | Nick Nimmin | ~1:10 | https://youtu.be/zcsP2ZeRWEE |
+| P657 | لينك القناة وتعبئة البايو | ب | Nick Nimmin | ~1:19 | https://youtu.be/zcsP2ZeRWEE |
+| P658 | محادثات، مش بث | ب | Nick Nimmin | ~2:26 | https://youtu.be/zcsP2ZeRWEE |
+| P659 | نفّذ من النهارده مش من بكره | ب | Nick Nimmin | ~0:12 | https://youtu.be/zcsP2ZeRWEE |
+| P660 | الأسلوب بيتغير مع المرحلة | ب | Nick Nimmin | ~0:08 | https://youtu.be/oHbYPd_xbdQ |
+| P661 | خلّي صناعة المحتوى جزء من حياتك | ب | Nick Nimmin | ~3:28 | https://youtu.be/oHbYPd_xbdQ |
+| P662 | التعليقات بتكبر أسرع من الفيديوهات | ب | Nick Nimmin | ~3:00 | https://youtu.be/oHbYPd_xbdQ |
+| P663 | احجز وقت للرد | ب | Nick Nimmin | ~3:20 | https://youtu.be/oHbYPd_xbdQ |
+| P664 | النمو بيجيب شغل مش موجود في البداية | ب | Nick Nimmin | ~1:57 | https://youtu.be/oHbYPd_xbdQ |
+| P665 | عادة صغيرة كل يوم بتعمل فرق | ب | Nick Nimmin | ~0:09 | https://youtu.be/k1bElDRTGbo |
+| P666 | ادرس بنية عناوين الفيديوهات الناجحة | ب | Nick Nimmin | ~0:29 | https://youtu.be/k1bElDRTGbo |
+| P667 | صوّر واحفظ اللي بيشدك | ب | Nick Nimmin | ~1:00 | https://youtu.be/k1bElDRTGbo |
+| P668 | دوس على حاجة من نوع محتواك | ب | Nick Nimmin | ~1:48 | https://youtu.be/k1bElDRTGbo |
+| P669 | لاحظ البداية والوسط والنهاية | ب | Nick Nimmin | ~2:03 | https://youtu.be/k1bElDRTGbo |
+| P670 | بص على اللي بيعلنوه في الوصف | ب | Nick Nimmin | ~2:32 | https://youtu.be/k1bElDRTGbo |
+| P671 | شوف القنوات متعددة الفورمات بتعمل إيه | ب | Nick Nimmin | ~3:22 | https://youtu.be/k1bElDRTGbo |
+| P672 | اتعلم مهارة واحدة كل يوم | ب | Nick Nimmin | ~3:55 | https://youtu.be/k1bElDRTGbo |
+| P673 | التواصل هو المهارة الأولى | ب | Nick Nimmin | ~0:28 | https://youtu.be/O7-_InAdltQ |
+| P674 | مش محتاج أفضل كاميرات، محتاج أساسيات | ب | Nick Nimmin | ~1:21 | https://youtu.be/O7-_InAdltQ |
+| P675 | الصوت الواضح مش رفاهية | ب | Nick Nimmin | ~2:37 | https://youtu.be/O7-_InAdltQ |
+| P676 | الصوت الكويس بيبني حضورك قصاد الكاميرا | ب | Nick Nimmin | ~2:56 | https://youtu.be/O7-_InAdltQ |
+| P677 | استعد للتغيرات قبل ما تحصل | ب | Nick Nimmin | ~0:57 | https://youtu.be/9yEduDmuRZA |
+| P678 | متربطش قيمتك بنفسك على الإنترنت | ب | Nick Nimmin | ~1:05 | https://youtu.be/9yEduDmuRZA |
+| P679 | الأرقام مش هويتك | ب | Nick Nimmin | ~5:49 | https://youtu.be/9yEduDmuRZA |
+| P680 | حط حدود بينك وبين الجمهور | ب | Nick Nimmin | ~7:02 | https://youtu.be/9yEduDmuRZA |
+| P681 | متقطعش حياتك الحقيقية للرد | ب | Nick Nimmin | ~7:21 | https://youtu.be/9yEduDmuRZA |
+| P682 | التقييم الذاتي مش نقد | ب | Nick Nimmin | ~6:17 | https://youtu.be/9yEduDmuRZA |
+| P683 | متفكرش كتير في أول فيديو | ب | Think Media | ~0:23 | https://youtu.be/_mSzLTO-ows |
+| P684 | أول فيديو مش أحسن فيديو، وهو ده الطبيعي | ب | Think Media | ~0:31 | https://youtu.be/_mSzLTO-ows |
+| P685 | اسمع المكان قبل ما تصوّر | ب | Think Media | ~1:49 | https://youtu.be/_mSzLTO-ows |
+| P686 | استخدم اللي عندك | ب | Think Media | ~2:06 | https://youtu.be/_mSzLTO-ows |
+| P687 | ثبّت إعدادات الفيديو قبل التصوير | ب | Think Media | ~4:10 | https://youtu.be/ek53TQ9U35o |
+| P688 | البراند بيتشكّل حتى لو سيبته | ب | Think Media | ~0:00 | https://youtu.be/ZGQpLD_zRwc |
+| P689 | البراند بيثبّت مكانتك كمرجع | ب | Think Media | ~0:00 | https://youtu.be/ZGQpLD_zRwc |
+| P690 | اتعرف بحاجة واحدة، خصوصًا في البداية | ب | Think Media | ~0:00 | https://youtu.be/ZGQpLD_zRwc |
+| P691 | اسأل نفسك: عايز تتعرف بإيه؟ | ب | Think Media | ~0:00 | https://youtu.be/ZGQpLD_zRwc |
+| P692 | متحاولش تكسب من كل حاجة بتحبها | ب | Think Media | ~8:46 | https://youtu.be/_hII8RsCU9E |
+| P693 | الطريقة الوحيدة لتفادي النقد | ب | Think Media | ~1:59 | https://youtu.be/qWa1-EpSi-8 |
+| P694 | تفادي الرأي معناه متعملش حاجة | ب | Think Media | ~2:09 | https://youtu.be/qWa1-EpSi-8 |
+| P695 | مشاركة اللي بتفكر فيه سبب كافٍ | ب | Think Media | ~0:54 | https://youtu.be/qWa1-EpSi-8 |
+| P696 | مش لازم تبقى «إنترتينينج» | ب | Think Media | ~1:06 | https://youtu.be/qWa1-EpSi-8 |
+| P697 | متقارنش بدايتك بنهاية حد | ب | Think Media | ~5:26 | https://youtu.be/Dgpw_dA2fPE |
+| P698 | لو مش واضح، ابدأ برضه | ب | Think Media | ~4:19 | https://youtu.be/Dgpw_dA2fPE |
+| P699 | التجربة والتنوع بداية مشروعة | ب | Think Media | ~2:05 | https://youtu.be/Dgpw_dA2fPE |
+| P700 | التصوير بموبايل مش عيب | ب | Think Media | ~1:33 | https://youtu.be/ek53TQ9U35o |
+| P701 | قناة صغيرة تقدر تكسب من غير الشراكة | ب | Think Media | ~0:12 | https://youtu.be/q6kNPOwj97s |
+| P702 | مش لازم تكون في برنامج الشراكة لتعمل أفلييت | ب | Think Media | ~1:04 | https://youtu.be/q6kNPOwj97s |
+| P703 | فيديو مراجعة منتج محدد أسرع طريق للكسب | ب | Think Media | ~2:14 | https://youtu.be/q6kNPOwj97s |
+| P704 | الأفلييت شغال عبر الحدود | ب | Think Media | ~4:50 | https://youtu.be/q6kNPOwj97s |
+| P705 | الأفلييت مش دخل فوري | ب | Think Media | ~4:13 | https://youtu.be/8rmeh7kx970 |
+| P706 | الأفلييت بيدفع عمولة على البيع | ب | Think Media | ~1:13 | https://youtu.be/8rmeh7kx970 |
+| P707 | ابدأ بالحاجة اللي بتستخدمها فعلًا | ب | Think Media | ~1:29 | https://youtu.be/8rmeh7kx970 |
+| P708 | الرفض الأول مش نهاية | ب | Think Media | ~2:46 | https://youtu.be/8rmeh7kx970 |
+| P709 | برنامج واحد مش كل البرامج | ب | Think Media | ~4:21 | https://youtu.be/8rmeh7kx970 |
+| P710 | اتكلم بلغة الخوارزمية | ب | Think Media | ~7:02 | https://youtu.be/_hII8RsCU9E |
+| P711 | مش لازم تبقى خبير، يكفي تكون صاحب خطوة | ب | Think Media | ~10:12 | https://youtu.be/_hII8RsCU9E |
+| P712 | قائد مجتمع، مش خبير | ب | Think Media | ~10:22 | https://youtu.be/_hII8RsCU9E |
+| P713 | قرّب أكتر على حاجة واحدة | ب | Think Media | ~9:03 | https://youtu.be/_hII8RsCU9E |
+| P714 | في طريقتين للبداية، والاتنين مقبولين | ب | Think Media | ~1:55 | https://youtu.be/Dgpw_dA2fPE |
+| P715 | قول إن اللينك أفلييت | ب | Think Media | ~5:16 | https://youtu.be/8rmeh7kx970 |
+| P716 | كسب من غير مشاهدة عالية | ب | Think Media | ~2:01 | https://youtu.be/q6kNPOwj97s |
+| P717 | الشروط بتتغير، فالسؤال بيتكرر | ب | Think Media | ~2:12 | https://youtu.be/8rmeh7kx970 |
+| P718 | المراجعة بتغطي منتج واحد بوضوح | ب | Think Media | ~2:14 | https://youtu.be/q6kNPOwj97s |
+| P719 | الصبر جزء من الخطة | ب | Nick Nimmin | ~0:23 | https://youtu.be/cHTkntg82wQ |
+| P720 | اتعلم الثمبنيل من التصميم والصور | ب | Nick Nimmin | ~1:50 | https://youtu.be/cHTkntg82wQ |
+| P721 | الأساسيات قبل التفاصيل | ب | Nick Nimmin | ~2:17 | https://youtu.be/cHTkntg82wQ |
+| P722 | خبرتك السابقة بتفرق، متقارنش | ب | Nick Nimmin | ~2:35 | https://youtu.be/cHTkntg82wQ |
+| P723 | التضييق بيتعمل بالطريقة الصح | ب | Nick Nimmin | ~0:34 | https://youtu.be/xbtQuT4C_nE |
+| P724 | ابدأ من اللي بتتفرج عليه | ب | Nick Nimmin | ~1:16 | https://youtu.be/xbtQuT4C_nE |
+| P725 | مشاهدة بلا سبب عملي = إشارة اهتمام | ب | Nick Nimmin | ~1:36 | https://youtu.be/xbtQuT4C_nE |
+| P726 | إيه اللي بتتحمس تتكلم فيه؟ | ب | Nick Nimmin | ~1:47 | https://youtu.be/xbtQuT4C_nE |
+| P727 | الإنتاج على قد اختيارك، مش على قد المقارنة | ب | Nick Nimmin | ~0:18 | https://youtu.be/oqQYbyODO8Y |
+| P728 | احجز وقت صناعة المحتوى | ب | Nick Nimmin | ~1:35 | https://youtu.be/oqQYbyODO8Y |
+| P729 | اللي بتحجزه بتعمله | ب | Nick Nimmin | ~1:45 | https://youtu.be/oqQYbyODO8Y |
+| P730 | المحتوى اللي بتحبه مش دايمًا بيلائم حياتك | ب | Nick Nimmin | ~2:09 | https://youtu.be/oqQYbyODO8Y |
+| P731 | الجدول هو اللي بيوضح الأهمية | ب | Nick Nimmin | ~1:41 | https://youtu.be/oqQYbyODO8Y |
+| P732 | اسأل نفسك: الفيديو ده يستاهل ياخد وقتي؟ | ب | Think Media | ~5:26 | https://youtu.be/Dgpw_dA2fPE |
+| P733 | البراندات مش بتبعت رسايل خاصة | ب | Nick Nimmin | ~0:45 | https://youtu.be/gVvhDS5td4Y |
+| P734 | متدوسش على لينك بدافع الفضول | ب | Nick Nimmin | ~5:38 | https://youtu.be/gVvhDS5td4Y |
+| P735 | التصيّد بيستخدم اسم شركة حقيقية | ب | Nick Nimmin | ~8:12 | https://youtu.be/gVvhDS5td4Y |
+| P736 | علامات الخطر بتتراكم | ب | Nick Nimmin | ~5:22 | https://youtu.be/gVvhDS5td4Y |
+| P737 | التوقيع مش محتاج تدخل حسابك | ب | Nick Nimmin | ~6:47 | https://youtu.be/gVvhDS5td4Y |
+| P738 | خد بالك من اللي بيبعتلك «فرصة» | ب | Nick Nimmin | ~0:17 | https://youtu.be/cHTkntg82wQ |
+| P739 | متعملش سب-فور-سب | ب | Nick Nimmin | ~0:18 | https://youtu.be/nEtPJF0D9o8 |
+| P740 | متحاولش تبقى «شاطر» | ب | Nick Nimmin | ~1:25 | https://youtu.be/nEtPJF0D9o8 |
+| P741 | متسيبش الفيديو للصدفة | ب | Nick Nimmin | ~1:28 | https://youtu.be/nEtPJF0D9o8 |
+| P742 | متتوقعش نتيجة كبيرة من مجهود صغير | ب | Nick Nimmin | ~1:56 | https://youtu.be/nEtPJF0D9o8 |
+| P743 | المجهود لازم يبان في تجربة المشاهد | ب | Nick Nimmin | ~2:19 | https://youtu.be/nEtPJF0D9o8 |
+| P744 | متحاولش تعرف كل حاجة قبل ما تبدأ | ب | Nick Nimmin | ~0:00 | https://youtu.be/znrHvH2C0YI |
+| P745 | الغرق في التفاصيل مش تعلّم | ب | Nick Nimmin | ~0:30 | https://youtu.be/znrHvH2C0YI |
+| P746 | الهدف: متوصلش لنقطة تسيب فيها | ب | Nick Nimmin | ~1:09 | https://youtu.be/znrHvH2C0YI |
+| P747 | امشي على وتيرة تقدر عليها | ب | Nick Nimmin | ~1:28 | https://youtu.be/znrHvH2C0YI |
+| P748 | «هات اللي عايزه» مش قاعدة للإنتاج | ب | Nick Nimmin | ~1:31 | https://youtu.be/znrHvH2C0YI |
+| P749 | كن أكتر نسخة منك | ب | Nick Nimmin | دقيقة غير محددة (ترانسكريبت من غير تايم) | https://youtu.be/cHzRsEN6_ac |
+| P750 | المقارنة بتخليك تنسخ | ب | Nick Nimmin | دقيقة غير محددة | https://youtu.be/cHzRsEN6_ac |
+| P751 | لاحظ، متقارنش | ب | Nick Nimmin | دقيقة غير محددة | https://youtu.be/cHzRsEN6_ac |
+| P752 | التغيير اللي بتعمله عشان تعجب الناس بيمسحك | ب | Nick Nimmin | دقيقة غير محددة | https://youtu.be/cHzRsEN6_ac |
+| P753 | إخفاء الحقيقة بيبعد الجمهور | ب | Nick Nimmin | دقيقة غير محددة | https://youtu.be/cHzRsEN6_ac |
+| P754 | القناة مش متظبطة = خطأ أول | ب | Nick Nimmin | ~0:19 | https://youtu.be/YCTdsH6iNZc |
+| P755 | من غير احتفاظ مفيش توصية | ب | Nick Nimmin | ~5:38 | https://youtu.be/YCTdsH6iNZc |
+| P756 | خطط للناس اللي بتعمل لهم محتوى | ب | Nick Nimmin | ~7:54 | https://youtu.be/YCTdsH6iNZc |
+| P757 | علامة موحدة يعرفها الجمهور | ب | Nick Nimmin | ~8:33 | https://youtu.be/YCTdsH6iNZc |
+| P758 | اقرأ CTR لكل مصدر لوحده | ب | Nick Nimmin | ~6:37 | https://youtu.be/YCTdsH6iNZc |
+| P759 | مش فيديوهات عشوائية على أمل إن واحد ينجح | ب | Think Media | دقيقة غير محددة | https://youtu.be/vUpguvuu3bU |
+| P760 | أغلب اللي بيفشل بيعمل «شوية من كل حاجة» | ب | Think Media | دقيقة غير محددة | https://youtu.be/vUpguvuu3bU |
+| P761 | التخصص بيقلل الضوضاء | ب | Think Media | دقيقة غير محددة | https://youtu.be/vUpguvuu3bU |
+| P762 | الخوارزمية بتكافئ التركيز | ب | Think Media | دقيقة غير محددة | https://youtu.be/vUpguvuu3bU |
+| P763 | نفس النوع من المحتوى، مش نفس الفيديو | ب | Think Media | دقيقة غير محددة | https://youtu.be/vUpguvuu3bU |
+| P764 | التخصص مش تقليل الطموح | ب | Think Media | دقيقة غير محددة | https://youtu.be/vUpguvuu3bU |
+| P765 | لو مجالك مش واضح، ابدأ من مهاراتك | ب | Think Media | دقيقة غير محددة | https://youtu.be/vUpguvuu3bU |
+| P766 | ابدأ من ترتيب، مش من تفاصيل | ب | Think Media | ~2:53 | https://youtu.be/UR7S663xx8c |
+| P767 | اعمل نسخة خام كاملة الأول | ب | Think Media | ~3:07 | https://youtu.be/UR7S663xx8c |
+| P768 | شيل بعد ما تشوف، مش قبل | ب | Think Media | ~3:11 | https://youtu.be/UR7S663xx8c |
+| P769 | عاين المقطع قبل ما تحطه | ب | Think Media | ~3:19 | https://youtu.be/UR7S663xx8c |
+| P770 | اعمل باك أب للفوتاج المهم | ب | Think Media | ~1:14 | https://youtu.be/UR7S663xx8c |
+| P771 | البرنامج مش العائق | ب | Think Media | ~2:06 | https://youtu.be/UR7S663xx8c |
+| P772 | الذكاء الاصطناعي في الصوت مش بديل | ب | Think Media | ~2:13 | https://youtu.be/peCICXQlAK4 |
+| P773 | الجمهور بيروح لمين بيقول المعلومة | ب | Think Media | ~3:40 | https://youtu.be/peCICXQlAK4 |
+| P774 | التركيز بيتحول للجزء الفني | ب | Think Media | ~5:12 | https://youtu.be/peCICXQlAK4 |
+| P775 | التعاون بيبدأ بتعريف، مش بطلب | ب | Nick Nimmin | ~4:16 | https://youtu.be/JjQBP9OFrwU |
+| P776 | جهّز خطة قبل ما تكلم حد | ب | Nick Nimmin | ~4:53 | https://youtu.be/JjQBP9OFrwU |
+| P777 | الرفض مش نهاية | ب | Nick Nimmin | ~5:29 | https://youtu.be/JjQBP9OFrwU |
+| P778 | متسيبش التعاون يخلص عند النشر | ب | Nick Nimmin | ~6:53 | https://youtu.be/JjQBP9OFrwU |
+| P779 | الطرف التاني مش عارف العملية برضه | ب | Nick Nimmin | ~3:45 | https://youtu.be/JjQBP9OFrwU |
+| P780 | اغرس علمك في مجال محدد | ب | Nick Nimmin | ~0:05 | https://youtu.be/la031ela7Sw |
+| P781 | التفاصيل اللي بتميزك هي اللي الـAI مش بيجيبها | ب | Nick Nimmin | ~0:33 | https://youtu.be/la031ela7Sw |
+| P782 | التطابق الموضوعي مصلحة المشاهد | ب | Nick Nimmin | ~2:19 | https://youtu.be/la031ela7Sw |
+| P783 | الجمهور اللي مش بيدوس بيتسجل عند المنصة | ب | Nick Nimmin | ~3:47 | https://youtu.be/la031ela7Sw |
+| P784 | التخصص بيفرّق جمهور عن جمهور | ب | Nick Nimmin | ~1:46 | https://youtu.be/la031ela7Sw |
+| P785 | اسأل نفسك: بذلت المجهود الصح؟ | ب | Nick Nimmin | ~1:42 | https://youtu.be/TyUN1iQGvqI |
+| P786 | النشر على كل المنصات أول حاجة في الدماغ | ب | Nick Nimmin | ~2:26 | https://youtu.be/TyUN1iQGvqI |
+| P787 | مش ضد المنصات التانية، بس متساويهاش بالأساس | ب | Nick Nimmin | ~2:49 | https://youtu.be/TyUN1iQGvqI |
+| P788 | حوّل الوقت الزيادة للكليك والاحتفاظ | ب | Nick Nimmin | ~5:25 | https://youtu.be/TyUN1iQGvqI |
+| P789 | خلي عندك مكان للأسئلة | ب | Nick Nimmin | ~0:48 | https://youtu.be/TyUN1iQGvqI |
