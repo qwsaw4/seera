@@ -1,6 +1,6 @@
 # فهرس الـ٥٠٠ قاعدة — قواعد يوتيوب (qwsaw4/seera)
 
-**التاريخ:** ٢ يناير ٢٠٢٧ · **الإجمالي:** ٥٧٨ قاعدة (P1–P578) · **الملفات:** ٣٤ دفعة (batch1–batch34).
+**التاريخ:** ٢ يناير ٢٠٢٧ · **الإجمالي:** ٦٢٤ قاعدة (P1–P624) · **الملفات:** ٣٦ دفعة (batch1–batch36).
 
 **الطبقة أ** = متحققة من توثيق يوتيوب · **ب** = نصيحة صانع · **ج** = معرفة مسجلة (مش قاعدة، مش بتدخل البوابة).
 
@@ -584,10 +584,58 @@
 | P576 | الطلب على التوبيك هو الفرق بين عنوانين | ب | Think Media | 3:08 | https://youtu.be/RB07zxDBUaU |
 | P577 | الفكرة الكبيرة تخص الأغلبية | ب | Think Media | 4:14 | https://youtu.be/RB07zxDBUaU |
 | P578 | ابحث عن عناصر الفكرة الكبيرة في توبيكات تانية | ب | Think Media | 4:28 | https://youtu.be/RB07zxDBUaU |
+| P579 | الكبير بينشر أي حاجة والنتيجة بتفرق | ب | Nick Nimmin | 1:26 | https://youtu.be/Hu_yz2Z_iAc |
+| P580 | الجمهور المبني هو اللي بيشتري أول ساعة | ب | Nick Nimmin | 1:23 | https://youtu.be/Hu_yz2Z_iAC |
+| P581 | ٥٠٠ مشترك = الكرة لسه بتبدأ | ب | Nick Nimmin | 2:37 | https://youtu.be/Hu_yz2Z_iAC |
+| P582 | الناس مش مهتمة بفيديو حياتك إلا لو عارفينك | ب | Nick Nimmin | 4:00 | https://youtu.be/Hu_yz2Z_iAC |
+| P583 | لو الهدف نمو، اكتب للمشاهد الجديد | ب | Nick Nimmin | 3:50 | https://youtu.be/Hu_yz2Z_iAC |
+| P584 | الكليك بيصعب مع زيادة الانطباعات | ب | Nick Nimmin | 2:22 | https://youtu.be/qsu8aOqPNU8 |
+| P585 | الكليك أهم مقياس، بس لازم يتقرأ مع الانطباعات | ب | Nick Nimmin | 2:57 | https://youtu.be/qsu8aOqPNU8 |
+| P586 | اكتب الوصف بعناية: الكلمات في الأول | ب | Nick Nimmin | 3:35 | https://youtu.be/J6gJA822VOQ |
+| P587 | «جولدن تيكت»: يوتيوب بيقول إيه اللي بيشغّل التوزيع | ب | Nick Nimmin | 0:12 | https://youtu.be/J6gJA822VOQ |
+| P588 | الترافيك من البحث ليه منطق مختلف عن الهوم | ب | Nick Nimmin | 1:33 | https://youtu.be/J6gJA822VOQ |
+| P589 | الإعدادات مش هي المشكلة لما المشاهدات تقل | ب | Nick Nimmin | 0:51 | https://youtu.be/kTKi0dcoeIs |
+| P590 | كل حاجة على القناة لازم تكون بقصد | ب | Nick Nimmin | 4:26 | https://youtu.be/kTKi0dcoeIs |
+| P591 | الجزء المهم في العنوان لازم يبان قبل القطع | ب | Nick Nimmin | 4:20 | https://youtu.be/tPTUVCHf8SY |
+| P592 | قول اللي بتقدّمه بوضوح | ب | Nick Nimmin | 0:48 | https://youtu.be/tPTUVCHf8SY |
+| P593 | التاجز جزء من الإعدادات اللي بتراجعها | ب | Nick Nimmin |  |  |
+| P594 | راجع إعدادات القناة مرة في السنة على الأقل | ب | Nick Nimmin |  |  |
+| P595 | فيه ناس مش بتعرف تستخدم الأداة اللي انت بتحبها | ب | Nick Nimmin | 0:23 | https://youtu.be/tPTUVCHf8SY |
+| P596 | العنوان لازم يكون مناسب للفيديو اللي جواه | ب | Nick Nimmin | 4:56 | https://youtu.be/IFnkxXvyMns |
+| P597 | مفيش كليك = مفيش فرصة | ب | Nick Nimmin | 1:12 | https://youtu.be/IFnkxXvyMns |
+| P598 | عرّف اللي هيخلي المشاهد يدوس | ب | Nick Nimmin | 4:39 | https://youtu.be/IFnkxXvyMns |
+| P599 | الفيديو الكبير بياخد مشاهدات افتراضيًا | ب | Nick Nimmin | 2:51 | https://youtu.be/IFnkxXvyMns |
+| P600 | «عايزين نشوفك» ≠ «عايزين نشوف الفيديو» | ب | Nick Nimmin | 4:00 | https://youtu.be/Hu_yz2Z_iAc |
+| P601 | بنك المصطلحات اللي لازم تعرفها | ب | Nick Nimmin | 0:25 | https://youtu.be/qsu8aOqPNU8 |
+| P602 | تفهّم اللي بيحصل بدل ما تخمّن | ب | Nick Nimmin | 0:00 | https://youtu.be/qsu8aOqPNU8 |
+| P603 | الشغل الأطول محتاج تركيز أعلى | ب | Nick Nimmin | 3:08 | https://youtu.be/WlnGwOF9yvY |
+| P604 | الأفكار اللي بتفيد الجمهور مش اللي بتريحك | ب | Nick Nimmin | 2:30 | https://youtu.be/WlnGwOF9yvY |
+| P605 | الأهداف هي اللي بتوجه القناة، مهما كانت | ب | Nick Nimmin | 3:48 | https://youtu.be/ln0rmWMRdgk |
+| P606 | ركّز على هدفك، مش على هدف غيرك | ب | Nick Nimmin | 3:17 | https://youtu.be/ln0rmWMRdgk |
+| P607 | كونك نفسك جاب نتايج أحسن من التقليد | ب | Nick Nimmin | 2:35 | https://youtu.be/ln0rmWMRdgk |
+| P608 | الغموض في اللي بتقدمه بيخفف العرض | ب | Nick Nimmin | 0:52 | https://youtu.be/cf241NdagfM |
+| P609 | حط أهداف، مش أرقام متابعة | ب | Nick Nimmin | 1:33 | https://youtu.be/cf241NdagfM |
+| P610 | عدد المشتركين مش هو اللي بيحدد الدخل | ب | Nick Nimmin | 0:58 | https://youtu.be/5xIFHiLuyik |
+| P611 | سرعة المشاهدات هي اللي بتدفع التوصية | ب | Nick Nimmin | 1:09 | https://youtu.be/5xIFHiLuyik |
+| P612 | متعتمدش على الإعلانات بس | ب | Nick Nimmin | 1:53 | https://youtu.be/5xIFHiLuyik |
+| P613 | التأجيل هو الخطأ الأول | ب | Nick Nimmin | 1:19 | https://youtu.be/UlgBFH5ZK-k |
+| P614 | جرّب الميزات الجديدة، يوتيوب عايزك تستخدمها | ب | Nick Nimmin | 5:06 | https://youtu.be/UlgBFH5ZK-k |
+| P615 | «جمال» الثمبنيل مش سبب الكليك | ب | Nick Nimmin | 5:05 | https://youtu.be/a5gRH4EoLPQ |
+| P616 | محتوى المساعدة بيدي قيمة فورًا | ب | Nick Nimmin | 3:25 | https://youtu.be/a5gRH4EoLPQ |
+| P617 | متسألش «كام فيديو» و«كام CPM» كبداية | ب | Nick Nimmin | 0:30 | https://youtu.be/vqfxrnV7Jxk |
+| P618 | فيه اختبار سريع: شيل الثمبنيل | ب | Nick Nimmin | 2:51 | https://youtu.be/vqfxrnV7Jxk |
+| P619 | اللي مش جاهز بيضيّع الفرصة | ب | Nick Nimmin | 0:12 | https://youtu.be/o_de-peFLEM |
+| P620 | الصفحة بتتبني من ١٢ سكشن | ب | Nick Nimmin | 0:28 | https://youtu.be/o_de-peFLEM |
+| P621 | أول سكشن: أحدث الفيديوهات | ب | Nick Nimmin | 0:57 | https://youtu.be/o_de-peFLEM |
+| P622 | السكشن التاني: اللي بيجيب انتباه دلوقتي | ب | Nick Nimmin | 2:16 | https://youtu.be/o_de-peFLEM |
+| P623 | الفيديو اللي بعده منطقيًا | ب | Nick Nimmin | 2:23 | https://youtu.be/o_de-peFLEM |
+| P624 | الأفكار المستقبلية مش رفاهية | ب | Nick Nimmin | 2:38 | https://youtu.be/LCU3tjJHOaY |
 
 ---
 
 ## ملاحظات على الفهرس
+
+0. **الدفعتين ٣٥ و٣٦ (P579–P624)** — Nick Nimmin، ٤٦ قاعدة، طبقة ب.
 
 0. **الدفعة ٣٤ (P553–P578)** — Think Media، ٢٦ قاعدة، طبقة ب.
 
