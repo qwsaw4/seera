@@ -772,3 +772,98 @@
 ---
 
 **تقدّم الشغل:** اتدفّع **٤٣٦٤ فيديو** · اتفرّغ **٤٣٠٢** · قواعد مكتوبة **١٥** (P1–P15)، منهم **١ متحققة من مستند يوتيوب** (P6).
+
+
+---
+
+# إضافة على `ops/youtube/official-rules.md` — دفعة ٤ (المحتوى المولّد بالذكاء الاصطناعي · المونيتايزيشن · الشورتس)
+
+**بتتضاف في آخر الملف بعد دفعة ٣ (P11–P15). الأقسام القديمة مش متلموسة.**
+**الدفعة دي فيها قاعدتين متحققتين من مستند يوتيوب نفسه (P16 وP17)، وتلاتة نصايح صانعين.**
+
+---
+
+## P16 — سياسة «المحتوى غير الأصيل»: يوتيوب بيسمح بالـAI لو أصيل، وبيمنع القوالب والشرائح المتكررة
+
+**قاعدة يوتيوب متحققة — الحرفي من مستند يوتيوب:**
+
+> "If you're making money on YouTube, your content should be original and 'authentic.' This means that we expect your content to: Be your original creation… Not be mass-produced, generic, repetitive, or manipulative. It should be made for the enjoyment or education of viewers, rather than for the sole purpose of getting views."
+
+**اللي ممنوع ياخد فلوس (بالحرف):**
+> "Examples of what's not allowed to monetize… Similar or repetitive content with low educational value, commentary, narratives, or minimal variation across videos · Videos where characters are put in the same situation over and over again with the same outcome (i.e., using a highly similar storyline template across multiple videos) · **Image slideshows, templated storylines, or scrolling text with minimal or no narrative, commentary, or educational value** · **AI-generated content made with generic or unoriginal templates giving the impression of mass production without adding the creator's original, authentic insights or perspective**"
+
+**اللي مسموح (بالحرف):**
+> "Content that expresses your unique creative voice, like using AI to visualize a unique character and narrative you invented" · "Same intro and outro for your videos, but the bulk of your content is different" · "Similar content, like a series following a set of characters across episodes… but in which each video has a distinct storyline, focus, or concept"
+> "If you use automated tools or templates to help create your content, the final product must still demonstrate your creative vision and provide educational or entertainment value."
+
+**وفي قسم تاني في نفس المستند — Unsatisfying or Off-putting Content:**
+> "Content that lacks a clear narrative arc or logical progression, such as videos that stitch together unrelated or inconsistent AI clips to surprise or shock viewers."
+
+— **YouTube Help — YouTube channel monetization policies** · https://support.google.com/youtube/answer/1311392 · (تحديث ١٥ يوليو ٢٠٢٥ لإعادة تسمية السياسة من «repetitious» لـ«inauthentic»، وتوضيح يوليو ٢٠٢٦ بنفس الصفحة)
+**سياسة منفصلة مهمة:** «AI Personas Related to Sensitive Topics» — شخصيات AI بتدي نصايح طبية/مالية/قانونية ممنوعة من الفلوس.
+
+**الشرح:** يوتيوب **مش بيمنع الـAI**. اللي بيمنعه: إن القناة تبان **قالب واحد متكرر** — نفس الحكاية بنفس النهاية، شرائح صور بلا سرد، أو محتوى AI عام من غير إضافة أصلية. يعني الخطر مش «مولّد بالAI»؛ الخطر «متشابه ومتكرر».
+
+**الخطر عندنا بالظبط:** أفلامنا صور مولّدة + تعليق صوتي. لو كل فيلم طلع بنفس القالب (نفس ترتيب المشاهد، نفس نوع السرد، نفس النهاية) يوتيوب يقدر يعتبره "templated storylines" أو "image slideshows" — وده خطر على المونيتايزيشن مش على النشر.
+**اللي لازم يتعمل:** كل فيلم له بناء مختلف (بداية/وسط/نهاية مختلفة، زاوية مختلفة، تحليل أصلي من عندنا)، ومفيش حلقة تكرر نفس الموقف بنفس النتيجة.
+
+**القياس عندنا:** لكل فيلم: هل فيه عنصر أصلي مكتوب (تحليل/زاوية/معلومة) مش موجود في الفيلم اللي قبله؟ وهل السرد متصل ولا شرائح صور؟
+
+**الحكم:** **متحققة** (مستند يوتيوب). · **الطبقة: أ — قاعدة يوتيوب متحققة (إلزامية).**
+
+---
+
+## P17 — إعلانات منتصف الفيديو بتبدأ من ٨ دقايق
+
+**قاعدة يوتيوب متحققة — الحرفي:**
+> "On monetized videos that are 8 minutes or longer, you can turn on ads during the middle of the video (known as 'mid-rolls')."
+— **YouTube Help — Manage mid-roll ad breaks in long videos** · https://support.google.com/youtube/answer/6175006
+
+**الشرح:** أقل من ٨ دقايق = مفيش mid-rolls. ده مش «قاعدة نمو»، ده شرط تقني للإيراد. وأي كلام صانع عن «خلي الفيديو ٨+ دقايق عشان تكسب أكتر» أصله القاعدة دي.
+
+**القياس عندنا:** مدة كل فيلم طويل بتتسجل، والقرار: هل الفيلم محتاج ٨+ دقايق لحكايته فعلًا؟ (لو أيوة، الـmid-roll مكسب زيادة؛ لو لأ، مفيش داعي نطوّل عشانه.)
+
+**الحكم:** **متحققة** (مستند يوتيوب). · **الطبقة: أ — قاعدة يوتيوب متحققة.**
+
+---
+
+## P18 — في الشورتس: ١٠٠٪ احتفاظ مش الهدف — الهدف إن المشاهد يرجع يشوف تاني
+
+**الحرفي:** "the thing about shorts is… 100 retention rate isn't actually the best a 200 400 500 retention rate is the thing to aim for… you can see the intro has more than 100 retention which means people rewatched it… so when making your shorts your focus has to be 90 on how to make the opening two seconds work so it really pulls someone's attention in visually."
+— **Film Booth** · **How to go VIRAL with YouTube Shorts — The secrets of vertical video** (٢ ديسمبر ٢٠٢٠) · https://youtu.be/A1Ss7K7l3Tk · ~٤:٠٥
+
+**الشرح:** الشورت بيتكرر تشغيله تلقائيًا، فالاحتفاظ ممكن يعدّي ١٠٠٪. الرقم اللي بيدل على شورت شغال هو إن الناس رجعت للبداية — واللي بيخليهم يرجعوا هو أول ثانيتين. (الفيديو ٢٠٢٠ — الرقم نفسه مش موثق عند يوتيوب.)
+
+**التحقق:** vidIQ: لسه. · Gemini: لسه.
+**الحكم:** **نصيحة صانع — مش قاعدة يوتيوب.** لو اعتمدناها: **قرار تشغيلي (طبقة ب)**.
+**القياس عندنا:** نسبة المشاهدة في ستوديو: فوق ١٠٠٪ = في إعادة تشغيل. (وده يتوافق مع R22 عندنا.)
+
+---
+
+## P19 — الشورت بيلفّ: اعمله بحيث آخر لحظة ترجع لأول لحظة
+
+**الحرفي:** "when you're editing a short or reel one thing you want to keep in mind is the fact that shorts and reels loop, so having the right music that is nice and will loop on its own…"
+— **Think Media** · **How to Edit Shorts & Reels in DaVinci Resolve (Start to Finish)** (٢٤ فبراير ٢٠٢٥) · https://youtu.be/ReYsGTwHHcw · ~١٨:٥٢
+
+**الشرح:** الشورت مش بيتقفل بعد آخر فريم — بيرجع للأول. فالمونتاج لازم يخلي الوصلة نضيفة (مزيكا متصلة، آخر جملة ترجع لأول جملة)، مش قطع مفاجئ.
+
+**التحقق:** vidIQ: لسه. · Gemini: لسه.
+**الحكم:** **نصيحة صانع — مش قاعدة يوتيوب.** لو اعتمدناها: **قرار تشغيلي (طبقة ب)**.
+**القياس عندنا:** فحص آخر ثانية وأول ثانية مع بعض قبل الرفع.
+
+---
+
+## P20 — ساعات مشاهدة البث المباشر بتتحسب لو سيبت البث عام
+
+**الحرفي:** "when your live stream is over that you leave it public because if you make it unlisted or private, then that watch time is not going to count. So, make sure that you leave it public… you want to make sure that you are making custom thumbnails for it, custom titles."
+— **Nick Nimmin** · **7 PROVEN Ways You Can Get WATCH TIME On YouTube** (٢٨ أغسطس ٢٠٢٦) · https://youtu.be/YJLn35qE5y4 · ~١٩:٢٠
+
+**الشرح:** البث المباشر مصدر ساعات مشاهدة، بس بشرط تسيبه عام بعد ما يخلص. ولو عملتله ثمبنيل وعنوان مخصصين بيكمل يجيب مشاهدات بعد البث.
+
+**التحقق:** vidIQ: لسه. · Gemini: لسه.
+**الحكم:** **نصيحة صانع — مش قاعدة يوتيوب** (الشرط نفسه — إن الـwatch time بيتحسب — قريب من P6 المتحققة). لو اعتمدناها: **قرار تشغيلي (طبقة ب)**.
+**القياس عندنا:** أي بث: عام ولا مقفول، وفيه ثمبنيل مخصص ولا لأ.
+
+---
+
+**تقدّم الشغل:** اتدفّع **٤٣٦٤ فيديو** · اتفرّغ **٤٣٠٢** · قواعد مكتوبة **٢٠** (P1–P20)، منهم **٣ متحققة من مستندات يوتيوب** (P6 · P16 · P17).
