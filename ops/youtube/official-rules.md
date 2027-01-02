@@ -5816,3 +5816,265 @@
 3. **قاعدة واحدة متعارضة (P510)** مسجلة كمعرفة مش كقاعدة تشغيلية، لتعارضها مع P90 و P16.
 4. **«مشوفتهاش»:** صفر — كل مثال هنا من كلام الفيديو نفسه، مش من صورة محتاجة فحص.
 5. **التغطية بعد الدفعة:** ١٢٦ فيديو من Think Media (من ٣٠١٣) · ٢٦٤ فيديو من الكوربس كله (من ٥٠٧٢).
+
+
+---
+
+# الدفعة الكبيرة ١١ — @nicknimmin (٢٦ قاعدة)
+
+**التاريخ:** ٢ يناير ٢٠٢٧ · **القناة:** Nick Nimmin · **٧ فيديوهات ما اتحفرتش قبل كده**.
+**الصيغة:** كل قاعدة + **مثال من نفس الفيديو** + رقم الفيديو والدقيقة واللينك.
+**الطبقة:** كلها **ب — نصيحة صانع**.
+**العدد:** ٢٦ قاعدة · P527 → P552.
+
+| # | الفيديو | المدة | اللينك |
+|---|---|---|---|
+| ١ | To Grow Faster On YouTube Follow This Simple Advice | 13:50 | https://youtu.be/NcBQSrz-x1s |
+| ٢ | How To Get 1000 Subscribers On YouTube | 16:07 | https://youtu.be/xYYQe24urR8 |
+| ٣ | Update These YouTube Settings...NOW! | 13:20 | https://youtu.be/WoU8ri3GTsU |
+| ٤ | This Idea Keeps Small YouTube Channels From Growing | 12:28 | https://youtu.be/d0wC_UdeDgU |
+| ٥ | Get More Views On YouTube By Doing This For Mobile | 12:00 | https://youtu.be/rBSq17oFUdc |
+| ٦ | Is YouTube Still Worth It? Insights From 7 Years | ~؟ | https://youtu.be/po5_Y3saENg |
+| ٧ | Stop Obsessing Over Subscribers | ~؟ | https://youtu.be/AbZImltF16A |
+
+---
+
+## أ) الهدف والجمهور (P527 – P533)
+
+### P527 — «تطوير جمهور» أهم من «نمو»
+
+**الحرفي:** "It's important to think about audience development more than it is to think about growth."
+**المثال من نفس الفيديو:** نفس الفيديو بيقول إن الافتراضي عند الناس هو «عايز مشاهدات ومشتركين» (1:04)، والقناة بتقول ده مش الهدف الحقيقي.
+**المصدر:** Nick Nimmin · To Grow Faster On YouTube Follow This Simple Advice · ~0:23 · https://youtu.be/NcBQSrz-x1s
+**الشرح:** النمو رقم، وتطوير الجمهور علاقة. الأول بيطلع وينزل، والتاني هو اللي بيسند الفيديو الضعيف.
+**الحكم:** نصيحة صانع (ب). **دمج مع P342** (اخدم جمهورك الأساسي).
+
+### P528 — «مشاهدات ومشتركين» هدف افتراضي مش هدف
+
+**الحرفي:** "because we're on YouTube, the default here is, hey Nick, I want views and subscribers."
+**المثال من نفس الفيديو:** القناة بتقول إن السبب اللي ورا المشاهدات والاشتراكات هو الحاجة الحقيقية اللي انت عايزها (1:27).
+**المصدر:** Nick Nimmin · To Grow Faster On YouTube Follow This Simple Advice · ~1:04 · https://youtu.be/NcBQSrz-x1s
+**الشرح:** الرقم هدف وسيط. لو مش عارف هو بيخدم إيه، هتوصل له وتلاقي نفسك مش مستفيد.
+**الحكم:** نصيحة صانع (ب). **دمج مع P545**.
+
+### P529 — عرّف مين بتحاول توصله، ده بيحسّن العناوين
+
+**الحرفي:** "It'll help you write better titles because you're going to be more in tune with what it is that those people actually care about and the things that would be more likely to make them click on your videos."
+**المثال من نفس الفيديو:** "try to think of who it is that you're trying to reach with your videos" — الخطوة العملية اللي القناة بتقترحها قبل كتابة العنوان.
+**المصدر:** Nick Nimmin · To Grow Faster On YouTube Follow This Simple Advice · ~2:12 · https://youtu.be/NcBQSrz-x1s
+**الشرح:** العنوان بيتحسن كأثر جانبي لمعرفة الجمهور، مش كمهارة كتابة مستقلة. الفايدة بتيجي من الفهم.
+**الحكم:** نصيحة صانع (ب). **دمج مع P235**.
+
+### P530 — قرر قبل الفيديو: بحث ولا توصية
+
+**الحرفي:** "you want to decide if you are targeting that video towards YouTube search or not."
+**المثال من نفس الفيديو:** القرار ده هو اللي بيحدد نوع البحث المطلوب (2:06)، فالقناة بتحطه قبل أي شغل على الكلمات.
+**المصدر:** Nick Nimmin · How To Get 1000 Subscribers On YouTube · ~2:02 · https://youtu.be/xYYQe24urR8
+**الشرح:** البحث والتوصية مسارين مختلفين: الأول بيحتاج كلمة وتحديد، والتاني بيحتاج فكرة وتغليف. الاختيار بيتاخد قبل التنفيذ.
+**الحكم:** نصيحة صانع (ب). **دمج مع P175/P177**.
+
+### P531 — استهدف كلمات تقدر تنافس عليها
+
+**الحرفي:** "you make sure that you are going after specific keywords or keyword phrases that you can compete for."
+**المثال من نفس الفيديو:** القناة بتربط البحث بالكلمات اللي ليك فيها فرصة (2:06)، مش بأي كلمة كبيرة.
+**المصدر:** Nick Nimmin · How To Get 1000 Subscribers On YouTube · ~2:06 · https://youtu.be/xYYQe24urR8
+**الشرح:** «تقدر تنافس عليها» شرط، مش تفضيل. الكلمة الكبيرة على قناة صغيرة = صفر ظهور.
+**الحكم:** نصيحة صانع (ب). **دمج مع P266**.
+
+### P532 — اتعلّم تقرا الأنالتكس
+
+**الحرفي:** "The next thing you wanna do if you're trying to get a thousand subscribers and more is to make sure that you learn how to read your YouTube analytics."
+**المثال من نفس الفيديو:** بعدها بسطور بيشرح تقرير الاحتفاظ كأهم تقرير للقناة الصغيرة (3:37).
+**المصدر:** Nick Nimmin · How To Get 1000 Subscribers On YouTube · ~2:17 · https://youtu.be/xYYQe24urR8
+**الشرح:** قراءة الأنالتكس مهارة، مش اطلاع. من غيرها الأرقام بتتحول لإحباط بدل قرار.
+**الحكم:** نصيحة صانع (ب). **دمج مع P375**.
+
+### P533 — راقب استجابة «الجماهير» مش استجابة أصحابك
+
+**الحرفي:** "if you're wanting to grow your channel, and you're wanting to reach the masses, then you have to make sure that you're paying attention to how the masses are responding to what it is that you're doing."
+**المثال من نفس الفيديو:** الفيديو بيربط ده بتقرير الاحتفاظ: لو الأغلبية بتخرج في أول ثواني، ده اللي الجمهور بيقوله (3:52).
+**المصدر:** Nick Nimmin · How To Get 1000 Subscribers On YouTube · ~3:04 · https://youtu.be/xYYQe24urR8
+**الشرح:** التوسع بيحتاج تقيس على الجمهور الجديد، مش على المتابعين اللي بيحبوك أصلًا.
+**الحكم:** نصيحة صانع (ب). **دمج مع P263**.
+
+---
+
+## ب) تشخيص الاحتفاظ (P534 – P536)
+
+### P534 — تقرير الاحتفاظ بيقولك الافتتاحية محتاجة شغل
+
+**الحرفي:** "if you find out a majority of your viewers are leaving in the first few seconds of your video, then that tells you that you really need to work on that opening part of your video."
+**المثال من نفس الفيديو:** نفس المثال ده هو اللي القناة بتشرحه في تقرير الاحتفاظ (3:52).
+**المصدر:** Nick Nimmin · How To Get 1000 Subscribers On YouTube · ~3:52 · https://youtu.be/xYYQe24urR8
+**الشرح:** التشخيص هنا محدد المكان (أول ثواني) مش «الفيديو ضعيف». التحديد هو اللي بيخلي الإصلاح ممكن.
+**الحكم:** نصيحة صانع (ب). **دمج مع P120**.
+
+### P535 — الاحتفاظ مش رقم واحد، تقرير
+
+**الحرفي:** "The next important metric that YouTube will show you in your YouTube analytics that is extremely important if you're trying to grow your YouTube channel is your audience retention reports."
+**المثال من نفس الفيديو:** القناة بتقرا التقرير كمنحنى بيورّي نقطة الخروج، مش كرقم متوسط.
+**المصدر:** Nick Nimmin · How To Get 1000 Subscribers On YouTube · ~3:37 · https://youtu.be/xYYQe24urR8
+**الشرح:** المتوسط بيخفي المكان. المنحنى بيورّي اللحظة، وده اللي بيتصلح.
+**الحكم:** نصيحة صانع (ب). **دمج مع P4**.
+
+### P536 — الفيديو اللي مش بيجيب مشاهدات = انت مش عارف تستخرج رد الفعل
+
+**الحرفي:** "when you are publishing videos to YouTube and you're not getting the view counts that you want right out of the gate, it usually comes down to you just not knowing how to get that response out of people yet."
+**المثال من نفس الفيديو:** القناة بتقول إن البديل هو التعلّم: «learning how to create the content that caNate here was talking about» (الجزء اللي قبله من نفس الفيديو).
+**المصدر:** Nick Nimmin · Stop Obsessing Over Subscribers · ~؟ · https://youtu.be/AbZImltF16A
+**الشرح:** التشخيص: مهارة استخراج رد الفعل لسه مش موجودة. ده تشخيص مؤقت بيتحسن بالشغل، مش حكم على الموهبة.
+**الحكم:** نصيحة صانع (ب). **دمج مع P228**.
+
+---
+
+## ج) إعدادات ومكتبة (P537 – P539)
+
+### P537 — لما تغيّر تاريخ في العنوان، غيّره في الوصف والتاجز
+
+**الحرفي:** "on the videos where you do have those dates in there that you also look in the description and tags and make sure that you get those updated as well."
+**المثال من نفس الفيديو:** "go to the filter option at the top of your content list and type 2025" — طريقة القناة إنها تلاقي كل الفيديوهات اللي فيها السنة دي.
+**المصدر:** Nick Nimmin · Update These YouTube Settings...NOW! · ~0:40 · https://youtu.be/WoU8ri3GTsU
+**الشرح:** التاريخ المنسي في الوصف بيسيب الفيديو باين قديم، وأحيانًا بيقول معلومة غلط. الفلتر بيحوّل المراجعة لدقايق.
+**الحكم:** نصيحة صانع (ب). **دمج مع P213**.
+
+### P538 — الرخصة القياسية، مش Creative Commons
+
+**الحرفي:** "just to double check because a lot of creators get this wrong, you do want to make sure that you are using the standard YouTube license."
+**المثال من نفس الفيديو:** القناة بتقول إن ناس كتير بتغلط هنا، وده سبب إنها بتراجعها في نفس الفيديو (2:52).
+**المصدر:** Nick Nimmin · Update These YouTube Settings...NOW! · ~2:52 · https://youtu.be/WoU8ri3GTsU
+**الشرح:** الرخصة بتحدد إيه اللي يحق لغيرك يعمله بفيديوك. الغلطة هنا بتفتح الباب لاستخدام مش عايزه.
+**الحكم:** نصيحة صانع (ب) — التفاصيل الرسمية للرخص مش متحققة عندنا في الدفعة دي.
+
+### P539 — كل اللي بتوعد بيه على صفحة القناة لازم يكون صح
+
+**الحرفي:** "you want to make sure that everything it is that you're promising here, everything that you're saying that you do on the channel, all of those things."
+**المثال من نفس الفيديو:** المراجعة دي جت في سياق تحديث إعدادات القناة (3:54)، يعني الوعد المكتوب جزء من الإعدادات اللي بتتراجع.
+**المصدر:** Nick Nimmin · Update These YouTube Settings...NOW! · ~3:54 · https://youtu.be/WoU8ri3GTsU
+**الشرح:** صفحة القناة وعد مكتوب. لو بقت قديمة، بتبقى وعد مش بيتحقق (P516).
+**الحكم:** نصيحة صانع (ب). **دمج مع P515**.
+
+---
+
+## د) تجربة المشاهد والإحصائيات (P540 – P544)
+
+### P540 — مفيش حيلة تغلب تجربة المشاهد
+
+**الحرفي:** "That's why it's so important to focus all of your efforts on the viewer experience, because there's nothing anybody can do to trick the YouTube algorithm."
+**المثال من نفس الفيديو:** القناة بتقول إنها بتخفي أسماء القنوات اللي بتتكلم عنها «because this isn't an attack on them» (0:29) — يعني الأمثلة من قنوات حقيقية اتراجعت.
+**المصدر:** Nick Nimmin · This Idea Keeps Small YouTube Channels From Growing · ~2:13 · https://youtu.be/d0wC_UdeDgU
+**الشرح:** مفيش اختصار: الشغل كله يروح لتجربة المشاهد. أي محاولة تلتف على النظام بتتعطل مع أول تحديث.
+**الحكم:** نصيحة صانع (ب). **دمج مع P366**.
+
+### P541 — صفحة القناة بتنظّم الوصول
+
+**الحرفي:** "Things about setting up your channel page to make it easier for people to find your content, that helps with bigger channels, but some bigger channels don't do that."
+**المثال من نفس الفيديو:** القناة بتقول إن الترتيب ده بيساعد القنوات الكبيرة، وبعضها مش بيعمله (4:40).
+**المصدر:** Nick Nimmin · This Idea Keeps Small YouTube Channels From Growing · ~4:40 · https://youtu.be/d0wC_UdeDgU
+**الشرح:** الصفحة أداة تنظيم، مش ديكور. اللي بيدخل من فيديو واحد محتاج يعرف فين يكمل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P181/P182**.
+
+### P542 — التفاصيل بتفرق أكتر عند القناة الصغيرة
+
+**الحرفي:** "the details are where those things are really important as a small content creator so you can really capitalize on everything as your channel starts to snowball."
+**المثال من نفس الفيديو:** القناة بتربط التفاصيل بمرحلة «الكرة بتكبر» (snowball)، يعني الفايدة تراكمية من الأول.
+**المصدر:** Nick Nimmin · This Idea Keeps Small YouTube Channels From Growing · ~5:07 · https://youtu.be/d0wC_UdeDgU
+**الشرح:** القناة الكبيرة بتتحمل إهمال التفاصيل؛ الصغيرة لأ. كل تفصيل عند الصغيرة بيحسب بنسبة أكبر.
+**الحكم:** نصيحة صانع (ب).
+
+### P543 — الإحصائيات مش شرط للتوصية (اعتراف مهم)
+
+**الحرفي:** "I could hypothetically make the most amazing video that has a high CTR and 100% watch retention and YouTube will not recommend it to anyone because I'm nothing and my stats don't matter to them."
+**المثال من نفس الفيديو:** "However, one of my best videos has terrible stats, 19% watch retention." — أفضل فيديو عنده احتفاظ ١٩٪ بس.
+**المصدر:** Nick Nimmin · This Idea Keeps Small YouTube Channels From Growing · ~5:35 · https://youtu.be/d0wC_UdeDgU
+**الشرح:** ده أقوى دليل عندنا إن الأرقام مش معادلة مضمونة. الفيديو الكويس إحصائيًا ممكن ميوزّعش، وفيديو ضعيف إحصائيًا ممكن ينجح. القرار يفضل بالشغل مش بالرقم الواحد.
+**الحكم:** نصيحة صانع (ب). **قريبة من P4** (مفيش رقم سحري) — لكن دي بتضيف إن الرقم الوحيد مش حاكم.
+
+### P544 — التوصية بتتأثر بمن انت، مش بالأرقام بس
+
+**الحرفي:** "You don't have to if and only if you are making just awesome content and you're able to get people to click on it at a high rate, enjoy it, subscribe to the channel, watch more of those types of things."
+**المثال من نفس الفيديو:** نفس مثال الـ١٩٪ (5:35): فيديو بإحصائيات وحشة وكان من أفضل فيديوهاته.
+**المصدر:** Nick Nimmin · This Idea Keeps Small YouTube Channels From Growing · ~5:18 · https://youtu.be/d0wC_UdeDgU
+**الشرح:** القناة بتقول: مش محتاج تشتغل على التفاصيل دي **إلا لو** المحتوى نفسه عظيم وبيجيب كليك عالي واستمتاع واشتراك ومتابعة. يعني التفاصيل بديل عملي لما المحتوى لوحده مش كفاية — مش شرط دائم.
+**الحكم:** نصيحة صانع (ب). **دمج مع P543**.
+
+---
+
+## هـ) الموبايل (P545 – P548)
+
+### P545 — حسّن لتجربة الموبايل الأول
+
+**الحرفي:** "it's critical that you are optimizing everything it is that you're doing with your YouTube channel around the mobile viewing experience."
+**المثال من نفس الفيديو:** الفيديو مقسوم تلات أجزاء (0:32) كلهم عن الموبايل: الثمبنيل، الرف، والمشاهدة.
+**المصدر:** Nick Nimmin · Get More Views On YouTube By Doing This For Mobile · ~0:11 · https://youtu.be/rBSq17oFUdc
+**الشرح:** أغلب المشاهدة على شاشة صغيرة، فالتصميم بيتحاكم هناك. اللي بيبان على الديسكتوب مش هو اللي بيبان في الإيد.
+**الحكم:** نصيحة صانع (ب). **دمج مع P58** (اختبار التضييق).
+
+### P546 — الثمبنيل بيختفي بسرعة على الموبايل
+
+**الحرفي:** "you gotta be able to grab the viewer's attention quickly because your thumbnail on a mobile device is going to quickly disappear."
+**المثال من نفس الفيديو:** "When you're using YouTube on your phone as a viewer, you'll notice the autoplay the video if you stop scrolling." — التشغيل التلقائي هو اللي بيشيل الثمبنيل بسرعة.
+**المصدر:** Nick Nimmin · Get More Views On YouTube By Doing This For Mobile · ~1:18 · https://youtu.be/rBSq17oFUdc
+**الشرح:** نافذة القرار على الموبايل أقصر. الثمبنيل اللي محتاج تأمل بيضيع قبل ما يتقرأ.
+**الحكم:** نصيحة صانع (ب). **دمج مع P331** (التشغيل التلقائي).
+
+### P547 — نص الثمبنيل لازم يتقري وهو مصغّر
+
+**الحرفي:** "If you're using texts in your thumbnails, you wanna make sure that when you do have it scaled down, that everything is really easy to read."
+**المثال من نفس الفيديو:** القناة بتقول اختبر النص بعد التصغير (2:04)، والاختبار نفسه هو اللي بيحكم.
+**المصدر:** Nick Nimmin · Get More Views On YouTube By Doing This For Mobile · ~2:04 · https://youtu.be/rBSq17oFUdc
+**الشرح:** النص اللي يتقري على الشاشة الكبيرة ممكن يبقى خربشة على الموبايل. الحكم على المقاس الصغير.
+**الحكم:** نصيحة صانع (ب). **دمج مع P180**.
+
+### P548 — موضوع الثمبنيل بيتحدد بالنيتش
+
+**الحرفي:** "For example, if you're somebody that makes tech videos, then the subject of your thumbnail is most likely going to be the tech, not necessarily you."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال: قناة تقنية = الجهاز هو البطل، مش الوش.
+**المصدر:** Nick Nimmin · Get More Views On YouTube By Doing This For Mobile · ~2:04 · https://youtu.be/rBSq17oFUdc
+**الشرح:** قاعدة الوش (P501) مش مطلقة. في نيتشات المنتج نفسه هو اللي بيشد، والوش بيبقى عنصر تاني.
+**الحكم:** نصيحة صانع (ب). **دمج مع P501**.
+
+---
+
+## و) تعريف الهدف والمخاطرة (P549 – P552)
+
+### P549 — «عايز مشتركين» مش هدف محدد
+
+**الحرفي:** "For example, I want subscribers is not specific."
+**المثال من نفس الفيديو:** نفس الجملة هي المثال اللي القناة بتشرحه، وبعدها بتقول إن السبب اللي ورا المشتركين هو اللي مهم.
+**المصدر:** Nick Nimmin · Is YouTube Still Worth It? Insights From 7 Years · ~؟ · https://youtu.be/po5_Y3saENg
+**الشرح:** الهدف المحدد بيتقاس ويتعدل. «عايز مشتركين» مابيتقاسش ومابيوجهش قرار.
+**الحكم:** نصيحة صانع (ب). **دمج مع P528**.
+
+### P550 — فيه سبب ورا كل رقم بتطلبه
+
+**الحرفي:** "The reason that you want subscribers is because there's something behind subscribers that you actually want."
+**المثال من نفس الفيديو:** القناة بتقول إن الشغل كله على المشتركين لوحده بيسيبك مش مرتاح في الآخر (نفس المقطع).
+**المصدر:** Nick Nimmin · Is YouTube Still Worth It? Insights From 7 Years · ~؟ · https://youtu.be/po5_Y3saENg
+**الشرح:** اسأل «وبعدين؟» لحد ما توصل للسبب. السبب هو اللي بيحدد نوع المحتوى اللي تنشره.
+**الحكم:** نصيحة صانع (ب).
+
+### P551 — قلّل المخاطرة بالخطوات الصح
+
+**الحرفي:** "That is why it's so important to mitigate your risk, by making sure that you're doing all of the things that you can possibly do to take the right steps, to actually grow your YouTube channel so that it can work out for you."
+**المثال من نفس الفيديو:** "if you are trying to turn this into like a career, or you're trying to turn this into an income source" — القناة بتحدد المخاطرة بحجم الهدف.
+**المصدر:** Nick Nimmin · Is YouTube Still Worth It? Insights From 7 Years · ~؟ · https://youtu.be/po5_Y3saENg
+**الشرح:** المخاطرة بتزيد مع حجم الهدف. التقليل مش بالتردد، بالخطوات الصح المتكررة.
+**الحكم:** نصيحة صانع (ب).
+
+### P552 — الأخطاء المتكررة سبب توقف النمو
+
+**الحرفي:** "It could be because you've been making a lot of mistakes when it comes to your YouTube channel."
+**المثال من نفس الفيديو:** "You may have been trying to get your YouTube channel to grow for a while and you're just not getting the results that you want" (0:01) — الحالة اللي الفيديو بيشرحها.
+**المصدر:** Nick Nimmin · To Grow Faster On YouTube Follow This Simple Advice · ~0:07 · https://youtu.be/NcBQSrz-x1s
+**الشرح:** التوقف مش دايمًا بسبب نقص جهد، ساعات بسبب تكرار غلطة. البحث عن الغلطة المتكررة أنفع من زيادة الشغل.
+**الحكم:** نصيحة صانع (ب). **دمج مع P377**.
+
+---
+
+## ملاحظات على الدفعة
+
+1. **كلها من ٧ فيديوهات Nick Nimmin ما اتحفرتش قبل كده** (النقطة اللي كانت أغزر: ٢٦٨ فيديو نصايح، اتحفر منهم ١٣).
+2. **١٥ قاعدة «دمج مع»** — إضافة زاوية أو مثال مقاس، مش قواعد مستقلة.
+3. **أقوى حاجة في الدفعة:** P543/P544 — اعتراف صانع إن فيديو بإحصائيات وحشة (احتفاظ ١٩٪) كان من أفضل فيديوهاته. ده دليل على إن الأرقام مش معادلة.
+4. **«مشوفتهاش»:** صفر. كل مثال من كلام الفيديو.
+5. **التغطية:** Nick Nimmin ١٣ → **٢٠** من ٢٦٨ · الإجمالي **١٢٥** من ٦٤١ = **١٩٫٥٪**.

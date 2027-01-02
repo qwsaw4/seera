@@ -1,6 +1,6 @@
 # فهرس الـ٥٠٠ قاعدة — قواعد يوتيوب (qwsaw4/seera)
 
-**التاريخ:** ٢ يناير ٢٠٢٧ · **الإجمالي:** ٥٢٦ قاعدة (P1–P526) · **الملفات:** ٣٢ دفعة (batch1–batch32).
+**التاريخ:** ٢ يناير ٢٠٢٧ · **الإجمالي:** ٥٥٢ قاعدة (P1–P552) · **الملفات:** ٣٣ دفعة (batch1–batch33).
 
 **الطبقة أ** = متحققة من توثيق يوتيوب · **ب** = نصيحة صانع · **ج** = معرفة مسجلة (مش قاعدة، مش بتدخل البوابة).
 
@@ -532,10 +532,38 @@
 | P524 | ٦٨ إعداد بعد الرفع، والاستعجال هنا بيقتل الفيديو | ب | Think Media | 0:05 | https://youtu.be/VtedCmpxMy4 |
 | P525 | اقلب الترتيب: العنوان والثمبنيل قبل الرفع | ب | Think Media | 0:36 | https://youtu.be/VtedCmpxMy4 |
 | P526 | الوصف ليه وظيفتين: تطابق + دعوة | ب | Think Media | 3:35 | https://youtu.be/VtedCmpxMy4 |
+| P527 | «تطوير جمهور» أهم من «نمو» | ب | Nick Nimmin | 0:23 | https://youtu.be/NcBQSrz-x1s |
+| P528 | «مشاهدات ومشتركين» هدف افتراضي مش هدف | ب | Nick Nimmin | 1:04 | https://youtu.be/NcBQSrz-x1s |
+| P529 | عرّف مين بتحاول توصله، ده بيحسّن العناوين | ب | Nick Nimmin | 2:12 | https://youtu.be/NcBQSrz-x1s |
+| P530 | قرر قبل الفيديو: بحث ولا توصية | ب | Nick Nimmin | 2:02 | https://youtu.be/xYYQe24urR8 |
+| P531 | استهدف كلمات تقدر تنافس عليها | ب | Nick Nimmin | 2:06 | https://youtu.be/xYYQe24urR8 |
+| P532 | اتعلّم تقرا الأنالتكس | ب | Nick Nimmin | 2:17 | https://youtu.be/xYYQe24urR8 |
+| P533 | راقب استجابة «الجماهير» مش استجابة أصحابك | ب | Nick Nimmin | 3:04 | https://youtu.be/xYYQe24urR8 |
+| P534 | تقرير الاحتفاظ بيقولك الافتتاحية محتاجة شغل | ب | Nick Nimmin | 3:52 | https://youtu.be/xYYQe24urR8 |
+| P535 | الاحتفاظ مش رقم واحد، تقرير | ب | Nick Nimmin | 3:37 | https://youtu.be/xYYQe24urR8 |
+| P536 | الفيديو اللي مش بيجيب مشاهدات = انت مش عارف تستخرج رد الفعل | ب | Nick Nimmin |  |  |
+| P537 | لما تغيّر تاريخ في العنوان، غيّره في الوصف والتاجز | ب | Nick Nimmin | 0:40 | https://youtu.be/WoU8ri3GTsU |
+| P538 | الرخصة القياسية، مش Creative Commons | ب | Nick Nimmin | 2:52 | https://youtu.be/WoU8ri3GTsU |
+| P539 | كل اللي بتوعد بيه على صفحة القناة لازم يكون صح | ب | Nick Nimmin | 3:54 | https://youtu.be/WoU8ri3GTsU |
+| P540 | مفيش حيلة تغلب تجربة المشاهد | ب | Nick Nimmin | 2:13 | https://youtu.be/d0wC_UdeDgU |
+| P541 | صفحة القناة بتنظّم الوصول | ب | Nick Nimmin | 4:40 | https://youtu.be/d0wC_UdeDgU |
+| P542 | التفاصيل بتفرق أكتر عند القناة الصغيرة | ب | Nick Nimmin | 5:07 | https://youtu.be/d0wC_UdeDgU |
+| P543 | الإحصائيات مش شرط للتوصية (اعتراف مهم) | ب | Nick Nimmin | 5:35 | https://youtu.be/d0wC_UdeDgU |
+| P544 | التوصية بتتأثر بمن انت، مش بالأرقام بس | ب | Nick Nimmin | 5:18 | https://youtu.be/d0wC_UdeDgU |
+| P545 | حسّن لتجربة الموبايل الأول | ب | Nick Nimmin | 0:11 | https://youtu.be/rBSq17oFUdc |
+| P546 | الثمبنيل بيختفي بسرعة على الموبايل | ب | Nick Nimmin | 1:18 | https://youtu.be/rBSq17oFUdc |
+| P547 | نص الثمبنيل لازم يتقري وهو مصغّر | ب | Nick Nimmin | 2:04 | https://youtu.be/rBSq17oFUdc |
+| P548 | موضوع الثمبنيل بيتحدد بالنيتش | ب | Nick Nimmin | 2:04 | https://youtu.be/rBSq17oFUdc |
+| P549 | «عايز مشتركين» مش هدف محدد | ب | Nick Nimmin |  |  |
+| P550 | فيه سبب ورا كل رقم بتطلبه | ب | Nick Nimmin |  |  |
+| P551 | قلّل المخاطرة بالخطوات الصح | ب | Nick Nimmin |  |  |
+| P552 | الأخطاء المتكررة سبب توقف النمو | ب | Nick Nimmin | 0:07 | https://youtu.be/NcBQSrz-x1s |
 
 ---
 
 ## ملاحظات على الفهرس
+
+0. **الدفعة ٣٣ (P527–P552)** — Nick Nimmin، ٧ فيديوهات، كلها **طبقة ب**، مع مثال من نفس الفيديو لكل قاعدة.
 
 0. **الدفعة ٣٢ (P501–P526)** — Think Media، ٧ فيديوهات، كلها **طبقة ب**، ومعاها مثال من نفس الفيديو. صفر vidIQ في الدفعة دي.
 
