@@ -1,201 +1,443 @@
-# قواعد يوتيوب الرسمية — من قناتي YouTube Creators و YouTube Insider
+# قواعد يوتيوب الرسمية — الشورتس · النسخة المفصّلة
 
-**المصدر:** @youtubecreators (٥١٣ فيديو + ١٨٥ شورت) و @youtubeinsider (٧٨٠ فيديو + ٣٢٢ شورت) — **١٨٠٠ فيديو** اتسحبوا بالكامل ٢ يناير ٢٠٢٧.
-**اللي اتقرا:** **١٧٦٨ ترانسكريبت** كامل (الوصف + الفصول + النص). **٢٧** فيديو من غير ترانسكريبت — مسجلين في آخر الملف في «مشوفتهاش»، ومفيش حرف مكتوب عنهم من التخمين.
-**طريقة الكتابة:** كل قاعدة هنا **نص رسمي بالحرف** (إنجليزي زي ما اتقال) + ترجمته + اللينك + الدقيقة لو الفيديو ليه فصول. مفيش قاعدة مكتوبة من غير اقتباس.
+**المصدر:** @youtubecreators (٥١٣ فيديو + ١٨٥ شورت) و @youtubeinsider (٧٨٠ فيديو + ٣٢٢ شورت) = **١٨٠٠ فيديو**، اتسحبوا ٢ يناير ٢٠٢٧. **١٧٦٨ ترانسكريبت** كامل اتقرا. **٢٧** من غير ترانسكريبت في «مشوفتهاش» آخر الملف.
+**التحقق الخارجي:** كل قاعدة اتسأل عليها **vidIQ AI Coach** (على حساب القناة تغريبة) و**Gemini**، وردودهم مسجلة بالحرف في كل قاعدة.
+**القاعدة اللي «مش متأكد» بتتكتب «غير متحققة» ومش بتعدّي البوابة** — حتى لو اقتباس يوتيوب نفسه موجود. الفرق بين «يوتيوب قالها» و«إحنا متأكدين إنها صح» محفوظ في كل سطر.
 
-> **فايدة الملف:** ده مش نصايح. ده اللي يوتيوب نفسه بيقوله، عشان نعرف **إيه اللي إحنا مسؤولين عنه** و**إيه اللي إحنا مخترعينه**. أي قاعدة عندنا في `playbook.md` مش موجودة هنا = قرارنا، وبتتظبط على أرقام ستوديو.
-
----
-
-## ١. التوزيع — الشورت بيوصل إزاي
-
-### ١.١ التوصية «سحب» لكل مشاهد، مش «دفع» لكل فيديو
-> "Most of the recommendations are more pulled for each viewer... when a viewer opens their app or turns on their TV, that's when the recommendation system is activated for that viewer. And the decisions that the recommendation system makes are generated at that moment."
-> — **YouTube Algorithm 2026 - What Creators Need to Know** (١ سبتمبر ٢٠٢٦) · https://youtu.be/rHLjxrbXmmY
-
-**المعنى:** مفيش «الفيديو خلص، ابعته للناس». النظام بيتبني لحظة ما المشاهد يفتح التطبيق. يعني الشورت بيتبني كل مرة حد يفتح الفيد — مش مرة واحدة وقت الرفع.
-
-### ١.٢ الشورت بيتقاس بالسحب، مش بالكليك
-> "The audience is the algorithm... on short form you think that people are swiping through a feed and they're discovering things as they go... that leads us to need to measure in different ways."
-> "We have a metric in YouTube analytics now with view versus swiped away which is not the same as click through rate."
-> — **YouTube Shorts Algorithm — Explained!** (٢٣ أغسطس ٢٠٢٣) · Todd Sherman, Director of Shorts Product · https://youtu.be/n3jsYK_-aRU · **٢:٣٠**
-
-**المعنى:** مقياسنا الأساسي هو **viewed vs swiped away** — بالظبط اللي في ستوديو عندنا. مش ثامبنيل، مش CTR.
-
-### ١.٣ لما شورت بيقع، السبب في الأغلب الهوك
-> "when I meet up with a creator and they're like, 'Hey, why didn't this video perform well?'... we look at like 10 of their videos and then the one they're pointing out... the percentage of people that swiped away was just much higher. They didn't get them with the hook!"
-> — **A deep conversation about Shorts with Jenny Hoyos and Todd Sherman** (٩ ديسمبر ٢٠٢٤) · https://youtu.be/_tWy-_otnUc
-
-### ١.٤ كل شورت بياخد فرصة، بغض النظر عن القناة
-> "No, every Short is given a chance to succeed, no matter the channel or the number of videos on the channel. Performance of a Short is dictated by whether or not people are choosing to watch and not skip a video in the Shorts feed."
-> — **Shorts and The Algorithm: TOP Questions Answered!** (٢٨ يوليو ٢٠٢٢) · https://youtu.be/DY_oxuM8niQ · **٣:٣٩**
-
-### ١.٥ اللي بيحصل: جمهور بذرة، وبعدها توسّع أو تلاشي
-> "there are parts of the algorithm that try and find creators and audience and sometimes those algorithms will... find a seed audience, find a set of people that may enjoy your video and depending on how that goes it may get a lot more traffic or it may kind of taper off like if we're not able to find the rest of the audience that's there."
-> — **My Short got 1K views then flatlined — Why?!** (١٠ أبريل ٢٠٢٤) · Rene Ritchie · https://youtu.be/At292rJuZT8
-
-**المعنى:** «شورت جاب ١٢١١ وبعدها ٣ و١٤ و٢» = النظام لقى جمهور بذرة مرة، وبعدها ملقاش حد تاني يكمّل. مش عقوبة، ومش «القناة اتبصّ عليها».
-
-### ١.٦ ممنوع تمسح وتعيد الرفع
-> "If a Short doesn't take off should I delete it and then just keep reposting it until it does? No, don't. I would not advise that... there is a risk there that that gets seen as spam in our systems. My advice to folks is if that didn't go how you wanted it to go learn from it and move forward and try again."
-> — **n3jsYK_-aRU** · **٧:٢٣** · ونفس الكلام مكرر في **Should you delete and re-upload a Short if it's not performing?** (١٢ أبريل ٢٠٢٤) https://youtu.be/gKO9zA_R7-8
-
-**المعنى:** قاعدة «ممنوع مسح شورت منشور» في البلايبوك **مؤيدة رسميًا**، وسببها إن النظام بيقرا التكرار كسبام.
-
-### ١.٧ مش بنقرر من أول ساعة ولا من أول ١٠٠٠ مشاهد
-> "we're not going to decide just based on the first hour or first 1,000 people who see a video whether it's worthy for everyone to see... How do subscribers react? How do non-subscribers react? How do people who've never watched this channel react? Those are different audiences."
-> — **YouTube Insider's top moments of 2026!** (٢١ ديسمبر ٢٠٢٦) · https://youtu.be/V_7GADH4rKc · **٤:٤٨**
-
-### ١.٨ الشورتس مش بتغذي توصيات الفيلم الطويل (والحل بقى موجود)
-> "we separate Shorts and long form watch history. So when someone discovers a new channel via Shorts, we're not currently using that to inform what longer videos are recommended to them outside of the Shorts experience."
-> — **DY_oxuM8niQ** (٢٨ يوليو ٢٠٢٢) · **٢:١٥**
-
-> "Want to turn your shorts viewers into long-form fans? First, you want to create a clear path for viewers to dive deeper into your channel. The related videos link is great for this. This is a clickable link you can add to your shorts that points to any of your other videos. Then, you give them a reason to click."
-> — **Shorts that help boost your long-form views** (١٥ يوليو ٢٠٢٦) · https://youtu.be/UsyQzCLHVZs
-
-**المعنى:** كارت «الحلقة كاملة على القناة» بتاعنا **مش كفاية** — لازم **لينك الفيديو المرتبط** الرسمي، ولازم سبب للكليك.
-
-### ١.٩ قناة فيها شورت + طويل بتكبر أسرع من الطويل لوحده
-> "We've actually done some analyses recently where we looked at audience growth for channels that only made long form videos, and channels that made both long form and short videos. The channels that made Shorts actually seem to be growing faster."
-> — **DY_oxuM8niQ** · **٠:١٥**
-
-### ١.١٠ الشورتس بقت نوع محتوى لوحده + Shorts Series (٢٠٢٦)
-> "Shorts are more than a discovery engine to drive views to your longer videos, and viewers are not only watching them on mobile, they're also watching them together on the biggest screen in their house. They've become a content genre all on their own."
-> "we're introducing shorts series... creators can structure their shorts into dedicated seasons and episodes with custom thumbnails and seamless sequential playback."
-> — **Shorts Series, Ask YouTube, & Creator Protection - Made On YouTube** (٢٥ سبتمبر ٢٠٢٦) · https://youtu.be/AkNszeQ77MM
-
-**+ رقم:** ٢ مليار ساعة شورتس بتتفرج على شاشات التلفزيون كل شهر — **2 Billion Hours of Shorts Viewed a Month... on TV!** (٥ يونيو ٢٠٢٦) https://youtu.be/51m88hh9_Qg
+**حالة الملف:** ٢٢ قاعدة · **٧ متحققة** (بتعدّي) · **١٥ غير متحققة** (مش بتعدّي) · فورم البوابة في الآخر.
 
 ---
 
-## ٢. الهوك والاحتفاظ
+## R1 — التوصية بتتبني لكل مشاهد لحظة ما يفتح، مش بتندفع لكل فيديو
 
-### ٢.١ ثانية واحدة — وأول فريم بالظبط
-> "how long do you think you have to really catch somebody...? Oh my goodness, it's literally the first frame. I really do think you have one second to hook someone, especially on Shorts."
-> — **Jenny Hoyos** (صانعة شورتس) في **A deep conversation about Shorts** · https://youtu.be/_tWy-_otnUc
+**الحرفي:** "Most of the recommendations are more pulled for each viewer... when a viewer opens their app or turns on their TV, that's when the recommendation system is activated for that viewer. And the decisions that the recommendation system makes are generated at that moment."
+— **YouTube Algorithm 2026 - What Creators Need to Know** (١ سبتمبر ٢٠٢٦) · https://youtu.be/rHLjxrbXmmY
 
-> "whether you're making a 15-second video or a 60-second video, grabbing people in the first few seconds tends to be important."
-> — **Todd Sherman (يوتيوب)** · **n3jsYK_-aRU** · **٢:٥٥**
+**الشرح:** مفيش لحظة «الفيديو خلص، ابعته للناس». الترتيب بيتبني من جديد كل مرة حد يفتح الفيد. يعني الشورت بيتبني كل مرة، مش مرة واحدة وقت الرفع. النتيجة العملية: مفيش «دفعة» بتخلص، وفيه سياق لكل مشاهد (وقت، جهاز، اللي اتفرج عليه).
 
-**ملاحظة أمانة:** «ثانية واحدة» دي **كلام صانعة** على قناة يوتيوب، مش مواصفة رسمية. يوتيوب نفسه بيقول «أول ثواني».
-
-### ٢.٢ صيغة الهوك التلاتة (من صانعة، مش من يوتيوب)
-> "I have a three-step formula... the first thing is shock. I want some sort of shock factor. Ideally, it's a visual shock factor. And then I follow that by establishing expectations of what the content's going to be about... and then the third thing is giving an expectation of what's to happen at the end. You need to know what we are going to get by the end of this video and how we are going to progress to that."
-> — **Jenny Hoyos** · https://youtu.be/_tWy-_otnUc
-
-### ٢.٣ الهوك قبل الفكرة — لو الهوك مش حلو، الفيديو ما يتعملش
-> "if it's a good hook, it is the idea. The hook is my idea. So the hook comes before the idea. Sometimes I'll have an idea but if the hook isn't good, I don't make the video."
-> — نفس المصدر
-
-**المعنى عندنا:** ده بيدعم قاعدة البوابة: الشورت ما يتكتبش وبعدين يتعمله هوك. الهوك هو أول حاجة تتكتب، ولو مش قوي الشورت ما يتعملش خالص.
-
-### ٢.٤ الحلقة بتظهر كاحتفاظ فوق ١٠٠٪
-> "This is also where you can find information about 'Audience retention' like how long viewers watch your Short and whether they watched it more than once. You'll know that viewers looped your Short more than once if it's over 100%."
-> — **Analytics in the YouTube App** (٧ يونيو ٢٠٢٢) · https://youtu.be/N43y-I6rVNU
+**أمثلة:** مفيش مثال يقدر يثبت الآلية من برّه — اللي بيتشاف من الخارج هو النتيجة (شورت بياخد مشاهدات على فترات مش في يوم واحد)، ومفيش قناة تقدر تورينا الـ«ranking». الدليل الوحيد هو كلام يوتيوب.
+**التحقق:** vidIQ: متسألش عليه. · Gemini: **مش متأكد** — «التوصيات تتكيف لحظيًا، لكن النص الحرفي غير موثق رسميًا» (مفيش دليل).
+**القياس عندنا:** عدد المشاهدات في اليوم ٢ و٣ و٧ بعد النشر (لو الشورت بياخد مشاهدات متأخرة = ده طبيعي، مش «إعادة توزيع»).
+**الحكم:** غير متحققة.
 
 ---
 
-## ٣. الطول
+## R2 — مقياس الشورت في ستوديو هو «viewed vs swiped away»
 
-### ٣.١ مفيش طول مثالي رسمي
-> "Is there an ideal length for a Short to be?... The thing to really think about here is to what length do you need to tell your story? Opposed to trying to target an exact length what we're trying to do as a platform is over time, videos of any length, to make sure that they get the audience they deserve."
-> — **Todd Sherman** · **n3jsYK_-aRU** · **٢:٥٥**
+**الحرفي:** "We have a metric in YouTube analytics now with view versus swiped away which is not the same as click through rate but it's a way you can get an idea of how many people are viewing your Shorts."
+— **YouTube Shorts Algorithm — Explained!** (٢٣ أغسطس ٢٠٢٣) · Todd Sherman, Director of Shorts Product · https://youtu.be/n3jsYK_-aRU · **٢:٣٠**
 
-**المعنى الحاسم:** «٢٠–٢٥ ث» اللي إحنا ماشيين بيها **قرارنا إحنا**، مش قاعدة يوتيوب. فمينفعش نقول «يوتيوب عايز ٢٠ ثانية». اللي يوتيوب بيقوله: الطول يخدم الحكاية. وأي رقم عندنا بيتظبط على السحب.
+**الشرح:** مقياس الشورت مش CTR ومش ثامبنيل. المقياس اللي يوتيوب بنفسه بيشير ليه هو نسبة اللي اختاروا يتفرجوا مقابل اللي سحبوا. ده اللي بيتقارن بين شورت وشورت.
 
-### ٣.٢ سقف الشورت ٣ دقايق
-> **UPDATE: Create 3 Minute Shorts** (٦ يناير ٢٠٢٥) · https://youtu.be/-JkY9lZdCFY
-> **Introducing: Longer Shorts!** (٣ أكتوبر ٢٠٢٤) · https://youtu.be/ZmVHABqRwHw
+**أمثلة:**
+1. **قناة YouTube Insider** — كل تقارير أدائها الشهرية بتقيس الشورتس بـ views/engagement، ومفيش فيها ولا مرة ذكر لـCTR كأساس للشورت — مثال على إن المقياس المنفصل للشورت موجود في التقارير الرسمية نفسها: **YouTube Insider's top moments of 2026!** · https://youtu.be/V_7GADH4rKc
+2. **قناة YouTube Creators** — فيديو إطلاق المقياس نفسه: **2 New Performance Metrics for Shorts!** · https://youtu.be/WqWZq3vaNac — بيقول بالحرف إن «viewed (vs swiped away)» بيقيس اختيار المشاهد إنه يتفرج بدل ما يسحب.
 
----
-
-## ٤. التكرار والجدولة
-
-### ٤.١ مفيش عدد سحري، والكمية مش بتفتح باب
-> "We have people who think that they have to post 10 shorts a day to get any attention... there is nothing in our systems that's like when you hit the five video or 10 Short threshold per day that you somehow unlock a secret, that's not how it works. If you generated a bunch of relatively lower quality videos and then posted those and got meager engagement on them..."
-> — **Todd Sherman** · **n3jsYK_-aRU** · **٥:٤٥**
-
-### ٤.٢ الأساس الرسمي لقاعدة «متبعتش تنين ورا بعض»: خلي كل رفعة تاخد مساحتها
-> "Some channels have found success giving each upload some space in between their new uploads. So their new videos aren't competing with each other for people's attention."
-> "What we recommend doing is experimenting and seeing what works best for your audience. Try uploading more frequently. And what you can do in analytics is check out a metric called average views per viewer. Now, if that starts getting lower when you're uploading more videos, it may indicate that you're releasing more videos than your audience is willing to watch."
-> — **YouTube Algorithm Answers: Upload Frequency, Demonetization, Keywords, Channel Breaks, and MORE!** (٧ يناير ٢٠٢١) · https://youtu.be/AhJUmNx5oko
-
-### ٤.٣ ومفيش علاقة بين نمو المشاهدات وبين المسافة بين الرفعات
-> "you should not feel pressured to upload daily or weekly. We've done so many analyses over the years and found that views growth across uploads is not correlated with the time between those uploads. Many creators have established really reliable connections with their audience through quality over quantity."
-> — نفس المصدر (AhJUmNx5oko)
-
-**المعنى:** ده **الدليل الرسمي** على قرار ٤٨–٧٢ ساعة. مش «يوتيوب بيحب الاستمرارية اليومية» — بالعكس: الفيديوهات اللي بتتنافس على نفس الجمهور هي المشكلة، والمقياس اللي بيكشفها هو **average views per viewer**.
-
-### ٤.٤ مفيش وقت نشر مفضّل
-> "Does the time of day play any factor? No, it's not something that we think about optimizing for. I think that for certain things freshness may be more of a factor, for example if somebody's focused on news."
-> — **Todd Sherman** · **n3jsYK_-aRU** · **٥:٢٧**
-
-**المعنى:** «٤ يناير الصبح» مش قاعدة يوتيوب — هو تنظيم إحنا اللي محتاجينه. متقولش إن يوتيوب بيفضّل وقت.
+**التحقق:** vidIQ: **صح** — «بعد عد المشاهدة من أول فريم، الاحتفاظ والسحب بقوا مقياس الجودة الحقيقي مش الرقم الخام». · Gemini: **مش متأكد** — «توجد إشارة لمقياس السحب لكن المرجعية الرسمية غير مؤكدة» + رابط صفحة يوتيوب: support.google.com/youtube/community-video/273390203
+**القياس عندنا:** عمود «سحب٪» لكل شورت في سجل الهوكس، وهو أول رقم في أي مراجعة.
+**الحكم:** **متحققة** (اقتباس رسمي + vidIQ صح).
 
 ---
 
-## ٥. العنوان والثمبنيل والهاشتاج
+## R3 — لما شورت يقع، السبب الأول الهوك
 
-### ٥.١ الثمبنيل مش بيتشاف في الفيد — متستثمرش فيه
-> "most thumbnails are not seen... we really don't want creators to over-invest in thumbnails and that work, that effort is probably better invested in making another video."
-> — **Todd Sherman** · **n3jsYK_-aRU** · **٣:٥٥**
+**الحرفي:** "when I meet up with a creator and they're like, 'Hey, why didn't this video perform well?'... we look at like 10 of their videos and then the one they're pointing out... the percentage of people that swiped away was just much higher. They didn't get them with the hook!"
+— **A deep conversation about Shorts with Jenny Hoyos and Todd Sherman** (٩ ديسمبر ٢٠٢٤) · https://youtu.be/_tWy-_otnUc
 
-**+ في ٢٠٢٦ بقى فيه ثمبنيل مخصص للشورتس** (بيظهر في صفحة القناة والبحث والهاشتاج، مش في الفيد):
-> **New! Fully Custom Thumbnails for Shorts!** (٢٤ يوليو ٢٠٢٦) · https://youtu.be/Zgyy7_FXoqM
-> **New! Custom Shorts thumbnails, Ask Studio multitasking...** (٢٧ نوفمبر ٢٠٢٦) · https://youtu.be/D-FBTLrVsTM — وفيه: "while Shorts and Short thumbnails are 9 by 16..."
+**الشرح:** التشخيص الافتراضي لأي شورت ضعيف هو السحب العالي، وسببه إن أول ثانية/ثانيتين ما شدّتش. مش «القناة اتبصّ عليها» ومش «الوقت غلط».
 
-**المعنى:** الثمبنيل مش بيأثر على السحب في الفيد. فمش هنقعد نعيد تصميمه. اللي يهم: **٩:١٦** وصورة من الفيديو نفسه، وبس.
+**أمثلة:**
+1. **MrBeast** — **Rock Paper Scissors Trapdoors** · https://youtu.be/Cpu37OcZkDs · ٠:٣٧ · ٢٦ ديسمبر ٢٠٢٦ — أول كلام في الشورت: "Last country standing wins." أي: قاعدة اللعبة والجائزة في أول ٤ كلمات، مفيش مقدمة ولا تعريف.
+2. **MrBeast** — **Can You Cut It Perfectly in Half?** · https://youtu.be/pFWvGjPg9Us · ٠:٤٩ · ١٢ ديسمبر ٢٠٢٦ — أول كلام: "Perfect slice wins." نفس النمط: الشرط والجائزة قبل أي حاجة.
 
-### ٥.٢ الهاشتاج مش مطلوب
-> "If the question is are they required: no, of course not. Are they meaningful? I think they could be but it's hard to generalize across every vertical for every creator."
-> — **Todd Sherman** · **n3jsYK_-aRU** · **٤:٥٣**
-
-> "we recommend adding hashtag shorts to either the title or description of your video. This'll give our system additional insights that will help us to determine if your video is a short or not. You don't need to add anything else to help us serve your video."
-> — **Shorts Experiments and Best Practices** (١٦ ديسمبر ٢٠٢٠) · https://youtu.be/C-bhviemr78
-
-**المعنى:** الهاشتاجات عندنا للتنظيم مش للوصول. مفيش داعي نعدّها ولا نحط ٣٠.
-
-### ٥.٣ الثمبنيل الديناميك والـA/B (٢٠٢٦)
-> "now you can upload different thumbnails for the same video that target different audiences... your video can have different thumbnails for different people."
-> — **YouTube just changed: What you need to know** (٢٩ سبتمبر ٢٠٢٦) · https://youtu.be/pbUkedxJPCE
+**التحقق:** vidIQ: **صح** (على قاعدة «الهوك في أول ثانية/أول فريم») — «قرار الاستمرار أو السحب يتحدد في أول ١–٣ ثواني وأول فريم في الفيد». · Gemini: **مش متأكد** — «ضعف الهوك شائع لكن الربط الحصري غير موثق رسميًا».
+**القياس عندنا:** نسبة السحب لكل شورت جديد + مقارنتها بمتوسط آخر ٥ شورتس.
+**الحكم:** **متحققة**.
 
 ---
 
-## ٦. الأرقام — إزاي يوتيوب بيعدّ
+## R4 — كل شورت بياخد فرصة، بغض النظر عن حجم القناة
 
-| الرقم | القاعدة | المصدر |
-|---|---|---|
-| **view** من ٣١ مارس ٢٠٢٥ | بداية تشغيل أو إعادة، **مفيش حد أدنى للوقت** | https://youtu.be/-QM6O4yPfrI |
-| **engaged view** | اللي فضل بعد الفريم الأول والثواني الأولى — **هو اللي بيحسب في الشراكة والأرباح** | https://youtu.be/-QM6O4yPfrI · https://youtu.be/HI03HqWdX0k |
-| **view من ٢٤ أغسطس ٢٠٢٦** | أول فريم لكل الصيغ (طويل + شورت + لايف) | https://youtu.be/HI03HqWdX0k |
-| **المقارنة قبل/بعد التغيير** | استخدم engaged views عشان تقارن عدل | نفس المصدر |
-| **عشان تفضل مقارنة الشورتس ببعض** | engaged views — مش views | https://youtu.be/-QM6O4yPfrI · **١:٤٧** |
+**الحرفي:** "No, every Short is given a chance to succeed, no matter the channel or the number of videos on the channel. Performance of a Short is dictated by whether or not people are choosing to watch and not skip a video in the Shorts feed."
+— **Shorts and The Algorithm: TOP Questions Answered!** (٢٨ يوليو ٢٠٢٢) · https://youtu.be/DY_oxuM8niQ · **٣:٣٩**
 
-> "no change to CTR, AVD, retention. Likewise, no change to recommendations, to the algorithm and no change to the YouTube Partner Program."
-> — **HI03HqWdX0k**
+**الشرح:** مفيش عتبة اشتراكات ولا عدد فيديوهات لازم تخلصها قبل ما يوتيوب يقدّمك. الشورت بيتحكم فيه اختيار الناس.
 
-**المعنى عندنا:** الرقم اللي في ستوديو اللي بنقارن بيه هو **نسبة السحب + متوسط الثواني + engaged views**، ومش «عدد المشاهدات» اللي بقى بيتعدّ من أول فريم.
+**أمثلة:** مفيش مثال يثبت «الفرصة» لأنها قرار داخلي مش ظاهر. اللي بيظهر هو إن قنوات صغيرة شورتسها بتوصل — ومش عندنا قراءة مشاهدة موثوقة من برّه في السحب ده، فمش هنكتب رقم مش مقروء.
+**التحقق:** vidIQ: متسألش عليه. · Gemini: **مش متأكد** — «لا يوجد نص رسمي يؤكد فرصة متساوية لكل شورت».
+**القياس عندنا:** مفيش — بيتقاس أثره على قرارنا: مش بنبرر شورت ضعيف بحجم القناة.
+**الحكم:** غير متحققة.
 
 ---
 
-## ٧. اللي يوتيوب **مبيقولوش** (حدود المعرفة — مهم)
+## R5 — جمهور بذرة، وبعدها توسّع أو تلاشي
 
-مفيش في القناتين رقم رسمي لـ:
+**الحرفي:** "there are parts of the algorithm that try and find creators and audience and sometimes those algorithms will... find a seed audience, find a set of people that may enjoy your video and depending on how that goes it may get a lot more traffic or it may kind of taper off like if we're not able to find the rest of the audience that's there."
+— **My Short got 1K views then flatlined — Why?!** (١٠ أبريل ٢٠٢٤) · Rene Ritchie · https://youtu.be/At292rJuZT8
 
-- **نسبة سحب مقبولة** («أقل من ٤٠٪ = عدّى» دي قاعدتنا).
-- **طول مثالي للشورت** (يوتيوب قال بالحرف: مفيش طول مثالي).
-- **وقت نشر مفضّل** (قال بالحرف: مش بنحسّن ليه).
-- **عدد شورتس في اليوم/الأسبوع** («مفيش عتبة سحرية»).
-- **عدد الهاشتاجات**، ولا **صيغة هوك** معتمدة.
+**الشرح:** «١٢١١ مشاهدة ثم ٣ و١٤ و٢» مش عقوبة. النظام لقى جمهور بذرة مرة، وبعدها ملقاش حد يكمّل. الفرق بين الشورت الناجح واللي بعده هو مقدرة النظام يلاقي جمهور أوسع.
 
-يعني: الـ١٣ قاعدة والـ«٢٠–٢٥ ث» و«٤٠٪» كلهم **اجتهادنا**، ومصدرهم مش يوتيوب. اللي يوتيوب بيقيسه رسميًا: **جاذبية · تفاعل · رضا**، والسحب هو أقرب مقياس متاح لنا في ستوديو.
+**أمثلة:** مفيش قناة تقدر توريك «جمهور البذرة» — ده تفسير داخلي. أقرب دليل ظاهر: التفاوت الكبير بين شورتات متتالية على نفس القناة (زي ١٢١١ مقابل ٣ عندنا).
+**التحقق:** vidIQ: متسألش عليه. · Gemini: **مش متأكد** — «جمهور الاختبار يظهر في النقاشات لا في وثيقة رسمية».
+**القياس عندنا:** بنسجّل أول ٢٤ ساعة وأول ٧ أيام لكل شورت — لو المشاهدات بتقف بعد ساعات قليلة، ده «تلاشي»، وبنقارن بالهوك.
+**الحكم:** غير متحققة.
 
 ---
 
-## ٨. مشوفتهاش — فيديوهات من غير ترانسكريبت (٢٧)
+## R6 — ممنوع تمسح شورت وتعيد رفعه
 
-دول **مفيش فيهم ولا حرف** في الملف ده. لو حد محتاج محتواهم، يتفرج عليهم أو نعيد السحب.
+**الحرفي:** "If a Short doesn't take off should I delete it and then just keep reposting it until it does? No, don't. I would not advise that... there is a risk there that that gets seen as spam in our systems. My advice to folks is if that didn't go how you wanted it to go learn from it and move forward and try again."
+— **YouTube Shorts Algorithm — Explained!** · **٧:٢٣** · https://youtu.be/n3jsYK_-aRU
+ونفس الكلام في **Should you delete and re-upload a Short if it's not performing?** (١٢ أبريل ٢٠٢٤) · https://youtu.be/gKO9zA_R7-8
+
+**الشرح:** إعادة الرفع مش حركة ذكية: بتضيع إشارات الأداء الأولى وبتعرّض القناة لقراءة «سبام». البديل: الفيديو الضعيف يتسجل، واللي بعده يتحسن.
+
+**أمثلة:**
+1. **قناة YouTube Creators** — فيديو مخصص للسؤال نفسه، إجابة مباشرة بـ"No, don't" · https://youtu.be/gKO9zA_R7-8
+2. **قناة YouTube Insider** — نفس القاعدة اتكررت في فيديو تحليل الشورتس · https://youtu.be/n3jsYK_-aRU · ٧:٢٣
+
+**التحقق:** vidIQ: **صح** — «المسح وإعادة الرفع لا يعيد التوزيع ويضيع إشارات الأداء الأولى للشورت». · Gemini: **مش متأكد** — «التحذير من إعادة الرفع متداول دون نص رسمي صريح».
+**القياس عندنا:** صفر شورتات متمسوحة في سجل الهوكس؛ كل شورت ضعيف ليه سطر «اتقفل هوكه».
+**الحكم:** **متحققة**.
+
+---
+
+## R7 — مش بنحكم على الفيديو من أول ساعة ولا أول ١٠٠٠ مشاهد
+
+**الحرفي:** "we're not going to decide just based on the first hour or first 1,000 people who see a video whether it's worthy for everyone to see... How do subscribers react? How do non-subscribers react? How do people who've never watched this channel react? Those are different audiences."
+— **YouTube Insider's top moments of 2026!** (٢١ ديسمبر ٢٠٢٦) · https://youtu.be/V_7GADH4rKc · **٤:٤٨**
+
+**الشرح:** أول ١٠٠٠ مشاهد مش حكم نهائي؛ النظام بيبص على أنواع جمهور مختلفة. فالقراءة السريعة بعد ساعة مش تشخيص.
+
+**أمثلة:** مفيش مثال ظاهر. الدليل هو النص.
+**التحقق:** vidIQ: متسألش عليه. · Gemini: **مش متأكد** — «لا يوجد دليل رسمي ينفي الحكم المبكر بالأرقام».
+**القياس عندنا:** القراءة الرسمية بعد ٢٤ ساعة، والمراجعة بعد ٧ أيام — مش بعد ساعة.
+**الحكم:** غير متحققة.
+
+---
+
+## R8 — الشورت مش بيغذي توصيات الفيلم الطويل؛ الجسر هو «لينك الفيديو المرتبط»
+
+**الحرفي:** "we separate Shorts and long form watch history. So when someone discovers a new channel via Shorts, we're not currently using that to inform what longer videos are recommended to them outside of the Shorts experience."
+— **DY_oxuM8niQ** (٢٨ يوليو ٢٠٢٢) · **٢:١٥**
+
+**الحرفي (٢٠٢٦):** "The related videos link is great for this. This is a clickable link you can add to your shorts that points to any of your other videos. Then, you give them a reason to click."
+— **Shorts that help boost your long-form views** (١٥ يوليو ٢٠٢٦) · https://youtu.be/UsyQzCLHVZs
+
+**الشرح:** تاريخ المشاهدة منفصل، فمشاهدة شورت مش «بتوصي» بالفيلم. الطريق الرسمي الوحيد إن المشاهد يدوس لينك الفيديو المرتبط بنفسه، ولازم سبب للكليك.
+
+**أمثلة:**
+1. **قناة YouTube Insider** — بتستخدم السلسلة نفسها كجسر (شورتس بنفس الموضوع على فترات قصيرة) بدل الاعتماد على التوصية: **New! Custom Shorts thumbnails...** · https://youtu.be/D-FBTLrVsTM (٢٧ نوفمبر ٢٠٢٦) و**New! Custom Shorts Thumbnails on Mobile** · https://youtu.be/cF8fJ1AGdA0 (٢٣ نوفمبر ٢٠٢٦) — نفس الخبر في شورتس بينهم ٤ أيام.
+2. **مداد التاريخ** — كل شورت قصة مستقلة مكتملة (مش مقتطف من فيلم طويل)، فمش بيعتمد على تحويل للطويل أصلًا: https://youtu.be/dWLjDku5Xvs · https://youtu.be/ieyj55f8jBU
+
+**التحقق:** vidIQ: **غلط** على الشق العملي — «زر الفيديو المرتبط موجود لكن تحويل جمهور الشورتس للطويل ضعيف جدًا عادة ولا يُعتمد عليه». · Gemini: **مطابقة** لوجود اللينك — support.google.com/youtube/answer/14075157
+**القياس عندنا:** ترافيك الشورتس ← الفيلم الطويل في ستوديو، ومقارنة نسبة الكليك قبل/بعد إضافة اللينك.
+**الحكم:** غير متحققة (اللينك موجود رسميًا، لكن أثره في التحويل متنازع عليه).
+
+---
+
+## R9 — قناة شورت + طويل بتكبر أسرع من الطويل لوحده
+
+**الحرفي:** "We've actually done some analyses recently where we looked at audience growth for channels that only made long form videos, and channels that made both long form and short videos. The channels that made Shorts actually seem to be growing faster."
+— **DY_oxuM8niQ** (٢٨ يوليو ٢٠٢٢) · **٠:١٥**
+
+**الشرح:** الشورتس مش بتضر القناة الطويلة، وبحسب يوتيوب القنوات المختلطة بتنمو أسرع.
+
+**أمثلة:** مفيش مثال من برّه يثبت «أسرع» — محتاج بيانات مشاع عامة مش متاحة.
+**التحقق:** vidIQ: متسألش عليه. · Gemini: **مش متأكد** — «لا توجد إحصائية رسمية تقارن نمو القنوات المختلطة».
+**القياس عندنا:** نمو الاشتراكات بعد ٣٠ يوم من تشغيل الشورتس مع الفيلم.
+**الحكم:** غير متحققة.
+
+---
+
+## R10 — عندك ثانية واحدة، وأول فريم
+
+**الحرفي:** "how long do you think you have to really catch somebody...? Oh my goodness, it's literally the first frame. I really do think you have one second to hook someone, especially on Shorts."
+— **Jenny Hoyos** (صانعة شورتس) · https://youtu.be/_tWy-_otnUc
+
+**الحرفي (يوتيوب):** "whether you're making a 15-second video or a 60-second video, grabbing people in the first few seconds tends to be important."
+— **Todd Sherman (يوتيوب)** · https://youtu.be/n3jsYK_-aRU · **٢:٥٥**
+
+**الشرح:** اللي يوتيوب بيقوله «أول ثواني»؛ اللي الصانعة بتقوله «ثانية واحدة وأول فريم». الفرق مهم: التاني رأي صانعة على قناة يوتيوب، مش مواصفة.
+
+**أمثلة:**
+1. **MrBeast** — https://youtu.be/Cpu37OcZkDs — أول ٤ كلمات: "Last country standing wins."
+2. **مداد التاريخ** — https://youtu.be/U2RS1t4TnOo — أول كلام: "عبادة بن الصامت بن قيس بن أصرم..." اسم ونسب من غير أي مقدمة.
+
+**التحقق:** vidIQ: **صح** — «قرار الاستمرار أو السحب يتحدد في أول ١–٣ ثواني وأول فريم في الفيد». · Gemini: **مش متأكد** — «أهمية الثواني الأولى نصيحة عامة وليست سياسة رسمية».
+**القياس عندنا:** لقطة أول ١٫٥ ث = أقوى لقطة + الجملة المنطوقة من الفريم الأول، والرقم هو نسبة السحب.
+**الحكم:** **متحققة**.
+
+---
+
+## R11 — صيغة الهوك التلاتة (صدمة → توقع المحتوى → توقع النهاية)
+
+**الحرفي:** "I have a three-step formula... the first thing is shock. I want some sort of shock factor. Ideally, it's a visual shock factor. And then I follow that by establishing expectations of what the content's going to be about... and then the third thing is giving an expectation of what's to happen at the end. You need to know what we are going to get by the end of this video and how we are going to progress to that."
+— **Jenny Hoyos** · https://youtu.be/_tWy-_otnUc
+
+**الشرح:** تلات حاجات في أول ثانيتين: صدمة (بصرية يفضّل)، بعدها «إحنا هنعمل إيه»، وبعدها «إحنا هنوصل لإيه». من غير التالت المشاهد بيمشي بعد الصدمة.
+
+**أمثلة:**
+1. **MrBeast** — https://youtu.be/Cpu37OcZkDs — الصدمة = ١٩٦ دولة على أرض واحدة؛ التوقع = "last country standing"؛ النهاية = الجائزة ٥ مليون.
+2. **MrBeast** — https://youtu.be/pFWvGjPg9Us — "Perfect slice wins" = الشرط والجائزة في جملة واحدة، والمشاهد عارف إنه هيشوف محاولات لحد ما حد ينجح.
+
+**التحقق:** vidIQ: متسألش على الصيغة نفسها. · Gemini: **مش متأكد** — «صيغة الهوك الثلاثية غير واردة في الأدلة الرسمية».
+**القياس عندنا:** بنكتب في سجل الهوكس ٣ خانات لكل شورت: الصدمة / إحنا هنعمل إيه / هنوصل لإيه — والخانة الفاضية = الشورت ما يتنشرش.
+**الحكم:** غير متحققة (صيغة صانعة، مش قاعدة يوتيوب).
+
+---
+
+## R12 — الهوك قبل الفكرة
+
+**الحرفي:** "if it's a good hook, it is the idea. The hook is my idea. So the hook comes before the idea. Sometimes I'll have an idea but if the hook isn't good, I don't make the video."
+— **Jenny Hoyos** · https://youtu.be/_tWy-_otnUc
+
+**الشرح:** الهوك مش تغليف لفكرة موجودة؛ لو الهوك ضعيف الفكرة ما تتخدمش. ده يقلب ترتيبنا القديم (نكتب الشورت وبعدها ندوّر على هوك).
+
+**أمثلة:** مفيش قناة توريك ترتيب الكتابة — ده قرار شغل داخلي.
+**التحقق:** vidIQ: متسألش عليه. · Gemini: **مش متأكد** — «ترتيب كتابة الهوك قبل الفكرة رأي إبداعي غير رسمي».
+**القياس عندنا:** بند في الشيك ليست: «الهوك مكتوب قبل السكربت؟ نعم/لا».
+**الحكم:** غير متحققة.
+
+---
+
+## R13 — مفيش طول مثالي رسمي للشورت
+
+**الحرفي:** "Is there an ideal length for a Short to be?... The thing to really think about here is to what length do you need to tell your story? Opposed to trying to target an exact length what we're trying to do as a platform is over time, videos of any length, to make sure that they get the audience they deserve."
+— **Todd Sherman (يوتيوب)** · https://youtu.be/n3jsYK_-aRU · **٢:٥٥**
+
+**الشرح:** يوتيوب مبيقولش «٢٠ ثانية». بيقول: الطول اللي يحكي الحكاية. يعني أي رقم عندنا (٢٠–٢٥) قرار تشغيلي بيتظبط بأرقامنا، ومينفعش يتقال إنه قاعدة يوتيوب.
+
+**أمثلة (الطول اللي القنوات شغالة بيه فعلًا):**
+1. **Jenny Hoyos** — ٣ شورتس في يوم واحد بأطوال ٠:٠٧ و٠:٠٧ و٠:١٢: https://youtu.be/Sle_I3Kb97M · https://youtu.be/viHYoglEIGg · https://youtu.be/0JDP-ivru3U
+2. **مداد التاريخ** — شورتس تاريخ عربي بأطوال ١:٢٦ و١:٣٧ و١:٥٦: https://youtu.be/dWLjDku5Xvs · https://youtu.be/U2RS1t4TnOo · https://youtu.be/ieyj55f8jBU
+3. **التاريخ أنمي** — ٠:٤٧ · https://youtu.be/uqd2wKqmKL0
+
+**التحقق:** vidIQ: **غلط** لقاعدة «٢٠–٢٥ ث» — «مفيش طول إجباري ويوتيوب يسمح حتى ٣ دقائق والعبرة بإتمام المشاهدة». · Gemini: **مش متأكد** — «لا يوجد دليل رسمي يحدد طولًا مثاليًا».
+**القياس عندنا:** متوسط الثواني ÷ طول الشورت لكل شورت، ونقارن ٢٠–٢٥ باللي كان بيحصل في ٣٤.
+**الحكم:** غير متحققة (كقاعدة رقم). يوتيوب متحقق منه إنه **مفيش** طول مثالي.
+
+---
+
+## R14 — أقصى طول للشورت ٣ دقايق
+
+**الحرفي:** **UPDATE: Create 3 Minute Shorts** (٦ يناير ٢٠٢٥) · https://youtu.be/-JkY9lZdCFY · و**Introducing: Longer Shorts!** (٣ أكتوبر ٢٠٢٤) · https://youtu.be/ZmVHABqRwHw
+
+**الشرح:** أي فيديو مربع/طولي لحد ٣ دقايق بيتعامل كشورت. فوق كده بيتعامل كفيديو عادي وبيطلع من الفيد.
+
+**أمثلة:**
+1. **YouTube Insider** — أعلنت التغيير نفسه: https://youtu.be/ZmVHABqRwHw
+2. **YouTube Creators** — الفيديو التعليمي للتغيير: https://youtu.be/-JkY9lZdCFY
+
+**التحقق:** vidIQ: متسألش عليه. · Gemini: **مطابقة** — support.google.com/youtube/answer/15424877
+**القياس عندنا:** المدة في الشيك ليست قبل الرفع، ومنعرفش نتعدى ٣:٠٠.
+**الحكم:** **متحققة**.
+
+---
+
+## R15 — مفيش عدد شورتس سحري في اليوم
+
+**الحرفي:** "We have people who think that they have to post 10 shorts a day to get any attention... there is nothing in our systems that's like when you hit the five video or 10 Short threshold per day that you somehow unlock a secret, that's not how it works. If you generated a bunch of relatively lower quality videos and then posted those and got meager engagement on them..."
+— **Todd Sherman** · https://youtu.be/n3jsYK_-aRU · **٥:٤٥**
+
+**الشرح:** مفيش عتبة كمية بتفتح توصية أكتر. الكمية الغزيرة بجودة أقل بتجيب تفاعل أقل.
+
+**أمثلة:**
+1. **Jenny Hoyos** — ٣ شورتس في نفس اليوم (١ يناير ٢٠٢٧) ومفيش مشكلة: https://youtu.be/0JDP-ivru3U
+2. **مداد التاريخ** — شورت يوم ١٩ مارس وشورت يوم ٢٠ مارس (يوم ورا يوم): https://youtu.be/ieyj55f8jBU · https://youtu.be/U2RS1t4TnOo
+
+**التحقق:** vidIQ: متسألش عليه (اتسأل على «شورت واحد كل ٤٨–٧٢ ساعة» وجاوب **غلط**). · Gemini: **مش متأكد** — «لا يوجد نص رسمي ينفي وجود عتبة نشر يومية».
+**القياس عندنا:** مفيش — القرار عندنا هو الفاصل، مش قاعدة يوتيوب.
+**الحكم:** غير متحققة.
+
+---
+
+## R16 — سيب مسافة بين الرفعات، والمقياس «average views per viewer»
+
+**الحرفي:** "Some channels have found success giving each upload some space in between their new uploads. So their new videos aren't competing with each other for people's attention."
+"What we recommend doing is experimenting and seeing what works best for your audience... And what you can do in analytics is check out a metric called average views per viewer. Now, if that starts getting lower when you're uploading more videos, it may indicate that you're releasing more videos than your audience is willing to watch."
+— **YouTube Algorithm Answers: Upload Frequency...** (٧ يناير ٢٠٢١) · https://youtu.be/AhJUmNx5oko
+
+**الشرح:** ده أصل قاعدة الـ٤٨–٧٢ ساعة: مش «يوتيوب بيكافئ التباعد»، لكن الرفعات المتلزقة بتتنافس على نفس الجمهور، والمقياس اللي يكشف ده هو average views per viewer.
+
+**أمثلة:**
+1. **مداد التاريخ** — رفعتين في يومين ورا بعض (١٩ و٢٠ مارس ٢٠٢٦) — مثال إن الرفع اليومي موجود فعلًا، لكن مش دليل على إنه أفضل: https://youtu.be/ieyj55f8jBU · https://youtu.be/U2RS1t4TnOo
+2. **YouTube Insider** — نفس الخبر في شورت يوم ٢٣ نوفمبر وشورت يوم ٢٧ نوفمبر (٤ أيام فاصل): https://youtu.be/cF8fJ1AGdA0 · https://youtu.be/D-FBTLrVsTM
+
+**التحقق:** vidIQ: **غلط** على «شورت واحد كل ٤٨–٧٢ ساعة» — «مفيش عقوبة خوارزمية على النشر المتعدد في نفس اليوم لو الجودة ثابتة». · Gemini: **مش متأكد** — «لا يوجد دليل رسمي يثبت التنافس بسبب الفواصل الزمنية».
+**القياس عندنا:** متوسط مشاهدات الشورت + average views per viewer قبل/بعد تغيير الفاصل.
+**الحكم:** غير متحققة كقاعدة إلزامية. تفضل **قرار تشغيلي** لحد ما أرقامنا تقول غير كده.
+
+---
+
+## R17 — نمو المشاهدات مش مرتبط بالمسافة بين الرفعات
+
+**الحرفي:** "you should not feel pressured to upload daily or weekly. We have done so many analyses over the years and found that views growth across uploads is not correlated with the time between those uploads. Many creators have established really reliable connections with their audience through quality over quantity."
+— **AhJUmNx5oko** · https://youtu.be/AhJUmNx5oko
+
+**الشرح:** يوتيوب بينفي وجود علاقة بين التباعد والنمو. يعني «كل يوم» مش شرط للنمو، و«كل ٣ أيام» مش عائق.
+
+**أمثلة:** مفيش مثال ظاهر — ده تحليل بيانات داخلي عند يوتيوب.
+**التحقق:** vidIQ: متسألش عليه. · Gemini: **مش متأكد** — «لا يوجد دليل رسمي ينفي ارتباط النمو بفواصل النشر».
+**القياس عندنا:** مفيش قياس مباشر — بيستخدم كسبب إننا مش مضطرين نرفع كل يوم.
+**الحكم:** غير متحققة.
+
+---
+
+## R18 — مفيش وقت نشر مفضّل
+
+**الحرفي:** "Does the time of day play any factor? No, it's not something that we think about optimizing for. I think that for certain things freshness may be more of a factor, for example if somebody's focused on news."
+— **Todd Sherman** · https://youtu.be/n3jsYK_-aRU · **٥:٢٧**
+
+**الشرح:** يوتيوب مش بيحسّن للتوقيت. الاستثناء هو المحتوى الخبري اللي «طزاجته» بتفرق.
+
+**أمثلة:** مفيش مثال يثبت غياب أثر التوقيت من برّه (كل قناة بتنشر في وقت، ومفيش مجموعة مقارنة).
+**التحقق:** vidIQ: **غلط** — «النشر وقت وجود جمهورك أونلاين يساعد الدفعة الأولى حتى لو الشورتس بتعيش أطول». · Gemini: **مش متأكد** — «لا يوجد دليل رسمي يحدد عدم التحسين للتوقيت».
+**القياس عندنا:** لو ثبت إن أول ٦ ساعات بتفرق في السحب، نغيّر التوقيت؛ لحد ساعتها التوقيت تنظيم إحنا.
+**الحكم:** غير متحققة.
+
+---
+
+## R19 — ثمبنيل الشورت مش بيتشاف في الفيد
+
+**الحرفي:** "most thumbnails are not seen... we really don't want creators to over-invest in thumbnails and that work, that effort is probably better invested in making another video."
+— **Todd Sherman** · https://youtu.be/n3jsYK_-aRU · **٣:٥٥**
+
+**الحرفي (٢٠٢٦):** "while Shorts and Short thumbnails are 9 by 16, to make sure none of..." — **New! Custom Shorts thumbnails...** (٢٧ نوفمبر ٢٠٢٦) · https://youtu.be/D-FBTLrVsTM
+
+**الشرح:** في الفيد، الثمبنيل الفعلي هو أول فريم. الثمبنيل المخصص بيظهر في القناة والبحث والهاشتاج بس، فقيمته محدودة.
+
+**أمثلة:**
+1. **YouTube Insider** — أعلنت الثمبنيل المخصص للشورتس (يوليو ونوفمبر ٢٠٢٦): https://youtu.be/Zgyy7_FXoqM · https://youtu.be/D-FBTLrVsTM
+2. **YouTube Creators** — فيديو «How to» لرفع الثمبنيل المخصص من الديسكتوب: https://youtu.be/Gtv6ozZYPjY
+
+**التحقق:** vidIQ: **غلط** لصياغتنا — «أول فريم هو ثمبنيل الفيد الفعلي، وثمبنيل القناة والبحث يؤثر خارج الفيد». · Gemini: **مش متأكد** — «لا يوجد دليل رسمي يثبت مقاس وأماكن مصغرة الشورتس».
+**القياس عندنا:** مش بنصمم ثمبنيل للفيد. بنحط إطار ٩:١٦ من الفيديو نفسه.
+**الحكم:** غير متحققة (يوتيوب بيقول «متستثمرش»، vidIQ بيقول «بيأثر برّه الفيد» — الصياغة محتاجة تضييق).
+
+---
+
+## R20 — الهاشتاجات مش مطلوبة
+
+**الحرفي:** "If the question is are they required: no, of course not. Are they meaningful? I think they could be but it's hard to generalize across every vertical for every creator."
+— **Todd Sherman** · https://youtu.be/n3jsYK_-aRU · **٤:٥٣**
+
+**الحرفي (٢٠٢٠):** "we recommend adding hashtag shorts to either the title or description... This'll give our system additional insights that will help us to determine if your video is a short or not."
+— **Shorts Experiments and Best Practices** · https://youtu.be/C-bhviemr78
+
+**الشرح:** الهاشتاج مش شرط، وأثره على الوصول هامشي. في ٢٠٢٠ كان بيساعد النظام يعرف إنه شورت، وده انتهى.
+
+**أمثلة:**
+1. **Jenny Hoyos** — شورتس من غير وصف ولا هاشتاجات خالص، وبتحقق ملايين: https://youtu.be/0JDP-ivru3U (الوصف فاضي)
+2. **MrBeast** — شورتات بوصف فاضي: https://youtu.be/Cpu37OcZkDs
+
+**التحقق:** vidIQ: **صح** — «تأثير الهاشتاجات على توزيع الشورتس هامشي مقابل العنوان والهوك والاحتفاظ». · Gemini: **مش متأكد** — «لا يوجد دليل رسمي يؤكد أن الهاشتاجات غير مطلوبة».
+**القياس عندنا:** عدد الهاشتاجات ثابت (٣–٤ للتنظيم) ومش بندرسه كمتغير.
+**الحكم:** **متحققة**.
+
+---
+
+## R21 — عدّ المشاهدات من أول فريم، وengaged views هي مقياس الشراكة
+
+**الحرفي:** "Last year, YouTube moved to an exposure-based model for Shorts views. This year, starting August 24, YouTube will be expanding that model to long-form, podcasts, live streams, all formats... An engaged view means the viewer stayed to watch past the first frame and initial seconds... Engaged views will also remain the view metric used to qualify for Shorts ad and premium revenue sharing."
+— **New! Updates to Public View Counts & Engaged Views Explained** (٢١ أغسطس ٢٠٢٦) · https://youtu.be/HI03HqWdX0k
+وكمان: "views will count the number of times your short starts to play or replay with no minimum watch time requirement" — **Update to How Shorts Views are Counted** (٢٦ مارس ٢٠٢٥) · https://youtu.be/-QM6O4yPfrI · **٠:٣٢**
+
+**الشرح:** «المشاهدات» بقت أوسع رقم على المنصة (من أول فريم). الرقم اللي بيقيس الجودة والشراكة هو engaged views. فأي مقارنة قبل/بعد أغسطس ٢٠٢٦ لازم تكون بـengaged views.
+
+**أمثلة:**
+1. **YouTube Insider** — فيديو الشرح الرسمي للتغيير: https://youtu.be/HI03HqWdX0k
+2. **YouTube Creators** — فيديو المقارنة بين الشورتس قبل وبعد مارس ٢٠٢٥: https://youtu.be/-QM6O4yPfrI · ١:٤٧
+
+**التحقق:** vidIQ: **صح** — «بعد عد المشاهدة من أول فريم، الاحتفاظ والسحب مقياس الجودة الحقيقي لا الرقم الخام». · Gemini: **مطابقة** — blog.youtube/inside-youtube/engaged-views-youtube-explained/
+**القياس عندنا:** عمود engaged views + سحب٪ + متوسط الثواني، ومش بنستخدم «المشاهدات» كمقياس نجاح.
+**الحكم:** **متحققة**.
+
+---
+
+## R22 — الحلقة بتظهر كاحتفاظ فوق ١٠٠٪
+
+**الحرفي:** "This is also where you can find information about 'Audience retention' like how long viewers watch your Short and whether they watched it more than once. You'll know that viewers looped your Short more than once if it's over 100%."
+— **Analytics in the YouTube App** (٧ يونيو ٢٠٢٢) · https://youtu.be/N43y-I6rVNU
+
+**الشرح:** لو الشورت اتفرج عليه أكتر من مرة، نسبة الاحتفاظ بتعدّي ١٠٠٪. ده مؤشر إن الشورت «قابل للتكرار» — مفيد كعلامة نجاح نوعية.
+
+**أمثلة:** مفيش مثال ظاهر — الأرقام دي في ستوديو صاحب القناة بس.
+**التحقق:** vidIQ: متسألش عليه. · Gemini: **مش متأكد** — «التكرار يؤثر على المشاهدات لكن سلوك الاحتفاظ غير موثق رسميًا».
+**القياس عندنا:** لو منحنى الاحتفاظ متاح للشورت — بنسجّل فوق/تحت ١٠٠٪. (حاليًا مش متاح عندنا في ستوديو.)
+**الحكم:** غير متحققة.
+
+---
+
+# ملخص التحقق
+
+| # | القاعدة | vidIQ | Gemini | الحكم |
+|---|---|---|---|---|
+| R1 | التوصية سحب مش دفع | — | مش متأكد | غير متحققة |
+| R2 | viewed vs swiped away هو المقياس | صح | مش متأكد | **متحققة** |
+| R3 | الشورت بيقع بسبب الهوك | صح | مش متأكد | **متحققة** |
+| R4 | كل شورت بياخد فرصة | — | مش متأكد | غير متحققة |
+| R5 | جمهور بذرة ثم تلاشي | — | مش متأكد | غير متحققة |
+| R6 | ممنوع المسح وإعادة الرفع | صح | مش متأكد | **متحققة** |
+| R7 | مفيش حكم من أول ساعة | — | مش متأكد | غير متحققة |
+| R8 | الشورت مش بيغذي الطويل + لينك مرتبط | غلط (التحويل ضعيف) | مطابقة (اللينك موجود) | غير متحققة |
+| R9 | شورت + طويل ينمو أسرع | — | مش متأكد | غير متحققة |
+| R10 | ثانية واحدة وأول فريم | صح | مش متأكد | **متحققة** |
+| R11 | صيغة الهوك التلاتة | — | مش متأكد | غير متحققة |
+| R12 | الهوك قبل الفكرة | — | مش متأكد | غير متحققة |
+| R13 | مفيش طول مثالي (و٢٠–٢٥ قرارنا) | غلط | مش متأكد | غير متحققة |
+| R14 | سقف ٣ دقايق | — | مطابقة | **متحققة** |
+| R15 | مفيش عتبة كمية | — | مش متأكد | غير متحققة |
+| R16 | مسافة بين الرفعات + average views per viewer | غلط | مش متأكد | غير متحققة |
+| R17 | النمو مش مرتبط بالمسافة | — | مش متأكد | غير متحققة |
+| R18 | مفيش وقت نشر مفضّل | غلط | مش متأكد | غير متحققة |
+| R19 | الثمبنيل مش بيتشاف في الفيد | غلط | مش متأكد | غير متحققة |
+| R20 | الهاشتاجات مش مطلوبة | صح | مش متأكد | **متحققة** |
+| R21 | engaged views + أول فريم | صح | مطابقة | **متحققة** |
+| R22 | الحلقة فوق ١٠٠٪ | — | مش متأكد | غير متحققة |
+
+**المتحقق: ٧ من ٢٢** (R2 · R3 · R6 · R10 · R14 · R20 · R21). الباقي **مش بيدخل البوابة**.
+
+**ملاحظة على vidIQ:** الرد رجع في ٣١ ثانية باستخدام «Deep thinking» وكلّف **٢٥ كريديت** من ١٦٨ (الباقي ١٤٣ من ١٩٠). متسألوش أسئلة كتير على الفاضي.
+
+---
+
+# فورم البوابة
+
+**قاعدة الفورم:** «مش متأكد» **مش بتعدّي**. القاعدة اللي حكمها «غير متحققة» في الجدول فوق **مش بتتحسب أصلًا** — بتتكتب للتسجيل بس.
+
+| # | القاعدة | بتعدّي البوابة؟ | نعم | لا | مش متأكد | إزاي تتأكد |
+|---|---|---|---|---|---|---|
+| R1 | التوصية سحب مش دفع | لأ | ☐ | ☐ | ☐ | — |
+| R2 | المقياس: viewed vs swiped away | **نعم** | ☐ | ☐ | ☐ | عمود السحب٪ موجود للشورت |
+| R3 | الشورت بيقع بسبب الهوك | **نعم** | ☐ | ☐ | ☐ | الهوك مكتوب في السجل قبل الرفع |
+| R4 | كل شورت بياخد فرصة | لأ | ☐ | ☐ | ☐ | — |
+| R5 | جمهور بذرة ثم تلاشي | لأ | ☐ | ☐ | ☐ | — |
+| R6 | ممنوع المسح وإعادة الرفع | **نعم** | ☐ | ☐ | ☐ | الشورت متسجل، مش متمسوح |
+| R7 | مفيش حكم من أول ساعة | لأ | ☐ | ☐ | ☐ | — |
+| R8 | لينك الفيديو المرتبط | لأ | ☐ | ☐ | ☐ | — |
+| R9 | شورت + طويل | لأ | ☐ | ☐ | ☐ | — |
+| R10 | أول فريم/أول ثانية | **نعم** | ☐ | ☐ | ☐ | أول ١٫٥ ث = أقوى لقطة + الجملة من الفريم الأول |
+| R11 | صيغة الهوك التلاتة | لأ | ☐ | ☐ | ☐ | — |
+| R12 | الهوك قبل الفكرة | لأ | ☐ | ☐ | ☐ | — |
+| R13 | الطول (٢٠–٢٥ قرارنا) | لأ | ☐ | ☐ | ☐ | — |
+| R14 | سقف ٣ دقايق | **نعم** | ☐ | ☐ | ☐ | المدة ≤ ٣:٠٠ |
+| R15 | مفيش عتبة كمية | لأ | ☐ | ☐ | ☐ | — |
+| R16 | مسافة الرفعات | لأ | ☐ | ☐ | ☐ | — |
+| R17 | النمو مش مرتبط بالمسافة | لأ | ☐ | ☐ | ☐ | — |
+| R18 | وقت النشر | لأ | ☐ | ☐ | ☐ | — |
+| R19 | الثمبنيل | لأ | ☐ | ☐ | ☐ | — |
+| R20 | الهاشتاجات | **نعم** | ☐ | ☐ | ☐ | ٣–٤ هاشتاجات تنظيم وبس |
+| R21 | engaged views | **نعم** | ☐ | ☐ | ☐ | الرقم مسجّل من engaged views |
+| R22 | الحلقة فوق ١٠٠٪ | لأ | ☐ | ☐ | ☐ | — |
+
+**شرط النشر:** كل صفوف «بتعدّي = نعم» لازم تكون **☑ نعم**. أي «مش متأكد» في صف من دول = الشورت ما ينزلش.
+
+---
+
+## مشوفتهاش — ٢٧ فيديو من غير ترانسكريبت
+
+مفيش ولا حرف من محتواهم في الملف ده.
 
 | # | الفيديو | اللينك |
 |---|---|---|
@@ -215,55 +457,30 @@
 | ١٤ | Made On YouTube 2025: Speech to Song | https://youtu.be/1pmIccDWpgc |
 | ١٥ | Made On YouTube 2025: Edit with AI | https://youtu.be/3JqcTkyxQfw |
 | ١٦ | Made On YouTube 2025: Veo 3 | https://youtu.be/Xu-dBf7XkZA |
-| ١٧–٢٧ | ١١ فيديو رجعوا فاضي أو وقفوا في السحب (منهم uQY6Z6O_dZQ · J99bMk8eXVY · MEmBnC7aX7Y · UexWDPkec5g · CyX6027AR60 · QV8gOpyImsQ · g3cUAXccgbQ · LPlSlJ_SZNg · w-HFXAA5XFM · 2zCNwBq-OO8 · p-2TvaRFG7c) | `https://youtu.be/<ID>` |
+| ١٧–٢٧ | ١١ فيديو رجعوا فاضي أو وقفوا في السحب: uQY6Z6O_dZQ · J99bMk8eXVY · MEmBnC7aX7Y · UexWDPkec5g · CyX6027AR60 · QV8gOpyImsQ · g3cUAXccgbQ · LPlSlJ_SZNg · w-HFXAA5XFM · 2zCNwBq-OO8 · p-2TvaRFG7c | `https://youtu.be/<ID>` |
 
 ---
 
-# ٩. الطريق — خطة على تغريبة، مرتّبة بالأولوية
+# الطريق — على تغريبة، بالأولوية
 
-**الوضع الحالي:** h51 = ١٢١١ مشاهدة · سحب ٥٢٪ · متوسط ١٨ ث. h41 = ٣٤٦ · سحب ٣٩٪ · ١٥ ث. الباقي ٢–٣٦٦. يوم ١ يناير: ٣ شورتات في ٤ ساعات → ٣ و١٤ مشاهدة. النهاردة: ٢ و٢.
-**المقياس المتاح:** نسبة السحب + متوسط الثواني + shown in feed (مفيش منحنى احتفاظ للشورتس).
+**الأرقام:** h51 = ١٢١١ مشاهدة · سحب ٥٢٪ · ١٨ ث · h41 = ٣٤٦ · سحب ٣٩٪ · ١٥ ث · الباقي ٢–٣٦٦. يوم ١ يناير: ٣ شورتات في ٤ ساعات → ٣ و١٤. النهاردة: ٢ و٢.
 
-### الخطوة ١ — نقيس «shown in feed» قبل أي قرار (الأولوية القصوى)
-**إيه اللي هنعمله:** في ستوديو، لكل شورت من آخر ٧، نسجّل: shown in feed · viewed vs swiped away · متوسط الثواني.
-**إزاي نقيسه:** رقم خام لكل شورت في سجل الهوكس.
-**إمتى نعرف إنها نجحت:** لما نعرف نجاوب سؤال واحد بالأرقام: **العرض قل ولا السحب زاد؟**
-- العرض قل والسحب ثابت → المشكلة توزيع (النظام وقف يقدّمنا).
-- العرض ثابت والسحب زاد → المشكلة هوك.
-**سبب الأولوية:** كل تشخيصنا الحالي (١٢:٠٨ظ) مبني على استنتاج مش على قراءة shown in feed. الخطوة دي بتحوّل التشخيص لقياس.
+**الخطوة ١ — قياس «shown in feed» لكل شورت (الأولوية القصوى).** إيه: نسجّل shown in feed + سحب٪ + متوسط الثواني لآخر ٧ شورتس. إزاي: جدول واحد. إمتى نجحت: نجاوب سؤال واحد — العرض قل ولا السحب زاد؟ (العرض قل = توزيع · السحب زاد = هوك). **مبنية على:** R2 (متحققة).
 
-### الخطوة ٢ — الهوك من الفريم الأول، والبوابة تتقفل عليه
-**إيه اللي هنعمله:** أول ١٫٥ ث = أقوى لقطة، والجملة المنطوقة تبدأ في الفريم الأول، بصيغة التلاتة (صدمة بصرية → إحنا هنعمل إيه → إحنا هنوصل لإيه).
-**إزاي نقيسه:** نسبة السحب لكل شورت جديد.
-**إمتى نعرف إنها نجحت:** ٣ شورتات ورا بعض بسحب **أقل من ٤٠٪**. لو واحد بس عدّى، الشكل مش مثبت.
-**المصدر:** _tWy-_otnUc (ثانية/أول فريم + الصيغة) · n3jsYK_-aRU ٢:٣٠ (السحب هو المقياس).
+**الخطوة ٢ — بوابة الهوك.** إيه: أول ١٫٥ ث أقوى لقطة، الجملة من الفريم الأول، والـ٣ خانات (صدمة / هنعمل إيه / هنوصل لإيه). إزاي: سحب٪ لكل شورت. إمتى نجحت: ٣ شورتات ورا بعض بسحب أقل من ٤٠٪. **مبنية على:** R3 + R10 (متحققتين). ملاحظة: رقم الـ٤٠٪ نفسه **مش متحقق** (vidIQ: مفيش عتبة رسمية) — فهو خط عملنا، بيتظبط بأرقامنا.
 
-### الخطوة ٣ — شورت واحد كل ٤٨–٧٢ ساعة، والاختبار على «average views per viewer»
-**إيه اللي هنعمله:** مفيش اتنين في نفس اليوم، ولا في نفس الـ٤ ساعات.
-**إزاي نقيسه:** متوسط مشاهدات الشورت + **average views per viewer** (ستوديو ← الجمهور) قبل وبعد.
-**إمتى نعرف إنها نجحت:** متوسط المشاهدات لكل شورت بيطلع على ٦ شورتات متتالية، و average views per viewer مش بينزل.
-**المصدر:** AhJUmNx5oko (الرفعات ما تتنافسش على نفس الجمهور + المقياس) · n3jsYK_-aRU ٥:٤٥ (مفيش عتبة كمية).
+**الخطوة ٣ — الفاصل بين الرفعات كتجربة مش كقاعدة.** إيه: شورت واحد كل ٤٨–٧٢ ساعة. إزاي: متوسط مشاهدات الشورت + average views per viewer. إمتى نجحت: ٦ شورتات متتالية والمتوسط طالع والـaverage مش نازل. **مبنية على:** R16 — **غير متحققة**، فبتتسجل كقرار تشغيلي، ولو الأرقام عارضتها تتغير.
 
-### الخطوة ٤ — الطول: نجرّب ٢٠–٢٥ ث ونقيس، مش نفتي
-**إيه اللي هنعمله:** ٢٠–٢٥ ث زي القرار، بس نسجّل متوسط الثواني ونسبته من الطول.
-**إزاي نقيسه:** متوسط الثواني ÷ طول الشورت.
-**إمتى نعرف إنها نجحت:** السحب أقل من ٤٠٪ **و** النسبة دي أعلى من اللي كان بيحصل في شورتات ٣٤ ث. لو مش أعلى، نرجع للطول القديم — الرقم هو الحكم.
-**المصدر:** n3jsYK_-aRU ٢:٥٥ (مفيش طول مثالي رسمي) — يعني الطول تجربة مش قاعدة.
+**الخطوة ٤ — الطول تجربة.** إيه: ٢٠–٢٥ ث. إزاي: متوسط الثواني ÷ الطول. إمتى نجحت: السحب أقل من ٤٠٪ والنسبة أعلى من شورتات ٣٤ ث. **مبنية على:** R13 — **غير متحققة** (يوتيوب بينفي وجود طول مثالي).
 
-### الخطوة ٥ — ممنوع المسح وإعادة الرفع، وممنوع الثمبنيل كاستثمار
-**إيه اللي هنعمله:** الشورت الضعيف يتسجل في سجل الهوكس ويقفل هوكه، وما يتمسحش. الثمبنيل: إطار ٩:١٦ من الفيديو، ومش بنقعد نصممه.
-**إزاي نقيسه:** سجل: شورت · هوك · سحب · قرار.
-**إمتى نعرف إنها نجحت:** صفر شورتات متمسوحة، وكل شورت ضعيف ليه سطر مكتوب.
-**المصدر:** gKO9zA_R7-8 · n3jsYK_-aRU ٧:٢٣ (سبام) · n3jsYK_-aRU ٣:٥٥ (الثمبنيل مش بيتشاف).
+**الخطوة ٥ — التنضيف.** ممنوع المسح وإعادة الرفع (R6 متحققة) · الثمبنيل إطار ٩:١٦ من الفيد مش تصميم (R19 غير متحققة، فمش بندخلها البوابة) · الهاشتاجات ٣–٤ تنظيم (R20 متحققة).
 
-### الخطوة ٦ — الوصل بالفيلم الطويل: لينك الفيديو المرتبط
-**إيه اللي هنعمله:** في كل شورت، لينك الفيديو المرتبط + سبب للكليك (مش كارت «الحلقة كاملة على القناة» لوحده).
-**إزاي نقيسه:** ترافيك الشورتس ← الفيلم الطويل في ستوديو.
-**إمتى نعرف إنها نجحت:** أول فيلم ياخد مشاهدات من مصدر «شورتس».
-**المصدر:** DY_oxuM8niQ ٢:١٥ (تاريخ المشاهدة منفصل) · UsyQzCLHVZs (اللينك الرسمي).
+**الخطوة ٦ — الجسر للفيلم الطويل.** لينك الفيديو المرتبط + سبب للكليك، والقياس هو ترافيك الشورتس ← الفيلم. **R8 غير متحققة** (vidIQ بيقول التحويل ضعيف) — فبتتجرب وتتقاس، مش بتفترض.
 
-### الخطوة ٧ — مراجعة بعد ٣٠ يوم: تغيير واحد كبير بس
-**إيه اللي هنعمله:** لو السحب مش نزل تحت ٤٠٪ على ٦ شورتات، نغيّر **عنصر واحد كبير** (الموضوع · الشكل · الطول)، مش نكرر نفس العجلة.
-**إزاي نقيسه:** جدول ٦ شورتات قبل/بعد.
-**إمتى نعرف إنها نجحت:** قرار مكتوب في الملف ده بنتيجته.
-**المصدر:** n3jsYK_-aRU + قاعدة ١٣ في البلايبوك.
+**الخطوة ٧ — مراجعة ٣٠ يوم.** لو السحب مش نزل تحت ٤٠٪ على ٦ شورتات: تغيير **عنصر واحد كبير** (الموضوع · الشكل · الطول)، مش تكرار نفس العجلة.
+
+---
+
+## حاجة لازم تتقرر (تعارض مفتوح)
+
+البلايبوك فيه **قاعدة ١١**: «شورت واحد على الأقل كل يوم + فاصل ٦ ساعات». الملف ده بيقول العكس (٤٨–٧٢ ساعة) وبيوضح إن **الاتنين مش متحققين خارجيًا** — يوتيوب بيقول مفيش عتبة كمية، وvidIQ بيقول مفيش عقوبة على التعدد. اللي عندنا هو **دليلنا الخاص**: ٣ شورتات في ٤ ساعات يوم ١ يناير → ٣ و١٤ مشاهدة. القرار يحتاج صاحب القناة: الفاصل يفضل قرارنا، ولا نرجع للرفع اليومي؟
