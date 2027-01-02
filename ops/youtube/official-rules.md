@@ -1101,3 +1101,63 @@
 ---
 
 **الحكم:** **متحققة** (كل البنود منقولة حرفيًا من صفحة يوتيوب). · **الطبقة: أ — إلزامية.**
+
+
+---
+
+# إضافة على `ops/youtube/official-rules.md` — دفعة ٧ («made for kids» — قاعدتين متحققتين)
+
+**بتتضاف بعد دفعة ٦.** دي تخص **قناة حكايات الغابة** (محتوى أطفال) وبتغيّر إعدادات القناة نفسها.
+**كل حرف منقول من صفحات يوتيوب الرسمية.** مفيش رقم من عندي.
+
+---
+
+## P21 — «made for kids» إلزامي قانونًا، وبيشيل من القناة ٤ حاجات و١٢ حاجة من الفيديو
+
+**قاعدة يوتيوب متحققة — الحرفي:**
+
+> "Regardless of your location, you're legally required to comply with the Children's Online Privacy Protection Act and/or other laws. You're required to tell us that your videos are made for kids if you make kids content."
+> "As a YouTube creator, you are required to set future and existing videos as made for kids or not. Even creators who don't make content for kids need to set their audience."
+> "If you fail to set your audience accurately, you may face compliance issues with the FTC or other authorities, and we may take action on your YouTube account."
+— **Set your channel or video's audience** · https://support.google.com/youtube/answer/9527654
+
+**إزاي يتحدد (الحرفي):**
+> "If your video features actors, characters, activities, games, songs, stories, or other subject matter that reflect an intent to target children, it's likely made for kids."
+> ومن عوامل التقييم: "Whether the video includes characters, celebrities, or toys that appeal to children, including animated characters or cartoon figures · Whether the language of the video is intended for children to understand · Whether the video includes songs, stories, or poems for children."
+— **Determining if your content is 'made for kids'** · https://support.google.com/youtube/answer/9528076
+
+**اللي بيتقفل (بالحرف):**
+> "Features not available on made for kids watch or playback pages: Autoplay on home · Cards or end screens · Video watermarks · Channel memberships · Comments · Donate button · Live chat or live chat donations · Merchandise and ticketing · Notifications · Personalized advertising · Playback in the Miniplayer · Super Chat or Super Stickers · Save to playlist and Save to Watch Later"
+> "Features not available on made for kids channels: Channel memberships · Notifications · Posts · Comments"
+— **Watching 'made for kids' content** · https://support.google.com/youtube/answer/9632097
+
+**والتوصية (الحرفي):** "Videos that you set as 'made for kids' are more likely to be recommended alongside other kids' videos."
+**وتحذير (الحرفي):** "Do not rely on our systems to set your audience for you… we may override your audience setting choice in cases of error or abuse."
+
+**الشرح:** ده مش اختيار تسويقي — ده التزام قانوني (COPPA/FTC)، والصح إنه يتحدد على مستوى **القناة** لو كل المحتوى أطفال. والثمن إن القناة بتفقد: **تعليقات · إشعارات · بوستات · عضويات**، والفيديو بيفقد: **كروت وشاشات نهاية · ووترمارك · تشغيل تلقائي · إعلانات مخصصة · حفظ في قوائم · ميني بلاير**. يعني: مفيش شاشة نهاية تحيل لفيلم تاني، ومفيش تعليق مثبّت، والإعلانات أقل تخصيصًا.
+
+**اللي لازم يتعمل على حكايات الغابة:**
+1. نتأكد إعداد الجمهور الحالي في ستوديو (قناة/فيديو) — **قراءة بس**، ومش بنغيّر من غير موافقة.
+2. لو المحتوى كله أطفال: الإعداد على مستوى القناة «Yes, set this channel as made for kids».
+3. أي خطة فيها «شاشة نهاية» أو «تعليق مثبت» أو «إشعارات» على القناة دي **مش هتشتغل** — لازم خطة بديلة (الوصف + الـplaylist… وكلاهما بيتقفل كمان حسب القائمة فوق، فالبديل الحقيقي هو المحتوى نفسه).
+
+**الحكم:** **متحققة** (٣ صفحات يوتيوب). · **الطبقة: أ — إلزامية (قانونية).**
+
+---
+
+## P22 — محتوى الأطفال «منخفض الجودة» بيوقف المونيتايزيشن حتى لو مش مخالف
+
+**قاعدة يوتيوب متحققة — الحرفي:**
+> "If your channel has 'made for kids' content, we'll use YouTube's quality principles for kids and family content to determine the monetization status of that content."
+> "If a channel is found to have a strong focus on low-quality 'made for kids' content, it may be suspended from the YouTube Partner Program. If an individual video is found to violate these quality principles, it may see limited ad earnings or no ad earnings."
+— **YouTube channel monetization policies** · https://support.google.com/youtube/answer/1311392
+
+**الشرح:** قناة أطفال مش بتتكسب تلقائيًا. يوتيوب بيحكم على «جودة» محتوى الأطفال بمعايير منفصلة، وقناة أطفال جودتها واطية معرّضة **للإيقاف من البرنامج**، والفيديو الواحد ممكن ياخد إعلانات محدودة أو صفر.
+
+**اللي لازم يتعمل:** قبل أي شغل جدّي على حكايات الغابة، نقرا صفحة معايير الجودة للأطفال (best practices for kids and family content) ونكتب منها قواعد — **لسه ما عملتهاش**، ومش هخمّن بنودها.
+
+**الحكم:** **متحققة** (مستند يوتيوب). · **الطبقة: أ — إلزامية.**
+
+---
+
+**تقدّم الشغل:** قواعد **٢٢** (P1–P22)، منهم **٥ متحققة من مستندات يوتيوب** (P6 · P16 · P17 · P21 · P22) و١٧ نصيحة صانعين.
